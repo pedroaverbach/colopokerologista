@@ -1,0 +1,87 @@
+{
+  "chapter": 36,
+  "method": "Conferência independente de cada questão contra as páginas citadas em .book/chapters/ch36.txt (pp. 621-626, 634, 636-638 relidas na íntegra). Figuras 36.8 (p. 624) e 36.11 (p. 627) conferidas em imagem renderizada de .book/pdf/ch36.pdf (páginas 6 e 9 do arquivo). O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão; por isso a questão de margem distal foi encaminhada ao dono. Catálogo-base consultado para os rótulos de anatomia (Fáscia retossacral/Waldeyer, Ponto de Sudeck, Fáscia de Toldt).",
+  "items": [
+    {
+      "key": "margem_distal_minima_tme",
+      "verdict": "owner_review",
+      "note": "O número confere com o livro: p. 621 (Indications: LAR com TME nos terços médio e distal 'guaranteeing at least a 1-cm distal resection margin') e p. 625 (secção distal com margem de 1 cm). Porém é número que muda conduta, com tolerância 0, e o ensino corrente distingue 2 cm como margem mural habitual e 1 cm como aceitável nos tumores baixos; um especialista que responda 2 cm para reto médio seria dado como errado. O lote não traz diretriz e não abri nenhuma para confirmar ou restringir. Sugestão ao dono: conferir a diretriz ASCRS de câncer de reto e, se mantida, restringir o enunciado ao reto distal ou deixar claro que se pede o mínimo aceitável."
+    },
+    {
+      "key": "mesorreto_terco_superior",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 621 (terço superior: LAR com excisão parcial do mesorreto desde que a margem distal seja adequada). O enunciado, porém, entregava a resposta por exclusão: pedia a 'extensão da excisão' 'em vez da excisão total', restando só 'parcial'; além disso o distrator 'Excisão total do mesorreto' já vinha descartado no próprio enunciado. Reescrevi o enunciado sem a dicotomia, amarrado ao livro, e baixei a dificuldade para easy.",
+      "patch": {
+        "stem": "Adenocarcinoma ressecável do terço superior do reto, sem invasão além da fáscia mesorretal. Segundo o livro-texto da ASCRS, com qual tipo de excisão do mesorreto a ressecção anterior deve ser considerada, desde que se obtenha margem distal adequada?",
+        "difficulty": "easy"
+      }
+    },
+    {
+      "key": "contraindicacao_absoluta_lap_reto",
+      "verdict": "approve",
+      "note": "Confere com a p. 621, Preoperative Considerations: a única contraindicação absoluta é não tolerar pneumoperitônio e Trendelenburg acentuado; os três distratores são exatamente as contraindicações relativas listadas. Enunciado amarrado ao livro e com 'única', sem outra resposta possível."
+    },
+    {
+      "key": "orgao_em_risco_sob_vmi",
+      "verdict": "approve",
+      "note": "Confere com a p. 623 e a legenda da Fig. 36.6: dissecção profunda à VMI, afastando o mesocólon descendente do retroperitônio, com cuidado para não lesar a cauda do pâncreas. 'Víscera sólida' exclui ureter e vasos gonadais; baço, rim e suprarrenal não são citados nesse passo. Ressalva menor: 'na borda inferior do pâncreas', na explicação, vem da descrição robótica (p. 632), não da p. 623, mas é do mesmo capítulo e não distorce."
+    },
+    {
+      "key": "ponto_critico_retossigmoide",
+      "verdict": "fix",
+      "note": "Resposta confere com a Fig. 36.8 (p. 624, vista em imagem): junção retossigmoide = ponto de Sudeck, distal à última conexão colateral. Distratores não defensáveis (Griffiths é a flexura esplênica; Drummond e Riolan são colaterais). Problema só na explicação: repete os '5%' de ausência da marginal na flexura esplênica, dado de figura que diverge do que outro lote do banco afirma para o mesmo ponto (até 50%); a figura deste capítulo atribui 50% ao cólon direito. Como o número não é necessário à questão, retirei-o da explicação. O dono pode querer conferir a outra carta.",
+      "patch": {
+        "explanation": "O ponto de Sudeck corresponde à junção retossigmoide, além da última anastomose colateral com os ramos proximais. O ponto de Griffiths é o da flexura esplênica, onde a artéria marginal pode ser tênue ou ausente. A artéria marginal de Drummond e o arco de Riolan são vias colaterais, não pontos críticos."
+      }
+    },
+    {
+      "key": "nervos_hipogastricos_distancia_ureter",
+      "verdict": "approve",
+      "note": "Confere com a p. 625: nervos hipogástricos cruzam anterolateralmente a bifurcação aórtica, 'approximately 2 cm medial to the ureters bilaterally'. Tolerância de 0,5 coerente com o 'aproximadamente'; distratores fora da tolerância. Ressalva: é número anatômico de pouca consequência para a conduta, mas está correto e bem delimitado."
+    },
+    {
+      "key": "estrutura_seccionada_abaixo_s3",
+      "verdict": "approve",
+      "note": "Confere com a p. 625: abaixo de S3 secciona-se o ligamento retossacral (fáscia de Waldeyer); dissecção romba evitada para não lesar mesorreto, fáscia pré-sacral e plexo venoso pré-sacral. O rótulo e os aliases coincidem com a entidade do catálogo-base (Fáscia retossacral = Waldeyer). A fáscia pré-sacral, que alguns autores também chamam de Waldeyer, não é defensável aqui porque o texto manda preservá-la."
+    },
+    {
+      "key": "plano_anterior_tumor_anterior",
+      "verdict": "fix",
+      "note": "Resposta confere com a p. 625 e a Fig. 36.9: tumor anterior, dissecção anterior à fáscia de Denonvilliers, expondo as vesículas seminais. Mas o distrator 'Fáscia própria do reto' é defensável: toda dissecção anterior da TME corre à frente da fáscia própria, de modo que a afirmação 'conduzida à frente de' também é verdadeira para ela. Troquei esse distrator por 'Fáscia de Toldt' (entidade do catálogo) e ajustei a explicação.",
+      "patch": {
+        "distractors": [
+          "Fáscia retossacral",
+          "Fáscia pré-sacral",
+          "Fáscia de Toldt"
+        ],
+        "explanation": "O plano anterior, à frente ou logo atrás da fáscia de Denonvilliers, é escolhido conforme a posição do tumor: quando ele está na parede anterior, disseca-se à frente dessa fáscia, deixando as vesículas seminais expostas dos dois lados. A fáscia retossacral e a pré-sacral são estruturas do plano posterior, e a fáscia de Toldt pertence ao descolamento do mesocólon esquerdo, não à pelve."
+      }
+    },
+    {
+      "key": "tecnica_elimina_duas_orelhas",
+      "verdict": "approve",
+      "note": "Confere com a p. 626 e as legendas das Figs. 36.11 (vista em imagem, p. 627), 36.12 e 36.14: espigão pelo centro do coto, logo atrás da linha linear, grampeador recuado e angulado para a frente, linha linear inteira excisada, duplo grampeamento convertido em único; 'raquete de tênis' elimina só uma interseção; cuidado com a vagina; falta estudo em larga escala. O enunciado pede a manobra 'descrita por um apelido', o que afasta respostas como 'grampeamento único'. Ressalva: técnica de nicho apoiada em uma única referência; o termo em português é tradução do autor do lote ('reverse smile' está nos aliases)."
+    },
+    {
+      "key": "estrutura_ressecada_interesfincterica",
+      "verdict": "approve",
+      "note": "Confere com as pp. 626-627: incisão transanal circunferencial no sulco interesfinctérico, distal à linha pectínea; ressecção em bloco do reto e do esfíncter interno; extração transanal, anastomose coloanal manual e estoma de proteção habitual. A exclusão de invasão do esfíncter externo e dos elevadores está nas pp. 621 e 633. Resposta única e distratores claramente errados."
+    },
+    {
+      "key": "estrutura_risco_anterior_tatme",
+      "verdict": "fix",
+      "note": "Resposta confere com as pp. 636-637 (atenção à uretra na linha média anterior; manter-se posterior à próstata e à uretra para evitar sangramento prostático e lesão uretral) e com a p. 634 (lesão uretral e embolia por CO2 entre as críticas, muito raramente descritas nas outras vias). A explicação, porém, afirmava um mecanismo que o capítulo não descreve ('o plano anterior errado leva à frente da próstata'). O feixe neurovascular às 2 e 10 horas confere com a p. 637. Reescrevi a explicação só com o que as páginas sustentam.",
+      "patch": {
+        "explanation": "Na dissecção de baixo para cima, a uretra fica na linha média anterior; por isso a dissecção anterior começa anterolateralmente e deve permanecer sempre posterior à próstata e à uretra, evitando sangramento prostático e lesão uretral. A lesão uretral e a embolia por dióxido de carbono estão entre as críticas à técnica. Às 2 e às 10 horas, o risco é dos feixes neurovasculares, onde a dissecção deve parar."
+      }
+    },
+    {
+      "key": "incisao_hals_conversao_provavel",
+      "verdict": "fix",
+      "note": "Resposta confere com a p. 638: quando a conversão é provável, prefere-se a incisão mediana inferior para o dispositivo, que facilita a conversão para laparotomia mediana e pode ser feita antes de abrir material descartável e prolongada antes do pneumoperitônio. Distratores não defensáveis no cenário descrito. A explicação dizia que Pfannenstiel é 'a alternativa habitual quando não se espera converter', o que o livro não afirma (ele apenas lista Pfannenstiel ou mediana inferior como opções); ajustei a frase.",
+      "patch": {
+        "explanation": "Quando a conversão é provável, o dispositivo é colocado por incisão mediana infraumbilical, que facilita a conversão para laparotomia mediana: pode ser feita antes de abrir material laparoscópico descartável e prolongada diretamente, até mesmo antes de criar o pneumoperitônio. A incisão de Pfannenstiel é a outra opção descrita para o dispositivo, mas não se prolonga em laparotomia mediana."
+      }
+    }
+  ]
+}

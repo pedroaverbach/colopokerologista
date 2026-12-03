@@ -1,0 +1,65 @@
+{
+  "chapter": 63,
+  "method": "Capítulo lido por inteiro (p. 1055-1063, sem as referências) em .book/chapters/ch63.txt e cada questão conferida contra as páginas citadas. Fig. 63.1 (legenda e rótulos) e Tabelas 63.2 e 63.3 conferidas no texto extraído das páginas 5, 7 e 8 de .book/pdf/ch63.pdf. O consenso do Pelvic Floor Disorders Consortium (Dis Colon Rectum 2020;63:6-23) foi aberto em https://escholarship.org/content/qt5r2017tb/qt5r2017tb.pdf?t=sigywp e a seção VII (Sexual Function in Women) e a tabela-resumo IMPACT foram lidas. Para a questão sobre o ensaio holandês, o resumo do estudo original (Lange et al., Eur J Cancer 2009, PMID 19147343, doi:10.1016/j.ejca.2008.12.014) foi consultado no PubMed.",
+  "items": [
+    {
+      "key": "plexo_formado_hipogastricos_esplancnicos",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1059: os nervos hipogástricos correm posterolateralmente ao mesorreto e, com os esplâncnicos pélvicos, formam o plexo hipogástrico inferior na parede lateral da pelve (a Fig. 63.2 o rotula 'pelvic plexus', o que sustenta o sinônimo). Enunciado com resposta única; distratores não defensáveis. A explicação, porém, afirmava que o plexo hipogástrico superior é 'puramente' simpático e que o plexo sacral é somático, o que o capítulo não diz; reescrevi a explicação só com o que está na página.",
+      "patch": {
+        "explanation": "O plexo hipogástrico inferior (plexo pélvico) reúne, na parede lateral da pelve, os nervos hipogástricos simpáticos e os esplâncnicos pélvicos parassimpáticos; dele parte o feixe neurovascular anterolateral ao reto. Suas fibras respondem pela contratilidade do detrusor, pela lubrificação vaginal e pelo ingurgitamento genital. O plexo hipogástrico superior é simpático, pré-aórtico, e fica a montante: é dele que saem os nervos hipogástricos."
+      }
+    },
+    {
+      "key": "divisao_nervos_hipogastricos_promontorio",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1059 (divisão em nervos hipogástricos direito e esquerdo no promontório sacral); 'reparo ósseo' torna a resposta única e a Fig. 63.1 (sítios comuns de lesão nervosa) sustenta a menção ao risco de lesão. O trecho do livro sobre a origem do plexo hipogástrico superior está mal redigido, mas não afeta o dado perguntado. A explicação trazia duas afirmações que não estão no capítulo (que a dissecção posterior do mesorreto começa ali e que a espinha isquiática é referência do nervo pudendo); troquei pelo que a página diz.",
+      "patch": {
+        "explanation": "As fibras simpáticas de T12–L2 descem à frente da aorta, formam o plexo hipogástrico superior e, ao entrar na pelve, dividem-se nos nervos hipogástricos direito e esquerdo na altura do promontório sacral. A lesão do plexo hipogástrico superior ou dos nervos hipogástricos causa urgência e incontinência urinária na mulher. Dali os nervos seguem posterolateralmente ao mesorreto até o plexo hipogástrico inferior, na parede lateral da pelve."
+      }
+    },
+    {
+      "key": "endarterite_obliterante_radiacao",
+      "verdict": "approve",
+      "note": "Confere com p. 1057, seção Radiation: a endarterite obliterante induzida pela radiação causa isquemia e vagina/introito hemorrágicos e friáveis, com efeitos semelhantes em bexiga e reto. O enunciado pede a lesão vascular, o que deixa a resposta única; distratores claramente errados."
+    },
+    {
+      "key": "fator_risco_disfuncao_sexual_tme",
+      "verdict": "reject",
+      "note": "O texto da p. 1058 diz mesmo que a radioterapia neoadjuvante foi 'o único fator de risco significativo', mas o resumo do estudo citado (Lange et al., Eur J Cancer 2009, PMID 19147343, consultado no PubMed) afirma que, nas mulheres, a piora se associou à radioterapia pré-operatória E à presença de estoma. O livro distorce a fonte; com isso o 'único' do enunciado é falso e o distrator 'Estoma definitivo' passa a ser defensável. Além disso, é achado de uma série isolada, tipo de dado que o guia manda evitar. Não há patch que salve a questão sem criar duas respostas certas."
+    },
+    {
+      "key": "via_acesso_ipaa_fertilidade",
+      "verdict": "approve",
+      "note": "Confere com p. 1060, seção The Impact of Sexual Dysfunction on Fertility: a via laparoscópica dá melhores taxas de fertilidade que a aberta, provavelmente por menos cicatrização das tubas. Resposta única; distratores (duas laparotomias e acesso transanal) não são defensáveis. A afirmação sobre a retocolite tratada clinicamente está nas p. 1056 e 1060."
+    },
+    {
+      "key": "transposicao_ovariana_radioterapia",
+      "verdict": "approve",
+      "note": "Confere com p. 1060: a radioterapia adjuvante ou neoadjuvante pode causar falência ovariana prematura, e a transposição ovariana é citada, com a criopreservação de embriões, entre os métodos de preservação da fertilidade (os demais são tratados como investigacionais). O enunciado pede o procedimento cirúrgico que afasta os ovários do campo, o que exclui a criopreservação; resposta única e distratores errados."
+    },
+    {
+      "key": "hidratante_vaginal_sem_estrogenio",
+      "verdict": "approve",
+      "note": "Confere com p. 1061, seção Sexual Pain, e com a Tabela 63.2 (conferida no PDF): com estrogênio contraindicado, hidratantes vaginais não hormonais restauram o pH e a umidade da mucosa vaginal e vulvar; o lubrificante é complemento para reduzir atrito. A função descrita no enunciado (pH e umidade) separa o hidratante do lubrificante. Distratores não defensáveis no cenário (estriol é estrogênio). 'De uso regular' não está no livro, mas não altera a resposta."
+    },
+    {
+      "key": "dilatacao_vaginal_dispareunia_profunda",
+      "verdict": "approve",
+      "note": "Confere com p. 1061: para dispareunia profunda, aderências, fibrose, estenose ou encurtamento vaginal recomenda-se a dilatação vaginal, apesar da evidência e da adesão fracas; consta também da Tabela 63.2. Resposta única (medida não farmacológica, baixa adesão); distratores não são propostos pelo livro."
+    },
+    {
+      "key": "pisq_ir_assoalho_pelvico",
+      "verdict": "approve",
+      "note": "Confere com p. 1062 e com o consenso aberto (seção VII e tabela IMPACT): PISQ-IR para mulheres com distúrbio do assoalho pélvico conhecido, específico para a condição e aplicável a não sexualmente ativas (12 questões em 4 domínios). O consenso também sustenta que o PISQ-12 exclui as sexualmente inativas. Observação que não afeta a questão: o livro fala em 20 itens e o consenso em 21 para as sexualmente ativas; o enunciado não usa esse número."
+    },
+    {
+      "key": "fsfi9_fora_assoalho_pelvico",
+      "verdict": "fix",
+      "note": "Confere com p. 1062, Tabela 63.3 e com o consenso aberto: FSFI-9 (versão curta, 9 itens; desejo, excitação, lubrificação, orgasmo, satisfação e dor) recomendado fora do contexto de distúrbio do assoalho pélvico, testado em mulheres na peri e pós-menopausa. O sinônimo 'FSFI' sozinho designa o instrumento original de 19 itens, que o consenso considera longo demais para a rotina; como o enunciado pede justamente o questionário curto, retirei esse sinônimo.",
+      "patch": {
+        "aliases": ["FSFI 9", "Female Sexual Function Index Short Version", "FSFI versão curta", "FSFI curto", "Índice de Função Sexual Feminina versão curta"]
+      }
+    }
+  ]
+}

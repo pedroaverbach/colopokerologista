@@ -1,0 +1,91 @@
+{
+  "chapter": 33,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch33.txt (capítulo lido por inteiro, p. 577-584, sem a lista de referências). O PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente): a Fig. 33.4 (algoritmo do tumor neuroendócrino) e a Fig. 33.1 foram conferidas pelo texto extraído e pelas legendas, que estão completos no arquivo de texto; nenhuma resposta depende da Tabela 33.1. O lote não cita diretriz e nenhuma foi aberta. Rótulos de resposta e distratores foram cruzados com content/base/entities.json e com os demais lotes para evitar entidades duplicadas no catálogo.",
+  "items": [
+    {
+      "key": "net_apendice_corte_tamanho",
+      "verdict": "approve",
+      "note": "Confere com p. 577 (Key Concepts: menor que 2 cm, apendicectomia isolada), p. 581 (mais de 95% com menos de 2 cm; maior que 2 cm como preditor de metástase linfonodal), p. 582 (conclusão da seção) e Fig. 33.4 (p. 583: 1-2 cm só entra com outro fator de risco). O enunciado exclui os fatores de alto risco, o que afasta a resposta '1 cm'. Ressalvas que não mudam a resposta: o livro oscila entre 'maior que 2 cm' (Key Concepts) e '≥ 2 cm' (Fig. 33.4), e a frase da p. 582 sobre 'tumores estádio II com menos de 2 cm' e 'até 3 cm com invasão de serosa ou mesoapêndice' é confusa; a questão não depende dela. O campo pages cita só 577, embora a explicação use dados das p. 581-583 (citadas no locator)."
+    },
+    {
+      "key": "net_apendice_localizacao",
+      "verdict": "approve",
+      "note": "Confere com p. 581: maioria na ponta (por isso obstrução da luz é incomum), 5-21% no corpo, 7-10% na base; base associada a ressecção incompleta e recidiva locorregional após apendicectomia simples. Resposta única, distratores claramente errados. Observação para o catálogo: os aliases 'ponta' e 'ápice' são genéricos no domínio anatomia e podem colidir com entidades futuras."
+    },
+    {
+      "key": "sindrome_carcinoide_condicao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 581 (síndrome extremamente rara porque os hormônios são degradados no fígado; sintomas em geral só com metástases hepáticas). Dois problemas: (1) o enunciado entregava a resposta ao dizer que os hormônios são degradados pelo fígado; retirei a pista. (2) A explicação afirmava drenagem portal, inativação de primeira passagem e que linfonodos e mesoapêndice 'continuam drenando pelo sistema porta', mecanismo que o capítulo não descreve; reescrevi só com o que o livro sustenta (p. 581-582).",
+      "patch": {
+        "stem": "No tumor neuroendócrino do apêndice, a síndrome carcinoide é extremamente rara. Os sintomas da síndrome costumam aparecer apenas na presença de qual condição?",
+        "explanation": "Os hormônios produzidos pelo tumor são habitualmente degradados no fígado, e por isso a síndrome carcinoide é extremamente rara; os sintomas em geral só aparecem quando há metástases hepáticas. Metástase linfonodal e invasão do mesoapêndice pesam no prognóstico e na indicação de hemicolectomia direita, mas não são a condição ligada à síndrome. A dosagem de 5-HIAA só se justifica quando há suspeita da síndrome.",
+        "pages": "581"
+      }
+    },
+    {
+      "key": "adenoca_subtipo_agressivo",
+      "verdict": "approve",
+      "note": "Confere com p. 578: anel de sinete é o menos comum e o mais agressivo dos três subtipos, com o pior prognóstico; mucinoso e intestinal intermediários, com sobrevida comparável entre si; células caliciformes mais favorável. Resposta única e distratores não defensáveis."
+    },
+    {
+      "key": "adenoca_t2_apos_apendicectomia",
+      "verdict": "owner_review",
+      "note": "A resposta reproduz a recomendação dos autores (p. 578: hemicolectomia direita, exceto T1 bem diferenciado ou comorbidade proibitiva; Key Concepts, p. 577), e o enunciado está amarrado ao livro. Porém o próprio capítulo declara a recomendação controversa, cita sobrevida comparável após apendicectomia isolada e raridade de metástase linfonodal no subtipo mucinoso; com isso o distrator 'Vigilância sem nova operação' é defensável na literatura, embora não 'segundo o livro'. É conduta oncológica de alto impacto, o lote não traz diretriz e nenhuma foi conferida. Fica para decisão do dono, de preferência depois de conferir a diretriz vigente. O patch apenas troca o distrator 'Cirurgia citorredutora com HIPEC' pelo rótulo que já existe no catálogo base (cd_hipec), para não criar entidade duplicada.",
+      "patch": {
+        "distractors": ["Vigilância sem nova operação", "Cecectomia parcial", "Citorredução com quimioterapia intraperitoneal hipertérmica"]
+      }
+    },
+    {
+      "key": "adenoca_marcador_estadiamento",
+      "verdict": "fix",
+      "note": "Confere com p. 578: CEA deve ser dosado, útil em casos selecionados para detectar recidiva; CA-125 e CA 19-9 só quando o sítio primário não está claro; cromogranina A é o biomarcador do tumor neuroendócrino (p. 581). Correção só de catálogo: o rótulo 'Antígeno carcinoembrionário (CEA)' criaria uma entidade duplicada, pois o catálogo base já tem 'Antígeno carcinoembrionário' com o alias 'CEA' (ex_cea), e os aliases 'CEA' e 'antígeno carcinoembrionário' seriam ignorados na montagem.",
+      "patch": {
+        "answer": "Antígeno carcinoembrionário",
+        "aliases": ["CEA", "antígeno carcinoembriônico", "carcinoembryonic antigen", "CEA sérico"]
+      }
+    },
+    {
+      "key": "adenoca_linfonodos_minimos",
+      "verdict": "approve",
+      "note": "Confere com p. 578, parágrafo de terapia adjuvante: quimioterapia considerada em todo estádio III e, no estádio II, com T4, pouca diferenciação, perfuração tumoral ou menos de 12 linfonodos avaliados; FOLFOX ou CAPOX. Valor exato, distratores fora da tolerância."
+    },
+    {
+      "key": "tumor_perfurado_mucina_adiar",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 577 (Key Concepts) e p. 578: no cenário agudo, retirar a lesão perfurada (apendicectomia ou hemicolectomia direita), lavado para citologia e biópsia de lesões suspeitas; citorredução formal adiada e encaminhada a cirurgião ou centro especializado; ooforectomia profilática sem utilidade. Problema: o enunciado já dizia que o cirurgião tinha feito exatamente os três procedimentos usados como distratores, de modo que quem compra as alternativas acerta por eliminação; retirei essa frase do enunciado, e os distratores passam a ser o que deve ser feito na urgência. Catálogo: retirei os aliases com HIPEC e 'peritonectomia', porque o catálogo base já tem a entidade 'Citorredução com quimioterapia intraperitoneal hipertérmica' (aliases 'HIPEC', 'citorredução e HIPEC', 'peritoniectomia'). Pendência para o dono: as duas entidades ficam vizinhas no domínio condutas, e quem escolher a entidade com HIPEC nesta carta será marcado como erro; avaliar a fusão das duas no arquivo de fusões.",
+      "patch": {
+        "stem": "Na operação de urgência, o cirurgião encontra um tumor do apêndice perfurado com mucina livre no peritônio. Qual procedimento não deve ser feito nesse momento, e sim adiado e encaminhado a um centro especializado?",
+        "aliases": ["citorredução", "cirurgia citorredutora formal", "cytoreductive surgery", "CRS"]
+      }
+    },
+    {
+      "key": "sinal_do_vulcao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 579 e legenda da Fig. 33.1 (lesão elevada, circunferencial, com umbilicação central: 'volcano sign'); 'onion skin sign' é ultrassonográfico (p. 579). A figura foi conferida só pela legenda. A primeira frase da explicação descrevia um mecanismo (mucina abaulando o óstio para dentro do ceco) que o capítulo não traz; reescrevi a explicação sem ele.",
+      "patch": {
+        "explanation": "A neoplasia mucinosa do apêndice costuma ser achado incidental e, na colonoscopia, pode aparecer como lesão elevada e circunferencial com umbilicação central, o sinal do vulcão. O sinal da casca de cebola é ultrassonográfico: descreve o aspecto em camadas da mesma lesão. Diante do achado, a biópsia não ajuda (pode ser inconclusiva e traz risco de perfuração e extravasamento de mucina); a tomografia serve para diagnóstico e estadiamento, e o diagnóstico definitivo em geral exige a apendicectomia."
+      }
+    },
+    {
+      "key": "lamn_confinada_tratamento",
+      "verdict": "fix",
+      "note": "Confere com p. 580 (LAMN ou HAMN limitada ao apêndice, sem perfuração e com margens livres: nada além da apendicectomia; hemicolectomia complementar questionável mesmo com margem positiva; sem evidência de que a hemicolectomia reduza o risco de pseudomixoma), p. 579 (ressecção do ceco em continuidade conforme a localização) e Key Concepts, p. 577. Correção só de catálogo: troquei o distrator 'Cirurgia citorredutora com HIPEC' pelo rótulo que já existe no catálogo base (cd_hipec), para não criar entidade duplicada. A resposta 'Apendicectomia' resolve para a entidade base 'Apendicectomia apenas'.",
+      "patch": {
+        "distractors": ["Hemicolectomia direita oncológica", "Ileocecectomia", "Citorredução com quimioterapia intraperitoneal hipertérmica"]
+      }
+    },
+    {
+      "key": "mucina_celular_recidiva",
+      "verdict": "approve",
+      "note": "Confere com p. 580: a identificação de células tumorais fora do apêndice é o que mais se associa à recidiva; recidiva peritoneal de 4% e 7% com mucina acelular contra 33% e 75% com mucina celular; hemicolectomia direita não reduz o risco; vigilância com imagem seriada. O enunciado restringe a um achado histológico na mucina, o que torna a resposta única; os aliases cobrem as formas equivalentes. Distratores não defensáveis."
+    },
+    {
+      "key": "celulas_caliciformes_classificacao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 577 (GCA, antes 'goblet cell carcinoid' e 'adenocarcinoide', hoje entre os tumores epiteliais), p. 578 (prognóstico mais favorável) e p. 583-584 (células caliciformes, endócrinas e de Paneth; componente de alto grau dita tratamento). Problema: o enunciado citava 'carcinoide de células caliciformes', que entrega a resposta por simples troca de palavra e, além disso, é alias da própria entidade-resposta no catálogo base (dx_goblet): digitar o termo do enunciado selecionaria a resposta certa. Deixei só o nome antigo 'adenocarcinoide'. Observação: o capítulo tem erros de revisão nesse tema ('giant cell carcinoma (GCC)' na p. 581 e 'goblet cell carcinoid tumors (GCC)' na p. 583), mas a reclassificação em si é coerente nas p. 577 e 583.",
+      "patch": {
+        "stem": "O tumor do apêndice antes chamado de \"adenocarcinoide\" e classificado como neuroendócrino passou ao grupo dos tumores epiteliais. Qual é a sua denominação atual?"
+      }
+    }
+  ]
+}

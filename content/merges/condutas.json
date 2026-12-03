@@ -1,0 +1,331 @@
+[
+ {
+  "keep": "Preparo mecânico com antibióticos orais",
+  "merge": [
+   "Preparo mecânico com antibiótico oral"
+  ],
+  "why": "Mesmo esquema (preparo mecânico + antibiótico oral); só muda singular/plural. Ambos são resposta."
+ },
+ {
+  "keep": "Operação de Hartmann",
+  "merge": [
+   "Cirurgia de Hartmann",
+   "Colectomia à Hartmann"
+  ],
+  "why": "Mesmo epônimo; variação operação/cirurgia/colectomia à Hartmann."
+ },
+ {
+  "keep": "Anastomose coloanal retardada",
+  "merge": [
+   "Operação de Turnbull-Cutait"
+  ],
+  "why": "Turnbull-Cutait é o epônimo da anastomose coloanal retardada (já é alias do keep)."
+ },
+ {
+  "keep": "Enema colônico anterógrado",
+  "merge": [
+   "Enema colônico anterógrado de Malone"
+  ],
+  "why": "ACE/MACE: mesmo procedimento; os aliases de Malone já estão no keep. Ambos são resposta."
+ },
+ {
+  "keep": "Retossigmoidectomia perineal",
+  "merge": [
+   "Procedimento de Altemeier"
+  ],
+  "why": "Altemeier é o epônimo da retossigmoidectomia perineal."
+ },
+ {
+  "keep": "Estricturoplastia de Heineke-Mikulicz",
+  "merge": [
+   "Plastia de Heineke-Mikulicz"
+  ],
+  "why": "Mesma técnica epônima; estricturoplastia/plastia são variação de nome."
+ },
+ {
+  "keep": "Estricturoplastia de Finney",
+  "merge": [
+   "Plastia de Finney"
+  ],
+  "why": "Mesma técnica epônima; estricturoplastia/plastia são variação de nome."
+ },
+ {
+  "keep": "Colostomia em alça de transverso",
+  "merge": [
+   "Colostomia em alça do transverso",
+   "Colostomia transversa em alça",
+   "Transversostomia em alça"
+  ],
+  "why": "Mesma colostomia em alça do cólon transverso; variação de grafia e ordem."
+ },
+ {
+  "keep": "Colostomia em alça de sigmoide",
+  "merge": [
+   "Sigmoidostomia em alça"
+  ],
+  "why": "Sigmoidostomia em alça = colostomia em alça de sigmoide."
+ },
+ {
+  "keep": "Interposição do músculo grácil",
+  "merge": [
+   "Interposição de músculo grácil"
+  ],
+  "why": "Variação de/do."
+ },
+ {
+  "keep": "Lise de aderências",
+  "merge": [
+   "Lise das aderências"
+  ],
+  "why": "Variação de/das."
+ },
+ {
+  "keep": "Ligadura interesfinctérica do trajeto fistuloso",
+  "merge": [
+   "Ligadura interesfincteriana do trajeto fistuloso"
+  ],
+  "why": "LIFT; variação interesfinctérica/interesfincteriana."
+ },
+ {
+  "keep": "Ressecção interesfinctérica",
+  "merge": [
+   "Ressecção interesfincteriana"
+  ],
+  "why": "Variação interesfinctérica/interesfincteriana."
+ },
+ {
+  "keep": "Plug de fístula",
+  "merge": [
+   "Plugue de fístula anal"
+  ],
+  "why": "Variação de grafia plug/plugue."
+ },
+ {
+  "keep": "Polipectomia com alça fria",
+  "merge": [
+   "Polipectomia com alça a frio"
+  ],
+  "why": "Cold snare polypectomy; variação de grafia."
+ },
+ {
+  "keep": "Sedenho cortante",
+  "merge": [
+   "Sedenho de corte"
+  ],
+  "why": "Cutting seton; variação de grafia."
+ },
+ {
+  "keep": "Cecostomia com sonda",
+  "merge": [
+   "Cecostomia por sonda"
+  ],
+  "why": "Tube cecostomy; variação com/por."
+ },
+ {
+  "keep": "Quimioembolização transarterial",
+  "merge": [
+   "Quimioembolização arterial"
+  ],
+  "why": "TACE; variação de nome."
+ },
+ {
+  "keep": "Coagulação com plasma de argônio",
+  "merge": [
+   "Ablação com plasma de argônio"
+  ],
+  "why": "APC; mesmo método, nome alternativo."
+ },
+ {
+  "keep": "Mucosectomia endoscópica",
+  "merge": [
+   "Ressecção endoscópica da mucosa"
+  ],
+  "why": "EMR; mucosectomia endoscópica = ressecção endoscópica da mucosa."
+ },
+ {
+  "keep": "Cola de fibrina",
+  "merge": [
+   "Aplicação de cola de fibrina"
+  ],
+  "why": "Mesma conduta; só acrescenta 'aplicação de'."
+ },
+ {
+  "keep": "Proctocolectomia total com bolsa ileal",
+  "merge": [
+   "Proctocolectomia com bolsa ileal",
+   "Proctocolectomia restauradora com bolsa ileal"
+  ],
+  "why": "Mesma operação (proctocolectomia restauradora com IPAA); 'proctocolectomia restauradora' já é alias do keep."
+ },
+ {
+  "keep": "Colectomia total com ileostomia terminal",
+  "merge": [
+   "Colectomia subtotal com ileostomia terminal"
+  ],
+  "why": "Mesma operação de urgência (colectomia abdominal total/subtotal com ileostomia terminal); os dois rótulos se citam mutuamente como alias. Ambos são resposta."
+ },
+ {
+  "keep": "Esfincteroplastia com sobreposição",
+  "merge": [
+   "Esfincteroplastia"
+  ],
+  "why": "O rótulo 'Esfincteroplastia' (R0 D0) tem como único alias 'esfincteroplastia por sobreposição'; mesma operação."
+ },
+ {
+  "keep": "Biofeedback",
+  "merge": [
+   "Biofeedback do assoalho pélvico"
+  ],
+  "why": "Mesma terapia; o keep já tem 'reabilitação do assoalho pélvico com biofeedback' como alias."
+ },
+ {
+  "keep": "Fechamento em bolsa de tabaco",
+  "merge": [
+   "Fechamento em bolsa"
+  ],
+  "why": "Purse-string; forma abreviada do mesmo fechamento."
+ },
+ {
+  "keep": "Reparo retromuscular aberto",
+  "merge": [
+   "Reparo retromuscular aberto com tela"
+  ],
+  "why": "O reparo retromuscular é por definição com tela ('tela retromuscular' já é alias do keep)."
+ },
+ {
+  "keep": "Técnica de Sugarbaker",
+  "merge": [
+   "Reparo de Sugarbaker laparoscópico"
+  ],
+  "why": "Mesma técnica epônima; o keep já lista 'Sugarbaker laparoscópico' como alias e a questão-resposta é sobre o reparo laparoscópico."
+ },
+ {
+  "keep": "Ileostomia em alça",
+  "merge": [
+   "Ileostomia em alça de proteção"
+  ],
+  "why": "O keep já tem 'ileostomia protetora' e 'ileostomia de proteção' como aliases."
+ },
+ {
+  "keep": "Derivação fecal",
+  "merge": [
+   "Derivação fecal proximal"
+  ],
+  "why": "Mesma conduta (estoma de derivação a montante); 'proximal' não distingue. Ambos são resposta."
+ },
+ {
+  "keep": "Técnica de Kraske",
+  "merge": [
+   "Acesso transacral de Kraske",
+   "Via posterior parassacral"
+  ],
+  "why": "Kraske = acesso posterior parassacral/transacral; mesmo epônimo e via."
+ },
+ {
+  "keep": "Técnica de York-Mason",
+  "merge": [
+   "Via posterior transesfinctérica"
+  ],
+  "why": "York-Mason é a via posterior transesfinctérica (já é alias do keep)."
+ },
+ {
+  "keep": "Via transanal",
+  "merge": [
+   "Acesso transanal"
+  ],
+  "why": "Variação via/acesso."
+ },
+ {
+  "keep": "Via transabdominal",
+  "merge": [
+   "Abordagem abdominal anterior"
+  ],
+  "why": "Mesma via de acesso; 'abordagem abdominal' já é alias do keep."
+ },
+ {
+  "keep": "Retalho de avanço V-Y",
+  "merge": [
+   "Retalho V-Y"
+  ],
+  "why": "Mesmo retalho; forma abreviada."
+ },
+ {
+  "keep": "Anastomose retroileal",
+  "merge": [
+   "Passagem retroileal de Toupet"
+  ],
+  "why": "Mesmo procedimento ('técnica de Toupet' e 'passagem retroileal do cólon' já são aliases do keep); unificação pedida no review-log do cap. 25."
+ },
+ {
+  "keep": "Proctectomia com excisão total do mesorreto",
+  "merge": [
+   "Excisão total do mesorreto"
+  ],
+  "why": "Mesma operação radical do reto (ETM/TME); 'total mesorectal excision' já é alias do keep."
+ },
+ {
+  "keep": "Bolsa colônica em J com anastomose coloanal",
+  "merge": [
+   "Reservatório colônico em J com anastomose coloanal",
+   "Anastomose coloanal com bolsa em J"
+  ],
+  "why": "Mesma reconstrução; bolsa/reservatório e ordem das palavras."
+ },
+ {
+  "keep": "Descompressão endoscópica",
+  "merge": [
+   "Colonoscopia descompressiva",
+   "Destorção colonoscópica"
+  ],
+  "why": "O keep já reúne 'descompressão colonoscópica', 'colonoscopia descompressiva com sonda' e 'destorção endoscópica' como aliases."
+ },
+ {
+  "keep": "Ileocolectomia",
+  "merge": [
+   "Ileocecectomia"
+  ],
+  "why": "Ileocecectomia = ressecção ileocecal (alias do keep)."
+ },
+ {
+  "keep": "Incisão de Pfannenstiel",
+  "merge": [
+   "Laparotomia de Pfannenstiel"
+  ],
+  "why": "Mesmo acesso; incisão/laparotomia de Pfannenstiel."
+ },
+ {
+  "keep": "Quimiorradioterapia definitiva",
+  "merge": [
+   "Quimiorradioterapia exclusiva"
+  ],
+  "why": "Quimiorradioterapia definitiva = exclusiva (sem cirurgia)."
+ },
+ {
+  "keep": "Stent metálico autoexpansível",
+  "merge": [
+   "Colocação de prótese metálica"
+  ],
+  "why": "Prótese metálica = stent metálico ('prótese metálica autoexpansível' já é alias do keep)."
+ },
+ {
+  "keep": "Hemicolectomia esquerda com anastomose primária",
+  "merge": [
+   "Colectomia esquerda com anastomose primária"
+  ],
+  "why": "Hemicolectomia/colectomia esquerda: mesma operação."
+ },
+ {
+  "keep": "Derivação interna ileocólica",
+  "merge": [
+   "Derivação ileocólica (bypass)"
+  ],
+  "why": "Bypass ileocólico = derivação interna ileocólica."
+ },
+ {
+  "keep": "Ressecção da anastomose com nova anastomose",
+  "merge": [
+   "Ressecção com nova anastomose"
+  ],
+  "why": "Mesma conduta (ressecar a anastomose estenosada e refazê-la); forma abreviada."
+ }
+]

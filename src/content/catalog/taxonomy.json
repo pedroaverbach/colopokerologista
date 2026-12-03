@@ -1,0 +1,5104 @@
+{
+ "topics": [
+  {
+   "id": "oncologia",
+   "label": "Oncologia"
+  },
+  {
+   "id": "orificiais",
+   "label": "Doenças orificiais"
+  },
+  {
+   "id": "dii",
+   "label": "Doença inflamatória intestinal"
+  },
+  {
+   "id": "diverticular_colites",
+   "label": "Doença diverticular e colites"
+  },
+  {
+   "id": "funcionais",
+   "label": "Distúrbios funcionais"
+  },
+  {
+   "id": "endoscopia",
+   "label": "Endoscopia"
+  },
+  {
+   "id": "anatomia_cirurgia",
+   "label": "Anatomia e cirurgia"
+  },
+  {
+   "id": "especiais",
+   "label": "Temas especiais"
+  },
+  {
+   "id": "perioperatorio",
+   "label": "Perioperatório e técnica"
+  }
+ ],
+ "subtopics": [
+  {
+   "id": "onc_apendice",
+   "topicId": "oncologia",
+   "label": "Neoplasias do apêndice"
+  },
+  {
+   "id": "onc_retrorretais",
+   "topicId": "oncologia",
+   "label": "Tumores retrorretais"
+  },
+  {
+   "id": "onc_hereditarias",
+   "topicId": "oncologia",
+   "label": "Síndromes hereditárias"
+  },
+  {
+   "id": "onc_canal_anal",
+   "topicId": "oncologia",
+   "label": "Câncer do canal anal"
+  },
+  {
+   "id": "onc_estadiamento",
+   "topicId": "oncologia",
+   "label": "Estadiamento colorretal"
+  },
+  {
+   "id": "onc_polipos_malignos",
+   "topicId": "oncologia",
+   "label": "Pólipos malignos"
+  },
+  {
+   "id": "ori_hemorroidas",
+   "topicId": "orificiais",
+   "label": "Doença hemorroidária"
+  },
+  {
+   "id": "ori_fissura",
+   "topicId": "orificiais",
+   "label": "Fissura anal"
+  },
+  {
+   "id": "ori_fistula",
+   "topicId": "orificiais",
+   "label": "Fístula anal"
+  },
+  {
+   "id": "dii_rcu",
+   "topicId": "dii",
+   "label": "Retocolite ulcerativa"
+  },
+  {
+   "id": "div_diverticulite",
+   "topicId": "diverticular_colites",
+   "label": "Diverticulite aguda"
+  },
+  {
+   "id": "fun_prolapso",
+   "topicId": "funcionais",
+   "label": "Prolapso retal"
+  },
+  {
+   "id": "fun_incontinencia",
+   "topicId": "funcionais",
+   "label": "Incontinência anal"
+  },
+  {
+   "id": "ana_vascular",
+   "topicId": "anatomia_cirurgia",
+   "label": "Vascularização colorretal"
+  },
+  {
+   "id": "ana_inervacao",
+   "topicId": "anatomia_cirurgia",
+   "label": "Inervação pélvica"
+  },
+  {
+   "id": "ana_fascias",
+   "topicId": "anatomia_cirurgia",
+   "label": "Fáscias e planos pélvicos"
+  },
+  {
+   "id": "esp_urgencias",
+   "topicId": "especiais",
+   "label": "Urgências colorretais"
+  },
+  {
+   "id": "s01",
+   "topicId": "anatomia_cirurgia",
+   "label": "Anatomia e embriologia"
+  },
+  {
+   "id": "s02",
+   "topicId": "anatomia_cirurgia",
+   "label": "Fisiologia colônica"
+  },
+  {
+   "id": "s03",
+   "topicId": "anatomia_cirurgia",
+   "label": "Fisiologia anorretal"
+  },
+  {
+   "id": "s04",
+   "topicId": "endoscopia",
+   "label": "Endoscopia"
+  },
+  {
+   "id": "s05",
+   "topicId": "endoscopia",
+   "label": "Polipectomia e cirurgia endoluminal"
+  },
+  {
+   "id": "s06",
+   "topicId": "perioperatorio",
+   "label": "Avaliação pré-operatória"
+  },
+  {
+   "id": "s07",
+   "topicId": "perioperatorio",
+   "label": "Recuperação otimizada (ERAS)"
+  },
+  {
+   "id": "s08",
+   "topicId": "perioperatorio",
+   "label": "Complicações pós-operatórias gerais"
+  },
+  {
+   "id": "s09",
+   "topicId": "perioperatorio",
+   "label": "Confecção de anastomoses"
+  },
+  {
+   "id": "s10",
+   "topicId": "perioperatorio",
+   "label": "Complicações anastomóticas"
+  },
+  {
+   "id": "s11",
+   "topicId": "orificiais",
+   "label": "Doença hemorroidária"
+  },
+  {
+   "id": "s12",
+   "topicId": "orificiais",
+   "label": "Fissura e estenose anal"
+  },
+  {
+   "id": "s13",
+   "topicId": "orificiais",
+   "label": "Abscesso e fístula criptoglandular"
+  },
+  {
+   "id": "s14",
+   "topicId": "orificiais",
+   "label": "Fístula retouretral e fístulas complexas"
+  },
+  {
+   "id": "s15",
+   "topicId": "orificiais",
+   "label": "Fístula retovaginal"
+  },
+  {
+   "id": "s16",
+   "topicId": "orificiais",
+   "label": "Doença pilonidal e hidradenite"
+  },
+  {
+   "id": "s17",
+   "topicId": "orificiais",
+   "label": "Dermatologia perianal e prurido"
+  },
+  {
+   "id": "s18",
+   "topicId": "orificiais",
+   "label": "Infecções sexualmente transmissíveis"
+  },
+  {
+   "id": "s19",
+   "topicId": "orificiais",
+   "label": "Neoplasia intraepitelial anal"
+  },
+  {
+   "id": "s20",
+   "topicId": "oncologia",
+   "label": "Câncer anal"
+  },
+  {
+   "id": "s21",
+   "topicId": "oncologia",
+   "label": "Tumores pré-sacrais"
+  },
+  {
+   "id": "s22",
+   "topicId": "oncologia",
+   "label": "Câncer colorretal esporádico e hereditário"
+  },
+  {
+   "id": "s23",
+   "topicId": "oncologia",
+   "label": "Pólipos malignos"
+  },
+  {
+   "id": "s24",
+   "topicId": "oncologia",
+   "label": "Estadiamento do câncer colorretal"
+  },
+  {
+   "id": "s25",
+   "topicId": "oncologia",
+   "label": "Colectomia oncológica"
+  },
+  {
+   "id": "s26",
+   "topicId": "oncologia",
+   "label": "Neoadjuvância no câncer de reto"
+  },
+  {
+   "id": "s27",
+   "topicId": "oncologia",
+   "label": "Excisão local no câncer de reto"
+  },
+  {
+   "id": "s28",
+   "topicId": "oncologia",
+   "label": "Manejo não operatório do câncer de reto"
+  },
+  {
+   "id": "s29",
+   "topicId": "oncologia",
+   "label": "Proctectomia no câncer de reto"
+  },
+  {
+   "id": "s30",
+   "topicId": "oncologia",
+   "label": "Adjuvância e seguimento"
+  },
+  {
+   "id": "s31",
+   "topicId": "oncologia",
+   "label": "Metástases à distância"
+  },
+  {
+   "id": "s32",
+   "topicId": "oncologia",
+   "label": "Recidiva local do câncer de reto"
+  },
+  {
+   "id": "s33",
+   "topicId": "oncologia",
+   "label": "Neoplasias do apêndice"
+  },
+  {
+   "id": "s34",
+   "topicId": "oncologia",
+   "label": "GIST, tumores neuroendócrinos e linfoma"
+  },
+  {
+   "id": "s35",
+   "topicId": "oncologia",
+   "label": "Citorredução e HIPEC"
+  },
+  {
+   "id": "s36",
+   "topicId": "oncologia",
+   "label": "Cirurgia minimamente invasiva oncológica"
+  },
+  {
+   "id": "s37",
+   "topicId": "oncologia",
+   "label": "Excisão completa do mesocólon"
+  },
+  {
+   "id": "s38",
+   "topicId": "diverticular_colites",
+   "label": "Doença diverticular"
+  },
+  {
+   "id": "s39",
+   "topicId": "especiais",
+   "label": "Obstrução do intestino grosso"
+  },
+  {
+   "id": "s40",
+   "topicId": "especiais",
+   "label": "Hemorragia digestiva baixa"
+  },
+  {
+   "id": "s41",
+   "topicId": "especiais",
+   "label": "Endometriose"
+  },
+  {
+   "id": "s42",
+   "topicId": "especiais",
+   "label": "Trauma de cólon e reto"
+  },
+  {
+   "id": "s43",
+   "topicId": "dii",
+   "label": "Patobiologia da DII"
+  },
+  {
+   "id": "s44",
+   "topicId": "dii",
+   "label": "Diagnóstico e avaliação da DII"
+  },
+  {
+   "id": "s45",
+   "topicId": "dii",
+   "label": "Tratamento clínico da retocolite"
+  },
+  {
+   "id": "s46",
+   "topicId": "dii",
+   "label": "Tratamento clínico da doença de Crohn"
+  },
+  {
+   "id": "s47",
+   "topicId": "dii",
+   "label": "Doença de Crohn anorretal"
+  },
+  {
+   "id": "s48",
+   "topicId": "dii",
+   "label": "Cirurgia na doença de Crohn"
+  },
+  {
+   "id": "s49",
+   "topicId": "dii",
+   "label": "Cirurgia na retocolite ulcerativa"
+  },
+  {
+   "id": "s50",
+   "topicId": "dii",
+   "label": "Complicações da bolsa ileal"
+  },
+  {
+   "id": "s51",
+   "topicId": "diverticular_colites",
+   "label": "Colites infecciosas"
+  },
+  {
+   "id": "s52",
+   "topicId": "diverticular_colites",
+   "label": "Infecção por Clostridioides difficile"
+  },
+  {
+   "id": "s53",
+   "topicId": "diverticular_colites",
+   "label": "Colite actínica, microscópica e isquêmica"
+  },
+  {
+   "id": "s54",
+   "topicId": "perioperatorio",
+   "label": "Estomas intestinais"
+  },
+  {
+   "id": "s55",
+   "topicId": "perioperatorio",
+   "label": "Parede abdominal e hérnia paraestomal"
+  },
+  {
+   "id": "s56",
+   "topicId": "funcionais",
+   "label": "Distúrbios funcionais e intestino irritável"
+  },
+  {
+   "id": "s57",
+   "topicId": "funcionais",
+   "label": "Exames do assoalho pélvico"
+  },
+  {
+   "id": "s58",
+   "topicId": "funcionais",
+   "label": "Constipação"
+  },
+  {
+   "id": "s59",
+   "topicId": "funcionais",
+   "label": "Evacuação obstruída"
+  },
+  {
+   "id": "s60",
+   "topicId": "funcionais",
+   "label": "Prolapso retal"
+  },
+  {
+   "id": "s61",
+   "topicId": "funcionais",
+   "label": "Incontinência fecal"
+  },
+  {
+   "id": "s62",
+   "topicId": "funcionais",
+   "label": "Síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "s63",
+   "topicId": "funcionais",
+   "label": "Função sexual feminina após cirurgia colorretal"
+  },
+  {
+   "id": "s64",
+   "topicId": "funcionais",
+   "label": "Disfunção geniturinária masculina"
+  },
+  {
+   "id": "s65",
+   "topicId": "funcionais",
+   "label": "Compartimentos pélvicos médio e anterior"
+  },
+  {
+   "id": "s66",
+   "topicId": "especiais",
+   "label": "Coloproctologia pediátrica"
+  },
+  {
+   "id": "s67",
+   "topicId": "especiais",
+   "label": "Paciente geriátrico"
+  },
+  {
+   "id": "s69",
+   "topicId": "especiais",
+   "label": "Ética cirúrgica"
+  },
+  {
+   "id": "s71",
+   "topicId": "especiais",
+   "label": "Qualidade em cirurgia"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c_lamn_estadiamento",
+   "subtopicId": "onc_apendice",
+   "label": "Estadiamento da LAMN"
+  },
+  {
+   "id": "c_net_apendice_conduta",
+   "subtopicId": "onc_apendice",
+   "label": "Conduta no tumor neuroendócrino do apêndice"
+  },
+  {
+   "id": "c_retrorretal_cordoma",
+   "subtopicId": "onc_retrorretais",
+   "label": "Cordoma sacrococcígeo"
+  },
+  {
+   "id": "c_retrorretal_meningocele",
+   "subtopicId": "onc_retrorretais",
+   "label": "Meningocele sacral anterior"
+  },
+  {
+   "id": "c_paf_gene",
+   "subtopicId": "onc_hereditarias",
+   "label": "Genética da PAF"
+  },
+  {
+   "id": "c_map_gene",
+   "subtopicId": "onc_hereditarias",
+   "label": "Polipose recessiva"
+  },
+  {
+   "id": "c_peutz_jeghers",
+   "subtopicId": "onc_hereditarias",
+   "label": "Síndrome de Peutz-Jeghers"
+  },
+  {
+   "id": "c_muir_torre",
+   "subtopicId": "onc_hereditarias",
+   "label": "Variante de Muir-Torre"
+  },
+  {
+   "id": "c_polipose_juvenil",
+   "subtopicId": "onc_hereditarias",
+   "label": "Polipose juvenil"
+  },
+  {
+   "id": "c_lynch_epcam",
+   "subtopicId": "onc_hereditarias",
+   "label": "EPCAM na síndrome de Lynch"
+  },
+  {
+   "id": "c_cowden",
+   "subtopicId": "onc_hereditarias",
+   "label": "Síndrome de Cowden"
+  },
+  {
+   "id": "c_ppap",
+   "subtopicId": "onc_hereditarias",
+   "label": "Polipose associada à revisão de leitura da polimerase"
+  },
+  {
+   "id": "c_grem1",
+   "subtopicId": "onc_hereditarias",
+   "label": "Polipose mista hereditária"
+  },
+  {
+   "id": "c_tipo_x",
+   "subtopicId": "onc_hereditarias",
+   "label": "Câncer colorretal familiar tipo X"
+  },
+  {
+   "id": "c_cronkhite",
+   "subtopicId": "onc_hereditarias",
+   "label": "Síndrome de Cronkhite-Canada"
+  },
+  {
+   "id": "c_amsterdam",
+   "subtopicId": "onc_hereditarias",
+   "label": "Critérios de Amsterdam II"
+  },
+  {
+   "id": "c_cec_anal_tratamento",
+   "subtopicId": "onc_canal_anal",
+   "label": "Tratamento do CEC do canal anal"
+  },
+  {
+   "id": "c_tnm_t",
+   "subtopicId": "onc_estadiamento",
+   "label": "Categoria T"
+  },
+  {
+   "id": "c_tnm_n1c",
+   "subtopicId": "onc_estadiamento",
+   "label": "Depósitos tumorais"
+  },
+  {
+   "id": "c_linfonodos_minimo",
+   "subtopicId": "onc_estadiamento",
+   "label": "Número mínimo de linfonodos"
+  },
+  {
+   "id": "c_haggitt",
+   "subtopicId": "onc_polipos_malignos",
+   "label": "Classificação de Haggitt"
+  },
+  {
+   "id": "c_goligher",
+   "subtopicId": "ori_hemorroidas",
+   "label": "Classificação de Goligher"
+  },
+  {
+   "id": "c_fissura_cirurgia",
+   "subtopicId": "ori_fissura",
+   "label": "Cirurgia da fissura crônica"
+  },
+  {
+   "id": "c_parks",
+   "subtopicId": "ori_fistula",
+   "label": "Classificação de Parks"
+  },
+  {
+   "id": "c_lift",
+   "subtopicId": "ori_fistula",
+   "label": "Técnicas poupadoras de esfíncter"
+  },
+  {
+   "id": "c_rcu_resgate",
+   "subtopicId": "dii_rcu",
+   "label": "Terapia de resgate na colite aguda grave"
+  },
+  {
+   "id": "c_hinchey",
+   "subtopicId": "div_diverticulite",
+   "label": "Classificação de Hinchey"
+  },
+  {
+   "id": "c_abscesso_diverticular",
+   "subtopicId": "div_diverticulite",
+   "label": "Abscesso diverticular"
+  },
+  {
+   "id": "c_delorme",
+   "subtopicId": "fun_prolapso",
+   "label": "Procedimentos perineais"
+  },
+  {
+   "id": "c_usg_endoanal",
+   "subtopicId": "fun_incontinencia",
+   "label": "Avaliação do defeito esfincteriano"
+  },
+  {
+   "id": "c_ami_ramos",
+   "subtopicId": "ana_vascular",
+   "label": "Ramos da artéria mesentérica inferior"
+  },
+  {
+   "id": "c_griffiths",
+   "subtopicId": "ana_vascular",
+   "label": "Pontos críticos de irrigação"
+  },
+  {
+   "id": "c_plexo_hipogastrico",
+   "subtopicId": "ana_inervacao",
+   "label": "Inervação simpática pélvica"
+  },
+  {
+   "id": "c_waldeyer",
+   "subtopicId": "ana_fascias",
+   "label": "Fáscia retossacral"
+  },
+  {
+   "id": "c_volvo_sigmoide",
+   "subtopicId": "esp_urgencias",
+   "label": "Volvo de sigmoide"
+  },
+  {
+   "id": "c01_composicao_do_anel_anorretal",
+   "subtopicId": "s01",
+   "label": "Composição do anel anorretal"
+  },
+  {
+   "id": "c01_epitelio_do_canal_anal",
+   "subtopicId": "s01",
+   "label": "Epitélio do canal anal"
+  },
+  {
+   "id": "c01_inervacao_do_esfincter_anal_externo_e_se",
+   "subtopicId": "s01",
+   "label": "Inervação do esfíncter anal externo e sensibilidade anal"
+  },
+  {
+   "id": "c01_subdivisoes_do_elevador_do_anus",
+   "subtopicId": "s01",
+   "label": "Subdivisões do elevador do ânus"
+  },
+  {
+   "id": "c01_altura_da_reflexao_peritoneal_anterior",
+   "subtopicId": "s01",
+   "label": "Altura da reflexão peritoneal anterior"
+  },
+  {
+   "id": "c01_valvulas_retais",
+   "subtopicId": "s01",
+   "label": "Válvulas retais"
+  },
+  {
+   "id": "c01_fascias_posteriores_do_reto_na_excisao_t",
+   "subtopicId": "s01",
+   "label": "Fáscias posteriores do reto na excisão total do mesorreto"
+  },
+  {
+   "id": "c01_relacoes_da_fascia_anterior_ao_reto",
+   "subtopicId": "s01",
+   "label": "Relações da fáscia anterior ao reto"
+  },
+  {
+   "id": "c01_comunicacao_entre_os_espacos_anorretais",
+   "subtopicId": "s01",
+   "label": "Comunicação entre os espaços anorretais"
+  },
+  {
+   "id": "c01_drenagem_linfatica_do_canal_anal",
+   "subtopicId": "s01",
+   "label": "Drenagem linfática do canal anal"
+  },
+  {
+   "id": "c01_ramos_colicos_da_arteria_mesenterica_sup",
+   "subtopicId": "s01",
+   "label": "Ramos cólicos da artéria mesentérica superior"
+  },
+  {
+   "id": "c01_pontos_criticos_da_arteria_marginal",
+   "subtopicId": "s01",
+   "label": "Pontos críticos da artéria marginal"
+  },
+  {
+   "id": "c01_drenagem_venosa_do_colon",
+   "subtopicId": "s01",
+   "label": "Drenagem venosa do cólon"
+  },
+  {
+   "id": "c01_rotacao_do_intestino_medio",
+   "subtopicId": "s01",
+   "label": "Rotação do intestino médio"
+  },
+  {
+   "id": "c01_anomalias_de_rotacao_intestinal",
+   "subtopicId": "s01",
+   "label": "Anomalias de rotação intestinal"
+  },
+  {
+   "id": "c01_extensao_da_aganglionose_na_doenca_de_hi",
+   "subtopicId": "s01",
+   "label": "Extensão da aganglionose na doença de Hirschsprung"
+  },
+  {
+   "id": "c02_rotacao_embriologica_do_intestino_medio",
+   "subtopicId": "s02",
+   "label": "Rotação embriológica do intestino médio"
+  },
+  {
+   "id": "c02_celulas_da_parede_colonica_e_tumores_est",
+   "subtopicId": "s02",
+   "label": "Células da parede colônica e tumores estromais"
+  },
+  {
+   "id": "c02_acidos_graxos_de_cadeia_curta",
+   "subtopicId": "s02",
+   "label": "Ácidos graxos de cadeia curta"
+  },
+  {
+   "id": "c02_regulacao_hormonal_do_transporte_de_elet",
+   "subtopicId": "s02",
+   "label": "Regulação hormonal do transporte de eletrólitos no cólon"
+  },
+  {
+   "id": "c02_consequencias_metabolicas_da_secrecao_co",
+   "subtopicId": "s02",
+   "label": "Consequências metabólicas da secreção colônica"
+  },
+  {
+   "id": "c02_inervacao_extrinseca_do_colon",
+   "subtopicId": "s02",
+   "label": "Inervação extrínseca do cólon"
+  },
+  {
+   "id": "c02_fisiologia_da_continencia_anal",
+   "subtopicId": "s02",
+   "label": "Fisiologia da continência anal"
+  },
+  {
+   "id": "c02_reflexos_da_defecacao",
+   "subtopicId": "s02",
+   "label": "Reflexos da defecação"
+  },
+  {
+   "id": "c02_farmacologia_da_motilidade_colonica",
+   "subtopicId": "s02",
+   "label": "Farmacologia da motilidade colônica"
+  },
+  {
+   "id": "c02_farmacologia_da_secrecao_intestinal",
+   "subtopicId": "s02",
+   "label": "Farmacologia da secreção intestinal"
+  },
+  {
+   "id": "c03_valvulas_de_houston_e_reflexao_peritonea",
+   "subtopicId": "s03",
+   "label": "Válvulas de Houston e reflexão peritoneal"
+  },
+  {
+   "id": "c03_inervacao_autonomica_do_reto_e_do_assoal",
+   "subtopicId": "s03",
+   "label": "Inervação autonômica do reto e do assoalho pélvico"
+  },
+  {
+   "id": "c03_componentes_da_pressao_anal_de_repouso",
+   "subtopicId": "s03",
+   "label": "Componentes da pressão anal de repouso"
+  },
+  {
+   "id": "c03_correlacao_entre_esfincter_lesado_e_tipo",
+   "subtopicId": "s03",
+   "label": "Correlação entre esfíncter lesado e tipo de incontinência"
+  },
+  {
+   "id": "c03_reflexos_anorretais_na_manometria",
+   "subtopicId": "s03",
+   "label": "Reflexos anorretais na manometria"
+  },
+  {
+   "id": "c03_angulo_anorretal",
+   "subtopicId": "s03",
+   "label": "Ângulo anorretal"
+  },
+  {
+   "id": "c03_mecanica_da_defecacao_normal",
+   "subtopicId": "s03",
+   "label": "Mecânica da defecação normal"
+  },
+  {
+   "id": "c03_latencia_motora_terminal_do_nervo_pudend",
+   "subtopicId": "s03",
+   "label": "Latência motora terminal do nervo pudendo"
+  },
+  {
+   "id": "c03_testes_fisiologicos_na_avaliacao_da_inco",
+   "subtopicId": "s03",
+   "label": "Testes fisiológicos na avaliação da incontinência fecal"
+  },
+  {
+   "id": "c03_teste_de_sensibilidade_retal_por_insufla",
+   "subtopicId": "s03",
+   "label": "Teste de sensibilidade retal por insuflação de balão"
+  },
+  {
+   "id": "c03_fisiopatologia_da_evacuacao_obstruida",
+   "subtopicId": "s03",
+   "label": "Fisiopatologia da evacuação obstruída"
+  },
+  {
+   "id": "c03_sindromes_funcionais_de_dor_anorretal",
+   "subtopicId": "s03",
+   "label": "Síndromes funcionais de dor anorretal"
+  },
+  {
+   "id": "c04_anatomia_ultrassonografica_do_canal_anal",
+   "subtopicId": "s04",
+   "label": "Anatomia ultrassonográfica do canal anal"
+  },
+  {
+   "id": "c04_estadiamento_ultrassonografico_do_cancer",
+   "subtopicId": "s04",
+   "label": "Estadiamento ultrassonográfico do câncer de reto"
+  },
+  {
+   "id": "c04_ultrassom_endoanal_nas_fistulas_anais",
+   "subtopicId": "s04",
+   "label": "Ultrassom endoanal nas fístulas anais"
+  },
+  {
+   "id": "c04_medida_da_altura_de_uma_lesao_retal",
+   "subtopicId": "s04",
+   "label": "Medida da altura de uma lesão retal"
+  },
+  {
+   "id": "c04_preparo_intestinal_em_dose_fracionada",
+   "subtopicId": "s04",
+   "label": "Preparo intestinal em dose fracionada"
+  },
+  {
+   "id": "c04_contraindicacoes_dos_preparos_intestinai",
+   "subtopicId": "s04",
+   "label": "Contraindicações dos preparos intestinais"
+  },
+  {
+   "id": "c04_efeitos_adversos_dos_preparos_intestinai",
+   "subtopicId": "s04",
+   "label": "Efeitos adversos dos preparos intestinais"
+  },
+  {
+   "id": "c04_sedacao_moderada_em_endoscopia",
+   "subtopicId": "s04",
+   "label": "Sedação moderada em endoscopia"
+  },
+  {
+   "id": "c04_reparos_anatomicos_na_colonoscopia",
+   "subtopicId": "s04",
+   "label": "Reparos anatômicos na colonoscopia"
+  },
+  {
+   "id": "c04_conduta_apos_colonoscopia_incompleta",
+   "subtopicId": "s04",
+   "label": "Conduta após colonoscopia incompleta"
+  },
+  {
+   "id": "c04_perfuracao_colonoscopica",
+   "subtopicId": "s04",
+   "label": "Perfuração colonoscópica"
+  },
+  {
+   "id": "c04_complicacoes_da_polipectomia",
+   "subtopicId": "s04",
+   "label": "Complicações da polipectomia"
+  },
+  {
+   "id": "c04_lesao_esplenica_na_colonoscopia",
+   "subtopicId": "s04",
+   "label": "Lesão esplênica na colonoscopia"
+  },
+  {
+   "id": "c04_indicadores_de_qualidade_da_colonoscopia",
+   "subtopicId": "s04",
+   "label": "Indicadores de qualidade da colonoscopia"
+  },
+  {
+   "id": "c05_tecnica_de_resseccao_de_polipos_pequenos",
+   "subtopicId": "s05",
+   "label": "Técnica de ressecção de pólipos pequenos"
+  },
+  {
+   "id": "c05_tecnica_de_resseccao_de_polipos_pedicula",
+   "subtopicId": "s05",
+   "label": "Técnica de ressecção de pólipos pediculados"
+  },
+  {
+   "id": "c05_posicionamento_do_polipo_para_a_polipect",
+   "subtopicId": "s05",
+   "label": "Posicionamento do pólipo para a polipectomia"
+  },
+  {
+   "id": "c05_tratamento_do_tecido_residual_apos_mucos",
+   "subtopicId": "s05",
+   "label": "Tratamento do tecido residual após mucosectomia"
+  },
+  {
+   "id": "c05_uso_seletivo_de_clipes_apos_resseccao_en",
+   "subtopicId": "s05",
+   "label": "Uso seletivo de clipes após ressecção endoscópica"
+  },
+  {
+   "id": "c05_mucosectomia_subaquatica",
+   "subtopicId": "s05",
+   "label": "Mucosectomia subaquática"
+  },
+  {
+   "id": "c05_complicacoes_da_disseccao_endoscopica_da",
+   "subtopicId": "s05",
+   "label": "Complicações da dissecção endoscópica da submucosa"
+  },
+  {
+   "id": "c05_classificacao_nice",
+   "subtopicId": "s05",
+   "label": "Classificação NICE"
+  },
+  {
+   "id": "c05_criterio_de_cura_endoscopica_do_carcinom",
+   "subtopicId": "s05",
+   "label": "Critério de cura endoscópica do carcinoma submucoso"
+  },
+  {
+   "id": "c05_curva_de_aprendizado_da_esd",
+   "subtopicId": "s05",
+   "label": "Curva de aprendizado da ESD"
+  },
+  {
+   "id": "c05_fechamento_endoscopico_de_perfuracao",
+   "subtopicId": "s05",
+   "label": "Fechamento endoscópico de perfuração"
+  },
+  {
+   "id": "c05_abordagem_escalonada_do_polipo_dito_irre",
+   "subtopicId": "s05",
+   "label": "Abordagem escalonada do pólipo dito irressecável"
+  },
+  {
+   "id": "c05_paliacao_da_obstrucao_maligna_do_colon",
+   "subtopicId": "s05",
+   "label": "Paliação da obstrução maligna do cólon"
+  },
+  {
+   "id": "c05_tecnica_de_colocacao_de_stent_colorretal",
+   "subtopicId": "s05",
+   "label": "Técnica de colocação de stent colorretal"
+  },
+  {
+   "id": "c06_capacidade_funcional_na_avaliacao_cardia",
+   "subtopicId": "s06",
+   "label": "Capacidade funcional na avaliação cardíaca pré-operatória"
+  },
+  {
+   "id": "c06_suspensao_pre_operatoria_da_varfarina",
+   "subtopicId": "s06",
+   "label": "Suspensão pré-operatória da varfarina"
+  },
+  {
+   "id": "c06_reversao_dos_anticoagulantes_orais_diret",
+   "subtopicId": "s06",
+   "label": "Reversão dos anticoagulantes orais diretos"
+  },
+  {
+   "id": "c06_otimizacao_medicamentosa_cardiovascular",
+   "subtopicId": "s06",
+   "label": "Otimização medicamentosa cardiovascular pré-operatória"
+  },
+  {
+   "id": "c06_ponte_de_anticoagulacao_na_suspensao_da",
+   "subtopicId": "s06",
+   "label": "Ponte de anticoagulação na suspensão da varfarina"
+  },
+  {
+   "id": "c06_manejo_intraoperatorio_do_cardiodesfibri",
+   "subtopicId": "s06",
+   "label": "Manejo intraoperatório do cardiodesfibrilador implantável"
+  },
+  {
+   "id": "c06_fatores_de_risco_para_complicacoes_pulmo",
+   "subtopicId": "s06",
+   "label": "Fatores de risco para complicações pulmonares pós-operatórias"
+  },
+  {
+   "id": "c06_supressao_do_eixo_hipotalamo_hipofise_ad",
+   "subtopicId": "s06",
+   "label": "Supressão do eixo hipotálamo-hipófise-adrenal por corticoide"
+  },
+  {
+   "id": "c06_cobertura_com_corticoide_em_dose_de_estr",
+   "subtopicId": "s06",
+   "label": "Cobertura com corticoide em dose de estresse"
+  },
+  {
+   "id": "c06_planejamento_do_estoma_no_paciente_obeso",
+   "subtopicId": "s06",
+   "label": "Planejamento do estoma no paciente obeso"
+  },
+  {
+   "id": "c06_avaliacao_da_sarcopenia_por_imagem",
+   "subtopicId": "s06",
+   "label": "Avaliação da sarcopenia por imagem"
+  },
+  {
+   "id": "c06_imunossupressao_do_transplantado_antes_d",
+   "subtopicId": "s06",
+   "label": "Imunossupressão do transplantado antes de cirurgia eletiva"
+  },
+  {
+   "id": "c06_mecanismo_de_acao_dos_biologicos_na_doen",
+   "subtopicId": "s06",
+   "label": "Mecanismo de ação dos biológicos na doença inflamatória intestinal"
+  },
+  {
+   "id": "c06_intervalo_entre_bevacizumabe_e_cirurgia",
+   "subtopicId": "s06",
+   "label": "Intervalo entre bevacizumabe e cirurgia de grande porte"
+  },
+  {
+   "id": "c06_avaliacao_da_fragilidade_no_idoso_cirurg",
+   "subtopicId": "s06",
+   "label": "Avaliação da fragilidade no idoso cirúrgico"
+  },
+  {
+   "id": "c06_tratamento_do_delirium_pos_operatorio_no",
+   "subtopicId": "s06",
+   "label": "Tratamento do delirium pós-operatório no idoso"
+  },
+  {
+   "id": "c07_jejum_pre_operatorio_abreviado",
+   "subtopicId": "s07",
+   "label": "Jejum pré-operatório abreviado"
+  },
+  {
+   "id": "c07_carga_de_carboidratos_pre_operatoria",
+   "subtopicId": "s07",
+   "label": "Carga de carboidratos pré-operatória"
+  },
+  {
+   "id": "c07_preparo_intestinal_na_resseccao_colorret",
+   "subtopicId": "s07",
+   "label": "Preparo intestinal na ressecção colorretal eletiva"
+  },
+  {
+   "id": "c07_triagem_nutricional_pre_operatoria_escor",
+   "subtopicId": "s07",
+   "label": "Triagem nutricional pré-operatória (escore PONS)"
+  },
+  {
+   "id": "c07_correcao_da_anemia_ferropriva_pre_operat",
+   "subtopicId": "s07",
+   "label": "Correção da anemia ferropriva pré-operatória"
+  },
+  {
+   "id": "c07_estratificacao_do_risco_de_nauseas_e_vom",
+   "subtopicId": "s07",
+   "label": "Estratificação do risco de náuseas e vômitos pós-operatórios"
+  },
+  {
+   "id": "c07_analgesia_regional_conforme_a_via_de_ace",
+   "subtopicId": "s07",
+   "label": "Analgesia regional conforme a via de acesso"
+  },
+  {
+   "id": "c07_seguranca_dos_adjuvantes_da_analgesia_mu",
+   "subtopicId": "s07",
+   "label": "Segurança dos adjuvantes da analgesia multimodal"
+  },
+  {
+   "id": "c07_meta_de_balanco_hidrico_intraoperatorio",
+   "subtopicId": "s07",
+   "label": "Meta de balanço hídrico intraoperatório"
+  },
+  {
+   "id": "c07_uso_de_sondas_e_drenos_na_cirurgia_color",
+   "subtopicId": "s07",
+   "label": "Uso de sondas e drenos na cirurgia colorretal"
+  },
+  {
+   "id": "c07_realimentacao_precoce_apos_resseccao_col",
+   "subtopicId": "s07",
+   "label": "Realimentação precoce após ressecção colorretal"
+  },
+  {
+   "id": "c07_readmissao_apos_ileostomia_de_derivacao",
+   "subtopicId": "s07",
+   "label": "Readmissão após ileostomia de derivação"
+  },
+  {
+   "id": "c07_medida_de_desfecho_da_recuperacao_otimiz",
+   "subtopicId": "s07",
+   "label": "Medida de desfecho da recuperação otimizada no muito idoso"
+  },
+  {
+   "id": "c08_frequencia_das_complicacoes_apos_colecto",
+   "subtopicId": "s08",
+   "label": "Frequência das complicações após colectomia"
+  },
+  {
+   "id": "c08_classificacao_de_clavien_dindo",
+   "subtopicId": "s08",
+   "label": "Classificação de Clavien-Dindo"
+  },
+  {
+   "id": "c08_cessacao_do_tabagismo_antes_da_cirurgia",
+   "subtopicId": "s08",
+   "label": "Cessação do tabagismo antes da cirurgia"
+  },
+  {
+   "id": "c08_obstrucao_precoce_do_intestino_delgado_n",
+   "subtopicId": "s08",
+   "label": "Obstrução precoce do intestino delgado no pós-operatório"
+  },
+  {
+   "id": "c08_sangramento_pre_sacral",
+   "subtopicId": "s08",
+   "label": "Sangramento pré-sacral"
+  },
+  {
+   "id": "c08_sindrome_compartimental_abdominal",
+   "subtopicId": "s08",
+   "label": "Síndrome compartimental abdominal"
+  },
+  {
+   "id": "c08_tratamento_do_tromboembolismo_venoso",
+   "subtopicId": "s08",
+   "label": "Tratamento do tromboembolismo venoso"
+  },
+  {
+   "id": "c08_preparo_intestinal_e_infeccao_de_sitio_c",
+   "subtopicId": "s08",
+   "label": "Preparo intestinal e infecção de sítio cirúrgico"
+  },
+  {
+   "id": "c08_tratamento_da_infeccao_de_sitio_cirurgic",
+   "subtopicId": "s08",
+   "label": "Tratamento da infecção de sítio cirúrgico"
+  },
+  {
+   "id": "c08_fechamento_da_aponeurose_na_laparotomia",
+   "subtopicId": "s08",
+   "label": "Fechamento da aponeurose na laparotomia mediana"
+  },
+  {
+   "id": "c08_definicao_de_insuficiencia_respiratoria",
+   "subtopicId": "s08",
+   "label": "Definição de insuficiência respiratória pós-operatória"
+  },
+  {
+   "id": "c08_prevencao_da_retencao_urinaria_pos_opera",
+   "subtopicId": "s08",
+   "label": "Prevenção da retenção urinária pós-operatória"
+  },
+  {
+   "id": "c08_lesao_nervosa_e_disfuncao_sexual_apos_pr",
+   "subtopicId": "s08",
+   "label": "Lesão nervosa e disfunção sexual após proctectomia"
+  },
+  {
+   "id": "c09_camadas_da_parede_intestinal_na_cicatriz",
+   "subtopicId": "s09",
+   "label": "Camadas da parede intestinal na cicatrização da anastomose"
+  },
+  {
+   "id": "c09_cronologia_da_cicatrizacao_da_anastomose",
+   "subtopicId": "s09",
+   "label": "Cronologia da cicatrização da anastomose"
+  },
+  {
+   "id": "c09_mobilizacao_do_colon_esquerdo_para_anast",
+   "subtopicId": "s09",
+   "label": "Mobilização do cólon esquerdo para anastomose pélvica"
+  },
+  {
+   "id": "c09_tecnicas_especiais_de_mobilizacao_do_col",
+   "subtopicId": "s09",
+   "label": "Técnicas especiais de mobilização do cólon"
+  },
+  {
+   "id": "c09_avaliacao_clinica_da_perfusao_do_coto_co",
+   "subtopicId": "s09",
+   "label": "Avaliação clínica da perfusão do coto colônico"
+  },
+  {
+   "id": "c09_correcao_da_discrepancia_de_calibre_na_a",
+   "subtopicId": "s09",
+   "label": "Correção da discrepância de calibre na anastomose"
+  },
+  {
+   "id": "c09_configuracoes_de_anastomose_na_doenca_de",
+   "subtopicId": "s09",
+   "label": "Configurações de anastomose na doença de Crohn"
+  },
+  {
+   "id": "c09_reconstrucao_com_reservatorio_apos_resse",
+   "subtopicId": "s09",
+   "label": "Reconstrução com reservatório após ressecção anterior baixa"
+  },
+  {
+   "id": "c09_tecnica_da_anastomose_manual",
+   "subtopicId": "s09",
+   "label": "Técnica da anastomose manual"
+  },
+  {
+   "id": "c09_anastomose_colorretal_manual_versus_gram",
+   "subtopicId": "s09",
+   "label": "Anastomose colorretal manual versus grampeada"
+  },
+  {
+   "id": "c09_escolha_da_carga_do_grampeador_linear",
+   "subtopicId": "s09",
+   "label": "Escolha da carga do grampeador linear"
+  },
+  {
+   "id": "c09_verificacao_intraoperatoria_da_anastomos",
+   "subtopicId": "s09",
+   "label": "Verificação intraoperatória da anastomose grampeada"
+  },
+  {
+   "id": "c09_anastomose_por_anel_de_compressao",
+   "subtopicId": "s09",
+   "label": "Anastomose por anel de compressão"
+  },
+  {
+   "id": "c10_preparo_intestinal_e_risco_de_fistula_an",
+   "subtopicId": "s10",
+   "label": "Preparo intestinal e risco de fístula anastomótica"
+  },
+  {
+   "id": "c10_microbioma_e_patogenese_da_fistula_anast",
+   "subtopicId": "s10",
+   "label": "Microbioma e patogênese da fístula anastomótica"
+  },
+  {
+   "id": "c10_diagnostico_por_imagem_da_fistula_anasto",
+   "subtopicId": "s10",
+   "label": "Diagnóstico por imagem da fístula anastomótica"
+  },
+  {
+   "id": "c10_tratamento_nao_operatorio_da_fistula_ana",
+   "subtopicId": "s10",
+   "label": "Tratamento não operatório da fístula anastomótica contida"
+  },
+  {
+   "id": "c10_reoperacao_por_fistula_de_anastomose_col",
+   "subtopicId": "s10",
+   "label": "Reoperação por fístula de anastomose colorretal"
+  },
+  {
+   "id": "c10_momento_da_reoperacao_eletiva_apos_fistu",
+   "subtopicId": "s10",
+   "label": "Momento da reoperação eletiva após fístula anastomótica"
+  },
+  {
+   "id": "c10_tratamento_do_seio_pre_sacral_cronico",
+   "subtopicId": "s10",
+   "label": "Tratamento do seio pré-sacral crônico"
+  },
+  {
+   "id": "c10_fistula_anastomotica_por_erro_tecnico",
+   "subtopicId": "s10",
+   "label": "Fístula anastomótica por erro técnico"
+  },
+  {
+   "id": "c10_prevencao_de_fistula_recorrente_apos_ana",
+   "subtopicId": "s10",
+   "label": "Prevenção de fístula recorrente após anastomose colorretal"
+  },
+  {
+   "id": "c10_complicacao_tardia_da_anastomose_laterol",
+   "subtopicId": "s10",
+   "label": "Complicação tardia da anastomose laterolateral"
+  },
+  {
+   "id": "c10_sangramento_anastomotico_tardio",
+   "subtopicId": "s10",
+   "label": "Sangramento anastomótico tardio"
+  },
+  {
+   "id": "c10_hemostasia_intraoperatoria_da_linha_de_g",
+   "subtopicId": "s10",
+   "label": "Hemostasia intraoperatória da linha de grampos"
+  },
+  {
+   "id": "c10_definicao_de_estenose_de_anastomose",
+   "subtopicId": "s10",
+   "label": "Definição de estenose de anastomose"
+  },
+  {
+   "id": "c10_avaliacao_da_estenose_de_anastomose_apos",
+   "subtopicId": "s10",
+   "label": "Avaliação da estenose de anastomose após ressecção oncológica"
+  },
+  {
+   "id": "c10_tratamento_da_estenose_benigna_de_anasto",
+   "subtopicId": "s10",
+   "label": "Tratamento da estenose benigna de anastomose"
+  },
+  {
+   "id": "c10_selecao_da_estenose_de_anastomose_para_t",
+   "subtopicId": "s10",
+   "label": "Seleção da estenose de anastomose para tratamento endoscópico"
+  },
+  {
+   "id": "c11_graduacao_das_hemorroidas_internas",
+   "subtopicId": "s11",
+   "label": "Graduação das hemorroidas internas"
+  },
+  {
+   "id": "c11_anatomia_das_hemorroidas",
+   "subtopicId": "s11",
+   "label": "Anatomia das hemorroidas"
+  },
+  {
+   "id": "c11_funcao_dos_coxins_hemorroidarios",
+   "subtopicId": "s11",
+   "label": "Função dos coxins hemorroidários"
+  },
+  {
+   "id": "c11_complicacoes_da_ligadura_elastica",
+   "subtopicId": "s11",
+   "label": "Complicações da ligadura elástica"
+  },
+  {
+   "id": "c11_procedimentos_ambulatoriais_para_hemorro",
+   "subtopicId": "s11",
+   "label": "Procedimentos ambulatoriais para hemorroidas internas"
+  },
+  {
+   "id": "c11_trombose_hemorroidaria_externa",
+   "subtopicId": "s11",
+   "label": "Trombose hemorroidária externa"
+  },
+  {
+   "id": "c11_tecnicas_de_hemorroidectomia_excisional",
+   "subtopicId": "s11",
+   "label": "Técnicas de hemorroidectomia excisional"
+  },
+  {
+   "id": "c11_complicacoes_da_hemorroidectomia_circunf",
+   "subtopicId": "s11",
+   "label": "Complicações da hemorroidectomia circunferencial"
+  },
+  {
+   "id": "c11_tecnica_da_hemorroidopexia_grampeada",
+   "subtopicId": "s11",
+   "label": "Técnica da hemorroidopexia grampeada"
+  },
+  {
+   "id": "c11_complicacoes_da_hemorroidopexia_grampead",
+   "subtopicId": "s11",
+   "label": "Complicações da hemorroidopexia grampeada"
+  },
+  {
+   "id": "c11_tecnicas_cirurgicas_nao_excisionais",
+   "subtopicId": "s11",
+   "label": "Técnicas cirúrgicas não excisionais"
+  },
+  {
+   "id": "c11_analgesia_na_hemorroidectomia",
+   "subtopicId": "s11",
+   "label": "Analgesia na hemorroidectomia"
+  },
+  {
+   "id": "c11_complicacoes_da_hemorroidectomia",
+   "subtopicId": "s11",
+   "label": "Complicações da hemorroidectomia"
+  },
+  {
+   "id": "c11_hemorroidas_estranguladas",
+   "subtopicId": "s11",
+   "label": "Hemorroidas estranguladas"
+  },
+  {
+   "id": "c11_hemorroidas_na_gestacao",
+   "subtopicId": "s11",
+   "label": "Hemorroidas na gestação"
+  },
+  {
+   "id": "c12_localizacao_da_fissura_anal",
+   "subtopicId": "s12",
+   "label": "Localização da fissura anal"
+  },
+  {
+   "id": "c12_definicao_de_fissura_anal_cronica",
+   "subtopicId": "s12",
+   "label": "Definição de fissura anal crônica"
+  },
+  {
+   "id": "c12_tratamento_farmacologico_da_fissura_anal",
+   "subtopicId": "s12",
+   "label": "Tratamento farmacológico da fissura anal crônica"
+  },
+  {
+   "id": "c12_efeitos_adversos_do_tratamento_da_fissur",
+   "subtopicId": "s12",
+   "label": "Efeitos adversos do tratamento da fissura anal"
+  },
+  {
+   "id": "c12_sequencia_terapeutica_da_fissura_anal_cr",
+   "subtopicId": "s12",
+   "label": "Sequência terapêutica da fissura anal crônica"
+  },
+  {
+   "id": "c12_tecnica_da_esfincterotomia_lateral_inter",
+   "subtopicId": "s12",
+   "label": "Técnica da esfincterotomia lateral interna"
+  },
+  {
+   "id": "c12_tratamento_cirurgico_da_fissura_anal_cro",
+   "subtopicId": "s12",
+   "label": "Tratamento cirúrgico da fissura anal crônica"
+  },
+  {
+   "id": "c12_fissura_anal_atipica",
+   "subtopicId": "s12",
+   "label": "Fissura anal atípica"
+  },
+  {
+   "id": "c12_etiologia_da_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Etiologia da estenose anal"
+  },
+  {
+   "id": "c12_avaliacao_da_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Avaliação da estenose anal"
+  },
+  {
+   "id": "c12_classificacao_da_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Classificação da estenose anal"
+  },
+  {
+   "id": "c12_tecnica_do_retalho_de_avanco_retal_na_es",
+   "subtopicId": "s12",
+   "label": "Técnica do retalho de avanço retal na estenose anal"
+  },
+  {
+   "id": "c12_anoplastia_simples_na_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Anoplastia simples na estenose anal"
+  },
+  {
+   "id": "c12_retalhos_de_anoplastia_na_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Retalhos de anoplastia na estenose anal"
+  },
+  {
+   "id": "c12_escolha_do_retalho_na_estenose_anal",
+   "subtopicId": "s12",
+   "label": "Escolha do retalho na estenose anal"
+  },
+  {
+   "id": "c12_prevencao_da_estenose_anal_na_hemorroide",
+   "subtopicId": "s12",
+   "label": "Prevenção da estenose anal na hemorroidectomia"
+  },
+  {
+   "id": "c13_tratamento_do_abscesso_anorretal",
+   "subtopicId": "s13",
+   "label": "Tratamento do abscesso anorretal"
+  },
+  {
+   "id": "c13_via_de_drenagem_do_abscesso_interesfinct",
+   "subtopicId": "s13",
+   "label": "Via de drenagem do abscesso interesfinctérico"
+  },
+  {
+   "id": "c13_via_de_drenagem_do_abscesso_supraelevado",
+   "subtopicId": "s13",
+   "label": "Via de drenagem do abscesso supraelevador"
+  },
+  {
+   "id": "c13_anatomia_do_abscesso_em_ferradura",
+   "subtopicId": "s13",
+   "label": "Anatomia do abscesso em ferradura"
+  },
+  {
+   "id": "c13_drenagem_do_abscesso_em_ferradura",
+   "subtopicId": "s13",
+   "label": "Drenagem do abscesso em ferradura"
+  },
+  {
+   "id": "c13_historia_natural_do_abscesso_anorretal",
+   "subtopicId": "s13",
+   "label": "História natural do abscesso anorretal"
+  },
+  {
+   "id": "c13_fistula_transesfincterica_baixa_e_alta",
+   "subtopicId": "s13",
+   "label": "Fístula transesfinctérica baixa e alta"
+  },
+  {
+   "id": "c13_classificacao_anatomica_das_fistulas_ana",
+   "subtopicId": "s13",
+   "label": "Classificação anatômica das fístulas anais"
+  },
+  {
+   "id": "c13_regra_de_goodsall",
+   "subtopicId": "s13",
+   "label": "Regra de Goodsall"
+  },
+  {
+   "id": "c13_imagem_pre_operatoria_da_fistula_anal",
+   "subtopicId": "s13",
+   "label": "Imagem pré-operatória da fístula anal"
+  },
+  {
+   "id": "c13_tratamento_da_fistula_anal_simples",
+   "subtopicId": "s13",
+   "label": "Tratamento da fístula anal simples"
+  },
+  {
+   "id": "c13_tecnica_da_fistulotomia",
+   "subtopicId": "s13",
+   "label": "Técnica da fistulotomia"
+  },
+  {
+   "id": "c13_abordagem_inicial_da_fistula_anal_comple",
+   "subtopicId": "s13",
+   "label": "Abordagem inicial da fístula anal complexa"
+  },
+  {
+   "id": "c13_tratamento_da_fistula_em_ferradura",
+   "subtopicId": "s13",
+   "label": "Tratamento da fístula em ferradura"
+  },
+  {
+   "id": "c13_falha_do_procedimento_lift",
+   "subtopicId": "s13",
+   "label": "Falha do procedimento LIFT"
+  },
+  {
+   "id": "c13_avaliacao_do_resultado_no_tratamento_da",
+   "subtopicId": "s13",
+   "label": "Avaliação do resultado no tratamento da fístula anal"
+  },
+  {
+   "id": "c14_etiologia_da_fistula_retouretral_adquiri",
+   "subtopicId": "s14",
+   "label": "Etiologia da fístula retouretral adquirida do adulto"
+  },
+  {
+   "id": "c14_anatomia_aplicada_a_lesao_retal_na_prost",
+   "subtopicId": "s14",
+   "label": "Anatomia aplicada à lesão retal na prostatectomia"
+  },
+  {
+   "id": "c14_localizacao_da_fistula_retouretral_pos_p",
+   "subtopicId": "s14",
+   "label": "Localização da fístula retouretral pós-prostatectomia"
+  },
+  {
+   "id": "c14_classificacao_de_rivera_da_fistula_retou",
+   "subtopicId": "s14",
+   "label": "Classificação de Rivera da fístula retouretral"
+  },
+  {
+   "id": "c14_fistula_retouretral_simples_versus_compl",
+   "subtopicId": "s14",
+   "label": "Fístula retouretral simples versus complexa"
+  },
+  {
+   "id": "c14_manejo_inicial_da_fistula_retouretral_si",
+   "subtopicId": "s14",
+   "label": "Manejo inicial da fístula retouretral simples"
+  },
+  {
+   "id": "c14_via_de_acesso_no_reparo_da_fistula_retou",
+   "subtopicId": "s14",
+   "label": "Via de acesso no reparo da fístula retouretral complexa"
+  },
+  {
+   "id": "c14_retalho_de_interposicao_no_reparo_transp",
+   "subtopicId": "s14",
+   "label": "Retalho de interposição no reparo transperineal"
+  },
+  {
+   "id": "c14_fistula_retouretral_com_problema_intrape",
+   "subtopicId": "s14",
+   "label": "Fístula retouretral com problema intrapélvico associado"
+  },
+  {
+   "id": "c14_vias_posteriores_para_a_fistula_retouret",
+   "subtopicId": "s14",
+   "label": "Vias posteriores para a fístula retouretral"
+  },
+  {
+   "id": "c15_classificacao_da_fistula_retovaginal_em",
+   "subtopicId": "s15",
+   "label": "Classificação da fístula retovaginal em simples ou complexa"
+  },
+  {
+   "id": "c15_confirmacao_clinica_da_fistula_retovagin",
+   "subtopicId": "s15",
+   "label": "Confirmação clínica da fístula retovaginal"
+  },
+  {
+   "id": "c15_exames_de_imagem_na_fistula_retovaginal",
+   "subtopicId": "s15",
+   "label": "Exames de imagem na fístula retovaginal"
+  },
+  {
+   "id": "c15_tratamento_clinico_da_fistula_retovagina",
+   "subtopicId": "s15",
+   "label": "Tratamento clínico da fístula retovaginal na doença de Crohn"
+  },
+  {
+   "id": "c15_fistula_entre_anastomose_colorretal_e_va",
+   "subtopicId": "s15",
+   "label": "Fístula entre anastomose colorretal e vagina"
+  },
+  {
+   "id": "c15_reparo_da_fistula_retovaginal_com_lesao",
+   "subtopicId": "s15",
+   "label": "Reparo da fístula retovaginal com lesão esfincteriana"
+  },
+  {
+   "id": "c15_reparo_transanal_com_reto_distal_doente",
+   "subtopicId": "s15",
+   "label": "Reparo transanal com reto distal doente"
+  },
+  {
+   "id": "c15_retalho_de_martius",
+   "subtopicId": "s15",
+   "label": "Retalho de Martius"
+  },
+  {
+   "id": "c15_via_abdominal_na_fistula_retovaginal_alt",
+   "subtopicId": "s15",
+   "label": "Via abdominal na fístula retovaginal alta"
+  },
+  {
+   "id": "c15_resseccao_retal_com_anastomose_baixa_par",
+   "subtopicId": "s15",
+   "label": "Ressecção retal com anastomose baixa para fístula retovaginal"
+  },
+  {
+   "id": "c16_tratamento_do_abscesso_pilonidal_agudo",
+   "subtopicId": "s16",
+   "label": "Tratamento do abscesso pilonidal agudo"
+  },
+  {
+   "id": "c16_tratamento_ambulatorial_nao_excisional_d",
+   "subtopicId": "s16",
+   "label": "Tratamento ambulatorial não excisional da doença pilonidal"
+  },
+  {
+   "id": "c16_fechamento_primario_apos_excisao_pilonid",
+   "subtopicId": "s16",
+   "label": "Fechamento primário após excisão pilonidal"
+  },
+  {
+   "id": "c16_retalhos_na_doenca_pilonidal",
+   "subtopicId": "s16",
+   "label": "Retalhos na doença pilonidal"
+  },
+  {
+   "id": "c16_tecnicas_minimamente_invasivas_na_doenca",
+   "subtopicId": "s16",
+   "label": "Técnicas minimamente invasivas na doença pilonidal"
+  },
+  {
+   "id": "c16_distribuicao_anatomica_da_hidradenite_su",
+   "subtopicId": "s16",
+   "label": "Distribuição anatômica da hidradenite supurativa"
+  },
+  {
+   "id": "c16_fisiopatologia_da_hidradenite_supurativa",
+   "subtopicId": "s16",
+   "label": "Fisiopatologia da hidradenite supurativa"
+  },
+  {
+   "id": "c16_estadiamento_da_hidradenite_supurativa",
+   "subtopicId": "s16",
+   "label": "Estadiamento da hidradenite supurativa"
+  },
+  {
+   "id": "c16_tratamento_clinico_da_hidradenite_supura",
+   "subtopicId": "s16",
+   "label": "Tratamento clínico da hidradenite supurativa leve"
+  },
+  {
+   "id": "c16_antibioticoterapia_sistemica_da_hidraden",
+   "subtopicId": "s16",
+   "label": "Antibioticoterapia sistêmica da hidradenite supurativa"
+  },
+  {
+   "id": "c16_terapia_biologica_da_hidradenite_supurat",
+   "subtopicId": "s16",
+   "label": "Terapia biológica da hidradenite supurativa"
+  },
+  {
+   "id": "c16_tecnicas_cirurgicas_poupadoras_de_tecido",
+   "subtopicId": "s16",
+   "label": "Técnicas cirúrgicas poupadoras de tecido na hidradenite supurativa"
+  },
+  {
+   "id": "c17_fisiopatologia_do_prurido_anal",
+   "subtopicId": "s17",
+   "label": "Fisiopatologia do prurido anal"
+  },
+  {
+   "id": "c17_etiologia_do_prurido_anal",
+   "subtopicId": "s17",
+   "label": "Etiologia do prurido anal"
+  },
+  {
+   "id": "c17_dermatoses_perianais",
+   "subtopicId": "s17",
+   "label": "Dermatoses perianais"
+  },
+  {
+   "id": "c17_tratamento_do_liquen_escleroso_anogenita",
+   "subtopicId": "s17",
+   "label": "Tratamento do líquen escleroso anogenital"
+  },
+  {
+   "id": "c17_estadiamento_clinico_da_hidradenite_supu",
+   "subtopicId": "s17",
+   "label": "Estadiamento clínico da hidradenite supurativa"
+  },
+  {
+   "id": "c17_investigacao_da_doenca_de_paget_perianal",
+   "subtopicId": "s17",
+   "label": "Investigação da doença de Paget perianal"
+  },
+  {
+   "id": "c17_infeccoes_bacterianas_perianais",
+   "subtopicId": "s17",
+   "label": "Infecções bacterianas perianais"
+  },
+  {
+   "id": "c17_diagnostico_das_parasitoses_perianais",
+   "subtopicId": "s17",
+   "label": "Diagnóstico das parasitoses perianais"
+  },
+  {
+   "id": "c17_tratamento_da_proctite_gonococica",
+   "subtopicId": "s17",
+   "label": "Tratamento da proctite gonocócica"
+  },
+  {
+   "id": "c17_corticoide_topico_no_prurido_anal_idiopa",
+   "subtopicId": "s17",
+   "label": "Corticoide tópico no prurido anal idiopático"
+  },
+  {
+   "id": "c17_tratamento_topico_do_prurido_anal_refrat",
+   "subtopicId": "s17",
+   "label": "Tratamento tópico do prurido anal refratário"
+  },
+  {
+   "id": "c17_tratamento_de_ultimo_recurso_do_prurido",
+   "subtopicId": "s17",
+   "label": "Tratamento de último recurso do prurido anal intratável"
+  },
+  {
+   "id": "c18_tratamento_da_gonorreia_retal_nao_compli",
+   "subtopicId": "s18",
+   "label": "Tratamento da gonorreia retal não complicada"
+  },
+  {
+   "id": "c18_tratamento_da_clamidia_retal",
+   "subtopicId": "s18",
+   "label": "Tratamento da clamídia retal"
+  },
+  {
+   "id": "c18_tratamento_do_linfogranuloma_venereo",
+   "subtopicId": "s18",
+   "label": "Tratamento do linfogranuloma venéreo"
+  },
+  {
+   "id": "c18_proctite_infecciosa_que_simula_doenca_in",
+   "subtopicId": "s18",
+   "label": "Proctite infecciosa que simula doença inflamatória intestinal"
+  },
+  {
+   "id": "c18_tratamento_da_sifilis_precoce",
+   "subtopicId": "s18",
+   "label": "Tratamento da sífilis precoce"
+  },
+  {
+   "id": "c18_efeito_do_tratamento_da_sifilis_precoce",
+   "subtopicId": "s18",
+   "label": "Efeito do tratamento da sífilis precoce"
+  },
+  {
+   "id": "c18_estagios_clinicos_da_sifilis",
+   "subtopicId": "s18",
+   "label": "Estágios clínicos da sífilis"
+  },
+  {
+   "id": "c18_etiologia_das_ulceras_anogenitais_doloro",
+   "subtopicId": "s18",
+   "label": "Etiologia das úlceras anogenitais dolorosas"
+  },
+  {
+   "id": "c18_diagnostico_diferencial_das_ulceras_anog",
+   "subtopicId": "s18",
+   "label": "Diagnóstico diferencial das úlceras anogenitais indolores"
+  },
+  {
+   "id": "c18_etiologia_da_proctite_sexualmente_transm",
+   "subtopicId": "s18",
+   "label": "Etiologia da proctite sexualmente transmitida"
+  },
+  {
+   "id": "c18_achados_endoscopicos_da_proctite_herpeti",
+   "subtopicId": "s18",
+   "label": "Achados endoscópicos da proctite herpética"
+  },
+  {
+   "id": "c18_tipos_de_hpv_e_lesoes_anogenitais",
+   "subtopicId": "s18",
+   "label": "Tipos de HPV e lesões anogenitais"
+  },
+  {
+   "id": "c18_terapia_topica_dos_condilomas_perianais",
+   "subtopicId": "s18",
+   "label": "Terapia tópica dos condilomas perianais"
+  },
+  {
+   "id": "c18_tecnica_da_anuscopia_de_alta_resolucao",
+   "subtopicId": "s18",
+   "label": "Técnica da anuscopia de alta resolução"
+  },
+  {
+   "id": "c18_tratamento_cirurgico_do_condiloma_acumin",
+   "subtopicId": "s18",
+   "label": "Tratamento cirúrgico do condiloma acuminado gigante"
+  },
+  {
+   "id": "c18_condiloma_acuminado_gigante_com_invasao",
+   "subtopicId": "s18",
+   "label": "Condiloma acuminado gigante com invasão esfincteriana"
+  },
+  {
+   "id": "c19_nomenclatura_last_das_lesoes_escamosas_a",
+   "subtopicId": "s19",
+   "label": "Nomenclatura LAST das lesões escamosas anais"
+  },
+  {
+   "id": "c19_oncogenese_pelo_hpv_de_alto_risco",
+   "subtopicId": "s19",
+   "label": "Oncogênese pelo HPV de alto risco"
+  },
+  {
+   "id": "c19_tipos_de_hpv_e_doenca_anogenital",
+   "subtopicId": "s19",
+   "label": "Tipos de HPV e doença anogenital"
+  },
+  {
+   "id": "c19_historia_natural_da_infeccao_pelo_hpv",
+   "subtopicId": "s19",
+   "label": "História natural da infecção pelo HPV"
+  },
+  {
+   "id": "c19_tecnica_do_rastreamento_da_neoplasia_ana",
+   "subtopicId": "s19",
+   "label": "Técnica do rastreamento da neoplasia anal"
+  },
+  {
+   "id": "c19_conduta_diante_de_citologia_anal_alterad",
+   "subtopicId": "s19",
+   "label": "Conduta diante de citologia anal alterada"
+  },
+  {
+   "id": "c19_tecnica_da_anuscopia_de_alta_resolucao",
+   "subtopicId": "s19",
+   "label": "Técnica da anuscopia de alta resolução"
+  },
+  {
+   "id": "c19_tecnica_da_ablacao_local_da_nia",
+   "subtopicId": "s19",
+   "label": "Técnica da ablação local da NIA"
+  },
+  {
+   "id": "c19_escolha_do_tratamento_da_nia_de_alto_gra",
+   "subtopicId": "s19",
+   "label": "Escolha do tratamento da NIA de alto grau"
+  },
+  {
+   "id": "c19_tratamento_cirurgico_da_nia",
+   "subtopicId": "s19",
+   "label": "Tratamento cirúrgico da NIA"
+  },
+  {
+   "id": "c19_terapia_topica_da_nia",
+   "subtopicId": "s19",
+   "label": "Terapia tópica da NIA"
+  },
+  {
+   "id": "c20_categoria_n_do_cancer_anal_ajcc_8_edicao",
+   "subtopicId": "s20",
+   "label": "Categoria N do câncer anal (AJCC 8ª edição)"
+  },
+  {
+   "id": "c20_drenagem_linfatica_do_canal_anal",
+   "subtopicId": "s20",
+   "label": "Drenagem linfática do canal anal"
+  },
+  {
+   "id": "c20_limites_do_canal_anal_cirurgico",
+   "subtopicId": "s20",
+   "label": "Limites do canal anal cirúrgico"
+  },
+  {
+   "id": "c20_definicao_da_regiao_perianal",
+   "subtopicId": "s20",
+   "label": "Definição da região perianal"
+  },
+  {
+   "id": "c20_excisao_local_do_carcinoma_espinocelular",
+   "subtopicId": "s20",
+   "label": "Excisão local do carcinoma espinocelular perianal"
+  },
+  {
+   "id": "c20_tratamento_primario_do_carcinoma_espinoc",
+   "subtopicId": "s20",
+   "label": "Tratamento primário do carcinoma espinocelular do canal anal"
+  },
+  {
+   "id": "c20_esquema_quimioterapico_da_quimiorradiote",
+   "subtopicId": "s20",
+   "label": "Esquema quimioterápico da quimiorradioterapia do câncer anal"
+  },
+  {
+   "id": "c20_dose_de_radioterapia_no_cancer_anal",
+   "subtopicId": "s20",
+   "label": "Dose de radioterapia no câncer anal"
+  },
+  {
+   "id": "c20_tecnica_de_radioterapia_no_cancer_anal",
+   "subtopicId": "s20",
+   "label": "Técnica de radioterapia no câncer anal"
+  },
+  {
+   "id": "c20_definicao_de_cancer_anal_superficialment",
+   "subtopicId": "s20",
+   "label": "Definição de câncer anal superficialmente invasivo"
+  },
+  {
+   "id": "c20_avaliacao_de_resposta_apos_quimiorradiot",
+   "subtopicId": "s20",
+   "label": "Avaliação de resposta após quimiorradioterapia do câncer anal"
+  },
+  {
+   "id": "c20_tratamento_da_doenca_persistente_apos_qu",
+   "subtopicId": "s20",
+   "label": "Tratamento da doença persistente após quimiorradioterapia"
+  },
+  {
+   "id": "c20_reconstrucao_perineal_apos_amputacao_de",
+   "subtopicId": "s20",
+   "label": "Reconstrução perineal após amputação de resgate"
+  },
+  {
+   "id": "c20_recidiva_inguinal_isolada_do_cancer_anal",
+   "subtopicId": "s20",
+   "label": "Recidiva inguinal isolada do câncer anal"
+  },
+  {
+   "id": "c20_investigacao_de_neoplasia_associada_na_d",
+   "subtopicId": "s20",
+   "label": "Investigação de neoplasia associada na doença de Paget perianal"
+  },
+  {
+   "id": "c20_diagnostico_de_lesao_vegetante_gigante_p",
+   "subtopicId": "s20",
+   "label": "Diagnóstico de lesão vegetante gigante perianal"
+  },
+  {
+   "id": "c20_tratamento_cirurgico_do_melanoma_anal",
+   "subtopicId": "s20",
+   "label": "Tratamento cirúrgico do melanoma anal"
+  },
+  {
+   "id": "c20_terapia_alvo_pre_operatoria_do_gist_anor",
+   "subtopicId": "s20",
+   "label": "Terapia-alvo pré-operatória do GIST anorretal"
+  },
+  {
+   "id": "c21_exame_de_imagem_dos_tumores_pre_sacrais",
+   "subtopicId": "s21",
+   "label": "Exame de imagem dos tumores pré-sacrais"
+  },
+  {
+   "id": "c21_epidemiologia_dos_tumores_pre_sacrais",
+   "subtopicId": "s21",
+   "label": "Epidemiologia dos tumores pré-sacrais"
+  },
+  {
+   "id": "c21_achado_radiografico_classico_de_lesao_pr",
+   "subtopicId": "s21",
+   "label": "Achado radiográfico clássico de lesão pré-sacral"
+  },
+  {
+   "id": "c21_contraindicacao_a_biopsia_de_lesao_pre_s",
+   "subtopicId": "s21",
+   "label": "Contraindicação à biópsia de lesão pré-sacral"
+  },
+  {
+   "id": "c21_tecnica_da_biopsia_pre_operatoria_de_tum",
+   "subtopicId": "s21",
+   "label": "Técnica da biópsia pré-operatória de tumor pré-sacral"
+  },
+  {
+   "id": "c21_sindrome_malformativa_com_massa_pre_sacr",
+   "subtopicId": "s21",
+   "label": "Síndrome malformativa com massa pré-sacral"
+  },
+  {
+   "id": "c21_genetica_da_sindrome_de_currarino",
+   "subtopicId": "s21",
+   "label": "Genética da síndrome de Currarino"
+  },
+  {
+   "id": "c21_histologia_dos_cistos_de_desenvolvimento",
+   "subtopicId": "s21",
+   "label": "Histologia dos cistos de desenvolvimento pré-sacrais"
+  },
+  {
+   "id": "c21_escolha_da_via_de_acesso_conforme_o_nive",
+   "subtopicId": "s21",
+   "label": "Escolha da via de acesso conforme o nível sacral"
+  },
+  {
+   "id": "c21_consequencia_funcional_da_resseccao_de_r",
+   "subtopicId": "s21",
+   "label": "Consequência funcional da ressecção de raízes sacrais"
+  },
+  {
+   "id": "c21_estabilidade_pelvica_apos_sacrectomia_al",
+   "subtopicId": "s21",
+   "label": "Estabilidade pélvica após sacrectomia alta"
+  },
+  {
+   "id": "c22_biomarcadores_que_orientam_a_terapia_alv",
+   "subtopicId": "s22",
+   "label": "Biomarcadores que orientam a terapia-alvo no câncer colorretal metastático"
+  },
+  {
+   "id": "c22_subtipos_moleculares_de_consenso_do_canc",
+   "subtopicId": "s22",
+   "label": "Subtipos moleculares de consenso do câncer colorretal"
+  },
+  {
+   "id": "c22_investigacao_do_tumor_com_perda_de_expre",
+   "subtopicId": "s22",
+   "label": "Investigação do tumor com perda de expressão de MLH1"
+  },
+  {
+   "id": "c22_genes_da_sindrome_de_lynch",
+   "subtopicId": "s22",
+   "label": "Genes da síndrome de Lynch"
+  },
+  {
+   "id": "c22_variantes_e_diagnosticos_diferenciais_da",
+   "subtopicId": "s22",
+   "label": "Variantes e diagnósticos diferenciais da síndrome de Lynch"
+  },
+  {
+   "id": "c22_sindrome_de_turcot",
+   "subtopicId": "s22",
+   "label": "Síndrome de Turcot"
+  },
+  {
+   "id": "c22_extensao_da_resseccao_no_cancer_de_colon",
+   "subtopicId": "s22",
+   "label": "Extensão da ressecção no câncer de cólon da síndrome de Lynch"
+  },
+  {
+   "id": "c22_espectro_tumoral_da_sindrome_de_lynch",
+   "subtopicId": "s22",
+   "label": "Espectro tumoral da síndrome de Lynch"
+  },
+  {
+   "id": "c22_quimioprevencao_na_sindrome_de_lynch",
+   "subtopicId": "s22",
+   "label": "Quimioprevenção na síndrome de Lynch"
+  },
+  {
+   "id": "c22_correlacao_genotipo_fenotipo_na_polipose",
+   "subtopicId": "s22",
+   "label": "Correlação genótipo-fenótipo na polipose adenomatosa familiar"
+  },
+  {
+   "id": "c22_cirurgia_profilatica_na_polipose_adenoma",
+   "subtopicId": "s22",
+   "label": "Cirurgia profilática na polipose adenomatosa familiar"
+  },
+  {
+   "id": "c22_selecao_para_ileorretoanastomose_na_poli",
+   "subtopicId": "s22",
+   "label": "Seleção para ileorretoanastomose na polipose adenomatosa familiar"
+  },
+  {
+   "id": "c22_vigilancia_do_trato_digestivo_alto_na_po",
+   "subtopicId": "s22",
+   "label": "Vigilância do trato digestivo alto na polipose adenomatosa familiar"
+  },
+  {
+   "id": "c22_polipose_adenomatosa_de_heranca_autossom",
+   "subtopicId": "s22",
+   "label": "Polipose adenomatosa de herança autossômica recessiva"
+  },
+  {
+   "id": "c22_criterios_diagnosticos_da_sindrome_de_po",
+   "subtopicId": "s22",
+   "label": "Critérios diagnósticos da síndrome de polipose serrilhada"
+  },
+  {
+   "id": "c22_genes_das_sindromes_de_polipose_hamartom",
+   "subtopicId": "s22",
+   "label": "Genes das síndromes de polipose hamartomatosa"
+  },
+  {
+   "id": "c22_sindrome_de_peutz_jeghers",
+   "subtopicId": "s22",
+   "label": "Síndrome de Peutz-Jeghers"
+  },
+  {
+   "id": "c23_via_classica_adenoma_carcinoma",
+   "subtopicId": "s23",
+   "label": "Via clássica adenoma-carcinoma"
+  },
+  {
+   "id": "c23_via_serrilhada_da_carcinogenese_colorret",
+   "subtopicId": "s23",
+   "label": "Via serrilhada da carcinogênese colorretal"
+  },
+  {
+   "id": "c23_polipos_serrilhados_reconhecimento",
+   "subtopicId": "s23",
+   "label": "Pólipos serrilhados: reconhecimento"
+  },
+  {
+   "id": "c23_definicao_de_polipo_maligno_e_categoria",
+   "subtopicId": "s23",
+   "label": "Definição de pólipo maligno e categoria T"
+  },
+  {
+   "id": "c23_classificacao_de_paris",
+   "subtopicId": "s23",
+   "label": "Classificação de Paris"
+  },
+  {
+   "id": "c23_lesoes_de_crescimento_lateral_lst",
+   "subtopicId": "s23",
+   "label": "Lesões de crescimento lateral (LST)"
+  },
+  {
+   "id": "c23_padrao_de_criptas_de_kudo",
+   "subtopicId": "s23",
+   "label": "Padrão de criptas de Kudo"
+  },
+  {
+   "id": "c23_classificacao_de_haggitt",
+   "subtopicId": "s23",
+   "label": "Classificação de Haggitt"
+  },
+  {
+   "id": "c23_classificacao_de_kikuchi",
+   "subtopicId": "s23",
+   "label": "Classificação de Kikuchi"
+  },
+  {
+   "id": "c23_criterios_de_resseccao_endoscopica_curat",
+   "subtopicId": "s23",
+   "label": "Critérios de ressecção endoscópica curativa do pólipo maligno"
+  },
+  {
+   "id": "c23_injecao_submucosa_na_mucosectomia",
+   "subtopicId": "s23",
+   "label": "Injeção submucosa na mucosectomia"
+  },
+  {
+   "id": "c23_escolha_da_tecnica_de_resseccao_endoscop",
+   "subtopicId": "s23",
+   "label": "Escolha da técnica de ressecção endoscópica"
+  },
+  {
+   "id": "c23_conduta_apos_resseccao_endoscopica_fragm",
+   "subtopicId": "s23",
+   "label": "Conduta após ressecção endoscópica fragmentada"
+  },
+  {
+   "id": "c23_escore_de_risco_da_acpgbi_para_polipo_ma",
+   "subtopicId": "s23",
+   "label": "Escore de risco da ACPGBI para pólipo maligno"
+  },
+  {
+   "id": "c24_margem_circunferencial_na_ressonancia_do",
+   "subtopicId": "s24",
+   "label": "Margem circunferencial na ressonância do câncer de reto"
+  },
+  {
+   "id": "c24_escolha_do_metodo_de_estadiamento_local",
+   "subtopicId": "s24",
+   "label": "Escolha do método de estadiamento local no tumor de reto precoce"
+  },
+  {
+   "id": "c24_categoria_n_do_tnm_ajcc_8_edicao_no_canc",
+   "subtopicId": "s24",
+   "label": "Categoria N do TNM (AJCC 8ª edição) no câncer colorretal"
+  },
+  {
+   "id": "c24_categoria_t_do_tnm_ajcc_8_edicao_no_canc",
+   "subtopicId": "s24",
+   "label": "Categoria T do TNM (AJCC 8ª edição) no câncer colorretal"
+  },
+  {
+   "id": "c24_agrupamento_em_estadios_do_cancer_colorr",
+   "subtopicId": "s24",
+   "label": "Agrupamento em estádios do câncer colorretal metastático (AJCC 8ª edição)"
+  },
+  {
+   "id": "c24_prefixos_do_estadiamento_tnm",
+   "subtopicId": "s24",
+   "label": "Prefixos do estadiamento TNM"
+  },
+  {
+   "id": "c24_definicao_do_limite_entre_colon_e_reto",
+   "subtopicId": "s24",
+   "label": "Definição do limite entre cólon e reto"
+  },
+  {
+   "id": "c24_tatuagem_endoscopica_do_tumor_de_reto_e",
+   "subtopicId": "s24",
+   "label": "Tatuagem endoscópica do tumor de reto e estadiamento"
+  },
+  {
+   "id": "c24_cea_pre_operatorio_no_cancer_colorretal",
+   "subtopicId": "s24",
+   "label": "CEA pré-operatório no câncer colorretal"
+  },
+  {
+   "id": "c24_limitacoes_do_pet_ct_no_cancer_colorreta",
+   "subtopicId": "s24",
+   "label": "Limitações do PET-CT no câncer colorretal"
+  },
+  {
+   "id": "c24_subclassificacao_do_t3_do_cancer_de_reto",
+   "subtopicId": "s24",
+   "label": "Subclassificação do T3 do câncer de reto pela ressonância"
+  },
+  {
+   "id": "c24_grau_de_regressao_tumoral_pela_ressonanc",
+   "subtopicId": "s24",
+   "label": "Grau de regressão tumoral pela ressonância após neoadjuvância"
+  },
+  {
+   "id": "c24_fatores_prognosticos_de_imagem_no_cancer",
+   "subtopicId": "s24",
+   "label": "Fatores prognósticos de imagem no câncer de reto"
+  },
+  {
+   "id": "c24_avaliacao_linfonodal_da_peca_de_cancer_c",
+   "subtopicId": "s24",
+   "label": "Avaliação linfonodal da peça de câncer colorretal"
+  },
+  {
+   "id": "c24_avaliacao_do_colon_apos_colonoscopia_inc",
+   "subtopicId": "s24",
+   "label": "Avaliação do cólon após colonoscopia incompleta"
+  },
+  {
+   "id": "c25_margens_longitudinais_na_colectomia_onco",
+   "subtopicId": "s25",
+   "label": "Margens longitudinais na colectomia oncológica"
+  },
+  {
+   "id": "c25_linfadenectomia_adequada_no_cancer_de_co",
+   "subtopicId": "s25",
+   "label": "Linfadenectomia adequada no câncer de cólon"
+  },
+  {
+   "id": "c25_tecnica_da_tatuagem_endoscopica",
+   "subtopicId": "s25",
+   "label": "Técnica da tatuagem endoscópica"
+  },
+  {
+   "id": "c25_complicacoes_da_excisao_completa_do_meso",
+   "subtopicId": "s25",
+   "label": "Complicações da excisão completa do mesocólon"
+  },
+  {
+   "id": "c25_cancer_de_colon_aderido_a_estruturas_adj",
+   "subtopicId": "s25",
+   "label": "Câncer de cólon aderido a estruturas adjacentes"
+  },
+  {
+   "id": "c25_ligaduras_vasculares_por_localizacao_do",
+   "subtopicId": "s25",
+   "label": "Ligaduras vasculares por localização do tumor"
+  },
+  {
+   "id": "c25_manobras_para_anastomose_colorretal_sem",
+   "subtopicId": "s25",
+   "label": "Manobras para anastomose colorretal sem tensão"
+  },
+  {
+   "id": "c25_lesao_ureteral_na_resseccao_do_sigmoide",
+   "subtopicId": "s25",
+   "label": "Lesão ureteral na ressecção do sigmoide"
+  },
+  {
+   "id": "c25_avaliacao_do_cancer_de_colon_obstrutivo",
+   "subtopicId": "s25",
+   "label": "Avaliação do câncer de cólon obstrutivo"
+  },
+  {
+   "id": "c25_cirurgia_do_cancer_de_colon_obstrutivo",
+   "subtopicId": "s25",
+   "label": "Cirurgia do câncer de cólon obstrutivo"
+  },
+  {
+   "id": "c26_estadiamento_locorregional_do_cancer_de",
+   "subtopicId": "s26",
+   "label": "Estadiamento locorregional do câncer de reto"
+  },
+  {
+   "id": "c26_margem_circunferencial_na_ressonancia_do",
+   "subtopicId": "s26",
+   "label": "Margem circunferencial na ressonância do reto"
+  },
+  {
+   "id": "c26_definicao_anatomica_do_reto",
+   "subtopicId": "s26",
+   "label": "Definição anatômica do reto"
+  },
+  {
+   "id": "c26_selecao_para_cirurgia_sem_neoadjuvancia",
+   "subtopicId": "s26",
+   "label": "Seleção para cirurgia sem neoadjuvância"
+  },
+  {
+   "id": "c26_reestadiamento_local_apos_neoadjuvancia",
+   "subtopicId": "s26",
+   "label": "Reestadiamento local após neoadjuvância"
+  },
+  {
+   "id": "c26_padrao_de_falha_no_cancer_de_reto_localm",
+   "subtopicId": "s26",
+   "label": "Padrão de falha no câncer de reto localmente avançado"
+  },
+  {
+   "id": "c26_beneficio_da_radioterapia_neoadjuvante",
+   "subtopicId": "s26",
+   "label": "Benefício da radioterapia neoadjuvante"
+  },
+  {
+   "id": "c26_radioterapia_de_curso_curto",
+   "subtopicId": "s26",
+   "label": "Radioterapia de curso curto"
+  },
+  {
+   "id": "c26_quimiorradioterapia_de_curso_longo",
+   "subtopicId": "s26",
+   "label": "Quimiorradioterapia de curso longo"
+  },
+  {
+   "id": "c26_morbidade_da_radioterapia_de_curso_curto",
+   "subtopicId": "s26",
+   "label": "Morbidade da radioterapia de curso curto pré-operatória"
+  },
+  {
+   "id": "c26_quimioterapia_concomitante_a_radioterapi",
+   "subtopicId": "s26",
+   "label": "Quimioterapia concomitante à radioterapia de curso longo"
+  },
+  {
+   "id": "c26_neoadjuvancia_sem_radioterapia_de_rotina",
+   "subtopicId": "s26",
+   "label": "Neoadjuvância sem radioterapia de rotina"
+  },
+  {
+   "id": "c26_interpretacao_da_resposta_patologica_com",
+   "subtopicId": "s26",
+   "label": "Interpretação da resposta patológica completa"
+  },
+  {
+   "id": "c26_sequencia_da_quimioterapia_na_terapia_ne",
+   "subtopicId": "s26",
+   "label": "Sequência da quimioterapia na terapia neoadjuvante total"
+  },
+  {
+   "id": "c27_profundidade_da_excisao_local_no_cancer",
+   "subtopicId": "s27",
+   "label": "Profundidade da excisão local no câncer de reto"
+  },
+  {
+   "id": "c27_criterios_de_selecao_para_excisao_local",
+   "subtopicId": "s27",
+   "label": "Critérios de seleção para excisão local do câncer de reto"
+  },
+  {
+   "id": "c27_alcance_da_excisao_transanal_convenciona",
+   "subtopicId": "s27",
+   "label": "Alcance da excisão transanal convencional"
+  },
+  {
+   "id": "c27_plataformas_de_cirurgia_endoscopica_tran",
+   "subtopicId": "s27",
+   "label": "Plataformas de cirurgia endoscópica transanal"
+  },
+  {
+   "id": "c27_profundidade_de_invasao_da_submucosa_e_r",
+   "subtopicId": "s27",
+   "label": "Profundidade de invasão da submucosa e risco linfonodal"
+  },
+  {
+   "id": "c27_preditores_histologicos_de_metastase_lin",
+   "subtopicId": "s27",
+   "label": "Preditores histológicos de metástase linfonodal"
+  },
+  {
+   "id": "c27_definicao_de_brotamento_tumoral",
+   "subtopicId": "s27",
+   "label": "Definição de brotamento tumoral"
+  },
+  {
+   "id": "c27_tratamento_do_cancer_de_reto_t2",
+   "subtopicId": "s27",
+   "label": "Tratamento do câncer de reto T2"
+  },
+  {
+   "id": "c27_posicionamento_na_excisao_transanal_conv",
+   "subtopicId": "s27",
+   "label": "Posicionamento na excisão transanal convencional"
+  },
+  {
+   "id": "c27_fechamento_do_defeito_apos_excisao_local",
+   "subtopicId": "s27",
+   "label": "Fechamento do defeito após excisão local"
+  },
+  {
+   "id": "c27_entrada_na_cavidade_peritoneal_durante_e",
+   "subtopicId": "s27",
+   "label": "Entrada na cavidade peritoneal durante excisão endoscópica transanal"
+  },
+  {
+   "id": "c27_complicacoes_da_excisao_local",
+   "subtopicId": "s27",
+   "label": "Complicações da excisão local"
+  },
+  {
+   "id": "c27_excisao_local_apos_quimiorradioterapia_n",
+   "subtopicId": "s27",
+   "label": "Excisão local após quimiorradioterapia neoadjuvante"
+  },
+  {
+   "id": "c28_definicao_de_resposta_patologica_complet",
+   "subtopicId": "s28",
+   "label": "Definição de resposta patológica completa"
+  },
+  {
+   "id": "c28_terminologia_da_preservacao_de_orgao_no",
+   "subtopicId": "s28",
+   "label": "Terminologia da preservação de órgão no câncer de reto"
+  },
+  {
+   "id": "c28_composicao_da_terapia_neoadjuvante_total",
+   "subtopicId": "s28",
+   "label": "Composição da terapia neoadjuvante total"
+  },
+  {
+   "id": "c28_selecao_de_pacientes_para_preservacao_de",
+   "subtopicId": "s28",
+   "label": "Seleção de pacientes para preservação de órgão"
+  },
+  {
+   "id": "c28_momento_da_avaliacao_da_resposta_a_neoad",
+   "subtopicId": "s28",
+   "label": "Momento da avaliação da resposta à neoadjuvância"
+  },
+  {
+   "id": "c28_estratificacao_da_resposta_clinica_a_neo",
+   "subtopicId": "s28",
+   "label": "Estratificação da resposta clínica à neoadjuvância"
+  },
+  {
+   "id": "c28_criterios_radiologicos_de_resposta_clini",
+   "subtopicId": "s28",
+   "label": "Critérios radiológicos de resposta clínica completa"
+  },
+  {
+   "id": "c28_avaliacao_da_resposta_clinica_completa_p",
+   "subtopicId": "s28",
+   "label": "Avaliação da resposta clínica completa: papel dos exames"
+  },
+  {
+   "id": "c28_protocolo_de_vigilancia_no_watch_and_wai",
+   "subtopicId": "s28",
+   "label": "Protocolo de vigilância no watch and wait"
+  },
+  {
+   "id": "c28_fatores_de_risco_para_recrescimento_loca",
+   "subtopicId": "s28",
+   "label": "Fatores de risco para recrescimento local"
+  },
+  {
+   "id": "c28_tratamento_de_resgate_do_recrescimento_l",
+   "subtopicId": "s28",
+   "label": "Tratamento de resgate do recrescimento local"
+  },
+  {
+   "id": "c29_margem_de_resseccao_circunferencial_no_c",
+   "subtopicId": "s29",
+   "label": "Margem de ressecção circunferencial no câncer de reto"
+  },
+  {
+   "id": "c29_planos_fasciais_da_disseccao_anterior_do",
+   "subtopicId": "s29",
+   "label": "Planos fasciais da dissecção anterior do reto"
+  },
+  {
+   "id": "c29_planos_fasciais_da_disseccao_posterior_d",
+   "subtopicId": "s29",
+   "label": "Planos fasciais da dissecção posterior do reto"
+  },
+  {
+   "id": "c29_inervacao_autonomica_pelvica_e_proctecto",
+   "subtopicId": "s29",
+   "label": "Inervação autonômica pélvica e proctectomia"
+  },
+  {
+   "id": "c29_excisao_mesorretal_especifica_para_o_tum",
+   "subtopicId": "s29",
+   "label": "Excisão mesorretal específica para o tumor"
+  },
+  {
+   "id": "c29_ligadura_da_arteria_mesenterica_inferior",
+   "subtopicId": "s29",
+   "label": "Ligadura da artéria mesentérica inferior e irrigação do conduto colônico"
+  },
+  {
+   "id": "c29_reconstrucao_apos_proctectomia_restaurad",
+   "subtopicId": "s29",
+   "label": "Reconstrução após proctectomia restauradora"
+  },
+  {
+   "id": "c29_funcao_do_reservatorio_retal_apos_ressec",
+   "subtopicId": "s29",
+   "label": "Função do reservatório retal após ressecção anterior"
+  },
+  {
+   "id": "c29_escore_lars",
+   "subtopicId": "s29",
+   "label": "Escore LARS"
+  },
+  {
+   "id": "c29_historia_natural_da_sindrome_da_ressecca",
+   "subtopicId": "s29",
+   "label": "História natural da síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c29_escolha_da_operacao_no_cancer_de_reto_di",
+   "subtopicId": "s29",
+   "label": "Escolha da operação no câncer de reto distal"
+  },
+  {
+   "id": "c29_reconstrucao_perineal_apos_amputacao_abd",
+   "subtopicId": "s29",
+   "label": "Reconstrução perineal após amputação abdominoperineal"
+  },
+  {
+   "id": "c29_estadiamento_do_cancer_de_reto_localment",
+   "subtopicId": "s29",
+   "label": "Estadiamento do câncer de reto localmente avançado"
+  },
+  {
+   "id": "c29_complicacoes_da_excisao_total_do_mesorre",
+   "subtopicId": "s29",
+   "label": "Complicações da excisão total do mesorreto transanal"
+  },
+  {
+   "id": "c30_duracao_da_adjuvancia_no_cancer_de_colon",
+   "subtopicId": "s30",
+   "label": "Duração da adjuvância no câncer de cólon estádio III"
+  },
+  {
+   "id": "c30_toxicidade_da_oxaliplatina",
+   "subtopicId": "s30",
+   "label": "Toxicidade da oxaliplatina"
+  },
+  {
+   "id": "c30_instabilidade_de_microssatelites_e_escol",
+   "subtopicId": "s30",
+   "label": "Instabilidade de microssatélites e escolha da adjuvância"
+  },
+  {
+   "id": "c30_estratificacao_molecular_do_cancer_de_co",
+   "subtopicId": "s30",
+   "label": "Estratificação molecular do câncer de cólon estádio II"
+  },
+  {
+   "id": "c30_quimioterapia_neoadjuvante_no_cancer_de",
+   "subtopicId": "s30",
+   "label": "Quimioterapia neoadjuvante no câncer de cólon localmente avançado"
+  },
+  {
+   "id": "c30_radioterapia_neoadjuvante_de_curso_curto",
+   "subtopicId": "s30",
+   "label": "Radioterapia neoadjuvante de curso curto no câncer de reto"
+  },
+  {
+   "id": "c30_fatores_de_alto_risco_apos_excisao_local",
+   "subtopicId": "s30",
+   "label": "Fatores de alto risco após excisão local do câncer de reto precoce"
+  },
+  {
+   "id": "c30_conduta_apos_excisao_local_de_cancer_de",
+   "subtopicId": "s30",
+   "label": "Conduta após excisão local de câncer de reto pT2"
+  },
+  {
+   "id": "c30_investigacao_do_cea_elevado_na_vigilanci",
+   "subtopicId": "s30",
+   "label": "Investigação do CEA elevado na vigilância"
+  },
+  {
+   "id": "c30_padrao_de_recidiva_a_distancia_do_cancer",
+   "subtopicId": "s30",
+   "label": "Padrão de recidiva à distância do câncer colorretal"
+  },
+  {
+   "id": "c30_colonoscopia_de_vigilancia_apos_ressecca",
+   "subtopicId": "s30",
+   "label": "Colonoscopia de vigilância após ressecção curativa"
+  },
+  {
+   "id": "c30_vigilancia_local_apos_excisao_transanal",
+   "subtopicId": "s30",
+   "label": "Vigilância local após excisão transanal do câncer de reto"
+  },
+  {
+   "id": "c31_distribuicao_das_metastases_do_cancer_co",
+   "subtopicId": "s31",
+   "label": "Distribuição das metástases do câncer colorretal"
+  },
+  {
+   "id": "c31_conduta_inicial_no_estadio_iv_irressecav",
+   "subtopicId": "s31",
+   "label": "Conduta inicial no estádio IV irressecável"
+  },
+  {
+   "id": "c31_obstrucao_pelo_tumor_primario_na_doenca",
+   "subtopicId": "s31",
+   "label": "Obstrução pelo tumor primário na doença metastática incurável"
+  },
+  {
+   "id": "c31_escolha_do_local_da_derivacao_no_cancer",
+   "subtopicId": "s31",
+   "label": "Escolha do local da derivação no câncer de reto obstrutivo"
+  },
+  {
+   "id": "c31_risco_vascular_da_colostomia_mal_posicio",
+   "subtopicId": "s31",
+   "label": "Risco vascular da colostomia mal posicionada"
+  },
+  {
+   "id": "c31_bevacizumabe_e_cirurgia_eletiva",
+   "subtopicId": "s31",
+   "label": "Bevacizumabe e cirurgia eletiva"
+  },
+  {
+   "id": "c31_quimioterapia_perioperatoria_na_metastas",
+   "subtopicId": "s31",
+   "label": "Quimioterapia perioperatória na metástase ressecável"
+  },
+  {
+   "id": "c31_radioterapia_no_cancer_de_reto_com_metas",
+   "subtopicId": "s31",
+   "label": "Radioterapia no câncer de reto com metástases ressecáveis"
+  },
+  {
+   "id": "c31_remanescente_hepatico_futuro",
+   "subtopicId": "s31",
+   "label": "Remanescente hepático futuro"
+  },
+  {
+   "id": "c31_hipertrofia_do_remanescente_hepatico",
+   "subtopicId": "s31",
+   "label": "Hipertrofia do remanescente hepático"
+  },
+  {
+   "id": "c31_hepatectomia_em_dois_tempos",
+   "subtopicId": "s31",
+   "label": "Hepatectomia em dois tempos"
+  },
+  {
+   "id": "c31_limites_da_ablacao_por_radiofrequencia",
+   "subtopicId": "s31",
+   "label": "Limites da ablação por radiofrequência"
+  },
+  {
+   "id": "c31_radioembolizacao_hepatica",
+   "subtopicId": "s31",
+   "label": "Radioembolização hepática"
+  },
+  {
+   "id": "c31_tumor_de_krukenberg",
+   "subtopicId": "s31",
+   "label": "Tumor de Krukenberg"
+  },
+  {
+   "id": "c31_imuno_histoquimica_da_massa_ovariana_no",
+   "subtopicId": "s31",
+   "label": "Imuno-histoquímica da massa ovariana no câncer colorretal"
+  },
+  {
+   "id": "c31_tratamento_da_metastase_cerebral",
+   "subtopicId": "s31",
+   "label": "Tratamento da metástase cerebral"
+  },
+  {
+   "id": "c32_tratamento_com_intencao_curativa_da_reci",
+   "subtopicId": "s32",
+   "label": "Tratamento com intenção curativa da recidiva local do câncer de reto"
+  },
+  {
+   "id": "c32_neoadjuvancia_na_recidiva_local_do_cance",
+   "subtopicId": "s32",
+   "label": "Neoadjuvância na recidiva local do câncer de reto"
+  },
+  {
+   "id": "c32_imagem_na_suspeita_de_recidiva_local_do",
+   "subtopicId": "s32",
+   "label": "Imagem na suspeita de recidiva local do câncer de reto"
+  },
+  {
+   "id": "c32_marcos_anatomicos_dos_compartimentos_pel",
+   "subtopicId": "s32",
+   "label": "Marcos anatômicos dos compartimentos pélvicos na exenteração"
+  },
+  {
+   "id": "c32_anatomia_da_parede_lateral_da_pelve_na_r",
+   "subtopicId": "s32",
+   "label": "Anatomia da parede lateral da pelve na ressecção neurovascular"
+  },
+  {
+   "id": "c32_identificacao_de_nervos_na_resseccao_lat",
+   "subtopicId": "s32",
+   "label": "Identificação de nervos na ressecção lateral estendida da pelve"
+  },
+  {
+   "id": "c32_resseccao_em_bloco_dos_vasos_iliacos_com",
+   "subtopicId": "s32",
+   "label": "Ressecção em bloco dos vasos ilíacos comuns e externos"
+  },
+  {
+   "id": "c32_reconstrucao_vascular_apos_resseccao_dos",
+   "subtopicId": "s32",
+   "label": "Reconstrução vascular após ressecção dos vasos ilíacos"
+  },
+  {
+   "id": "c32_tecnica_da_sacrectomia_na_exenteracao_pe",
+   "subtopicId": "s32",
+   "label": "Técnica da sacrectomia na exenteração pélvica"
+  },
+  {
+   "id": "c32_opcoes_tecnicas_para_recidiva_com_extens",
+   "subtopicId": "s32",
+   "label": "Opções técnicas para recidiva com extensão sacral alta"
+  },
+  {
+   "id": "c32_pos_operatorio_da_exenteracao_com_condut",
+   "subtopicId": "s32",
+   "label": "Pós-operatório da exenteração com conduto urinário"
+  },
+  {
+   "id": "c32_opcoes_de_derivacao_urinaria_apos_cistec",
+   "subtopicId": "s32",
+   "label": "Opções de derivação urinária após cistectomia total na exenteração"
+  },
+  {
+   "id": "c33_tamanho_do_tumor_neuroendocrino_do_apend",
+   "subtopicId": "s33",
+   "label": "Tamanho do tumor neuroendócrino do apêndice e extensão da ressecção"
+  },
+  {
+   "id": "c33_localizacao_habitual_do_tumor_neuroendoc",
+   "subtopicId": "s33",
+   "label": "Localização habitual do tumor neuroendócrino do apêndice"
+  },
+  {
+   "id": "c33_sindrome_carcinoide_no_tumor_neuroendocr",
+   "subtopicId": "s33",
+   "label": "Síndrome carcinoide no tumor neuroendócrino do apêndice"
+  },
+  {
+   "id": "c33_subtipos_histologicos_do_adenocarcinoma",
+   "subtopicId": "s33",
+   "label": "Subtipos histológicos do adenocarcinoma do apêndice e prognóstico"
+  },
+  {
+   "id": "c33_tratamento_cirurgico_do_adenocarcinoma_d",
+   "subtopicId": "s33",
+   "label": "Tratamento cirúrgico do adenocarcinoma do apêndice"
+  },
+  {
+   "id": "c33_marcadores_tumorais_no_adenocarcinoma_do",
+   "subtopicId": "s33",
+   "label": "Marcadores tumorais no adenocarcinoma do apêndice"
+  },
+  {
+   "id": "c33_fatores_de_alto_risco_no_adenocarcinoma",
+   "subtopicId": "s33",
+   "label": "Fatores de alto risco no adenocarcinoma do apêndice estádio II"
+  },
+  {
+   "id": "c33_tumor_do_apendice_perfurado_com_mucina_p",
+   "subtopicId": "s33",
+   "label": "Tumor do apêndice perfurado com mucina peritoneal na urgência"
+  },
+  {
+   "id": "c33_aspecto_colonoscopico_da_neoplasia_mucin",
+   "subtopicId": "s33",
+   "label": "Aspecto colonoscópico da neoplasia mucinosa do apêndice"
+  },
+  {
+   "id": "c33_tratamento_da_neoplasia_mucinosa_do_apen",
+   "subtopicId": "s33",
+   "label": "Tratamento da neoplasia mucinosa do apêndice sem perfuração"
+  },
+  {
+   "id": "c33_preditor_de_recidiva_peritoneal_na_neopl",
+   "subtopicId": "s33",
+   "label": "Preditor de recidiva peritoneal na neoplasia mucinosa do apêndice"
+  },
+  {
+   "id": "c33_classificacao_atual_do_antigo_carcinoide",
+   "subtopicId": "s33",
+   "label": "Classificação atual do antigo carcinoide de células caliciformes"
+  },
+  {
+   "id": "c34_histogenese_do_gist",
+   "subtopicId": "s34",
+   "label": "Histogênese do GIST"
+  },
+  {
+   "id": "c34_mutacao_de_kit_e_resposta_ao_imatinibe",
+   "subtopicId": "s34",
+   "label": "Mutação de KIT e resposta ao imatinibe"
+  },
+  {
+   "id": "c34_gist_sem_mutacao_de_kit_ou_pdgfra",
+   "subtopicId": "s34",
+   "label": "GIST sem mutação de KIT ou PDGFRA"
+  },
+  {
+   "id": "c34_estratificacao_de_risco_do_gist",
+   "subtopicId": "s34",
+   "label": "Estratificação de risco do GIST"
+  },
+  {
+   "id": "c34_disseminacao_do_gist",
+   "subtopicId": "s34",
+   "label": "Disseminação do GIST"
+  },
+  {
+   "id": "c34_tratamento_do_gist_volumoso_de_reto_baix",
+   "subtopicId": "s34",
+   "label": "Tratamento do GIST volumoso de reto baixo"
+  },
+  {
+   "id": "c34_imatinibe_adjuvante_no_gist",
+   "subtopicId": "s34",
+   "label": "Imatinibe adjuvante no GIST"
+  },
+  {
+   "id": "c34_quadro_clinico_da_sindrome_carcinoide",
+   "subtopicId": "s34",
+   "label": "Quadro clínico da síndrome carcinoide"
+  },
+  {
+   "id": "c34_cardiopatia_carcinoide",
+   "subtopicId": "s34",
+   "label": "Cardiopatia carcinoide"
+  },
+  {
+   "id": "c34_conduta_no_tumor_neuroendocrino_de_reto",
+   "subtopicId": "s34",
+   "label": "Conduta no tumor neuroendócrino de reto conforme o tamanho"
+  },
+  {
+   "id": "c34_tratamento_clinico_do_tumor_neuroendocri",
+   "subtopicId": "s34",
+   "label": "Tratamento clínico do tumor neuroendócrino metastático"
+  },
+  {
+   "id": "c34_base_anatomica_da_quimioembolizacao_de_m",
+   "subtopicId": "s34",
+   "label": "Base anatômica da quimioembolização de metástases hepáticas neuroendócrinas"
+  },
+  {
+   "id": "c34_localizacao_do_linfoma_colorretal_primar",
+   "subtopicId": "s34",
+   "label": "Localização do linfoma colorretal primário"
+  },
+  {
+   "id": "c34_histologia_do_linfoma_colorretal_primari",
+   "subtopicId": "s34",
+   "label": "Histologia do linfoma colorretal primário"
+  },
+  {
+   "id": "c34_estadiamento_do_linfoma_colorretal_prima",
+   "subtopicId": "s34",
+   "label": "Estadiamento do linfoma colorretal primário"
+  },
+  {
+   "id": "c34_quimioterapia_do_linfoma_difuso_de_grand",
+   "subtopicId": "s34",
+   "label": "Quimioterapia do linfoma difuso de grandes células B colorretal"
+  },
+  {
+   "id": "c35_indice_de_cancer_peritoneal_pci",
+   "subtopicId": "s35",
+   "label": "Índice de câncer peritoneal (PCI)"
+  },
+  {
+   "id": "c35_escore_de_completude_da_citorreducao_cc",
+   "subtopicId": "s35",
+   "label": "Escore de completude da citorredução (CC)"
+  },
+  {
+   "id": "c35_limites_da_citorreducao_nas_metastases_p",
+   "subtopicId": "s35",
+   "label": "Limites da citorredução nas metástases peritoneais colorretais"
+  },
+  {
+   "id": "c35_origem_do_pseudomixoma_peritoneal",
+   "subtopicId": "s35",
+   "label": "Origem do pseudomixoma peritoneal"
+  },
+  {
+   "id": "c35_conduta_diante_de_metastases_peritoneais",
+   "subtopicId": "s35",
+   "label": "Conduta diante de metástases peritoneais achadas na operação"
+  },
+  {
+   "id": "c35_fenomeno_da_redistribuicao_peritoneal",
+   "subtopicId": "s35",
+   "label": "Fenômeno da redistribuição peritoneal"
+  },
+  {
+   "id": "c35_cirurgia_paliativa_nas_metastases_perito",
+   "subtopicId": "s35",
+   "label": "Cirurgia paliativa nas metástases peritoneais colorretais"
+  },
+  {
+   "id": "c35_evidencia_sobre_hipec_nas_metastases_per",
+   "subtopicId": "s35",
+   "label": "Evidência sobre HIPEC nas metástases peritoneais colorretais"
+  },
+  {
+   "id": "c35_avaliacao_da_extensao_da_doenca_peritone",
+   "subtopicId": "s35",
+   "label": "Avaliação da extensão da doença peritoneal"
+  },
+  {
+   "id": "c35_tecnica_da_hipec",
+   "subtopicId": "s35",
+   "label": "Técnica da HIPEC"
+  },
+  {
+   "id": "c35_modalidades_de_quimioterapia_intraperito",
+   "subtopicId": "s35",
+   "label": "Modalidades de quimioterapia intraperitoneal"
+  },
+  {
+   "id": "c36_margem_distal_na_resseccao_anterior_com",
+   "subtopicId": "s36",
+   "label": "Margem distal na ressecção anterior com excisão total do mesorreto"
+  },
+  {
+   "id": "c36_extensao_da_excisao_do_mesorreto_conform",
+   "subtopicId": "s36",
+   "label": "Extensão da excisão do mesorreto conforme a altura do tumor"
+  },
+  {
+   "id": "c36_selecao_de_pacientes_para_resseccao_ante",
+   "subtopicId": "s36",
+   "label": "Seleção de pacientes para ressecção anterior laparoscópica"
+  },
+  {
+   "id": "c36_estruturas_em_risco_na_disseccao_medial",
+   "subtopicId": "s36",
+   "label": "Estruturas em risco na dissecção medial para lateral do mesocólon esquerdo"
+  },
+  {
+   "id": "c36_pontos_criticos_da_irrigacao_colorretal",
+   "subtopicId": "s36",
+   "label": "Pontos críticos da irrigação colorretal"
+  },
+  {
+   "id": "c36_preservacao_nervosa_autonomica_na_excisa",
+   "subtopicId": "s36",
+   "label": "Preservação nervosa autonômica na excisão total do mesorreto"
+  },
+  {
+   "id": "c36_planos_fasciais_da_disseccao_posterior_d",
+   "subtopicId": "s36",
+   "label": "Planos fasciais da dissecção posterior do mesorreto"
+  },
+  {
+   "id": "c36_plano_de_disseccao_anterior_do_reto_no_h",
+   "subtopicId": "s36",
+   "label": "Plano de dissecção anterior do reto no homem"
+  },
+  {
+   "id": "c36_variacoes_tecnicas_da_anastomose_colorre",
+   "subtopicId": "s36",
+   "label": "Variações técnicas da anastomose colorretal grampeada"
+  },
+  {
+   "id": "c36_resseccao_interesfincterica",
+   "subtopicId": "s36",
+   "label": "Ressecção interesfinctérica"
+  },
+  {
+   "id": "c36_complicacoes_proprias_da_excisao_total_d",
+   "subtopicId": "s36",
+   "label": "Complicações próprias da excisão total do mesorreto transanal"
+  },
+  {
+   "id": "c36_acesso_na_proctectomia_laparoscopica_ass",
+   "subtopicId": "s36",
+   "label": "Acesso na proctectomia laparoscópica assistida com a mão"
+  },
+  {
+   "id": "c37_limite_central_da_linfadenectomia_d3_no",
+   "subtopicId": "s37",
+   "label": "Limite central da linfadenectomia D3 no cólon direito"
+  },
+  {
+   "id": "c37_extensao_da_linfadenectomia_conforme_a_p",
+   "subtopicId": "s37",
+   "label": "Extensão da linfadenectomia conforme a profundidade do tumor (diretriz japonesa)"
+  },
+  {
+   "id": "c37_extensao_da_resseccao_intestinal_no_canc",
+   "subtopicId": "s37",
+   "label": "Extensão da ressecção intestinal no câncer de cólon"
+  },
+  {
+   "id": "c37_indicador_de_qualidade_da_resseccao_onco",
+   "subtopicId": "s37",
+   "label": "Indicador de qualidade da ressecção oncológica do cólon"
+  },
+  {
+   "id": "c37_graduacao_do_plano_de_disseccao_na_peca",
+   "subtopicId": "s37",
+   "label": "Graduação do plano de dissecção na peça de colectomia"
+  },
+  {
+   "id": "c37_padroes_de_disseminacao_linfonodal_no_ca",
+   "subtopicId": "s37",
+   "label": "Padrões de disseminação linfonodal no câncer de cólon"
+  },
+  {
+   "id": "c37_anatomia_do_tronco_gastrocolico_de_henle",
+   "subtopicId": "s37",
+   "label": "Anatomia do tronco gastrocólico de Henle"
+  },
+  {
+   "id": "c37_ligaduras_vasculares_na_cme_conforme_a_l",
+   "subtopicId": "s37",
+   "label": "Ligaduras vasculares na CME conforme a localização do tumor"
+  },
+  {
+   "id": "c37_reparos_anatomicos_na_cme_do_colon_esque",
+   "subtopicId": "s37",
+   "label": "Reparos anatômicos na CME do cólon esquerdo"
+  },
+  {
+   "id": "c37_lesao_nervosa_autonomica_na_linfadenecto",
+   "subtopicId": "s37",
+   "label": "Lesão nervosa autonômica na linfadenectomia D3"
+  },
+  {
+   "id": "c38_classificacao_de_hinchey_da_diverticulit",
+   "subtopicId": "s38",
+   "label": "Classificação de Hinchey da diverticulite"
+  },
+  {
+   "id": "c38_classificacao_de_hinchey_modificada_pela",
+   "subtopicId": "s38",
+   "label": "Classificação de Hinchey modificada pela tomografia"
+  },
+  {
+   "id": "c38_classificacoes_tomograficas_de_gravidade",
+   "subtopicId": "s38",
+   "label": "Classificações tomográficas de gravidade da diverticulite"
+  },
+  {
+   "id": "c38_espectro_clinico_da_doenca_diverticular",
+   "subtopicId": "s38",
+   "label": "Espectro clínico da doença diverticular"
+  },
+  {
+   "id": "c38_exame_de_imagem_na_suspeita_de_diverticu",
+   "subtopicId": "s38",
+   "label": "Exame de imagem na suspeita de diverticulite aguda"
+  },
+  {
+   "id": "c38_diagnostico_da_fistula_colovesical_diver",
+   "subtopicId": "s38",
+   "label": "Diagnóstico da fístula colovesical diverticular"
+  },
+  {
+   "id": "c38_avaliacao_endoscopica_apos_diverticulite",
+   "subtopicId": "s38",
+   "label": "Avaliação endoscópica após diverticulite aguda"
+  },
+  {
+   "id": "c38_tratamento_da_diverticulite_aguda_nao_co",
+   "subtopicId": "s38",
+   "label": "Tratamento da diverticulite aguda não complicada"
+  },
+  {
+   "id": "c38_dieta_na_diverticulite_aguda_nao_complic",
+   "subtopicId": "s38",
+   "label": "Dieta na diverticulite aguda não complicada"
+  },
+  {
+   "id": "c38_indicacao_da_lavagem_laparoscopica_na_di",
+   "subtopicId": "s38",
+   "label": "Indicação da lavagem laparoscópica na diverticulite perfurada"
+  },
+  {
+   "id": "c38_falha_precoce_da_lavagem_laparoscopica",
+   "subtopicId": "s38",
+   "label": "Falha precoce da lavagem laparoscópica"
+  },
+  {
+   "id": "c38_operacao_na_diverticulite_perfurada_com",
+   "subtopicId": "s38",
+   "label": "Operação na diverticulite perfurada com peritonite difusa"
+  },
+  {
+   "id": "c38_historia_natural_e_indicacao_de_sigmoide",
+   "subtopicId": "s38",
+   "label": "História natural e indicação de sigmoidectomia eletiva"
+  },
+  {
+   "id": "c38_obstrucao_por_estenose_diverticular",
+   "subtopicId": "s38",
+   "label": "Obstrução por estenose diverticular"
+  },
+  {
+   "id": "c38_margens_de_resseccao_na_sigmoidectomia_p",
+   "subtopicId": "s38",
+   "label": "Margens de ressecção na sigmoidectomia por diverticulite"
+  },
+  {
+   "id": "c38_manejo_da_arteria_mesenterica_inferior_n",
+   "subtopicId": "s38",
+   "label": "Manejo da artéria mesentérica inferior na sigmoidectomia por diverticulite"
+  },
+  {
+   "id": "c38_diverticulite_do_colon_direito",
+   "subtopicId": "s38",
+   "label": "Diverticulite do cólon direito"
+  },
+  {
+   "id": "c39_ponto_de_corte_do_diametro_cecal_na_obst",
+   "subtopicId": "s39",
+   "label": "Ponto de corte do diâmetro cecal na obstrução aguda do cólon"
+  },
+  {
+   "id": "c39_local_da_perfuracao_proximal_na_obstruca",
+   "subtopicId": "s39",
+   "label": "Local da perfuração proximal na obstrução maligna do cólon"
+  },
+  {
+   "id": "c39_extensao_da_resseccao_na_obstrucao_malig",
+   "subtopicId": "s39",
+   "label": "Extensão da ressecção na obstrução maligna do cólon esquerdo com comprometimento do cólon proximal"
+  },
+  {
+   "id": "c39_escolha_da_derivacao_no_cancer_de_reto_e",
+   "subtopicId": "s39",
+   "label": "Escolha da derivação no câncer de reto extraperitoneal obstrutivo"
+  },
+  {
+   "id": "c39_conduta_inicial_no_volvo_de_sigmoide_nao",
+   "subtopicId": "s39",
+   "label": "Conduta inicial no volvo de sigmoide não complicado"
+  },
+  {
+   "id": "c39_tratamento_definitivo_do_volvo_de_sigmoi",
+   "subtopicId": "s39",
+   "label": "Tratamento definitivo do volvo de sigmoide após resolução da fase aguda"
+  },
+  {
+   "id": "c39_operacao_de_escolha_no_volvo_de_ceco",
+   "subtopicId": "s39",
+   "label": "Operação de escolha no volvo de ceco"
+  },
+  {
+   "id": "c39_variante_de_obstrucao_cecal_sem_torcao_a",
+   "subtopicId": "s39",
+   "label": "Variante de obstrução cecal sem torção axial"
+  },
+  {
+   "id": "c39_obstrucao_em_dupla_alca_envolvendo_ileo",
+   "subtopicId": "s39",
+   "label": "Obstrução em dupla alça envolvendo íleo e sigmoide"
+  },
+  {
+   "id": "c39_ponto_de_transicao_na_pseudo_obstrucao_c",
+   "subtopicId": "s39",
+   "label": "Ponto de transição na pseudo-obstrução colônica aguda"
+  },
+  {
+   "id": "c39_farmacoterapia_da_pseudo_obstrucao_colon",
+   "subtopicId": "s39",
+   "label": "Farmacoterapia da pseudo-obstrução colônica aguda"
+  },
+  {
+   "id": "c39_dose_da_neostigmina_na_pseudo_obstrucao",
+   "subtopicId": "s39",
+   "label": "Dose da neostigmina na pseudo-obstrução colônica aguda"
+  },
+  {
+   "id": "c39_proximo_passo_apos_falha_da_farmacoterap",
+   "subtopicId": "s39",
+   "label": "Próximo passo após falha da farmacoterapia na pseudo-obstrução colônica aguda"
+  },
+  {
+   "id": "c39_tecnica_da_colonoscopia_descompressiva_n",
+   "subtopicId": "s39",
+   "label": "Técnica da colonoscopia descompressiva na pseudo-obstrução colônica aguda"
+  },
+  {
+   "id": "c40_etiologia_da_hemorragia_digestiva_baixa",
+   "subtopicId": "s40",
+   "label": "Etiologia da hemorragia digestiva baixa"
+  },
+  {
+   "id": "c40_hematoquezia_de_origem_alta",
+   "subtopicId": "s40",
+   "label": "Hematoquezia de origem alta"
+  },
+  {
+   "id": "c40_estratificacao_da_estabilidade_hemodinam",
+   "subtopicId": "s40",
+   "label": "Estratificação da estabilidade hemodinâmica na hemorragia digestiva baixa"
+  },
+  {
+   "id": "c40_escore_de_oakland",
+   "subtopicId": "s40",
+   "label": "Escore de Oakland"
+  },
+  {
+   "id": "c40_limiar_transfusional_na_hemorragia_diges",
+   "subtopicId": "s40",
+   "label": "Limiar transfusional na hemorragia digestiva baixa"
+  },
+  {
+   "id": "c40_hemostasia_endoscopica_do_sangramento_di",
+   "subtopicId": "s40",
+   "label": "Hemostasia endoscópica do sangramento diverticular"
+  },
+  {
+   "id": "c40_tratamento_endoscopico_da_angiectasia_do",
+   "subtopicId": "s40",
+   "label": "Tratamento endoscópico da angiectasia do cólon"
+  },
+  {
+   "id": "c40_angiectasias_associadas_a_valvopatia",
+   "subtopicId": "s40",
+   "label": "Angiectasias associadas a valvopatia"
+  },
+  {
+   "id": "c40_marcacao_do_sitio_de_sangramento_na_colo",
+   "subtopicId": "s40",
+   "label": "Marcação do sítio de sangramento na colonoscopia"
+  },
+  {
+   "id": "c40_limiar_de_deteccao_da_arteriografia_mese",
+   "subtopicId": "s40",
+   "label": "Limiar de detecção da arteriografia mesentérica"
+  },
+  {
+   "id": "c40_sensibilidade_dos_metodos_de_imagem_ao_f",
+   "subtopicId": "s40",
+   "label": "Sensibilidade dos métodos de imagem ao fluxo de sangramento"
+  },
+  {
+   "id": "c40_investigacao_do_sangramento_suspeito_de",
+   "subtopicId": "s40",
+   "label": "Investigação do sangramento suspeito de intestino delgado"
+  },
+  {
+   "id": "c40_cirurgia_na_hemorragia_digestiva_baixa_n",
+   "subtopicId": "s40",
+   "label": "Cirurgia na hemorragia digestiva baixa não localizada"
+  },
+  {
+   "id": "c40_manobra_cirurgica_para_distinguir_fonte",
+   "subtopicId": "s40",
+   "label": "Manobra cirúrgica para distinguir fonte em delgado ou cólon"
+  },
+  {
+   "id": "c41_etiopatogenia_da_endometriose",
+   "subtopicId": "s41",
+   "label": "Etiopatogenia da endometriose"
+  },
+  {
+   "id": "c41_sinais_de_imagem_da_endometriose",
+   "subtopicId": "s41",
+   "label": "Sinais de imagem da endometriose"
+  },
+  {
+   "id": "c41_definicao_de_endometriose_profunda_infil",
+   "subtopicId": "s41",
+   "label": "Definição de endometriose profunda infiltrativa"
+  },
+  {
+   "id": "c41_avaliacao_pre_operatoria_do_fundo_de_sac",
+   "subtopicId": "s41",
+   "label": "Avaliação pré-operatória do fundo de saco posterior"
+  },
+  {
+   "id": "c41_confirmacao_diagnostica_da_endometriose",
+   "subtopicId": "s41",
+   "label": "Confirmação diagnóstica da endometriose"
+  },
+  {
+   "id": "c41_imuno_histoquimica_da_endometriose_intes",
+   "subtopicId": "s41",
+   "label": "Imuno-histoquímica da endometriose intestinal"
+  },
+  {
+   "id": "c41_classificacoes_da_endometriose",
+   "subtopicId": "s41",
+   "label": "Classificações da endometriose"
+  },
+  {
+   "id": "c41_endometriose_e_cancer",
+   "subtopicId": "s41",
+   "label": "Endometriose e câncer"
+  },
+  {
+   "id": "c41_tratamento_cirurgico_do_endometrioma_ova",
+   "subtopicId": "s41",
+   "label": "Tratamento cirúrgico do endometrioma ovariano"
+  },
+  {
+   "id": "c41_escolha_da_tecnica_na_endometriose_do_re",
+   "subtopicId": "s41",
+   "label": "Escolha da técnica na endometriose do retossigmoide"
+  },
+  {
+   "id": "c41_complicacoes_da_resseccao_colorretal_por",
+   "subtopicId": "s41",
+   "label": "Complicações da ressecção colorretal por endometriose"
+  },
+  {
+   "id": "c41_recorrencia_da_endometriose_apos_cirurgi",
+   "subtopicId": "s41",
+   "label": "Recorrência da endometriose após cirurgia"
+  },
+  {
+   "id": "c42_conduta_na_lesao_nao_destrutiva_do_colon",
+   "subtopicId": "s42",
+   "label": "Conduta na lesão não destrutiva do cólon"
+  },
+  {
+   "id": "c42_definicao_de_lesao_destrutiva_do_colon_e",
+   "subtopicId": "s42",
+   "label": "Definição de lesão destrutiva do cólon e do reto"
+  },
+  {
+   "id": "c42_lesao_mesenterica_em_alca_de_balde",
+   "subtopicId": "s42",
+   "label": "Lesão mesentérica em alça de balde"
+  },
+  {
+   "id": "c42_criterios_para_ressecar_em_vez_de_sutura",
+   "subtopicId": "s42",
+   "label": "Critérios para ressecar em vez de suturar a lesão de cólon"
+  },
+  {
+   "id": "c42_duracao_do_antibiotico_no_trauma_colorre",
+   "subtopicId": "s42",
+   "label": "Duração do antibiótico no trauma colorretal"
+  },
+  {
+   "id": "c42_reoperacao_apos_laparotomia_de_controle",
+   "subtopicId": "s42",
+   "label": "Reoperação após laparotomia de controle de danos"
+  },
+  {
+   "id": "c42_escala_de_lesao_de_colon_da_aast",
+   "subtopicId": "s42",
+   "label": "Escala de lesão de cólon da AAST"
+  },
+  {
+   "id": "c42_escala_de_lesao_de_reto_da_aast",
+   "subtopicId": "s42",
+   "label": "Escala de lesão de reto da AAST"
+  },
+  {
+   "id": "c42_investigacao_da_suspeita_de_lesao_retal",
+   "subtopicId": "s42",
+   "label": "Investigação da suspeita de lesão retal"
+  },
+  {
+   "id": "c42_lesao_destrutiva_do_reto_intraperitoneal",
+   "subtopicId": "s42",
+   "label": "Lesão destrutiva do reto intraperitoneal"
+  },
+  {
+   "id": "c42_tratamento_da_lesao_do_reto_extraperiton",
+   "subtopicId": "s42",
+   "label": "Tratamento da lesão do reto extraperitoneal"
+  },
+  {
+   "id": "c42_avaliacao_antes_de_fechar_a_colostomia_a",
+   "subtopicId": "s42",
+   "label": "Avaliação antes de fechar a colostomia após trauma esfincteriano"
+  },
+  {
+   "id": "c42_esfincter_nao_funcionante_apos_trauma_an",
+   "subtopicId": "s42",
+   "label": "Esfíncter não funcionante após trauma anal"
+  },
+  {
+   "id": "c43_genetica_da_doenca_de_crohn",
+   "subtopicId": "s43",
+   "label": "Genética da doença de Crohn"
+  },
+  {
+   "id": "c43_herdabilidade_da_doenca_inflamatoria_int",
+   "subtopicId": "s43",
+   "label": "Herdabilidade da doença inflamatória intestinal em gêmeos"
+  },
+  {
+   "id": "c43_vias_patogenicas_apontadas_pela_genetica",
+   "subtopicId": "s43",
+   "label": "Vias patogênicas apontadas pela genética da doença de Crohn"
+  },
+  {
+   "id": "c43_doenca_inflamatoria_intestinal_monogenic",
+   "subtopicId": "s43",
+   "label": "Doença inflamatória intestinal monogênica de início muito precoce"
+  },
+  {
+   "id": "c43_perfil_imunologico_classico_das_doencas",
+   "subtopicId": "s43",
+   "label": "Perfil imunológico clássico das doenças inflamatórias intestinais"
+  },
+  {
+   "id": "c43_disbiose_na_doenca_inflamatoria_intestin",
+   "subtopicId": "s43",
+   "label": "Disbiose na doença inflamatória intestinal"
+  },
+  {
+   "id": "c43_exposicao_a_antibioticos_como_fator_de_r",
+   "subtopicId": "s43",
+   "label": "Exposição a antibióticos como fator de risco para doença inflamatória intestinal"
+  },
+  {
+   "id": "c43_fatores_ambientais_com_efeito_oposto_em",
+   "subtopicId": "s43",
+   "label": "Fatores ambientais com efeito oposto em doença de Crohn e retocolite ulcerativa"
+  },
+  {
+   "id": "c43_incidencia_de_bolsite_conforme_a_indicac",
+   "subtopicId": "s43",
+   "label": "Incidência de bolsite conforme a indicação da bolsa ileal"
+  },
+  {
+   "id": "c44_nomenclatura_da_dii_colonica_sem_fenotip",
+   "subtopicId": "s44",
+   "label": "Nomenclatura da DII colônica sem fenótipo definido"
+  },
+  {
+   "id": "c44_excecoes_a_distribuicao_classica_da_reto",
+   "subtopicId": "s44",
+   "label": "Exceções à distribuição clássica da retocolite ulcerativa"
+  },
+  {
+   "id": "c44_manifestacoes_extraintestinais_e_ativida",
+   "subtopicId": "s44",
+   "label": "Manifestações extraintestinais e atividade intestinal"
+  },
+  {
+   "id": "c44_calprotectina_fecal_na_suspeita_de_dii",
+   "subtopicId": "s44",
+   "label": "Calprotectina fecal na suspeita de DII"
+  },
+  {
+   "id": "c44_imagem_na_doenca_de_crohn_perianal",
+   "subtopicId": "s44",
+   "label": "Imagem na doença de Crohn perianal"
+  },
+  {
+   "id": "c44_endoscopia_na_colite_aguda_grave",
+   "subtopicId": "s44",
+   "label": "Endoscopia na colite aguda grave"
+  },
+  {
+   "id": "c44_teste_genetico_antes_de_tiopurinas",
+   "subtopicId": "s44",
+   "label": "Teste genético antes de tiopurinas"
+  },
+  {
+   "id": "c44_classificacao_de_montreal_da_doenca_de_c",
+   "subtopicId": "s44",
+   "label": "Classificação de Montreal da doença de Crohn"
+  },
+  {
+   "id": "c44_subescore_endoscopico_de_mayo",
+   "subtopicId": "s44",
+   "label": "Subescore endoscópico de Mayo"
+  },
+  {
+   "id": "c44_escore_de_rutgeerts",
+   "subtopicId": "s44",
+   "label": "Escore de Rutgeerts"
+  },
+  {
+   "id": "c44_indices_de_atividade_da_doenca_de_crohn",
+   "subtopicId": "s44",
+   "label": "Índices de atividade da doença de Crohn"
+  },
+  {
+   "id": "c44_vigilancia_endoscopica_do_cancer_colorre",
+   "subtopicId": "s44",
+   "label": "Vigilância endoscópica do câncer colorretal na DII"
+  },
+  {
+   "id": "c44_terminologia_scenic_da_displasia_na_dii",
+   "subtopicId": "s44",
+   "label": "Terminologia SCENIC da displasia na DII"
+  },
+  {
+   "id": "c45_suplementacao_obrigatoria_durante_o_uso",
+   "subtopicId": "s45",
+   "label": "Suplementação obrigatória durante o uso de sulfassalazina"
+  },
+  {
+   "id": "c45_efeito_adverso_da_mesalazina_que_exige_m",
+   "subtopicId": "s45",
+   "label": "Efeito adverso da mesalazina que exige monitoramento"
+  },
+  {
+   "id": "c45_avaliacao_antes_de_iniciar_tiopurina",
+   "subtopicId": "s45",
+   "label": "Avaliação antes de iniciar tiopurina"
+  },
+  {
+   "id": "c45_efeito_adverso_da_tiopurina_que_impede_a",
+   "subtopicId": "s45",
+   "label": "Efeito adverso da tiopurina que impede a reintrodução"
+  },
+  {
+   "id": "c45_infeccao_associada_ao_tofacitinibe",
+   "subtopicId": "s45",
+   "label": "Infecção associada ao tofacitinibe"
+  },
+  {
+   "id": "c45_definicao_de_colite_ulcerativa_aguda_gra",
+   "subtopicId": "s45",
+   "label": "Definição de colite ulcerativa aguda grave"
+  },
+  {
+   "id": "c45_proximo_passo_na_colite_esquerda_leve_a",
+   "subtopicId": "s45",
+   "label": "Próximo passo na colite esquerda leve a moderada sem resposta ao 5-ASA"
+  },
+  {
+   "id": "c45_definicao_de_retocolite_ulcerativa_corti",
+   "subtopicId": "s45",
+   "label": "Definição de retocolite ulcerativa corticodependente"
+  },
+  {
+   "id": "c45_tratamento_inicial_da_colite_ulcerativa",
+   "subtopicId": "s45",
+   "label": "Tratamento inicial da colite ulcerativa aguda grave"
+  },
+  {
+   "id": "c45_dose_do_corticoide_intravenoso_na_colite",
+   "subtopicId": "s45",
+   "label": "Dose do corticoide intravenoso na colite ulcerativa aguda grave"
+  },
+  {
+   "id": "c45_investigacao_de_infeccao_na_admissao_por",
+   "subtopicId": "s45",
+   "label": "Investigação de infecção na admissão por colite ulcerativa aguda grave"
+  },
+  {
+   "id": "c45_dose_da_ciclosporina_no_resgate_da_colit",
+   "subtopicId": "s45",
+   "label": "Dose da ciclosporina no resgate da colite ulcerativa aguda grave"
+  },
+  {
+   "id": "c45_manutencao_apos_remissao_induzida_por_ci",
+   "subtopicId": "s45",
+   "label": "Manutenção após remissão induzida por ciclosporina"
+  },
+  {
+   "id": "c45_imunomodulador_sem_eficacia_na_manutenca",
+   "subtopicId": "s45",
+   "label": "Imunomodulador sem eficácia na manutenção da retocolite ulcerativa"
+  },
+  {
+   "id": "c46_intervencao_nutricional_na_inducao_de_re",
+   "subtopicId": "s46",
+   "label": "Intervenção nutricional na indução de remissão da doença de Crohn"
+  },
+  {
+   "id": "c46_suplementacao_obrigatoria_com_aminossali",
+   "subtopicId": "s46",
+   "label": "Suplementação obrigatória com aminossalicilatos"
+  },
+  {
+   "id": "c46_corticoide_de_acao_topica_na_doenca_de_c",
+   "subtopicId": "s46",
+   "label": "Corticoide de ação tópica na doença de Crohn"
+  },
+  {
+   "id": "c46_conversao_de_doses_de_glicocorticoides",
+   "subtopicId": "s46",
+   "label": "Conversão de doses de glicocorticoides"
+  },
+  {
+   "id": "c46_avaliacao_antes_de_iniciar_tiopurinas",
+   "subtopicId": "s46",
+   "label": "Avaliação antes de iniciar tiopurinas"
+  },
+  {
+   "id": "c46_manejo_do_metabolismo_desviado_das_tiopu",
+   "subtopicId": "s46",
+   "label": "Manejo do metabolismo desviado das tiopurinas"
+  },
+  {
+   "id": "c46_efeitos_adversos_das_tiopurinas",
+   "subtopicId": "s46",
+   "label": "Efeitos adversos das tiopurinas"
+  },
+  {
+   "id": "c46_imunomoduladores_e_gestacao",
+   "subtopicId": "s46",
+   "label": "Imunomoduladores e gestação"
+  },
+  {
+   "id": "c46_biologico_na_doenca_de_crohn_fistulizant",
+   "subtopicId": "s46",
+   "label": "Biológico na doença de Crohn fistulizante"
+  },
+  {
+   "id": "c46_terapia_combinada_com_anti_tnf",
+   "subtopicId": "s46",
+   "label": "Terapia combinada com anti-TNF"
+  },
+  {
+   "id": "c46_complicacao_infecciosa_dos_anti_integrin",
+   "subtopicId": "s46",
+   "label": "Complicação infecciosa dos anti-integrina"
+  },
+  {
+   "id": "c46_alvo_molecular_dos_biologicos",
+   "subtopicId": "s46",
+   "label": "Alvo molecular dos biológicos"
+  },
+  {
+   "id": "c46_monitorizacao_terapeutica_de_anti_tnf",
+   "subtopicId": "s46",
+   "label": "Monitorização terapêutica de anti-TNF"
+  },
+  {
+   "id": "c46_perda_de_resposta_ao_anti_tnf",
+   "subtopicId": "s46",
+   "label": "Perda de resposta ao anti-TNF"
+  },
+  {
+   "id": "c47_principios_gerais_do_tratamento_da_doenc",
+   "subtopicId": "s47",
+   "label": "Princípios gerais do tratamento da doença de Crohn perianal"
+  },
+  {
+   "id": "c47_localizacao_dos_abscessos_anorretais_na",
+   "subtopicId": "s47",
+   "label": "Localização dos abscessos anorretais na doença de Crohn"
+  },
+  {
+   "id": "c47_conduta_diante_de_fistula_identificada_n",
+   "subtopicId": "s47",
+   "label": "Conduta diante de fístula identificada na drenagem de abscesso em Crohn"
+  },
+  {
+   "id": "c47_classificacao_da_aga_das_fistulas_perian",
+   "subtopicId": "s47",
+   "label": "Classificação da AGA das fístulas perianais de Crohn"
+  },
+  {
+   "id": "c47_imagem_na_doenca_de_crohn_perianal_fistu",
+   "subtopicId": "s47",
+   "label": "Imagem na doença de Crohn perianal fistulizante"
+  },
+  {
+   "id": "c47_terapia_biologica_das_fistulas_perianais",
+   "subtopicId": "s47",
+   "label": "Terapia biológica das fístulas perianais de Crohn"
+  },
+  {
+   "id": "c47_inibidores_de_calcineurina_nas_fistulas",
+   "subtopicId": "s47",
+   "label": "Inibidores de calcineurina nas fístulas perianais de Crohn"
+  },
+  {
+   "id": "c47_tratamento_cirurgico_da_fistula_perianal",
+   "subtopicId": "s47",
+   "label": "Tratamento cirúrgico da fístula perianal simples na doença de Crohn"
+  },
+  {
+   "id": "c47_contraindicacao_a_fistulotomia_na_doenca",
+   "subtopicId": "s47",
+   "label": "Contraindicação à fistulotomia na doença de Crohn"
+  },
+  {
+   "id": "c47_escolha_da_tecnica_de_reparo_da_fistula",
+   "subtopicId": "s47",
+   "label": "Escolha da técnica de reparo da fístula retovaginal na doença de Crohn"
+  },
+  {
+   "id": "c47_retalho_de_martius_na_fistula_retovagina",
+   "subtopicId": "s47",
+   "label": "Retalho de Martius na fístula retovaginal"
+  },
+  {
+   "id": "c47_tratamento_cirurgico_da_fissura_anal_no",
+   "subtopicId": "s47",
+   "label": "Tratamento cirúrgico da fissura anal no paciente com doença de Crohn"
+  },
+  {
+   "id": "c47_classificacao_dos_plicomas_da_doenca_de",
+   "subtopicId": "s47",
+   "label": "Classificação dos plicomas da doença de Crohn"
+  },
+  {
+   "id": "c47_suspeita_de_cancer_na_doenca_de_crohn_pe",
+   "subtopicId": "s47",
+   "label": "Suspeita de câncer na doença de Crohn perianal de longa data"
+  },
+  {
+   "id": "c47_tecnica_da_proctectomia_perineal_na_doen",
+   "subtopicId": "s47",
+   "label": "Técnica da proctectomia perineal na doença de Crohn perianal"
+  },
+  {
+   "id": "c48_definicao_de_corticodependencia_na_doenc",
+   "subtopicId": "s48",
+   "label": "Definição de corticodependência na doença de Crohn"
+  },
+  {
+   "id": "c48_tratamento_nao_cirurgico_da_estenose_fib",
+   "subtopicId": "s48",
+   "label": "Tratamento não cirúrgico da estenose fibrótica curta na doença de Crohn"
+  },
+  {
+   "id": "c48_abscesso_intra_abdominal_na_doenca_de_cr",
+   "subtopicId": "s48",
+   "label": "Abscesso intra-abdominal na doença de Crohn penetrante"
+  },
+  {
+   "id": "c48_carcinogenese_do_cancer_colorretal_assoc",
+   "subtopicId": "s48",
+   "label": "Carcinogênese do câncer colorretal associado à colite"
+  },
+  {
+   "id": "c48_operacao_de_urgencia_na_colite_de_crohn",
+   "subtopicId": "s48",
+   "label": "Operação de urgência na colite de Crohn"
+  },
+  {
+   "id": "c48_localizacao_do_sangramento_na_hemorragia",
+   "subtopicId": "s48",
+   "label": "Localização do sangramento na hemorragia por doença de Crohn"
+  },
+  {
+   "id": "c48_margem_de_resseccao_intestinal_na_doenca",
+   "subtopicId": "s48",
+   "label": "Margem de ressecção intestinal na doença de Crohn"
+  },
+  {
+   "id": "c48_criterios_de_deficit_nutricional_grave_a",
+   "subtopicId": "s48",
+   "label": "Critérios de déficit nutricional grave antes da cirurgia de Crohn"
+  },
+  {
+   "id": "c48_desmame_de_corticoide_antes_da_cirurgia",
+   "subtopicId": "s48",
+   "label": "Desmame de corticoide antes da cirurgia eletiva de Crohn"
+  },
+  {
+   "id": "c48_tecnica_da_anastomose_de_kono_s",
+   "subtopicId": "s48",
+   "label": "Técnica da anastomose de Kono-S"
+  },
+  {
+   "id": "c48_recorrencia_pos_operatoria_na_anastomose",
+   "subtopicId": "s48",
+   "label": "Recorrência pós-operatória na anastomose ileocólica"
+  },
+  {
+   "id": "c48_derivacao_para_estenose_gastroduodenal_p",
+   "subtopicId": "s48",
+   "label": "Derivação para estenose gastroduodenal por doença de Crohn"
+  },
+  {
+   "id": "c48_escolha_da_tecnica_de_estricturoplastia",
+   "subtopicId": "s48",
+   "label": "Escolha da técnica de estricturoplastia pelo comprimento da estenose"
+  },
+  {
+   "id": "c48_manejo_do_coto_retal_apos_colectomia_de",
+   "subtopicId": "s48",
+   "label": "Manejo do coto retal após colectomia de urgência"
+  },
+  {
+   "id": "c48_operacao_eletiva_na_colite_de_crohn_refr",
+   "subtopicId": "s48",
+   "label": "Operação eletiva na colite de Crohn refratária com reto doente"
+  },
+  {
+   "id": "c48_tratamento_do_sigmoide_na_fistula_ileoss",
+   "subtopicId": "s48",
+   "label": "Tratamento do sigmoide na fístula ileossigmoide"
+  },
+  {
+   "id": "c49_vigilancia_colonoscopica_do_cancer_na_re",
+   "subtopicId": "s49",
+   "label": "Vigilância colonoscópica do câncer na retocolite ulcerativa"
+  },
+  {
+   "id": "c49_displasia_invisivel_na_retocolite_ulcera",
+   "subtopicId": "s49",
+   "label": "Displasia invisível na retocolite ulcerativa"
+  },
+  {
+   "id": "c49_criterios_de_truelove_e_witts_para_colit",
+   "subtopicId": "s49",
+   "label": "Critérios de Truelove e Witts para colite aguda grave"
+  },
+  {
+   "id": "c49_terapia_de_resgate_na_colite_aguda_grave",
+   "subtopicId": "s49",
+   "label": "Terapia de resgate na colite aguda grave corticorrefratária"
+  },
+  {
+   "id": "c49_operacao_de_urgencia_na_retocolite_ulcer",
+   "subtopicId": "s49",
+   "label": "Operação de urgência na retocolite ulcerativa"
+  },
+  {
+   "id": "c49_corticoide_perioperatorio_no_paciente_em",
+   "subtopicId": "s49",
+   "label": "Corticoide perioperatório no paciente em uso crônico"
+  },
+  {
+   "id": "c49_indicacoes_de_bolsa_ileal_em_estagios",
+   "subtopicId": "s49",
+   "label": "Indicações de bolsa ileal em estágios"
+  },
+  {
+   "id": "c49_anatomia_vascular_na_colectomia_para_bol",
+   "subtopicId": "s49",
+   "label": "Anatomia vascular na colectomia para bolsa ileal"
+  },
+  {
+   "id": "c49_tecnica_da_anastomose_bolsa_ileal_anal_d",
+   "subtopicId": "s49",
+   "label": "Técnica da anastomose bolsa ileal-anal duplo grampeada"
+  },
+  {
+   "id": "c49_alternativas_a_bolsa_ileal_na_retocolite",
+   "subtopicId": "s49",
+   "label": "Alternativas à bolsa ileal na retocolite ulcerativa"
+  },
+  {
+   "id": "c49_selecao_de_pacientes_para_ileostomia_con",
+   "subtopicId": "s49",
+   "label": "Seleção de pacientes para ileostomia continente"
+  },
+  {
+   "id": "c49_complicacoes_da_ileostomia_continente",
+   "subtopicId": "s49",
+   "label": "Complicações da ileostomia continente"
+  },
+  {
+   "id": "c49_construcao_da_bolsa_de_kock",
+   "subtopicId": "s49",
+   "label": "Construção da bolsa de Kock"
+  },
+  {
+   "id": "c50_causa_mais_comum_de_perda_da_bolsa_ileal",
+   "subtopicId": "s50",
+   "label": "Causa mais comum de perda da bolsa ileal"
+  },
+  {
+   "id": "c50_local_da_ileostomia_em_alca_na_bolsa_ile",
+   "subtopicId": "s50",
+   "label": "Local da ileostomia em alça na bolsa ileal disfuncional"
+  },
+  {
+   "id": "c50_drenagem_do_abscesso_pelvico_baixo_por_d",
+   "subtopicId": "s50",
+   "label": "Drenagem do abscesso pélvico baixo por deiscência da anastomose bolsa-anal"
+  },
+  {
+   "id": "c50_seio_anastomotico_assintomatico_antes_do",
+   "subtopicId": "s50",
+   "label": "Seio anastomótico assintomático antes do fechamento da ileostomia"
+  },
+  {
+   "id": "c50_localizacao_do_vazamento_da_bolsa_pela_a",
+   "subtopicId": "s50",
+   "label": "Localização do vazamento da bolsa pela apresentação clínica"
+  },
+  {
+   "id": "c50_correcao_da_rotacao_do_mesenterio_da_bol",
+   "subtopicId": "s50",
+   "label": "Correção da rotação do mesentério da bolsa ileal"
+  },
+  {
+   "id": "c50_antibioticoterapia_inicial_da_bolsite",
+   "subtopicId": "s50",
+   "label": "Antibioticoterapia inicial da bolsite"
+  },
+  {
+   "id": "c50_categorias_etiologicas_da_bolsite",
+   "subtopicId": "s50",
+   "label": "Categorias etiológicas da bolsite"
+  },
+  {
+   "id": "c50_inflamacao_do_manguito_retal_apos_anasto",
+   "subtopicId": "s50",
+   "label": "Inflamação do manguito retal após anastomose grampeada"
+  },
+  {
+   "id": "c50_criterio_temporal_entre_complicacao_pos",
+   "subtopicId": "s50",
+   "label": "Critério temporal entre complicação pós-operatória e doença de Crohn da bolsa"
+  },
+  {
+   "id": "c50_complicacao_da_excisao_da_bolsa_ileal",
+   "subtopicId": "s50",
+   "label": "Complicação da excisão da bolsa ileal"
+  },
+  {
+   "id": "c50_disturbio_funcional_da_bolsa_ileal_sem_i",
+   "subtopicId": "s50",
+   "label": "Distúrbio funcional da bolsa ileal sem inflamação"
+  },
+  {
+   "id": "c50_localizacao_da_neoplasia_na_bolsa_ileal",
+   "subtopicId": "s50",
+   "label": "Localização da neoplasia na bolsa ileal"
+  },
+  {
+   "id": "c50_complicacao_tardia_da_ileostomia_contine",
+   "subtopicId": "s50",
+   "label": "Complicação tardia da ileostomia continente"
+  },
+  {
+   "id": "c51_epidemiologia_das_colites_bacterianas",
+   "subtopicId": "s51",
+   "label": "Epidemiologia das colites bacterianas"
+  },
+  {
+   "id": "c51_antibioticoterapia_da_colite_por_campylo",
+   "subtopicId": "s51",
+   "label": "Antibioticoterapia da colite por Campylobacter"
+  },
+  {
+   "id": "c51_complicacoes_da_infeccao_por_e_coli_prod",
+   "subtopicId": "s51",
+   "label": "Complicações da infecção por E. coli produtora de toxina Shiga"
+  },
+  {
+   "id": "c51_colites_infecciosas_que_simulam_doenca_d",
+   "subtopicId": "s51",
+   "label": "Colites infecciosas que simulam doença de Crohn"
+  },
+  {
+   "id": "c51_histopatologia_da_colite_amebiana",
+   "subtopicId": "s51",
+   "label": "Histopatologia da colite amebiana"
+  },
+  {
+   "id": "c51_tratamento_da_colite_amebiana_ativa",
+   "subtopicId": "s51",
+   "label": "Tratamento da colite amebiana ativa"
+  },
+  {
+   "id": "c51_apresentacoes_incomuns_da_amebiase_colon",
+   "subtopicId": "s51",
+   "label": "Apresentações incomuns da amebíase colônica"
+  },
+  {
+   "id": "c51_tratamento_da_estrongiloidiase",
+   "subtopicId": "s51",
+   "label": "Tratamento da estrongiloidíase"
+  },
+  {
+   "id": "c51_helmintiases_com_manifestacao_anorretal",
+   "subtopicId": "s51",
+   "label": "Helmintíases com manifestação anorretal"
+  },
+  {
+   "id": "c51_tratamento_da_criptosporidiose",
+   "subtopicId": "s51",
+   "label": "Tratamento da criptosporidiose"
+  },
+  {
+   "id": "c51_protozooses_colonicas",
+   "subtopicId": "s51",
+   "label": "Protozooses colônicas"
+  },
+  {
+   "id": "c51_diagnostico_histologico_da_colite_por_ci",
+   "subtopicId": "s51",
+   "label": "Diagnóstico histológico da colite por citomegalovírus"
+  },
+  {
+   "id": "c51_cirurgia_na_colite_por_citomegalovirus_p",
+   "subtopicId": "s51",
+   "label": "Cirurgia na colite por citomegalovírus perfurada"
+  },
+  {
+   "id": "c51_risco_de_infeccoes_oportunistas_no_hiv",
+   "subtopicId": "s51",
+   "label": "Risco de infecções oportunistas no HIV"
+  },
+  {
+   "id": "c51_colite_oportunista_no_hiv",
+   "subtopicId": "s51",
+   "label": "Colite oportunista no HIV"
+  },
+  {
+   "id": "c52_cepas_hipervirulentas_de_c_difficile",
+   "subtopicId": "s52",
+   "label": "Cepas hipervirulentas de C. difficile"
+  },
+  {
+   "id": "c52_prevencao_da_transmissao_hospitalar_de_c",
+   "subtopicId": "s52",
+   "label": "Prevenção da transmissão hospitalar de C. difficile"
+  },
+  {
+   "id": "c52_infeccao_por_c_difficile_na_doenca_infla",
+   "subtopicId": "s52",
+   "label": "Infecção por C. difficile na doença inflamatória intestinal"
+  },
+  {
+   "id": "c52_algoritmo_laboratorial_do_diagnostico_de",
+   "subtopicId": "s52",
+   "label": "Algoritmo laboratorial do diagnóstico de C. difficile"
+  },
+  {
+   "id": "c52_teste_de_controle_de_cura_na_infeccao_po",
+   "subtopicId": "s52",
+   "label": "Teste de controle de cura na infecção por C. difficile"
+  },
+  {
+   "id": "c52_criterios_de_gravidade_da_idsa_para_infe",
+   "subtopicId": "s52",
+   "label": "Critérios de gravidade da IDSA para infecção por C. difficile"
+  },
+  {
+   "id": "c52_antimicrobianos_na_infeccao_por_c_diffic",
+   "subtopicId": "s52",
+   "label": "Antimicrobianos na infecção por C. difficile"
+  },
+  {
+   "id": "c52_tratamento_clinico_da_infeccao_fulminant",
+   "subtopicId": "s52",
+   "label": "Tratamento clínico da infecção fulminante por C. difficile"
+  },
+  {
+   "id": "c52_cirurgia_na_infeccao_fulminante_por_c_di",
+   "subtopicId": "s52",
+   "label": "Cirurgia na infecção fulminante por C. difficile"
+  },
+  {
+   "id": "c52_tratamento_da_infeccao_recorrente_por_c",
+   "subtopicId": "s52",
+   "label": "Tratamento da infecção recorrente por C. difficile"
+  },
+  {
+   "id": "c53_definicao_temporal_da_colite_actinica",
+   "subtopicId": "s53",
+   "label": "Definição temporal da colite actínica"
+  },
+  {
+   "id": "c53_relacao_entre_dose_de_radiacao_e_colite",
+   "subtopicId": "s53",
+   "label": "Relação entre dose de radiação e colite actínica crônica"
+  },
+  {
+   "id": "c53_biopsia_retal_na_proctite_actinica",
+   "subtopicId": "s53",
+   "label": "Biópsia retal na proctite actínica"
+  },
+  {
+   "id": "c53_graduacao_rtog_eortc_da_toxicidade_actin",
+   "subtopicId": "s53",
+   "label": "Graduação RTOG/EORTC da toxicidade actínica tardia"
+  },
+  {
+   "id": "c53_tratamento_da_proctite_actinica_hemorrag",
+   "subtopicId": "s53",
+   "label": "Tratamento da proctite actínica hemorrágica"
+  },
+  {
+   "id": "c53_investigacao_da_colite_microscopica",
+   "subtopicId": "s53",
+   "label": "Investigação da colite microscópica"
+  },
+  {
+   "id": "c53_criterio_histologico_da_colite_colagenos",
+   "subtopicId": "s53",
+   "label": "Critério histológico da colite colagenosa"
+  },
+  {
+   "id": "c53_criterio_histologico_da_colite_linfociti",
+   "subtopicId": "s53",
+   "label": "Critério histológico da colite linfocítica"
+  },
+  {
+   "id": "c53_tratamento_medicamentoso_da_colite_micro",
+   "subtopicId": "s53",
+   "label": "Tratamento medicamentoso da colite microscópica"
+  },
+  {
+   "id": "c53_tratamento_cirurgico_da_colite_microscop",
+   "subtopicId": "s53",
+   "label": "Tratamento cirúrgico da colite microscópica refratária"
+  },
+  {
+   "id": "c53_zonas_divisoras_de_aguas_do_colon",
+   "subtopicId": "s53",
+   "label": "Zonas divisoras de águas do cólon"
+  },
+  {
+   "id": "c53_apresentacao_da_colite_isquemica_conform",
+   "subtopicId": "s53",
+   "label": "Apresentação da colite isquêmica conforme o segmento"
+  },
+  {
+   "id": "c53_exames_de_imagem_na_colite_isquemica",
+   "subtopicId": "s53",
+   "label": "Exames de imagem na colite isquêmica"
+  },
+  {
+   "id": "c53_histologia_da_colite_isquemica",
+   "subtopicId": "s53",
+   "label": "Histologia da colite isquêmica"
+  },
+  {
+   "id": "c53_conduta_operatoria_na_colite_isquemica_c",
+   "subtopicId": "s53",
+   "label": "Conduta operatória na colite isquêmica com infarto"
+  },
+  {
+   "id": "c54_altura_ideal_da_ileostomia_maturada",
+   "subtopicId": "s54",
+   "label": "Altura ideal da ileostomia maturada"
+  },
+  {
+   "id": "c54_consequencias_nutricionais_da_derivacao",
+   "subtopicId": "s54",
+   "label": "Consequências nutricionais da derivação proximal do delgado"
+  },
+  {
+   "id": "c54_avaliacao_da_extensao_da_isquemia_do_est",
+   "subtopicId": "s54",
+   "label": "Avaliação da extensão da isquemia do estoma"
+  },
+  {
+   "id": "c54_conduta_na_isquemia_precoce_do_estoma",
+   "subtopicId": "s54",
+   "label": "Conduta na isquemia precoce do estoma"
+  },
+  {
+   "id": "c54_diagnostico_das_ulceras_periestomais",
+   "subtopicId": "s54",
+   "label": "Diagnóstico das úlceras periestomais"
+  },
+  {
+   "id": "c54_tratamento_da_hemorragia_por_varizes_per",
+   "subtopicId": "s54",
+   "label": "Tratamento da hemorragia por varizes periestomais"
+  },
+  {
+   "id": "c54_tratamento_do_prolapso_de_estoma",
+   "subtopicId": "s54",
+   "label": "Tratamento do prolapso de estoma"
+  },
+  {
+   "id": "c54_definicao_de_estoma_de_alto_debito",
+   "subtopicId": "s54",
+   "label": "Definição de estoma de alto débito"
+  },
+  {
+   "id": "c54_tratamento_medicamentoso_do_estoma_de_al",
+   "subtopicId": "s54",
+   "label": "Tratamento medicamentoso do estoma de alto débito"
+  },
+  {
+   "id": "c54_investigacao_do_alto_debito_inesperado_e",
+   "subtopicId": "s54",
+   "label": "Investigação do alto débito inesperado e persistente"
+  },
+  {
+   "id": "c54_momento_do_fechamento_da_ileostomia_de_p",
+   "subtopicId": "s54",
+   "label": "Momento do fechamento da ileostomia de proteção"
+  },
+  {
+   "id": "c54_fechamento_da_pele_no_sitio_do_estoma_re",
+   "subtopicId": "s54",
+   "label": "Fechamento da pele no sítio do estoma revertido"
+  },
+  {
+   "id": "c54_escolha_do_estoma_para_derivacao_fecal_t",
+   "subtopicId": "s54",
+   "label": "Escolha do estoma para derivação fecal temporária"
+  },
+  {
+   "id": "c54_descompressao_do_colon_toxico_sem_colect",
+   "subtopicId": "s54",
+   "label": "Descompressão do cólon tóxico sem colectomia"
+  },
+  {
+   "id": "c54_obstrucao_da_ileostomia_por_bolo_aliment",
+   "subtopicId": "s54",
+   "label": "Obstrução da ileostomia por bolo alimentar"
+  },
+  {
+   "id": "c54_confeccao_do_estoma_dificil_no_obeso",
+   "subtopicId": "s54",
+   "label": "Confecção do estoma difícil no obeso"
+  },
+  {
+   "id": "c55_incidencia_de_hernia_paraestomal_por_tip",
+   "subtopicId": "s55",
+   "label": "Incidência de hérnia paraestomal por tipo de estoma"
+  },
+  {
+   "id": "c55_fatores_de_risco_do_paciente_para_hernia",
+   "subtopicId": "s55",
+   "label": "Fatores de risco do paciente para hérnia paraestomal"
+  },
+  {
+   "id": "c55_classificacao_da_european_hernia_society",
+   "subtopicId": "s55",
+   "label": "Classificação da European Hernia Society para hérnia paraestomal"
+  },
+  {
+   "id": "c55_otimizacao_pre_operatoria_no_reparo_de_h",
+   "subtopicId": "s55",
+   "label": "Otimização pré-operatória no reparo de hérnia paraestomal"
+  },
+  {
+   "id": "c55_algoritmo_de_escolha_da_tecnica_no_repar",
+   "subtopicId": "s55",
+   "label": "Algoritmo de escolha da técnica no reparo de hérnia paraestomal"
+  },
+  {
+   "id": "c55_principios_tecnicos_do_reparo_com_tela_i",
+   "subtopicId": "s55",
+   "label": "Princípios técnicos do reparo com tela intraperitoneal"
+  },
+  {
+   "id": "c55_reparo_laparoscopico_da_hernia_paraestom",
+   "subtopicId": "s55",
+   "label": "Reparo laparoscópico da hérnia paraestomal com tela intraperitoneal"
+  },
+  {
+   "id": "c55_anatomia_do_reparo_retromuscular_da_pare",
+   "subtopicId": "s55",
+   "label": "Anatomia do reparo retromuscular da parede abdominal"
+  },
+  {
+   "id": "c55_separacao_posterior_de_componentes",
+   "subtopicId": "s55",
+   "label": "Separação posterior de componentes"
+  },
+  {
+   "id": "c55_escolha_da_tela_em_campo_contaminado",
+   "subtopicId": "s55",
+   "label": "Escolha da tela em campo contaminado"
+  },
+  {
+   "id": "c55_tecnica_do_reparo_onlay_da_hernia_paraes",
+   "subtopicId": "s55",
+   "label": "Técnica do reparo onlay da hérnia paraestomal"
+  },
+  {
+   "id": "c56_classificacao_dos_subtipos_da_sindrome_d",
+   "subtopicId": "s56",
+   "label": "Classificação dos subtipos da síndrome do intestino irritável (Roma IV)"
+  },
+  {
+   "id": "c56_diagnostico_da_diarreia_por_acidos_bilia",
+   "subtopicId": "s56",
+   "label": "Diagnóstico da diarreia por ácidos biliares"
+  },
+  {
+   "id": "c56_diagnostico_diferencial_do_intestino_irr",
+   "subtopicId": "s56",
+   "label": "Diagnóstico diferencial do intestino irritável com diarreia no paciente mais velho"
+  },
+  {
+   "id": "c56_suplementacao_de_fibra_na_sindrome_do_in",
+   "subtopicId": "s56",
+   "label": "Suplementação de fibra na síndrome do intestino irritável"
+  },
+  {
+   "id": "c56_seguranca_dos_farmacos_para_intestino_ir",
+   "subtopicId": "s56",
+   "label": "Segurança dos fármacos para intestino irritável com diarreia"
+  },
+  {
+   "id": "c56_escolha_do_neuromodulador_na_sindrome_do",
+   "subtopicId": "s56",
+   "label": "Escolha do neuromodulador na síndrome do intestino irritável"
+  },
+  {
+   "id": "c56_subtipos_da_dor_anorretal_funcional_roma",
+   "subtopicId": "s56",
+   "label": "Subtipos da dor anorretal funcional (Roma IV)"
+  },
+  {
+   "id": "c56_tratamento_da_sindrome_do_elevador_do_an",
+   "subtopicId": "s56",
+   "label": "Tratamento da síndrome do elevador do ânus"
+  },
+  {
+   "id": "c56_complicacoes_da_coccigectomia",
+   "subtopicId": "s56",
+   "label": "Complicações da coccigectomia"
+  },
+  {
+   "id": "c56_anatomia_do_nervo_pudendo",
+   "subtopicId": "s56",
+   "label": "Anatomia do nervo pudendo"
+  },
+  {
+   "id": "c56_indicacao_da_descompressao_cirurgica_do",
+   "subtopicId": "s56",
+   "label": "Indicação da descompressão cirúrgica do nervo pudendo"
+  },
+  {
+   "id": "c57_tipos_manometricos_de_defecacao_dissiner",
+   "subtopicId": "s57",
+   "label": "Tipos manométricos de defecação dissinérgica"
+  },
+  {
+   "id": "c57_indice_de_defecacao_na_manometria_anorre",
+   "subtopicId": "s57",
+   "label": "Índice de defecação na manometria anorretal"
+  },
+  {
+   "id": "c57_teste_de_expulsao_do_balao",
+   "subtopicId": "s57",
+   "label": "Teste de expulsão do balão"
+  },
+  {
+   "id": "c57_via_neural_do_reflexo_inibitorio_retoana",
+   "subtopicId": "s57",
+   "label": "Via neural do reflexo inibitório retoanal"
+  },
+  {
+   "id": "c57_avaliacao_do_arco_reflexo_sacral_na_mano",
+   "subtopicId": "s57",
+   "label": "Avaliação do arco reflexo sacral na manometria"
+  },
+  {
+   "id": "c57_parametros_da_pressao_de_repouso_na_mano",
+   "subtopicId": "s57",
+   "label": "Parâmetros da pressão de repouso na manometria"
+  },
+  {
+   "id": "c57_padronizacao_da_manometria_anorretal",
+   "subtopicId": "s57",
+   "label": "Padronização da manometria anorretal"
+  },
+  {
+   "id": "c57_imagem_do_esfincter_anal_na_incontinenci",
+   "subtopicId": "s57",
+   "label": "Imagem do esfíncter anal na incontinência fecal"
+  },
+  {
+   "id": "c57_anatomia_ultrassonografica_do_canal_anal",
+   "subtopicId": "s57",
+   "label": "Anatomia ultrassonográfica do canal anal"
+  },
+  {
+   "id": "c57_graduacao_de_oxford_da_intussuscepcao_re",
+   "subtopicId": "s57",
+   "label": "Graduação de Oxford da intussuscepção retal"
+  },
+  {
+   "id": "c57_descida_do_assoalho_pelvico_na_defecogra",
+   "subtopicId": "s57",
+   "label": "Descida do assoalho pélvico na defecografia"
+  },
+  {
+   "id": "c57_referencias_anatomicas_da_imagem_dinamic",
+   "subtopicId": "s57",
+   "label": "Referências anatômicas da imagem dinâmica do assoalho pélvico"
+  },
+  {
+   "id": "c57_ultrassonografia_dinamica_na_evacuacao_o",
+   "subtopicId": "s57",
+   "label": "Ultrassonografia dinâmica na evacuação obstruída"
+  },
+  {
+   "id": "c58_subtipos_de_constipacao_cronica_pelos_cr",
+   "subtopicId": "s58",
+   "label": "Subtipos de constipação crônica pelos critérios de Roma IV"
+  },
+  {
+   "id": "c58_criterios_de_roma_iv_para_disturbios_fun",
+   "subtopicId": "s58",
+   "label": "Critérios de Roma IV para distúrbios funcionais da defecação"
+  },
+  {
+   "id": "c58_interpretacao_do_estudo_de_transito_colo",
+   "subtopicId": "s58",
+   "label": "Interpretação do estudo de trânsito colônico com marcadores radiopacos"
+  },
+  {
+   "id": "c58_exames_de_avaliacao_da_funcao_motora_do",
+   "subtopicId": "s58",
+   "label": "Exames de avaliação da função motora do cólon"
+  },
+  {
+   "id": "c58_modalidades_de_defecografia",
+   "subtopicId": "s58",
+   "label": "Modalidades de defecografia"
+  },
+  {
+   "id": "c58_escolha_do_laxativo_osmotico_na_constipa",
+   "subtopicId": "s58",
+   "label": "Escolha do laxativo osmótico na constipação crônica"
+  },
+  {
+   "id": "c58_melanose_colica_associada_a_laxativos_es",
+   "subtopicId": "s58",
+   "label": "Melanose cólica associada a laxativos estimulantes"
+  },
+  {
+   "id": "c58_mecanismo_de_acao_dos_secretagogos_intes",
+   "subtopicId": "s58",
+   "label": "Mecanismo de ação dos secretagogos intestinais"
+  },
+  {
+   "id": "c58_tratamento_da_constipacao_induzida_por_o",
+   "subtopicId": "s58",
+   "label": "Tratamento da constipação induzida por opioides"
+  },
+  {
+   "id": "c58_cirurgia_de_escolha_na_constipacao_de_tr",
+   "subtopicId": "s58",
+   "label": "Cirurgia de escolha na constipação de trânsito lento refratária"
+  },
+  {
+   "id": "c58_preditores_de_resultado_da_colectomia_po",
+   "subtopicId": "s58",
+   "label": "Preditores de resultado da colectomia por constipação"
+  },
+  {
+   "id": "c58_morbidade_tardia_da_colectomia_total_por",
+   "subtopicId": "s58",
+   "label": "Morbidade tardia da colectomia total por constipação"
+  },
+  {
+   "id": "c58_definicao_radiologica_de_megarreto",
+   "subtopicId": "s58",
+   "label": "Definição radiológica de megarreto"
+  },
+  {
+   "id": "c58_alternativas_menos_invasivas_a_resseccao",
+   "subtopicId": "s58",
+   "label": "Alternativas menos invasivas à ressecção na constipação refratária"
+  },
+  {
+   "id": "c59_graduacao_radiologica_da_retocele_pelo_t",
+   "subtopicId": "s59",
+   "label": "Graduação radiológica da retocele pelo tamanho"
+  },
+  {
+   "id": "c59_graduacao_da_enterocele_na_defecografia",
+   "subtopicId": "s59",
+   "label": "Graduação da enterocele na defecografia"
+  },
+  {
+   "id": "c59_graduacao_da_enterocele_e_da_sigmoidocel",
+   "subtopicId": "s59",
+   "label": "Graduação da enterocele e da sigmoidocele pelo tamanho"
+  },
+  {
+   "id": "c59_diagnostico_clinico_da_defecacao_dissine",
+   "subtopicId": "s59",
+   "label": "Diagnóstico clínico da defecação dissinérgica"
+  },
+  {
+   "id": "c59_interpretacao_da_manometria_anorretal",
+   "subtopicId": "s59",
+   "label": "Interpretação da manometria anorretal"
+  },
+  {
+   "id": "c59_interpretacao_do_tempo_de_transito_colon",
+   "subtopicId": "s59",
+   "label": "Interpretação do tempo de trânsito colônico com marcadores radiopacos"
+  },
+  {
+   "id": "c59_fisioterapia_do_assoalho_pelvico_na_defe",
+   "subtopicId": "s59",
+   "label": "Fisioterapia do assoalho pélvico na defecação dissinérgica"
+  },
+  {
+   "id": "c59_toxina_botulinica_a_no_puborretal_nao_re",
+   "subtopicId": "s59",
+   "label": "Toxina botulínica A no puborretal não relaxante"
+  },
+  {
+   "id": "c59_efeito_adverso_da_toxina_botulinica_a_na",
+   "subtopicId": "s59",
+   "label": "Efeito adverso da toxina botulínica A na evacuação obstruída"
+  },
+  {
+   "id": "c59_dissinergia_refrataria_a_todos_os_tratam",
+   "subtopicId": "s59",
+   "label": "Dissinergia refratária a todos os tratamentos"
+  },
+  {
+   "id": "c59_via_de_acesso_para_o_reparo_da_retocele",
+   "subtopicId": "s59",
+   "label": "Via de acesso para o reparo da retocele sintomática"
+  },
+  {
+   "id": "c59_tratamento_cirurgico_da_enterocele_e_da",
+   "subtopicId": "s59",
+   "label": "Tratamento cirúrgico da enterocele e da sigmoidocele"
+  },
+  {
+   "id": "c60_classificacao_de_oxford_do_prolapso_reta",
+   "subtopicId": "s60",
+   "label": "Classificação de Oxford do prolapso retal"
+  },
+  {
+   "id": "c60_diagnostico_histologico_das_lesoes_assoc",
+   "subtopicId": "s60",
+   "label": "Diagnóstico histológico das lesões associadas à intussuscepção retal"
+  },
+  {
+   "id": "c60_tratamento_da_sindrome_da_ulcera_retal_s",
+   "subtopicId": "s60",
+   "label": "Tratamento da síndrome da úlcera retal solitária"
+  },
+  {
+   "id": "c60_interpretacao_dos_testes_de_fisiologia_a",
+   "subtopicId": "s60",
+   "label": "Interpretação dos testes de fisiologia anorretal no prolapso"
+  },
+  {
+   "id": "c60_conduta_no_prolapso_retal_encarcerado",
+   "subtopicId": "s60",
+   "label": "Conduta no prolapso retal encarcerado"
+  },
+  {
+   "id": "c60_reducao_manual_do_prolapso_retal_encarce",
+   "subtopicId": "s60",
+   "label": "Redução manual do prolapso retal encarcerado"
+  },
+  {
+   "id": "c60_contraindicacao_a_retossigmoidectomia_pe",
+   "subtopicId": "s60",
+   "label": "Contraindicação à retossigmoidectomia perineal"
+  },
+  {
+   "id": "c60_procedimentos_perineais_para_o_prolapso",
+   "subtopicId": "s60",
+   "label": "Procedimentos perineais para o prolapso retal"
+  },
+  {
+   "id": "c60_anatomia_da_fixacao_sacral_na_retopexia",
+   "subtopicId": "s60",
+   "label": "Anatomia da fixação sacral na retopexia"
+  },
+  {
+   "id": "c60_constipacao_nova_apos_retopexia_posterio",
+   "subtopicId": "s60",
+   "label": "Constipação nova após retopexia posterior"
+  },
+  {
+   "id": "c60_escolha_da_tecnica_abdominal_no_prolapso",
+   "subtopicId": "s60",
+   "label": "Escolha da técnica abdominal no prolapso com constipação"
+  },
+  {
+   "id": "c60_tecnicas_de_retopexia_abdominal",
+   "subtopicId": "s60",
+   "label": "Técnicas de retopexia abdominal"
+  },
+  {
+   "id": "c60_correcao_combinada_do_compartimento_medi",
+   "subtopicId": "s60",
+   "label": "Correção combinada do compartimento médio"
+  },
+  {
+   "id": "c60_complicacoes_da_fixacao_sacral_na_retope",
+   "subtopicId": "s60",
+   "label": "Complicações da fixação sacral na retopexia"
+  },
+  {
+   "id": "c60_recidiva_do_prolapso_apos_retopexia_vent",
+   "subtopicId": "s60",
+   "label": "Recidiva do prolapso após retopexia ventral"
+  },
+  {
+   "id": "c61_escore_de_incontinencia_da_cleveland_cli",
+   "subtopicId": "s61",
+   "label": "Escore de incontinência da Cleveland Clinic Florida"
+  },
+  {
+   "id": "c61_imagem_do_complexo_esfincteriano_na_inco",
+   "subtopicId": "s61",
+   "label": "Imagem do complexo esfincteriano na incontinência fecal"
+  },
+  {
+   "id": "c61_correlacao_clinico_manometrica_na_incont",
+   "subtopicId": "s61",
+   "label": "Correlação clínico-manométrica na incontinência fecal"
+  },
+  {
+   "id": "c61_testes_neurofisiologicos_do_assoalho_pel",
+   "subtopicId": "s61",
+   "label": "Testes neurofisiológicos do assoalho pélvico"
+  },
+  {
+   "id": "c61_fatores_preditivos_de_resposta_a_neuromo",
+   "subtopicId": "s61",
+   "label": "Fatores preditivos de resposta à neuromodulação sacral"
+  },
+  {
+   "id": "c61_colonoscopia_na_investigacao_da_incontin",
+   "subtopicId": "s61",
+   "label": "Colonoscopia na investigação da incontinência fecal"
+  },
+  {
+   "id": "c61_tratamento_da_incontinencia_fecal_refrat",
+   "subtopicId": "s61",
+   "label": "Tratamento da incontinência fecal refratária ao manejo conservador"
+  },
+  {
+   "id": "c61_tecnica_da_neuromodulacao_sacral",
+   "subtopicId": "s61",
+   "label": "Técnica da neuromodulação sacral"
+  },
+  {
+   "id": "c61_criterio_de_sucesso_da_fase_de_teste_da",
+   "subtopicId": "s61",
+   "label": "Critério de sucesso da fase de teste da neuromodulação sacral"
+  },
+  {
+   "id": "c61_complicacoes_da_neuromodulacao_sacral",
+   "subtopicId": "s61",
+   "label": "Complicações da neuromodulação sacral"
+  },
+  {
+   "id": "c61_tecnica_de_injecao_de_agente_de_preenchi",
+   "subtopicId": "s61",
+   "label": "Técnica de injeção de agente de preenchimento anal"
+  },
+  {
+   "id": "c61_tratamento_cirurgico_do_defeito_esfincte",
+   "subtopicId": "s61",
+   "label": "Tratamento cirúrgico do defeito esfincteriano isolado"
+  },
+  {
+   "id": "c61_tecnica_da_retopexia_ventral_com_tela",
+   "subtopicId": "s61",
+   "label": "Técnica da retopexia ventral com tela"
+  },
+  {
+   "id": "c61_opcoes_apos_falha_dos_tratamentos_da_inc",
+   "subtopicId": "s61",
+   "label": "Opções após falha dos tratamentos da incontinência fecal"
+  },
+  {
+   "id": "c62_momento_de_investigar_a_funcao_intestina",
+   "subtopicId": "s62",
+   "label": "Momento de investigar a função intestinal após proctectomia restauradora"
+  },
+  {
+   "id": "c62_previsao_pre_operatoria_da_disfuncao_int",
+   "subtopicId": "s62",
+   "label": "Previsão pré-operatória da disfunção intestinal após proctectomia restauradora"
+  },
+  {
+   "id": "c62_condicoes_corrigiveis_que_simulam_a_sind",
+   "subtopicId": "s62",
+   "label": "Condições corrigíveis que simulam a síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c62_tratamento_medicamentoso_escalonado_da_s",
+   "subtopicId": "s62",
+   "label": "Tratamento medicamentoso escalonado da síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c62_biofeedback_na_sindrome_da_resseccao_ant",
+   "subtopicId": "s62",
+   "label": "Biofeedback na síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c62_procedimentos_nao_cirurgicos_na_sindrome",
+   "subtopicId": "s62",
+   "label": "Procedimentos não cirúrgicos na síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c62_duracao_do_teste_de_irrigacao_retrograda",
+   "subtopicId": "s62",
+   "label": "Duração do teste de irrigação retrógrada antes de escalonar o tratamento"
+  },
+  {
+   "id": "c62_escalonamento_cirurgico_na_sindrome_da_r",
+   "subtopicId": "s62",
+   "label": "Escalonamento cirúrgico na síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c62_via_de_acesso_para_enema_anterogrado_na",
+   "subtopicId": "s62",
+   "label": "Via de acesso para enema anterógrado na síndrome da ressecção anterior baixa"
+  },
+  {
+   "id": "c63_inervacao_autonomica_pelvica_na_cirurgia",
+   "subtopicId": "s63",
+   "label": "Inervação autonômica pélvica na cirurgia do reto"
+  },
+  {
+   "id": "c63_lesao_vaginal_tardia_por_radioterapia_pe",
+   "subtopicId": "s63",
+   "label": "Lesão vaginal tardia por radioterapia pélvica"
+  },
+  {
+   "id": "c63_fertilidade_apos_proctocolectomia_com_bo",
+   "subtopicId": "s63",
+   "label": "Fertilidade após proctocolectomia com bolsa ileal"
+  },
+  {
+   "id": "c63_preservacao_da_fertilidade_antes_da_radi",
+   "subtopicId": "s63",
+   "label": "Preservação da fertilidade antes da radioterapia pélvica"
+  },
+  {
+   "id": "c63_tratamento_da_dispareunia_superficial_ap",
+   "subtopicId": "s63",
+   "label": "Tratamento da dispareunia superficial após tratamento oncológico pélvico"
+  },
+  {
+   "id": "c63_tratamento_da_dispareunia_profunda_apos",
+   "subtopicId": "s63",
+   "label": "Tratamento da dispareunia profunda após radioterapia pélvica"
+  },
+  {
+   "id": "c63_instrumentos_validados_para_medir_funcao",
+   "subtopicId": "s63",
+   "label": "Instrumentos validados para medir função sexual feminina"
+  },
+  {
+   "id": "c64_consequencia_sexual_da_lesao_simpatica_p",
+   "subtopicId": "s64",
+   "label": "Consequência sexual da lesão simpática pélvica"
+  },
+  {
+   "id": "c64_inervacao_parassimpatica_da_erecao",
+   "subtopicId": "s64",
+   "label": "Inervação parassimpática da ereção"
+  },
+  {
+   "id": "c64_trajeto_do_plexo_hipogastrico_superior",
+   "subtopicId": "s64",
+   "label": "Trajeto do plexo hipogástrico superior"
+  },
+  {
+   "id": "c64_estrutura_nervosa_em_risco_na_disseccao",
+   "subtopicId": "s64",
+   "label": "Estrutura nervosa em risco na dissecção alta do reto"
+  },
+  {
+   "id": "c64_risco_de_disfuncao_geniturinaria_conform",
+   "subtopicId": "s64",
+   "label": "Risco de disfunção geniturinária conforme a operação"
+  },
+  {
+   "id": "c64_instrumento_de_medida_da_funcao_sexual_m",
+   "subtopicId": "s64",
+   "label": "Instrumento de medida da função sexual masculina"
+  },
+  {
+   "id": "c64_injecao_intracavernosa_na_disfuncao_eret",
+   "subtopicId": "s64",
+   "label": "Injeção intracavernosa na disfunção erétil neurogênica"
+  },
+  {
+   "id": "c64_tratamento_oral_da_disfuncao_eretil_apos",
+   "subtopicId": "s64",
+   "label": "Tratamento oral da disfunção erétil após cirurgia pélvica"
+  },
+  {
+   "id": "c64_retencao_urinaria_persistente_apos_cirur",
+   "subtopicId": "s64",
+   "label": "Retenção urinária persistente após cirurgia pélvica"
+  },
+  {
+   "id": "c64_disfuncao_sexual_anorretal_apos_cirurgia",
+   "subtopicId": "s64",
+   "label": "Disfunção sexual anorretal após cirurgia pélvica"
+  },
+  {
+   "id": "c65_estadiamento_do_prolapso_de_orgaos_pelvi",
+   "subtopicId": "s65",
+   "label": "Estadiamento do prolapso de órgãos pélvicos pelo POP-Q"
+  },
+  {
+   "id": "c65_tecnica_do_exame_pop_q",
+   "subtopicId": "s65",
+   "label": "Técnica do exame POP-Q"
+  },
+  {
+   "id": "c65_complicacoes_do_pessario_vaginal",
+   "subtopicId": "s65",
+   "label": "Complicações do pessário vaginal"
+  },
+  {
+   "id": "c65_cirurgia_obliterativa_do_prolapso_de_org",
+   "subtopicId": "s65",
+   "label": "Cirurgia obliterativa do prolapso de órgãos pélvicos"
+  },
+  {
+   "id": "c65_suspensao_apical_transvaginal",
+   "subtopicId": "s65",
+   "label": "Suspensão apical transvaginal"
+  },
+  {
+   "id": "c65_tecnica_da_sacrocolpopexia",
+   "subtopicId": "s65",
+   "label": "Técnica da sacrocolpopexia"
+  },
+  {
+   "id": "c65_anatomia_cirurgica_da_sacrocolpopexia",
+   "subtopicId": "s65",
+   "label": "Anatomia cirúrgica da sacrocolpopexia"
+  },
+  {
+   "id": "c65_tratamento_cirurgico_da_incontinencia_ur",
+   "subtopicId": "s65",
+   "label": "Tratamento cirúrgico da incontinência urinária de esforço"
+  },
+  {
+   "id": "c65_manejo_da_retocele_com_defecacao_obstrui",
+   "subtopicId": "s65",
+   "label": "Manejo da retocele com defecação obstruída"
+  },
+  {
+   "id": "c65_tecnica_da_retopexia_combinada_a_sacroco",
+   "subtopicId": "s65",
+   "label": "Técnica da retopexia combinada à sacrocolpopexia"
+  },
+  {
+   "id": "c66_principio_do_abaixamento_na_doenca_de_hi",
+   "subtopicId": "s66",
+   "label": "Princípio do abaixamento na doença de Hirschsprung"
+  },
+  {
+   "id": "c66_histopatologia_da_doenca_de_hirschsprung",
+   "subtopicId": "s66",
+   "label": "Histopatologia da doença de Hirschsprung"
+  },
+  {
+   "id": "c66_tecnicas_de_abaixamento_na_doenca_de_hir",
+   "subtopicId": "s66",
+   "label": "Técnicas de abaixamento na doença de Hirschsprung"
+  },
+  {
+   "id": "c66_derivacao_na_doenca_de_hirschsprung",
+   "subtopicId": "s66",
+   "label": "Derivação na doença de Hirschsprung"
+  },
+  {
+   "id": "c66_tratamento_inicial_da_enterocolite_assoc",
+   "subtopicId": "s66",
+   "label": "Tratamento inicial da enterocolite associada à doença de Hirschsprung"
+  },
+  {
+   "id": "c66_duplicacao_retal_e_anomalias_associadas",
+   "subtopicId": "s66",
+   "label": "Duplicação retal e anomalias associadas"
+  },
+  {
+   "id": "c66_epidemiologia_das_duplicacoes_entericas",
+   "subtopicId": "s66",
+   "label": "Epidemiologia das duplicações entéricas"
+  },
+  {
+   "id": "c66_perfuracao_colonica_por_dilatacao_progre",
+   "subtopicId": "s66",
+   "label": "Perfuração colônica por dilatação progressiva"
+  },
+  {
+   "id": "c66_manometria_anorretal_na_investigacao_de",
+   "subtopicId": "s66",
+   "label": "Manometria anorretal na investigação de doença de Hirschsprung"
+  },
+  {
+   "id": "c66_investigacao_antes_da_cirurgia_do_prolap",
+   "subtopicId": "s66",
+   "label": "Investigação antes da cirurgia do prolapso retal na criança"
+  },
+  {
+   "id": "c66_fissura_anal_atipica_na_crianca",
+   "subtopicId": "s66",
+   "label": "Fissura anal atípica na criança"
+  },
+  {
+   "id": "c66_enema_anterogrado_de_continencia_malone",
+   "subtopicId": "s66",
+   "label": "Enema anterógrado de continência (Malone)"
+  },
+  {
+   "id": "c66_constipacao_apos_correcao_de_malformacao",
+   "subtopicId": "s66",
+   "label": "Constipação após correção de malformação anorretal"
+  },
+  {
+   "id": "c66_correcao_cirurgica_das_malformacoes_anor",
+   "subtopicId": "s66",
+   "label": "Correção cirúrgica das malformações anorretais"
+  },
+  {
+   "id": "c66_neuromodulacao_sacral_em_malformacao_ano",
+   "subtopicId": "s66",
+   "label": "Neuromodulação sacral em malformação anorretal"
+  },
+  {
+   "id": "c67_rastreio_cognitivo_pre_operatorio_no_ido",
+   "subtopicId": "s67",
+   "label": "Rastreio cognitivo pré-operatório no idoso"
+  },
+  {
+   "id": "c67_avaliacao_funcional_pre_operatoria_no_id",
+   "subtopicId": "s67",
+   "label": "Avaliação funcional pré-operatória no idoso"
+  },
+  {
+   "id": "c67_instrumentos_de_rastreio_de_fragilidade",
+   "subtopicId": "s67",
+   "label": "Instrumentos de rastreio de fragilidade"
+  },
+  {
+   "id": "c67_rastreio_de_fragilidade_na_cirurgia_de_u",
+   "subtopicId": "s67",
+   "label": "Rastreio de fragilidade na cirurgia de urgência"
+  },
+  {
+   "id": "c67_avaliacao_da_aptidao_cardiopulmonar_pre",
+   "subtopicId": "s67",
+   "label": "Avaliação da aptidão cardiopulmonar pré-operatória"
+  },
+  {
+   "id": "c67_pre_habilitacao_nutricional",
+   "subtopicId": "s67",
+   "label": "Pré-habilitação nutricional"
+  },
+  {
+   "id": "c67_escolha_da_reconstrucao_no_cancer_de_ret",
+   "subtopicId": "s67",
+   "label": "Escolha da reconstrução no câncer de reto distal do idoso"
+  },
+  {
+   "id": "c67_neoadjuvancia_do_cancer_de_reto_no_idoso",
+   "subtopicId": "s67",
+   "label": "Neoadjuvância do câncer de reto no idoso"
+  },
+  {
+   "id": "c67_radioterapia_de_contato_no_cancer_de_ret",
+   "subtopicId": "s67",
+   "label": "Radioterapia de contato no câncer de reto do idoso"
+  },
+  {
+   "id": "c69_manejo_do_conflito_de_interesse_financei",
+   "subtopicId": "s69",
+   "label": "Manejo do conflito de interesse financeiro em pesquisa"
+  },
+  {
+   "id": "c69_efeitos_indesejados_da_declaracao_de_con",
+   "subtopicId": "s69",
+   "label": "Efeitos indesejados da declaração de conflito de interesse"
+  },
+  {
+   "id": "c69_complicacao_da_adocao_inicial_da_excisao",
+   "subtopicId": "s69",
+   "label": "Complicação da adoção inicial da excisão total do mesorreto transanal"
+  },
+  {
+   "id": "c69_estagios_do_modelo_ideal_de_inovacao_cir",
+   "subtopicId": "s69",
+   "label": "Estágios do modelo IDEAL de inovação cirúrgica"
+  },
+  {
+   "id": "c69_causas_de_tratamento_indesejado_no_fim_d",
+   "subtopicId": "s69",
+   "label": "Causas de tratamento indesejado no fim da vida"
+  },
+  {
+   "id": "c69_conduta_diante_de_incerteza_prognostica",
+   "subtopicId": "s69",
+   "label": "Conduta diante de incerteza prognóstica no fim da vida"
+  },
+  {
+   "id": "c69_controle_agressivo_de_sintomas_no_fim_da",
+   "subtopicId": "s69",
+   "label": "Controle agressivo de sintomas no fim da vida"
+  },
+  {
+   "id": "c71_modelo_de_donabedian_para_medir_qualidad",
+   "subtopicId": "s71",
+   "label": "Modelo de Donabedian para medir qualidade"
+  },
+  {
+   "id": "c71_prazo_para_iniciar_a_quimioterapia_adjuv",
+   "subtopicId": "s71",
+   "label": "Prazo para iniciar a quimioterapia adjuvante no câncer de cólon"
+  },
+  {
+   "id": "c71_tipos_de_dados_usados_para_medir_qualida",
+   "subtopicId": "s71",
+   "label": "Tipos de dados usados para medir qualidade"
+  },
+  {
+   "id": "c71_estrategias_para_lidar_com_eventos_raros",
+   "subtopicId": "s71",
+   "label": "Estratégias para lidar com eventos raros na medida de qualidade"
+  },
+  {
+   "id": "c71_registros_clinicos_de_qualidade_cirurgic",
+   "subtopicId": "s71",
+   "label": "Registros clínicos de qualidade cirúrgica"
+  },
+  {
+   "id": "c71_janela_de_afericao_de_desfechos_no_nsqip",
+   "subtopicId": "s71",
+   "label": "Janela de aferição de desfechos no NSQIP"
+  },
+  {
+   "id": "c71_programas_de_acreditacao_em_cirurgia_col",
+   "subtopicId": "s71",
+   "label": "Programas de acreditação em cirurgia colorretal"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "chapter": 22,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch22.txt (pp. 397-409 lidas por inteiro, sem a lista de referências). Tabela 22.1 (p. 398) e Fig. 22.1 (p. 403) conferidas em imagem das páginas 2 e 7 de .book/pdf/ch22.pdf. Rótulos de catálogo conferidos em content/base/entities.json. Diretriz EHTG/ESCP 2021 (Mallorca, 3ª edição) aberta em texto integral pelo conector PubMed/PMC (PMC10364896, PMID 34043773, DOI 10.1002/bjs.11902): título, DOI e PMCID conferem; lidas as recomendações de cirurgia (subquestão 1 e Tabela 7) e de estilo de vida e quimioprevenção. Nenhuma outra diretriz foi aberta (ASCRS, NCCN e OMS 2019 não foram conferidas).",
+  "items": [
+    {
+      "key": "ras_mutado_anti_egfr",
+      "verdict": "approve",
+      "note": "Confere com p. 399, seção Mutations: mutações de RAS (KRAS e NRAS) em cerca de metade dos casos, sem benefício de agentes anti-EGFR. Resposta única; anti-VEGF, anti-PD-1 e fluoropirimidinas não são defensáveis. A frase da explicação sobre antiangiogênicos não vem do capítulo, mas não é contestável; a de PD-1 e reparo de pareamento está na p. 405."
+    },
+    {
+      "key": "cms4_pior_prognostico",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 22.1 (p. 398, vista em imagem: 'CMS4: Mesenchymal, 23%, CNV high, EMT, worse survival') e com pp. 399-400 (EMT ativada, TGF-beta, matriz e integrinas; CMS4 com o pior desfecho e CMS2 com o melhor). Rótulos dos distratores iguais aos da tabela."
+    },
+    {
+      "key": "perda_mlh1_braf",
+      "verdict": "approve",
+      "note": "Confere com pp. 401-402 (cerca de 70% da deficiência de reparo por hipermetilação esporádica de MLH1, associada a BRAF V600E; com BRAF mutado, Lynch improvável; com BRAF normal, pesquisa germinativa) e com a Fig. 22.1 (p. 403, vista em imagem). O enunciado pede oncogene com mutação somática, o que exclui a metilação do promotor como resposta alternativa. KRAS, NRAS e PIK3CA não fazem a distinção."
+    },
+    {
+      "key": "epcam_silencia_msh2",
+      "verdict": "approve",
+      "note": "Confere com p. 401, seção Genetic Mutation: deleção da extremidade 3' de EPCAM metila o promotor de MSH2 e o silencia. Resposta única; MLH1 é o distrator tentador e está corretamente afastado na explicação."
+    },
+    {
+      "key": "ccr_familiar_tipo_x",
+      "verdict": "approve",
+      "note": "Confere com p. 403, seção Familial CRC X: critérios clínicos de HNPCC com tumores de microssatélites estáveis, apresentação mais tardia, mais distal, sem excesso de neoplasias extracolônicas, instabilidade cromossômica. Rótulo igual ao do catálogo (sd_tipo_x). Lynch é excluído pelos microssatélites estáveis."
+    },
+    {
+      "key": "turcot_tipo2_meduloblastoma",
+      "verdict": "approve",
+      "note": "Confere com p. 403, seção Turcot Syndrome: tipo 2 ligado ao APC/PAF, com meduloblastoma; glioblastoma multiforme no tipo 1. O livro diz 'may develop', e o enunciado pede o tumor característico, o que é compatível. Glioblastoma é o distrator natural e pertence ao tipo 1."
+    },
+    {
+      "key": "lynch_mlh1_colectomia_estendida",
+      "verdict": "approve",
+      "note": "Confere com p. 404, seção Surgical Treatment: colectomia total com ileorretoanastomose recomendada, segmentar sem redução do risco metacrônico (mais de 60% em 30 anos), subtotal com ileossigmoide como opção razoável, sem ganho de sobrevida. Diretriz EHTG/ESCP 2021 aberta e conferida: para portador de MLH1 ou MSH2 com primeiro câncer de cólon, cirurgia estendida com anastomose ileossigmoide ou ileorretal é preferível (recomendação forte, 82% de concordância); para MSH6 e PMS2, ressecção segmentar; o campo divergence descreve isso corretamente. Ressalvas para o dono: (1) a diretriz não prefere a total à subtotal e a Tabela 7 lista primeiro a subtotal com ileossigmoide; o alias 'colectomia subtotal com ileossigmoidoanastomose' evita penalizar essa resposta, mas passa a tratar as duas operações como a mesma entidade do catálogo; (2) na prática a hemicolectomia direita ainda é escolha frequente, e só deixa de ser defensável porque o enunciado pede a operação que reduz o risco metacrônico."
+    },
+    {
+      "key": "lynch_neoplasia_extracolonica",
+      "verdict": "approve",
+      "note": "Confere com p. 404, seção Screening Recommendations: depois do câncer colorretal, o de endométrio é a neoplasia mais comum na síndrome; MSH6 com risco vitalício acima de 40%; histerectomia com salpingo-ooforectomia após a prole. Resposta única."
+    },
+    {
+      "key": "lynch_quimioprevencao",
+      "verdict": "approve",
+      "note": "Confere com p. 405, seção Medical Treatment: CAPP2, aspirina 600 mg/dia, redução de 50% na incidência de câncer; recomendada pela AGA e condicional pelo ACG. Diretriz EHTG/ESCP 2021 aberta e conferida: portadores devem ser avisados de que a aspirina diária provavelmente reduz o risco de câncer, dose mínima de 75 a 100 mg/dia. A explicação cita o celecoxibe, que não aparece no capítulo (o sulindaco aparece, para desmoides, p. 406); é só justificativa de distrator, sem atribuição indevida ao livro."
+    },
+    {
+      "key": "apc_codon_1444_desmoide",
+      "verdict": "approve",
+      "note": "Confere com p. 405 (mutações depois de 1444 correlacionam-se com desmoides; desmoide pode ocorrer com quase qualquer mutação; sem preditor para adenomas altos) e p. 406 (fatores de risco: história familiar, sexo feminino, operação abdominal, extremidade 3' do APC). Aviso: na p. 405 o livro escreve 'exons 311 and 1444', erro de revisão evidente para códons (a p. 406 fala em 'codons 1399 and 1444'); o dado em si não é contradito e o enunciado usa o termo correto. A mesma região 3' também se liga à forma atenuada (p. 406), mas isso não é manifestação extracolônica, de modo que a resposta continua única."
+    },
+    {
+      "key": "paf_cirurgia_padrao",
+      "verdict": "approve",
+      "note": "Confere com pp. 406-407, seção Surgical Treatment: a maioria dos pacientes com PAF faz proctocolectomia total com bolsa ileal; ileorretoanastomose só com menos de 20 pólipos retais ou forma atenuada; redução de fecundidade após a bolsa. O caso tem mais de cem pólipos retais e o enunciado pede operação restauradora, o que afasta a ileorretoanastomose e a ileostomia terminal. Rótulo igual ao do catálogo (cd_bolsa_ileal)."
+    },
+    {
+      "key": "paf_polipos_retais_ileorreto",
+      "verdict": "approve",
+      "note": "Confere com p. 407: 'fewer than 20 rectal polyps or in patients with AFAP'; nervos pélvicos e anatomia reprodutiva preservados, limpeza endoscópica do reto e revisão da histologia antes, proctoscopia anual depois, proctectomia frequente. Valor exato, tolerância 0, distratores fora. O enunciado amarra o número ao livro-texto; não conferi diretriz da ASCRS sobre polipose."
+    },
+    {
+      "key": "paf_spigelman",
+      "verdict": "approve",
+      "note": "Confere com p. 406, seção Screening Recommendations: endoscopia alta a partir de 25-30 anos, com frequência baseada sobretudo no estádio de Spigelman. Resposta única; Paris, Kudo e Haggitt não se aplicam ao duodeno."
+    },
+    {
+      "key": "polipose_recessiva_mutyh",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 407, seção MUTYH-Associated Polyposis (recessiva, 20 a 99 pólipos, câncer aos 40-50 anos, reparo por excisão de bases, transversões G para T em APC e KRAS, 25% para irmãos). Problema de unicidade: NTHL1 também é gene de reparo por excisão de bases que causa polipose adenomatosa recessiva, e existe no catálogo de genes (gene_nthl1); um especialista poderia respondê-lo e o enunciado não o excluía. Restringi o enunciado com a assinatura mutacional descrita no livro (transversões somáticas G para T), que é própria do MUTYH.",
+      "patch": {
+        "stem": "Homem de 45 anos tem cerca de 40 adenomas colorretais e um adenocarcinoma de cólon direito. A pesquisa de mutação de APC é negativa, um irmão tem quadro semelhante e os pais não são afetados. Deve-se pesquisar a mutação bialélica de qual gene de reparo por excisão de bases, cujo defeito produz transversões somáticas G para T?"
+      }
+    },
+    {
+      "key": "polipose_serrilhada_criterio",
+      "verdict": "approve",
+      "note": "Confere com p. 408, seção Diagnosis: critério 1 com pelo menos 5 pólipos serrilhados proximais ao reto, 2 deles maiores que 10 mm; critério 2 com mais de 20 em todo o cólon e pelo menos 5 proximais ao reto; contagem cumulativa. O enunciado identifica o critério 1 sem ambiguidade e o valor 5 é exato. Ressalva: o livro resume o critério da OMS ('greater than 10 mm', sem a exigência de tamanho mínimo de todos os pólipos); o enunciado reproduz o livro e a resposta não depende desse detalhe. Não abri o documento da OMS."
+    },
+    {
+      "key": "polipose_juvenil_smad4",
+      "verdict": "approve",
+      "note": "Confere com p. 408, seção Juvenile Polyposis: SMAD4 ou BMPR1A, supressores na via do TGF-beta; mutações específicas de SMAD4 associadas à telangiectasia hemorrágica hereditária. STK11 (p. 408) e PTEN (p. 409) conferem como genes de Peutz-Jeghers e Cowden. BMPR1A não é defensável para a associação pedida."
+    },
+    {
+      "key": "peutz_jeghers_local_hamartomas",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 408, seção Peutz-Jeghers Syndrome (hamartomas mais frequentes no intestino delgado, menos numerosos e maiores, obstrução por invaginação em cerca de 50%, cápsula ou enterotomografia, enteroscopia intraoperatória). Problema de unicidade: 'em qual segmento' convida a resposta 'jejuno', que um especialista daria e que não é sinônimo de intestino delgado; o livro só sustenta 'small bowel'. Troquei 'segmento' por 'órgão' para fixar o nível da resposta.",
+      "patch": {
+        "stem": "Os pólipos hamartomatosos da síndrome de Peutz-Jeghers são mais frequentes em qual órgão do tubo digestivo?"
+      }
+    }
+  ]
+}

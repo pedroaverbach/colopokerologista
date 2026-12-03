@@ -1,0 +1,74 @@
+{
+  "chapter": 42,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch42.txt (pp. 729–741 lidas por inteiro). Tabelas 42.1, 42.3 e 42.6 e a Fig. 42.2 conferidas em imagem das páginas 2, 4 e 8 de .book/pdf/ch42.pdf (pp. impressas 730, 732 e 736). Diretriz EAST 2019 (cólon penetrante): a URL do PubMed devolveu só aviso de cookies no navegador; o resumo do PMID 30789470 foi aberto pelo conector PubMed (DOI 10.1097/TA.0000000000002146). Diretriz EAST 2016 (reto extraperitoneal) aberta em https://experts.arizona.edu/en/publications/management-of-penetrating-extraperitoneal-rectal-injuries-an-east/ (resumo; DOI 10.1097/TA.0000000000000953).",
+  "items": [
+    {
+      "key": "reparo_primario_nao_destrutiva",
+      "verdict": "approve",
+      "note": "Confere com p. 731 (não destrutiva = reparo primário), Tabela 42.3 (p. 732) e p. 733 (abandono do dogma da colostomia à esquerda). Resumo da EAST 2019 aberto: em paciente sem choque, hemorragia importante, contaminação grave ou atraso, recomenda reparo ou ressecção com anastomose em vez de colostomia de rotina; sustenta o que a questão afirma. Cenário (1/4 da circunferência, sem lesão mesentérica) exclui ressecção. Observação para o integrador: o distrator \"Ressecção com anastomose primária\" coincide com um alias da entidade de catálogo \"Sigmoidectomia com anastomose primária\"; continua errado para o caso."
+    },
+    {
+      "key": "limiar_lesao_destrutiva",
+      "verdict": "approve",
+      "note": "Confere com p. 731 (>50% da circunferência ou desvascularizada), Tabela 42.3 (conferida no PDF) e p. 736 para o reto. A Tabela 42.6 usa \"≥50%\" para o grau III do reto, mas a definição de lesão destrutiva no texto é sempre \">50%\"; o enunciado pergunta pelo limiar, sem ambiguidade."
+    },
+    {
+      "key": "alca_de_balde_resseccao",
+      "verdict": "approve",
+      "note": "Confere com p. 732 (alça parece íntegra mas deve ser ressecada), legenda da Fig. 42.2 (conferida no PDF) e Tabela 42.5 (p. 735). Distratores não defensáveis: fechar a brecha vale para lacerações sem desvascularização. Ressalva menor: quem responder \"ressecção com anastomose primária\" cairá em outra entidade do catálogo e será dado como errado; o enunciado pergunta a conduta para o segmento, então mantive."
+    },
+    {
+      "key": "estreitamento_luz_resseccao",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 42.3, conferida no PDF (p. 732): \"Closure would narrow lumen (>25%)\" na coluna Resection. O dado só existe na tabela (reaproveitada de outro livro), o que justifica o \"segundo o livro-texto da ASCRS\" e a dificuldade expert."
+    },
+    {
+      "key": "antibiotico_duracao_trauma",
+      "verdict": "approve",
+      "note": "Confere com p. 731, primeiro parágrafo: 24 horas bastam mesmo com grande contaminação; exceção é a apresentação tardia com infecção estabelecida, que o enunciado exclui. O livro cita a referência errada para a frase (número 26, que é o ensaio de Stone), mas o conteúdo não é contradito no capítulo."
+    },
+    {
+      "key": "intervalo_controle_de_danos",
+      "verdict": "approve",
+      "note": "Confere com p. 734, seção Technical Considerations: os autores recomendam evitar intervalos maiores que 48 horas com intestino grampeado. É recomendação dos autores, e o enunciado amarra corretamente ao livro-texto."
+    },
+    {
+      "key": "aast_colon_grau_v",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 42.1, conferida no PDF (p. 730): grau V = transecção com perda segmentar de tecido; grau II ≤50% e grau III >50%. A legenda da tabela no livro está trocada (\"Time from injury to surgical management in American wars\"), erro de revisão que não afeta o conteúdo. O cenário não se confunde com o grau IV."
+    },
+    {
+      "key": "aast_reto_grau_iv",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 42.6, conferida no PDF (p. 736): grau IV = laceração de espessura total com extensão ao períneo; grau V = segmento desvascularizado, que o enunciado exclui. A tabela do livro vem com linhas em branco nos graus I e II, mas o grau IV está íntegro."
+    },
+    {
+      "key": "retossigmoidoscopia_trauma_retal",
+      "verdict": "approve",
+      "note": "Confere com p. 736: sangue ao toque não confirma nem exclui; sigmoidoscopia rígida ou flexível, acurácia de 80–95%, inspeção de 360 graus, cuidado com insuflação e progressão. Os aliases cobrem proctoscopia rígida (Tabela 42.2). Colonoscopia completa, enema e ultrassom endorretal não são defensáveis. O enunciado dá bastante pista, mas não contém a resposta; adequado para easy."
+    },
+    {
+      "key": "ileostomia_protecao_reto_baixo",
+      "verdict": "approve",
+      "note": "Confere com p. 737, seção Management of Intraperitoneal Rectal Injuries: ressecção até o terço médio ou inferior do reto pede anastomose com ileostomia em alça de proteção; fechamento em 4 a 6 semanas por acesso local. Enunciado amarrado ao livro-texto, o que afasta a colostomia em alça como resposta alternativa."
+    },
+    {
+      "key": "derivacao_reto_extraperitoneal",
+      "verdict": "approve",
+      "note": "Confere com p. 737 (o mais importante dos Ds é a derivação proximal; reparo direto só se facilmente acessível) e p. 738 (lesão destrutiva ou inacessível: colostomia em alça; lavagem distal e drenagem pré-sacral como fatores de risco, OR 3,4 e 2,6). Resumo da EAST 2016 aberto: recomendação condicional a favor da derivação proximal e contra drenagem pré-sacral e lavagem distal de rotina; a diretriz trata de lesões não destrutivas, compatível com o cenário."
+    },
+    {
+      "key": "manometria_antes_fechar_colostomia",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 739 (a manometria anorretal prediz o resultado funcional e deve preceder o fechamento da colostomia). Porém, sem alternativas, a ultrassonografia endoanal (um dos distratores) é resposta defensável na prática para conferir o reparo esfincteriano antes de reconstruir o trânsito, e o livro apoia a afirmação só em estudos antigos. Amarrei o enunciado ao livro-texto e reforcei que se trata de exame funcional.",
+      "patch": {
+        "stem": "Paciente com lesão traumática complexa do períneo e dos esfíncteres anais foi tratado com desbridamento, colostomia e reparo esfincteriano tardio. Segundo o livro-texto da ASCRS, que exame funcional, capaz de predizer o resultado da continência, deve ser feito antes de fechar a colostomia?"
+      }
+    },
+    {
+      "key": "colostomia_definitiva_esfincter",
+      "verdict": "approve",
+      "note": "Confere com p. 741, frase final da seção de trauma anal: esfíncter pouco ou não funcionante, ou incontinência prévia, é mais bem servido por colostomia definitiva; biofeedback fica para lesões menores. Enunciado amarrado ao livro-texto; distratores claramente piores no cenário descrito."
+    }
+  ]
+}

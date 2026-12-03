@@ -1,0 +1,88 @@
+{
+  "chapter": 30,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch30.txt (pp. 529-541 lidas por inteiro, exceto a lista de referências). A ferramenta Read não renderiza .book/pdf/ch30.pdf nesta máquina (pdftoppm ausente); as páginas 4, 6 e 8 do PDF (Fig. 30.1, Tabela 30.2 e Tabela 30.3) foram conferidas pela extração de texto e tabelas do conector Mexerica, que coincide com o arquivo de texto; as imagens das páginas não foram vistas. Diretriz PEBC/Ontario Health 2022 aberta em texto integral pelo conector PubMed (PMC8870404, https://doi.org/10.3390/curroncol29020062) e conferida para a única questão que a cita. Rótulos de resposta comparados com content/base/entities.json e com os demais lotes. Nenhuma outra diretriz (NCCN, ASCRS, ESMO) foi aberta. Já havia um parecer anterior neste arquivo; os vereditos foram refeitos a partir das fontes e este arquivo o substitui.",
+  "items": [
+    {
+      "key": "idea_baixo_risco_capox",
+      "verdict": "approve",
+      "note": "Confere com p. 530, seção Stage III Colon Cancer: no subgrupo T1-3 N1, 3 meses de CAPOX foram não inferiores a 6 meses e a não inferioridade não foi provada para FOLFOX. O enunciado restringe a resposta aos dois esquemas do IDEA, logo é única; FOLFOX é o outro braço e está descartado pelo próprio texto; FOLFIRI e 5-FU/LV não foram testados. A recomendação citada na explicação (CAPOX 3 meses ou FOLFOX 3-6 meses no baixo risco) confere com o texto e com a Fig. 30.1."
+    },
+    {
+      "key": "folfox_alto_risco_meses",
+      "verdict": "approve",
+      "note": "Confere com p. 530 (no alto risco, 3 meses de FOLFOX foram inferiores a 6; recomendação de 6 meses de FOLFOX) e com a Fig. 30.1, p. 532 (FOLFOX x 6 months em T4 e/ou N2). Como o enunciado fixa o esquema em FOLFOX, o distrator 3 não é defensável (3-6 meses vale só para CAPOX). A frase sobre 12 meses tem apoio na mesma página (levamisol por 12 meses; 6 meses com resultado semelhante a 12)."
+    },
+    {
+      "key": "toxicidade_cumulativa_oxaliplatina",
+      "verdict": "approve",
+      "note": "Confere com p. 530: a toxicidade da oxaliplatina, em particular a neuropatia periférica, torna-se mais grave e potencialmente permanente com cursos mais longos, e esse é o motivo apresentado para o IDEA. Resposta única; nenhum distrator defensável. Ressalva menor: o que a explicação diz dos distratores (síndrome mão-pé da capecitabina, cardio e nefrotoxicidade) é correto, mas não está no capítulo."
+    },
+    {
+      "key": "msi_alta_resistencia",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 531 (tumores MSI-alta/dMMR tendem a ser resistentes ao 5-FU) e com p. 535 (menos responsivos a 5-FU/leucovorina); 'associado à leucovorina, padrão por anos' (p. 530) torna a resposta única e exclui a capecitabina. Problema: a explicação afirma que nesses tumores 'é necessária a oxaliplatina', o que reproduz o texto da p. 531 ('typically required'), mas a nota de rodapé da Fig. 30.1 (p. 532) diz o contrário: 'Oxaliplatin required if MSI-L or MMR proteins are expressed', isto é, nos tumores sem instabilidade. O capítulo se contradiz nesse ponto secundário (provável erro de revisão do livro). A resposta não depende dele; reescrevi a explicação para não afirmar como regra o que o próprio capítulo contradiz.",
+      "patch": {
+        "explanation": "Os tumores MSI-alta/dMMR têm melhor prognóstico e respondem mal à fluoruracila com leucovorina. Por isso a pesquisa de MSI/MMR evita quimioterapia citotóxica inútil, sobretudo no estádio II. A oxaliplatina não é o fármaco a que esses tumores resistem: segundo o texto do livro, é dela que a resposta costuma depender quando se decide tratar. O bevacizumabe não mostrou benefício na adjuvância, e o irinotecano não é o fármaco em questão."
+      }
+    },
+    {
+      "key": "gene_reflexo_estadio_ii",
+      "verdict": "approve",
+      "note": "Confere com p. 531: BRAF V600E associado a pior sobrevida global, com efeito aditivo ao status MMR (melhor: BRAF selvagem com dMMR, 89,7%; pior: BRAF mutado com pMMR, 69,1%), deve fazer considerar adjuvância e é pesquisado de forma reflexa com MSI/MMR. A menção a V600E praticamente entrega o gene, mas é o que garante a resposta única; KRAS, NRAS e PIK3CA não são defensáveis. A frase sobre KRAS/NRAS e anti-EGFR não vem deste capítulo, mas é correta e não altera a resposta."
+    },
+    {
+      "key": "neoadjuvancia_colon_categoria_t",
+      "verdict": "owner_review",
+      "note": "A resposta reproduz fielmente a p. 532 (possível ganho de sobrevida em cT4b, não visto em T3 nem em T4a) e os rótulos do domínio fechado tnm_t existem no catálogo. Não aprovo sem o dono por dois motivos: (1) o dado vem de uma única série de banco de dados (ref. 29), com linguagem hesitante ('data that suggest... may improve'), tipo de dado que o guia manda evitar; (2) é o ponto do capítulo com maior risco de desatualização: o livro cita só dados iniciais do FOxTROT, e a evidência e as indicações de neoadjuvância no cólon localmente avançado mudaram depois de 2022. Nenhuma diretriz vigente foi aberta para confirmar ou contradizer. O enunciado já está amarrado ao livro-texto, o que reduz o risco, mas não o elimina."
+    },
+    {
+      "key": "curso_curto_dose_fracao",
+      "verdict": "approve",
+      "note": "Confere com p. 533, seção Adjuvant Chemotherapy Following Neoadjuvant Radiation: curso curto de 5 Gy/dia por 5 dias seguido de cirurgia; curso longo de 1,8-2,0 Gy/dia, 5 dias por semana, até 45-50 Gy com 5-FU ou capecitabina. Valor exato e clássico; o distrator 1,8 é a fração do curso longo e está afastado pelo enunciado. O total de 25 Gy na explicação é apenas a multiplicação."
+    },
+    {
+      "key": "margem_alto_risco_excisao_local",
+      "verdict": "fix",
+      "note": "O valor confere com a Tabela 30.2, p. 534 ('Margins positive or <1 mm'), conferida também na extração do PDF, e a conduta (considerar proctectomia; quimiorradioterapia para quem não quer ou não tolera) confere com o texto da mesma página. Porém, para quem responde sem alternativas, o ponto de corte de margem após excisão local não é universal: outras fontes usam valores diferentes, de modo que o distrator 2 mm poderia ser defendido por um especialista. A tabela, além disso, tem falhas de revisão ('R1 resection' e 'margins positive' redundantes; 'during local invasion' no lugar de excisão), o que recomenda amarrar a questão à fonte. Patch: enunciado amarrado ao livro-texto.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, após a excisão local de um câncer de reto precoce a margem é considerada fator de alto risco, com indicação de considerar proctectomia, quando é positiva ou menor que quantos milímetros?"
+      }
+    },
+    {
+      "key": "pt2_apos_excisao_local",
+      "verdict": "approve",
+      "note": "Confere com p. 534: para tumores pT2Nx excisados localmente a NCCN aceita proctectomia ou quimiorradioterapia, e a proctectomia é a opção preferida em pacientes hígidos. O enunciado descreve paciente de 55 anos sem comorbidades e pede a conduta 'preferencial', o que afasta a quimiorradioterapia adjuvante (descrita no livro como compromisso oncológico). Atenção para a consolidação do catálogo: outros dois lotes usam como resposta 'Proctectomia com excisão total do mesorreto', que aqui é alias de 'Proctectomia'; se virarem itens distintos, o jogador pode errar por escolher o vizinho."
+    },
+    {
+      "key": "cea_elevado_imagem_negativa",
+      "verdict": "fix",
+      "note": "Confere com p. 539, seção Laboratory Testing: CEA elevado confirmado, exame físico, colonoscopia e TC de tórax, abdome e pelve; se a investigação convencional não for diagnóstica, pode-se considerar PET/CT. A p. 540 confirma que PET/CT e RM do fígado não são endossados na rotina e que a ultrassonografia foi substituída pela TC. Sem alternativas, porém, 'qual exame pode ser considerado em seguida' admite outra resposta defensável na prática (ressonância do fígado ou da pelve, que não está entre os distratores, mas pode ser digitada). Patch: enunciado amarrado ao livro-texto.",
+      "patch": {
+        "stem": "No seguimento de um câncer colorretal operado, a elevação do CEA foi confirmada, mas exame físico, colonoscopia e tomografia de tórax, abdome e pelve não mostraram recidiva. Segundo o livro-texto da ASCRS, qual exame pode ser considerado em seguida?"
+      }
+    },
+    {
+      "key": "cea_elevado_intervalo_repeticao",
+      "verdict": "fix",
+      "note": "O número confere com p. 539: se nenhum tumor é detectado, CEA e imagem podem ser repetidos a cada 3 meses até a queda dos níveis ou a detecção da recidiva; o dado de mais de 15% de falso-positivos também confere. Dois reparos: o livro diz 'can be repeated' e o enunciado diz 'devem ser repetidos', o que transforma uma opção em regra; e o intervalo não é consenso (um especialista poderia responder 6 sem absurdo, dado que o CEA de rotina é a cada 3-6 meses). Patch: 'podem' e enunciado amarrado ao livro-texto.",
+      "patch": {
+        "stem": "CEA persistentemente elevado após ressecção curativa de câncer colorretal, com investigação completa (incluindo PET-CT) sem tumor detectável. Segundo o livro-texto da ASCRS, a cada quantos meses o CEA e os exames de imagem podem ser repetidos até que o marcador caia ou a recidiva apareça?"
+      }
+    },
+    {
+      "key": "sitio_metastase_metacronica",
+      "verdict": "approve",
+      "note": "Confere com p. 539, seção Abdominal Imaging: o sítio mais comum de metástase metacrônica é o fígado, com o pulmão em frequência crescente, sobretudo no câncer de reto. Resposta única e consensual; pulmão é o distrator mais tentador e fica afastado por 'mais frequentemente'."
+    },
+    {
+      "key": "primeira_colonoscopia_vigilancia",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 30.3, p. 536 (ASCO 2013, ESMO 2013 e 2017, NCCN 2020 cólon e reto, ASCRS 2015: colonoscopia em 1 ano), conferida na extração do PDF, e com o texto da mesma página. Diretriz citada aberta em texto integral (PMC8870404, https://doi.org/10.3390/curroncol29020062): recomenda colonoscopia de vigilância 1 ano após a cirurgia inicial e, se não houve colonoscopia completa antes, em até 6 meses, o que sustenta a ressalva do enunciado. Limite: a diretriz PEBC só faz recomendação para câncer de cólon estádios I-III (declara evidência insuficiente para o reto), enquanto o enunciado fala em câncer colorretal; a parte retal apoia-se só na tabela do livro, e o locator da diretriz no lote já indica cólon. Os distratores 2 e 3 correspondem à opinião dos autores do livro (p. 540), mas o enunciado pede expressamente as diretrizes e a explicação esclarece a diferença."
+    },
+    {
+      "key": "vigilancia_local_excisao_transanal",
+      "verdict": "approve",
+      "note": "Confere com p. 540, seção Stage I Rectal Cancer: após ressecção transanal o maior risco é a recidiva local (4-33%); a ultrassonografia endorretal é sensível em mãos experientes, identificou a maioria das recidivas na série citada e permite biópsia guiada de recidiva extraluminal; ERUS ou RM a cada 3-6 meses por 2 anos e depois a cada 6 meses. A RM da pelve, única alternativa defensável, fica afastada pela pista da biópsia guiada e não está entre os distratores. Atenção para o catálogo: em content/base/entities.json, 'ultrassonografia endorretal' é alias do item 'Ultrassonografia endoanal'; como este lote (e o do capítulo 24) usa 'Ultrassonografia endorretal' como resposta, a consolidação precisa separar os dois itens ou o jogador pode ser levado ao item errado."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "chapter": 61,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch61.txt (capítulo lido por inteiro, p. 1035-1044, sem a lista de referências). A Tabela 61.2 e as legendas das Figs. 61.3 e 61.4 foram conferidas no texto extraído do PDF do capítulo (.book/pdf/ch61.pdf, via PDFKit, porque pdftoppm não está instalado); a página 4 do PDF (p. 1038) foi renderizada em imagem para confirmar o símbolo '≥50%', que some na extração de texto. Diretriz UEG/ESCP/ESNM/ESPCG 2022 aberta em texto integral pelo conector PubMed (PMC9004250, DOI 10.1002/ueg2.12213); a URL do PMC devolveu apenas a tela de verificação do navegador. Foram lidas as conclusões de PTNS, SNM, agentes de preenchimento injetáveis e esfincteroplastia; as tabelas de recomendações graduadas não vêm no texto integral obtido.",
+  "items": [
+    {
+      "key": "ccf_fis_pontuacao_maxima",
+      "verdict": "fix",
+      "note": "Resposta confere com o rodapé da Tabela 61.2 (p. 1036): mínimo 0, continência perfeita; máximo 20, incontinência completa; 'always' = pelo menos 1 vez ao dia. Problema: a explicação afirmava que 24 é o teto do escore de St. Mark's/Vaizey, dado que o capítulo não traz (o escore de Vaizey só é citado de passagem na p. 1041, sem pontuação). Retirei a frase; o distrator 24 continua válido.",
+      "patch": {
+        "explanation": "Cada um dos cinco itens recebe de 0 (nunca) a 4 (sempre, isto é, pelo menos uma vez ao dia), de modo que o total vai de 0, continência perfeita, a 20, incontinência completa. Os demais valores não correspondem ao teto de cinco itens graduados de 0 a 4."
+      }
+    },
+    {
+      "key": "imagem_esfincter_interno",
+      "verdict": "approve",
+      "note": "Confere com a seção Ultrasound (p. 1036): o ultrassom anal é relativamente barato, disponível para o cirurgião e dá a melhor imagem do esfíncter interno; a RM é alternativa, sobretudo para a porção anterior do esfíncter externo e para prolapso associado. Enunciado com resposta única; nenhum distrator defensável."
+    },
+    {
+      "key": "manometria_repouso_baixo",
+      "verdict": "fix",
+      "note": "Resposta confere com a seção Anorectal Manometry (p. 1036): pressão do esfíncter interno baixa associa-se a 'leakage or passive incontinence'; a do externo, à incontinência de urgência. Enunciado e distratores adequados. A explicação acrescentava definições que o capítulo não dá ('sem percepção', 'percebe o conteúdo mas não consegue retê-lo', 'impactação'); reescrevi só com o que o texto e a Tabela 61.1 sustentam.",
+      "patch": {
+        "explanation": "A pressão de repouso baixa, do esfíncter interno, acompanha o escape ou incontinência passiva. Já a alteração da pressão de contração voluntária, do esfíncter externo, associa-se à incontinência de urgência, ativa. O transbordamento é a incontinência ligada à constipação, não à hipotonia de repouso."
+      }
+    },
+    {
+      "key": "teste_neurofisiologico_desuso",
+      "verdict": "approve",
+      "note": "Confere com a seção Neurophysiology Testing (p. 1036): eletrodo montado na luva, latência entre o estímulo e a resposta muscular, prolongamento sugere neuropatia mas não prediz de forma independente o resultado, e a técnica caiu em desuso. A EMG de agulha é descrita no parágrafo seguinte como dolorosa e pouco usada. Resposta única."
+    },
+    {
+      "key": "defecografia_preditor_negativo",
+      "verdict": "approve",
+      "note": "Confere com a seção Defecography (p. 1036-1037): a intussuscepção retal é fator preditivo negativo para a neuromodulação sacral e esses pacientes podem ser candidatos à retopexia ventral. O enunciado amarra a resposta com a menção à retopexia ventral; retocele, enterocele e descenso perineal não recebem esse valor no texto."
+    },
+    {
+      "key": "colonoscopia_biopsias_idosa",
+      "verdict": "fix",
+      "note": "Resposta confere com a seção Colonoscopy (p. 1037): em pacientes com diarreia, sobretudo mulheres idosas, colonoscopia com biópsias para afastar colite microscópica. Enunciado com resposta única. A explicação trazia afirmações de memória sobre o aspecto endoscópico de retocolite, colite isquêmica e proctite actínica e sobre a colite microscópica ser 'causa tratável', que o capítulo não diz; reduzi ao que o texto e a Tabela 61.1 sustentam. Os aliases 'colite linfocítica' e 'colite colagenosa' são subtipos, não sinônimos: aceitá-los é leniência do autor, que mantive.",
+      "patch": {
+        "explanation": "Em pacientes com incontinência e diarreia, sobretudo mulheres idosas, a colonoscopia deve incluir biópsias para excluir colite microscópica. A diarreia é uma das causas de incontinência por alteração das características das fezes. As demais colites listadas não são o alvo específico dessa recomendação de biopsiar."
+      }
+    },
+    {
+      "key": "minimamente_invasivo_mais_usado",
+      "verdict": "fix",
+      "note": "Resposta confere com as seções Treatment (p. 1037: a neuromodulação sacral é a opção minimamente invasiva mais comum) e Sacral Neuromodulation (p. 1038: oferecida com ou sem defeito esfincteriano, com resultados semelhantes). Distratores não defensáveis: PTNS sem diferença contra sham e inferior à SNM (p. 1040); preenchimento e radiofrequência para quadros leves a moderados (p. 1039-1040). Diretriz aberta (PMC9004250): as conclusões confirmam a eficácia da SNM, a superioridade da SNM sobre a PTNS e a ausência de diferença no desfecho primário do maior ensaio de PTNS; a diretriz não trata de 'mais utilizada' nem de 'com e sem defeito', que vêm só do livro. Único ajuste: a explicação usa dados das p. 1039-1040, fora do intervalo citado; ampliei 'pages' e 'locator'.",
+      "patch": {
+        "pages": "1037-1040",
+        "locator": "seções Treatment, Sacral Neuromodulation, Bulking Agents, Percutaneous Tibial Nerve Stimulation e Radiofrequency Energy Delivery"
+      }
+    },
+    {
+      "key": "snm_forame_eletrodo",
+      "verdict": "approve",
+      "note": "Confere com a legenda da Fig. 61.3 (p. 1039): o eletrodo é colocado pelo forame de S3 e o gerador fica abaixo da crista ilíaca, lateral ao sacro. Legenda conferida no texto do PDF do capítulo. Resposta única."
+    },
+    {
+      "key": "snm_criterio_teste",
+      "verdict": "approve",
+      "note": "Confere com a seção Sacral Neuromodulation (p. 1038): teste de 1 a 2 semanas; quem obtém melhora ≥50% do número de episódios passa ao estágio 2. O símbolo '≥' some no texto extraído e foi confirmado na imagem da página. A frase da explicação sobre o mesmo corte nos estudos de SNM, NASHA Dx e SECCA tem apoio nas p. 1038-1041."
+    },
+    {
+      "key": "snm_complicacao_explante",
+      "verdict": "approve",
+      "note": "Confere com a p. 1039: a infecção frequentemente exige explante do eletrodo e do estimulador; as demais complicações costumam ser manejadas com medicação ou reprogramação. Observação: 'Deslocamento do eletrodo' pode exigir revisão cirúrgica na prática, mas não a retirada de eletrodo e gerador, que o enunciado pede; não considero defensável."
+    },
+    {
+      "key": "preenchimento_camada_injecao",
+      "verdict": "approve",
+      "note": "Confere com a seção Bulking Agents (p. 1039: gel aprovado para injeção submucosa) e com a Fig. 61.4 (p. 1040: agulha acima da linha pectínea, na submucosa), conferida no texto do PDF. O enunciado restringe ao NASHA Dx, o que afasta o plano interesfincteriano usado por outros agentes."
+    },
+    {
+      "key": "reparo_lesao_obstetrica_jovem",
+      "verdict": "approve",
+      "note": "Confere com a seção Sphincteroplasty (p. 1041): opção para a paciente jovem com defeito definido após lesão obstétrica, corrige corpo perineal adelgaçado ou fístula retovaginal, cotos sobrepostos com pontos de colchoeiro, 70 a 90% de melhora em menos de 5 anos com piora ao longo do tempo. Diretriz aberta (PMC9004250): a conclusão de esfincteroplastia confirma o benefício em curto prazo com deterioração tardia. O enunciado descreve a operação de modo que só a esfincteroplastia serve."
+    },
+    {
+      "key": "retopexia_ventral_fixacao",
+      "verdict": "fix",
+      "note": "Resposta confere com a seção Ventral Rectopexy (p. 1041): septo retovaginal dissecado até o assoalho pélvico, reforçado com tela, que é fixada ao promontório. Resposta única e distratores adequados. A explicação afirmava que o ligamento sacroespinhal é ponto de fixação de operações vaginais para prolapso apical, o que o capítulo não diz; retirei.",
+      "patch": {
+        "explanation": "A técnica corrige a descida dos compartimentos posterior e médio: mobiliza-se o septo retovaginal até o assoalho pélvico, entre o reto e a vagina, a tela reforça esse septo e é ancorada ao promontório. As outras estruturas não são o ponto de fixação descrito para esta operação."
+      }
+    },
+    {
+      "key": "falha_alternativa_ao_estoma",
+      "verdict": "approve",
+      "note": "Confere com a seção Treatment Failure (p. 1044): em adultos selecionados e motivados, o enema colônico anterógrado de Malone por apendicostomia reversa ou cecostomia, com lavagem anterógrada por cateter; estenose do estoma em 8 a 50%. Indisponibilidade da graciloplastia dinâmica e do esfíncter artificial conferida nas p. 1043-1044. Resposta única."
+    }
+  ]
+}

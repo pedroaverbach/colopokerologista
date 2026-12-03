@@ -1,0 +1,389 @@
+{
+  "chapter": 13,
+  "guidelines": [],
+  "questions": [
+    {
+      "key": "abscesso_conduta_primaria",
+      "concept": "Tratamento do abscesso anorretal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Homem de 38 anos, previamente hígido, com abaulamento perianal doloroso e flutuante há três dias, sem celulite extensa nem sinais de sepse. Qual é o tratamento primário?",
+      "domain": "condutas",
+      "answer": "Incisão e drenagem",
+      "aliases": [
+        "drenagem cirúrgica",
+        "drenagem do abscesso",
+        "incision and drainage",
+        "I&D"
+      ],
+      "distractors": [
+        "Antibioticoterapia isolada",
+        "Punção aspirativa por agulha",
+        "Drenagem percutânea guiada por imagem"
+      ],
+      "explanation": "O abscesso anorretal se trata com drenagem cirúrgica imediata, em geral por incisão sobre a área de flutuação, muitas vezes no próprio consultório. Antibiótico não substitui a drenagem e fica reservado a celulite extensa, sepse ou imunossupressão. Drenagem guiada por imagem cabe a coleções supraelevadoras de origem abdominal, não ao abscesso perianal flutuante.",
+      "pages": "249-250",
+      "locator": "Key Concepts; seção Cryptoglandular Abscess, Treatment",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "abscesso_interesfincterico_drenagem",
+      "concept": "Via de drenagem do abscesso interesfinctérico",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com dor anal intensa, sem abaulamento nem flutuação externa. No exame sob anestesia confirma-se abscesso interesfinctérico. Como esse abscesso deve ser drenado?",
+      "domain": "condutas",
+      "answer": "Drenagem interna por esfincterotomia",
+      "aliases": [
+        "drenagem transanal com esfincterotomia interna",
+        "esfincterotomia interna sobre o abscesso",
+        "drenagem interna",
+        "drenagem transanal"
+      ],
+      "distractors": [
+        "Incisão na pele perianal",
+        "Drenagem percutânea guiada por imagem",
+        "Antibioticoterapia isolada"
+      ],
+      "explanation": "Sem área de flutuação externa, o abscesso interesfinctérico é drenado para dentro do canal anal, na altura da linha pectínea, seccionando o esfíncter interno sobre a coleção. A incisão cutânea atravessaria o esfíncter externo sem necessidade e pode criar uma fístula. Antibiótico isolado não trata abscesso anorretal.",
+      "pages": "250",
+      "locator": "seção Cryptoglandular Abscess, Treatment",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "supraelevador_extensao_interesfincterica",
+      "concept": "Via de drenagem do abscesso supraelevador",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Um abscesso supraelevador formou-se pela extensão cefálica de uma infecção criptoglandular através do espaço interesfinctérico. Por qual via ele deve ser drenado para não criar uma fístula iatrogênica?",
+      "domain": "condutas",
+      "answer": "Drenagem transretal",
+      "aliases": [
+        "via transretal",
+        "drenagem pelo reto",
+        "drenagem interna transretal",
+        "transrectal drainage"
+      ],
+      "distractors": [
+        "Drenagem transcutânea pela fossa isquiorretal",
+        "Drenagem percutânea transabdominal",
+        "Antibioticoterapia isolada"
+      ],
+      "explanation": "A via de drenagem do abscesso supraelevador segue a sua origem. Quando ele vem do espaço interesfinctérico, drena-se pelo reto; drená-lo pela pele através da fossa isquiorretal cria um trajeto que cruza todo o aparelho esfincteriano. A via transcutânea é a correta apenas quando o abscesso supraelevador é extensão de um isquiorretal, e a transabdominal guiada por imagem serve às coleções de origem intra-abdominal.",
+      "pages": "250-251",
+      "locator": "seção Cryptoglandular Abscess, Treatment; Fig. 13.3",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ferradura_espaco",
+      "concept": "Anatomia do abscesso em ferradura",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "No abscesso em ferradura típico, a infecção alcança as duas fossas isquiorretais passando por trás do canal anal. Por qual espaço anatômico ocorre essa comunicação?",
+      "domain": "anatomia",
+      "answer": "Espaço pós-anal profundo",
+      "aliases": [
+        "espaço retroanal profundo",
+        "pós-anal profundo",
+        "deep postanal space"
+      ],
+      "distractors": [
+        "Espaço pós-anal superficial",
+        "Espaço supraelevador",
+        "Espaço interesfinctérico"
+      ],
+      "explanation": "O abscesso em ferradura clássico cruza a linha média posterior pelo espaço pós-anal profundo e se estende às duas fossas isquiorretais. O espaço pós-anal superficial comunica abscessos perianais, uma variante menos comum; o supraelevador fica acima do elevador do ânus e também responde por formas raras.",
+      "pages": "250-251",
+      "locator": "seção Cryptoglandular Abscess; Fig. 13.4",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ferradura_ligamento",
+      "concept": "Drenagem do abscesso em ferradura",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Na drenagem de um abscesso em ferradura, além das contra-aberturas isquiorretais bilaterais, é preciso uma drenagem posterior da coleção retroanal profunda. Qual estrutura é seccionada para dar acesso a essa coleção?",
+      "domain": "anatomia",
+      "answer": "Ligamento anococcígeo",
+      "aliases": [
+        "rafe anococcígea",
+        "ligamento anococcígeo",
+        "anococcygeal ligament"
+      ],
+      "distractors": [
+        "Músculo puborretal",
+        "Fáscia retossacral",
+        "Músculo elevador do ânus"
+      ],
+      "explanation": "A drenagem adequada exige as duas incisões isquiorretais e a abertura posterior do espaço pós-anal profundo, que se alcança dividindo o ligamento anococcígeo. O puborretal e o elevador do ânus não são seccionados nesse acesso, e a fáscia retossacral fica em plano mais alto, pré-sacral.",
+      "pages": "251",
+      "locator": "seção Cryptoglandular Abscess, Treatment; Fig. 13.4",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "abscesso_evolucao_fistula",
+      "concept": "História natural do abscesso anorretal",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Aproximadamente quantos por cento dos abscessos anorretais agudos persistem como fístula anal depois da drenagem?",
+      "value": 33,
+      "tolerance": 3,
+      "unit": "%",
+      "distractorValues": [
+        10,
+        60,
+        80
+      ],
+      "explanation": "Cerca de um terço (30 a 35%) dos abscessos drenados evolui para fístula. Por isso a incisão deve ficar o mais perto possível da margem anal, para não alongar um eventual trajeto, e por isso não se trata de rotina o trajeto imaturo no momento da drenagem.",
+      "pages": "250-253",
+      "locator": "seções Treatment, Acute Fistula Management e Anal Fistula, Presentation/Symptoms",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "transesfincterica_limite_30",
+      "concept": "Fístula transesfinctérica baixa e alta",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Segundo o livro-texto da ASCRS, a fístula transesfinctérica é chamada de alta quando envolve mais do que quantos por cento do esfíncter anal externo?",
+      "value": 30,
+      "tolerance": 0,
+      "unit": "%",
+      "distractorValues": [
+        10,
+        50,
+        66
+      ],
+      "explanation": "O limite é 30% do esfíncter externo: até aí a fístula transesfinctérica é baixa; acima disso é alta e passa a ser considerada complexa, o que pesa contra operações que dividem o esfíncter.",
+      "pages": "253",
+      "locator": "seção Classification (critério de fístula complexa repetido na p. 257)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "fistula_supraesfincterica_trajeto",
+      "concept": "Classificação anatômica das fístulas anais",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Uma fístula nasce na linha pectínea, atravessa o esfíncter interno, sobe pelo espaço interesfinctérico e cruza a musculatura estriada acima do esfíncter externo para então descer pela fossa isquiorretal até a pele. Qual é o tipo dessa fístula?",
+      "domain": "tipos_fistula",
+      "answer": "Supraesfinctérica",
+      "aliases": [
+        "supraesfincteriana",
+        "suprasphincteric",
+        "Parks tipo 3"
+      ],
+      "distractors": [
+        "Transesfinctérica",
+        "Extraesfinctérica",
+        "Interesfinctérica"
+      ],
+      "explanation": "O trajeto que contorna por cima todo o esfíncter externo define a fístula supraesfinctérica. A transesfinctérica atravessa o esfíncter externo; a interesfinctérica desce pelo plano interesfinctérico até a pele perianal; a extraesfinctérica não tem origem criptoglandular nem passa pelo complexo esfincteriano.",
+      "pages": "253",
+      "locator": "seção Classification; Fig. 13.5",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "goodsall_posterior",
+      "concept": "Regra de Goodsall",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Pela regra de Goodsall, um orifício externo situado atrás da linha transversal do ânus corresponde a um orifício interno em que localização?",
+      "domain": "termos",
+      "answer": "Linha média posterior",
+      "aliases": [
+        "linha mediana posterior",
+        "cripta posterior mediana",
+        "6 horas em litotomia",
+        "posterior midline"
+      ],
+      "distractors": [
+        "Linha média anterior",
+        "Posição radial ao orifício externo",
+        "Posição lateral direita"
+      ],
+      "explanation": "Orifícios externos posteriores seguem trajeto curvo até a linha média posterior; os anteriores correspondem a um orifício interno radial. A regra acerta em cerca de 80% das fístulas criptoglandulares e é mais confiável nas posteriores do que nas anteriores.",
+      "pages": "253",
+      "locator": "seção Classification; Fig. 13.6",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "imagem_fistula_padrao",
+      "concept": "Imagem pré-operatória da fístula anal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com fístula anal recidivada após duas operações será reoperado e o cirurgião quer mapear trajetos secundários e coleções. Segundo o livro-texto da ASCRS, qual exame de imagem é o padrão para essa avaliação pré-operatória?",
+      "domain": "exames",
+      "answer": "Ressonância magnética da pelve",
+      "aliases": [
+        "RM de pelve",
+        "RNM pelve",
+        "ressonância magnética",
+        "ressonância",
+        "MRI"
+      ],
+      "distractors": [
+        "Ultrassonografia endoanal",
+        "Fistulografia",
+        "Tomografia de abdome e pelve"
+      ],
+      "explanation": "A ressonância é o exame de referência: localiza abscessos, caracteriza o trajeto e a anatomia ao redor e não exige cateterizar a fístula. A ultrassonografia endoanal é alternativa razoável, porém identifica pior as extensões secundárias, depende do operador e enxerga pouco longe do canal anal. A fistulografia foi superada e a tomografia comum pouco informa sobre o trajeto.",
+      "pages": "255",
+      "locator": "seções Magnetic Resonance Imaging e Endoanal Ultrasound",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "fistula_simples_conduta",
+      "concept": "Tratamento da fístula anal simples",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Homem de 45 anos, continente, sem doença de Crohn nem operações anais prévias, com fístula interesfinctérica única e orifício interno bem identificado no exame sob anestesia. Qual é a operação recomendada?",
+      "domain": "condutas",
+      "answer": "Fistulotomia",
+      "aliases": [
+        "fistulotomia simples",
+        "abertura do trajeto",
+        "lay-open",
+        "fistulotomy"
+      ],
+      "distractors": [
+        "Sedenho cortante",
+        "Plug de fístula",
+        "Cola de fibrina"
+      ],
+      "explanation": "Na fístula simples, a fistulotomia cura com baixa recidiva e baixo risco de incontinência, e é a operação que o livro-texto recomenda. O sedenho cortante tem taxa de incontinência alta demais para ser preferido; plug e cola têm resultados muito variáveis e foram propostos para fístulas complexas.",
+      "pages": "257",
+      "locator": "seção Fistulotomy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "fistulotomia_marsupializacao",
+      "concept": "Técnica da fistulotomia",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Que manobra feita nas bordas da ferida, ao final da fistulotomia, reduz o tamanho da ferida, encurta o tempo de cicatrização e diminui o sangramento pós-operatório?",
+      "domain": "condutas",
+      "answer": "Marsupialização",
+      "aliases": [
+        "marsupialização das bordas",
+        "marsupialização da ferida",
+        "marsupialization"
+      ],
+      "distractors": [
+        "Fistulectomia",
+        "Tamponamento com gaze",
+        "Sutura primária da ferida"
+      ],
+      "explanation": "Suturar as bordas da ferida ao leito do trajeto aberto (marsupializar) deixa menos área cruenta, com cicatrização mais rápida e menos sangramento. A fistulectomia faz o contrário: aumenta a ferida, o defeito esfincteriano e o tempo de cicatrização, sem ganho em recidiva.",
+      "pages": "257",
+      "locator": "seção Fistulotomy; Fig. 13.8",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "fistula_complexa_primeiro_passo",
+      "concept": "Abordagem inicial da fístula anal complexa",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Mulher de 34 anos com fístula transesfinctérica anterior; no exame sob anestesia há inflamação importante, que impede definir com segurança quanto do esfíncter está envolvido. Qual é a conduta nesse momento?",
+      "domain": "condutas",
+      "answer": "Sedenho de drenagem",
+      "aliases": [
+        "seton",
+        "sedenho",
+        "sedenho frouxo",
+        "seton de drenagem",
+        "draining seton",
+        "loose seton"
+      ],
+      "distractors": [
+        "Fistulotomia",
+        "Sedenho cortante",
+        "Retalho de avanço endorretal"
+      ],
+      "explanation": "Fístula anterior em mulher é complexa por definição, e a inflamação impede avaliar o envolvimento esfincteriano: coloca-se um sedenho frouxo, que controla a sepse e amadurece o trajeto para um reparo poupador posterior, com risco mínimo. A fistulotomia e o sedenho cortante dividem esfíncter; o retalho de avanço não se faz com sepse não drenada.",
+      "pages": "257-258",
+      "locator": "seções Intraoperative Fistula Identification e Draining Seton (contraindicações do retalho na p. 260)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "hanley_modificado",
+      "concept": "Tratamento da fístula em ferradura",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Qual é o nome do procedimento que combina fistulotomia na linha média posterior até o espaço pós-anal profundo (direta ou com sedenho cortante) com contradrenagem dos trajetos em ferradura bilaterais?",
+      "domain": "condutas",
+      "answer": "Procedimento de Hanley modificado",
+      "aliases": [
+        "Hanley modificado",
+        "Hanley",
+        "operação de Hanley",
+        "modified Hanley procedure"
+      ],
+      "distractors": [
+        "Ligadura interesfinctérica do trajeto fistuloso",
+        "Retalho de avanço endorretal",
+        "Tratamento videoassistido da fístula"
+      ],
+      "explanation": "O Hanley modificado abre o espaço pós-anal profundo pela linha média posterior e drena lateralmente os braços da ferradura. Apesar da quantidade de esfíncter externo dividida, a incontinência relatada é relativamente baixa; ainda assim, os autores do livro-texto o reservam para falha das técnicas poupadoras de esfíncter.",
+      "pages": "258",
+      "locator": "seção Fistulotomy; Fig. 13.9",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "lift_falha_tipo",
+      "concept": "Falha do procedimento LIFT",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Quando o procedimento LIFT falha, a drenagem costuma persistir pela incisão da operação. Em que tipo de fístula a fístula original geralmente se converte?",
+      "domain": "tipos_fistula",
+      "answer": "Interesfinctérica",
+      "aliases": [
+        "interesfincteriana",
+        "intersphincteric",
+        "Parks tipo 1"
+      ],
+      "distractors": [
+        "Transesfinctérica",
+        "Supraesfinctérica",
+        "Extraesfinctérica"
+      ],
+      "explanation": "A falha mais comum do LIFT é uma fístula interesfinctérica que drena pela incisão no sulco interesfinctérico: o segmento que atravessava o esfíncter externo fica excluído. Isso rebaixa a fístula e permite resolvê-la depois com fistulotomia simples.",
+      "pages": "262",
+      "locator": "seção Ligation of Intersphincteric Fistula Tract",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "seguimento_minimo_sucesso",
+      "concept": "Avaliação do resultado no tratamento da fístula anal",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Ao julgar o resultado de uma técnica de tratamento de fístula anal, qual é o seguimento mínimo, em meses, necessário para afirmar que houve sucesso?",
+      "value": 12,
+      "tolerance": 0,
+      "unit": "meses",
+      "distractorValues": [
+        1,
+        3,
+        6
+      ],
+      "explanation": "As falhas tardias são frequentes: em ensaio que comparou LIFT e retalho de avanço, o sucesso inicial acima de 90% caiu para cerca de 70% em um ano. Por isso resultados com menos de 12 meses de seguimento superestimam a cura.",
+      "pages": "249",
+      "locator": "Key Concepts (ensaio LIFT versus retalho na p. 262)",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

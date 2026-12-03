@@ -1,0 +1,101 @@
+{
+  "chapter": 45,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch45.txt (capítulo lido por inteiro, p. 765-776, sem a lista de referências). Tabela 45.1 conferida no PDF do capítulo (.book/pdf/ch45.pdf, p. 5) por extração de texto com PDFKit, porque a renderização de páginas (pdftoppm) não está instalada; a Tabela 45.4 foi conferida pelo texto do capítulo. Diretrizes abertas nesta sessão: folha de destaques da diretriz do ACG 2025 em https://webfiles.gi.org/GuidelineHighlights/UC-highlights-final.pdf (PDF baixado e lido por extração de texto) e AGA Living Guideline 2024 em https://pmc.ncbi.nlm.nih.gov/articles/PMC12162142/ (lidas as recomendações 5 a 7; o escopo dessa diretriz exclui o paciente internado com colite aguda grave). Respostas, distratores e aliases foram cotejados com content/base/entities.json e com a regra de resolução de entidades de scripts/build-content.mjs para detectar colisões de catálogo.",
+  "items": [
+    {
+      "key": "acido_folico_sulfassalazina",
+      "verdict": "approve",
+      "note": "Confere com p. 766 (seção 5-Aminosalicylate Compounds: quem usa sulfassalazina deve tomar ácido fólico 1 mg/dia porque a droga depleta as reservas) e p. 767 (ácido fólico 1 mg/dia junto com o metotrexato). Resposta única sem alternativas; nenhum distrator defensável. Mesma resposta e mesmo conceito de uma questão do lote do cap. 46 (as entidades se fundem no catálogo, sem conflito)."
+    },
+    {
+      "key": "nefrite_intersticial_mesalazina",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 766 (mesalazina: nefrite intersticial pode ocorrer, por isso se recomenda monitorar a função renal). Enunciado com resposta única. Corrigi só a explicação: a frase 'necrose tubular, glomerulonefrite e litíase não são descritas como efeito da droga' não está no capítulo e é forte demais (há relatos de nefrolitíase por mesalazina fora do livro); troquei por formulação que se limita ao que o livro afirma.",
+      "patch": {
+        "explanation": "A mesalazina pode provocar nefrite intersticial, motivo pelo qual se recomenda acompanhar a função renal de rotina. Os efeitos graves mais variados (agranulocitose, pancreatite, pneumonite, erupção cutânea) são atribuídos sobretudo à porção sulfapiridina da sulfassalazina. Necrose tubular aguda, glomerulonefrite membranosa e nefrolitíase não são a complicação renal que o livro-texto aponta como razão do monitoramento."
+      }
+    },
+    {
+      "key": "tpmt_antes_de_tiopurina",
+      "verdict": "fix",
+      "note": "Confere com p. 767 (seção Thiopurines: determinar atividade ou genótipo da TPMT antes de iniciar; evitar na deficiência; heterozigoto com atividade intermediária começa com metade da dose). Um especialista atualizado poderia responder NUDT15, que não consta do capítulo; restringi o enunciado com o dado do próprio livro (principal enzima do metabolismo da 6-MP) para garantir resposta única. Observação de catálogo: o cap. 46 usa o rótulo 'Atividade da TPMT' no mesmo domínio; como 'atividade da TPMT' é alias aqui, as duas entidades se fundem na integração, sem perda.",
+      "patch": {
+        "stem": "Antes de iniciar azatioprina ou 6-mercaptopurina, deve-se determinar a atividade ou o genótipo da principal enzima responsável pelo metabolismo da 6-mercaptopurina, já que a deficiência contraindica a droga e a atividade intermediária obriga a começar com metade da dose. Qual é essa enzima?"
+      }
+    },
+    {
+      "key": "pancreatite_por_tiopurina",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 767 (pancreatite surge tipicamente nas primeiras 8 semanas e a reintrodução de qualquer das duas drogas deve ser evitada porque tende a recorrer). Sem alternativas, porém, o enunciado admitia 'reação de hipersensibilidade' (febre, exantema, disfunção hepática), citada na mesma página, que na prática também é precoce e recorre com a reexposição. Acrescentei o quadro clínico (dor abdominal alta e vômitos) para tornar a resposta única. A explicação confere: fibrose hepática e pneumonite de hipersensibilidade são atribuídas ao metotrexato na p. 767.",
+      "patch": {
+        "stem": "Paciente com retocolite ulcerativa apresenta, na sexta semana de azatioprina, dor intensa no andar superior do abdome e vômitos. Trata-se de um efeito adverso que tipicamente surge nas primeiras 8 semanas de tratamento e que tende a recorrer se a azatioprina ou a 6-mercaptopurina forem reintroduzidas, razão pela qual nenhuma das duas deve ser tentada de novo. Qual é esse efeito adverso?"
+      }
+    },
+    {
+      "key": "herpes_zoster_tofacitinibe",
+      "verdict": "fix",
+      "note": "Confere com p. 772 (texto: aumento de complicações infecciosas, em particular herpes-zóster; Tabela 45.4: 'Increased zoster') e com p. 775 (manutenção: sem aumento de eventos adversos, exceto herpes-zóster). Resposta única; distratores não defensáveis (tuberculose é citada na p. 768 como infecção ligada aos anti-TNF). Correção apenas de referência: a explicação e o locator usam a seção de manutenção, que fica na p. 775, fora da página citada.",
+      "patch": {
+        "pages": "772-775"
+      }
+    },
+    {
+      "key": "evacuacoes_colite_aguda_grave",
+      "verdict": "approve",
+      "note": "Confere com p. 769-770 e p. 773 (colite aguda grave: 6 ou mais evacuações por dia mais ao menos um sinal de toxicidade; anemia <10,5 g/dL; VHS >30 mm/h) e com a Tabela 45.1, conferida no PDF (grave: '6 times or more'; leve: '4 times or less'). Ressalva: no texto corrido da p. 769 a 'doença grave' aparece como '>6 por dia', pequena inconsistência do livro; o enunciado pergunta especificamente pela definição de colite aguda grave, que o capítulo dá duas vezes como 'seis ou mais' e que coincide com a tabela, de modo que a resposta 6 é única. Distratores fora da tolerância."
+    },
+    {
+      "key": "budesonida_colite_esquerda",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 771 (sem resposta ou intolerância ao 5-ASA oral e retal na colite esquerda: budesonida MMX 9 mg/dia; prednisona 40-60 mg para quem não responde ou tem doença extensa; não trocar de formulação de 5-ASA) e confirmada na folha de destaques do ACG 2025, quadro Left-Sided Colitis ('Intolerant or nonresponsive? Oral budesonide MMX 9 mg/day for induction'). Problema de catálogo: em content/base/entities.json, 'hidrocortisona' é alias da entidade 'Corticoide intravenoso' no domínio medicamentos; na integração o distrator 'Hidrocortisona' seria resolvido para essa entidade e apareceria ao jogador como 'Corticoide intravenoso' numa pergunta sobre corticoide oral. Troquei o distrator por 'Prednisolona', que não colide com nenhuma entidade e continua claramente errado (não é formulação de liberação colônica).",
+      "patch": {
+        "distractors": ["Prednisona", "Prednisolona", "Dexametasona"]
+      }
+    },
+    {
+      "key": "corticodependencia_limiar_prednisona",
+      "verdict": "approve",
+      "note": "Confere com p. 771, fim da seção Glucocorticoids (Topical, Oral): impossibilidade de reduzir, em 3 meses e sem recidiva, para menos de 10 mg/dia de prednisona ou equivalente define corticodependência e pede escalonamento para manutenção de longo prazo. Enunciado amarrado ao prazo e à droga; valor exato; distratores fora da tolerância."
+    },
+    {
+      "key": "corticoide_iv_colite_aguda_grave",
+      "verdict": "approve",
+      "note": "Confere com p. 765 (Key Concepts: corticoide IV é a primeira linha na crise grave que exige internação), p. 771 (5-ASA não é útil na doença grave) e p. 773 (corticoide IV é a base do tratamento; sem resposta em 3-5 dias, infliximabe ou ciclosporina; metilprednisolona 60 mg/dia ou hidrocortisona 100 mg 3-4x/dia). Folha de destaques do ACG 2025 aberta e confirma a indução com metilprednisolona 60 mg/dia ou hidrocortisona 100 mg 3-4x/dia e o resgate com infliximabe ou ciclosporina. Observações que não mudam o veredito: (1) o ACG 2025 fala em falha 'by day 3', e a explicação traz '3 a 5 dias' do livro, o que é compatível; (2) os aliases 'hidrocortisona' e 'metilprednisolona' já pertencem à entidade-base 'Corticoide intravenoso', portanto não há conflito."
+    },
+    {
+      "key": "dose_metilprednisolona_colite_grave",
+      "verdict": "fix",
+      "note": "Confere com p. 773 (revisão sistemática de 32 estudos, 1.948 adultos: sem benefício acima de 60 mg/dia, em uma ou mais infusões; recomendação de metilprednisolona 60 mg/dia ou hidrocortisona 100 mg 3-4x/dia) e com a folha de destaques do ACG 2025 ('Methylprednisolone (60 mg/day)'). Valor exato e resposta única. Retirei da explicação a frase 'doses em pulso não têm lugar aqui', que não está no capítulo nem na diretriz aberta.",
+      "patch": {
+        "explanation": "Revisão sistemática com quase 2.000 adultos não mostrou vantagem de doses acima de 60 mg por dia, e a dose pode ser dada em uma ou mais infusões sem mudança de eficácia. Por isso a recomendação é metilprednisolona 60 mg por dia ou hidrocortisona 100 mg três a quatro vezes por dia."
+      }
+    },
+    {
+      "key": "cmv_retossigmoidoscopia_colite_grave",
+      "verdict": "approve",
+      "note": "Confere com p. 773 (seção Severe/Fulminant Disease: na internação, pesquisar toxina de C. difficile e fazer retossigmoidoscopia flexível para avaliar gravidade e pesquisar CMV; infecção por C. difficile ou CMV deve ser tratada antes da indução com ciclosporina ou infliximabe). Como o enunciado já cita o C. difficile, a resposta é única. 'Na mucosa' é inferência razoável do autor (o livro diz apenas 'assay for CMV'). Distratores não defensáveis."
+    },
+    {
+      "key": "dose_ciclosporina_resgate",
+      "verdict": "approve",
+      "note": "Confere com p. 773-774 (primeiro ensaio com 4 mg/kg/dia; estudo de doses com resposta clínica e taxa de colectomia semelhantes com 2 mg/kg/dia, que é a dose recomendada; ensaio ciclosporina versus infliximabe com 2 mg/kg/dia). A p. 767 dá a faixa geral de infusão de 2-4 mg/kg/dia, mas o enunciado é específico o bastante (dose recomendada, comparada à do primeiro ensaio) para a resposta ser única. Ressalva menor: a seção começa na p. 773 e o dado está na p. 774, como citado."
+    },
+    {
+      "key": "vedolizumabe_apos_ciclosporina",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 773 (remissão com ciclosporina: transição para tiopurina ou vedolizumabe; remissão com infliximabe: manter infliximabe) e confirmada na folha de destaques do ACG 2025 ('Remission with cyclosporine: suggest maintenance with thiopurines OR vedolizumab'). Dois ajustes: (1) o enunciado atribuía a recomendação também à AGA; o livro diz isso, mas a diretriz da AGA aberta (2024) exclui do escopo o paciente internado com colite aguda grave e não pude confirmar a atribuição, então deixei só o ACG, que foi conferido; (2) a explicação dizia que adalimumabe, golimumabe e ustequinumabe 'não têm dados nem recomendação no cenário da colite aguda grave', mas a p. 774 diz isso sobre o uso como resgate e inclui o próprio vedolizumabe na lista; reescrevi para não distorcer.",
+      "patch": {
+        "stem": "Paciente com colite ulcerativa aguda grave refratária ao corticoide entra em remissão com ciclosporina. Para manter a remissão, a diretriz do ACG recomenda a transição para uma tiopurina ou para qual agente biológico?",
+        "explanation": "A ciclosporina é ponte, não manutenção: obtida a remissão, faz-se a transição para tiopurina ou vedolizumabe. Quem entra em remissão com infliximabe, ao contrário, continua com o próprio infliximabe. Adalimumabe, golimumabe e ustequinumabe não fazem parte dessa recomendação de transição."
+      }
+    },
+    {
+      "key": "metotrexato_manutencao_rcu",
+      "verdict": "fix",
+      "note": "Confere com p. 767 (metotrexato administrado uma vez por semana) e p. 775 (não superior ao placebo na manutenção em dois ensaios randomizados, entre eles o MERIT-UC; AGA não recomenda monoterapia; tiopurinas superiores a placebo e 5-ASA). Recomendação 7 da AGA Living Guideline 2024 aberta e confirmada (sugere contra metotrexato em monoterapia para indução ou manutenção); a folha do ACG 2025 diz o mesmo. Resposta única; distratores não defensáveis. Correção apenas de referência: o locator cita a seção Methotrexate, que está na p. 767, fora da página citada.",
+      "patch": {
+        "pages": "767-775"
+      }
+    }
+  ]
+}

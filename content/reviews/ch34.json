@@ -1,0 +1,103 @@
+{
+  "chapter": 34,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch34.txt (pp. 587-600 lidas por inteiro; lista de referências não lida). A ferramenta Read não conseguiu renderizar .book/pdf/ch34.pdf (pdftoppm ausente), de modo que as Tabelas 34.4, 34.5 e 34.6 e a Fig. 34.4 foram conferidas apenas pela extração de texto, que traz o conteúdo delas por inteiro; as imagens não foram vistas. O lote não cita diretriz e nenhuma foi aberta nesta revisão. Rótulos de resposta e distratores comparados com content/base/entities.json e com os outros lotes, para evitar duas entidades de catálogo para o mesmo conceito.",
+  "items": [
+    {
+      "key": "gist_celula_de_origem",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 587 (Introduction: os GIST nascem das células intersticiais de Cajal, células marca-passo situadas na camada muscular). Enunciado com resposta única; nenhum distrator defensável. Correção só de catálogo: o lote do cap. 2 já criou em 'termos' a entidade 'Célula intersticial de Cajal'; alinhei o rótulo para não haver duas entidades do mesmo conceito. Atenção do dono: a questão é praticamente a mesma de ch02/celula_origem_gist (mesma resposta, mesmo gancho de marca-passo e origem do GIST); as duas no banco ficam redundantes. A parte da explicação sobre células enterocromafins e de Schwann não vem do capítulo, mas serve apenas para descartar distratores.",
+      "patch": {
+        "answer": "Célula intersticial de Cajal",
+        "aliases": ["células intersticiais de Cajal", "célula de Cajal", "células de Cajal", "interstitial cells of Cajal", "ICC", "Cajal"]
+      }
+    },
+    {
+      "key": "gist_kit_exon_melhor_resposta",
+      "verdict": "approve",
+      "note": "Confere com p. 587, seção Histology and Molecular Biology: mutação no éxon 11 dá a resposta mais longa ao imatinibe e melhor sobrevida; éxon 9, resposta mais curta e pior sobrevida na doença avançada; éxons 18, 12 e 14 são os de PDGFRA. Valor exato, distratores fora de dúvida."
+    },
+    {
+      "key": "gist_selvagem_sdh",
+      "verdict": "approve",
+      "note": "Confere com pp. 587-588: sem mutação de KIT ou PDGFRA, recomenda-se imuno-histoquímica para SDH; ausência de coloração indica possível mutação de SDH, que sugere condição hereditária e pede aconselhamento genético; Carney-Stratakis com mutação germinativa de SDH (p. 588). Enunciado restrito a 'complexo enzimático do ciclo de Krebs', resposta única. Observações menores, sem exigir correção: o domínio é 'genes' embora o enunciado peça um complexo enzimático, e os três distratores (NF1, BRAF, MEN1) não são enzimas, o que os torna fáceis de eliminar para quem comprar alternativas."
+    },
+    {
+      "key": "gist_alto_risco_tamanho",
+      "verdict": "fix",
+      "note": "O número 10 cm confere com a p. 588 (Clinical Presentation: alto risco se >10 cm com qualquer índice mitótico, >5 cm com >5 mitoses/50 CGA, ou ruptura). Problema: o capítulo resume a classificação modificada do NIH (Joensuu) sem o critério de localização; na classificação original, um GIST não gástrico de 5,1 a 10 cm já é de alto risco mesmo com 5 mitoses ou menos. Um coloproctologista pensando em GIST de reto poderia responder 5 cm com razão, e o distrator 5 fica defensável. Restringi o enunciado para 'qualquer que seja a localização e o índice mitótico', condição em que 10 cm é correto tanto pelo livro quanto pela classificação original, e tirei da explicação a frase que afirmava que 5 cm só vale com mitose elevada, deixando o resumo atribuído ao livro.",
+      "patch": {
+        "stem": "Pela classificação modificada do NIH, um GIST não roto é considerado de alto risco, qualquer que seja a sua localização e o seu índice mitótico, quando o maior diâmetro ultrapassa quantos centímetros?",
+        "explanation": "No resumo do livro-texto da ASCRS, são de alto risco o GIST maior que 10 cm com qualquer índice mitótico, o maior que 5 cm com mais de 5 mitoses por 50 campos de grande aumento e o que sofreu ruptura. Tamanhos menores só entram no alto risco quando somados a outro fator, e por isso 2 e 5 cm não servem como corte isolado."
+      }
+    },
+    {
+      "key": "gist_metastase_sitio",
+      "verdict": "approve",
+      "note": "Confere com p. 588 (cerca de 20% com metástases ao diagnóstico; fígado, depois cavidade peritoneal; pulmão, osso e linfonodos são raros) e p. 589 (linfadenectomia desnecessária). Resposta única; rótulos 'Fígado', 'Pulmão' e 'Osso' já existem no catálogo de anatomia."
+    },
+    {
+      "key": "gist_reto_neoadjuvancia",
+      "verdict": "approve",
+      "note": "Confere com p. 589, Medical Therapy: imatinibe é a primeira linha e é recomendado em neoadjuvância para reduzir o tumor e limitar a ressecção; séries de GIST retal com preservação esfincteriana; p. 590: sunitinibe e regorafenibe para resistentes ou intolerantes. Resposta única, distratores não defensáveis. Atenção do dono: é quase a mesma questão de ch20/gist_anorretal_neoadjuvancia (mesma resposta 'Imatinibe', mesmo cenário de GIST anorretal volumoso para preservar esfíncter); redundância entre capítulos."
+    },
+    {
+      "key": "gist_adjuvancia_duracao",
+      "verdict": "approve",
+      "note": "Confere com p. 590: pacientes com risco elevado de recidiva devem receber pelo menos 3 anos de imatinibe; ensaio escandinavo-alemão (3 vs 1 ano, melhor SLR e SG), Z9001 com 1 ano contra placebo, EORTC com 2 anos, PERSIST-5 de braço único. Enunciado com 'no mínimo' fecha a resposta em 3."
+    },
+    {
+      "key": "carcinoide_sintoma_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 592, Carcinoid Syndrome: rubor é o sintoma mais comum, em até 85%, na face ou no corpo todo, atribuído à calicreína; sintomas abdominais (diarreia aquosa e cólicas) em até 80%, por serotonina. Resposta única; diarreia é o distrator mais tentador e está claramente em segundo lugar."
+    },
+    {
+      "key": "carcinoide_coracao_esquerdo",
+      "verdict": "approve",
+      "note": "Confere com p. 592: o excesso de serotonina leva a insuficiência cardíaca direita, estenose tricúspide e pulmonar e fibrose do ventrículo direito; o lado esquerdo é poupado porque os pulmões inativam a serotonina. O distrator 'Fígado' é tentador (metaboliza a serotonina, p. 591), mas o enunciado pede o órgão que protege o coração esquerdo, e a explicação desfaz a confusão. Detalhe: o enunciado cita a 'valva pulmonar', o que dá uma pista leve, sem entregar a resposta."
+    },
+    {
+      "key": "net_reto_tamanho_radical",
+      "verdict": "fix",
+      "note": "O valor 2 cm confere com os Key Concepts (p. 587), a Tabela 34.4 (p. 594: <1 cm endoscópica ou local; 1-1,9 cm local ou proctectomia; >2 cm proctectomia), a Fig. 34.4 e a p. 596. Resposta única. Corrigi apenas a explicação: a primeira frase estava truncada (lia-se que os tumores maiores que 2 cm 'têm linfonodo suspeito') e trocava 'invasão da muscular própria', que é o que a p. 596 diz, por uma paráfrase vaga. Observação: o próprio capítulo é pouco coerente quanto ao T2 (a p. 595 admite excisão transanal de T2 de 1 a 2 cm, a p. 596 lista invasão da muscular própria entre as indicações de ressecção radical); a questão não depende disso, pois pergunta só o corte de tamanho. Tabela e figura conferidas pela extração de texto, sem ver a imagem.",
+      "patch": {
+        "explanation": "Tumores neuroendócrinos de reto maiores que 2 cm pedem ressecção radical com linfadenectomia, pelos mesmos princípios oncológicos do adenocarcinoma; a mesma conduta vale para os que têm linfonodo suspeito ou histologia adversa. Abaixo de 1 cm, a ressecção endoscópica ou local basta; entre 1 e 2 cm a conduta é controversa e depende do estadiamento."
+      }
+    },
+    {
+      "key": "net_metastatico_primeira_linha",
+      "verdict": "fix",
+      "note": "Confere com p. 596: análogos da somatostatina (octreotida, lanreotida, pasireotida) são o tratamento clínico primário dos NET metastáticos funcionantes e não funcionantes, até 80% com receptores, controle de sintomas e possível efeito antiproliferativo; interferon com 12% de resposta; quimioterapia reservada a quem esgotou opções; anti-histamínicos para o rubor. Correção de catálogo: os aliases 'octreotida' e 'octreotide' colidem com a entidade 'Octreotida', que já existe em 'medicamentos' (caps. 54 e 62, e distrator neste mesmo lote); como o enunciado pede a classe, tirei dos aliases os nomes dos fármacos individuais.",
+      "patch": {
+        "aliases": ["análogo da somatostatina", "análogos de somatostatina", "somatostatin analogs", "somatostatin analogues", "SSA"]
+      }
+    },
+    {
+      "key": "net_metastase_hepatica_irrigacao",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas pp. 596-597: as metástases de carcinoide recebem a maior parte do sangue da artéria hepática, daí o papel da quimioembolização; pacientes com tumores grandes ou refratários à somatostatina têm melhora sintomática de curto prazo. Resposta única, distratores não defensáveis. Corrigi a explicação: a afirmação de que o parênquima normal depende mais da veia porta e de que a oclusão arterial é seletiva não está no capítulo (veio de memória, embora seja correta); o guia pede só o que o capítulo sustenta.",
+      "patch": {
+        "explanation": "As metástases hepáticas de tumor carcinoide recebem a maior parte do seu sangue pela artéria hepática, e é por essa via que a quimioembolização as atinge. Pacientes com tumores grandes ou refratários aos análogos da somatostatina costumam ter melhora sintomática importante, ainda que de curto prazo. A veia porta e as veias hepáticas não são a via de nutrição dessas lesões."
+      }
+    },
+    {
+      "key": "linfoma_colorretal_sitio",
+      "verdict": "approve",
+      "note": "Confere com p. 598, Incidence and Distribution: o ceco é o sítio colorretal mais acometido (73%), seguido do reto; extensão ao íleo terminal como sinal de imagem (p. 598, Diagnostic Tests). Resposta única; rótulos já existentes no catálogo de anatomia."
+    },
+    {
+      "key": "linfoma_colorretal_subtipo",
+      "verdict": "approve",
+      "note": "Confere com p. 598, Histology: o subtipo mais comum de LNH colorretal é o difuso de grandes células B. A Tabela 34.5 trata dos linfomas gastrointestinais em geral e empata zona marginal extranodal e DLBCL em cerca de 45% cada; o enunciado restringe a cólon e reto e nenhum distrator é o linfoma MALT, de modo que não há alternativa defensável. Manto como acometimento secundário confere com a p. 600. Tabela conferida pela extração de texto."
+    },
+    {
+      "key": "linfoma_colorretal_estadio_iie",
+      "verdict": "approve",
+      "note": "Confere com pp. 599-600: sem linfonodo regional é IE (14-24%); com linfonodos regionais é IIE (62-86%), o que justifica a linfadenectomia ampla; Tabela 34.6 para os estádios III, IV e o sufixo E. O enunciado nomeia o sistema e exclui doença à distância e medular, fechando a resposta. Tabela conferida pela extração de texto."
+    },
+    {
+      "key": "linfoma_colorretal_quimioterapia",
+      "verdict": "approve",
+      "note": "Confere com p. 600: após a ressecção, três a seis ciclos de CHOP (ciclofosfamida, doxorrubicina, vincristina e prednisolona), com ou sem rituximabe; seis ciclos completos no DLBCL irressecável ou no paciente sem condição cirúrgica. O 'com ou sem rituximabe' do enunciado e o alias R-CHOP cobrem a prática atual. A caracterização dos distratores (ABVD, FOLFOX, BEP) não vem do capítulo, mas serve só para descartá-los."
+    }
+  ]
+}

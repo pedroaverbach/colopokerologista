@@ -1,0 +1,94 @@
+{
+  "chapter": 8,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch08.txt (p. 141-152 lidas por inteiro, até o fim da seção Sexual Dysfunction). A Tabela 8.1 e a Fig. 8.1 foram conferidas na página 2 de .book/pdf/ch08.pdf (página impressa 142), renderizada com Ghostscript. A diretriz ASCRS/SAGES de recuperação otimizada foi aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347 (título, DOI 10.1097/DCR.0000000000002650 e recomendação 6 conferidos; li apenas a parte inicial do texto, que contém as recomendações).",
+  "items": [
+    {
+      "key": "complicacao_mais_frequente_colectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 141 e Tabela 8.1 (PDF p. 2): íleo prolongado 17,1%, sangramento/transfusão 10,3%, fístula e pneumonia 3,38%, infecção urinária 2,53%. Resposta única. Observação: na tabela, sepse (5,42%) vem antes das infecções de sítio cirúrgico, mas o texto da p. 141 diz 'ileus followed by bleeding and surgical site infections', e o enunciado segue o texto. A p. 146 fala em 12-17% para o íleo, discrepância interna do livro que não afeta a resposta."
+    },
+    {
+      "key": "clavien_dindo_obito",
+      "verdict": "approve",
+      "note": "Confere com p. 141: sete graus (I, II, IIIa, IIIb, IVa, IVb, V), grau V = morte do paciente. Resposta única; os distratores são graus em que o paciente sobrevive."
+    },
+    {
+      "key": "cessacao_tabagismo_semanas",
+      "verdict": "fix",
+      "note": "O número confere com p. 143 ('abstinence/interventions at 4 weeks before surgery reduces... wound infections to levels of nonsmokers'). Porém o 'já' do enunciado e a explicação afirmavam que 4 semanas é o menor intervalo com benefício demonstrado e que 1 ou 2 semanas não têm respaldo, o que o capítulo não diz. Retirei essas afirmações; o enunciado continua com resposta única por estar amarrado ao livro e ao desfecho 'níveis de não fumantes' (o programa de 6 a 8 semanas é descrito com outro desfecho, 31% para 5%).",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, ensaios randomizados mostraram que a abstinência do tabaco a partir de quantas semanas antes da operação reduz complicações como a infecção de ferida a níveis semelhantes aos de não fumantes?",
+        "explanation": "A abstinência a partir de 4 semanas antes da cirurgia trouxe as complicações de ferida para níveis de não fumantes em ensaios randomizados. Outro ensaio, com programa de cessação iniciado 6 a 8 semanas antes, reduziu as complicações de 31% para 5%. A cessação pré-operatória deve fazer parte de qualquer estratégia de redução de risco em cirurgia colorretal."
+      }
+    },
+    {
+      "key": "obstrucao_precoce_conduta_inicial",
+      "verdict": "fix",
+      "note": "Confere com p. 146: tratamento inicial geralmente não operatório com descompressão nasogástrica, sucesso de até 87%, risco de estrangulamento de 8-9%, reoperação mais arriscada após operação aberta. Sem alternativas, um especialista responderia corretamente 'tratamento conservador' ou 'tratamento não operatório', que não constavam dos aliases (e não existem como item próprio no catálogo); acrescentei. Os distratores continuam claramente errados.",
+      "patch": {
+        "aliases": [
+          "sonda nasogástrica",
+          "SNG",
+          "descompressão por sonda nasogástrica",
+          "descompressão gástrica",
+          "tratamento conservador com sonda nasogástrica",
+          "tratamento não operatório com sonda nasogástrica",
+          "tratamento conservador",
+          "tratamento não operatório",
+          "tratamento clínico com sonda nasogástrica",
+          "nasogastric decompression"
+        ]
+      }
+    },
+    {
+      "key": "sangramento_presacral_medida_inicial",
+      "verdict": "approve",
+      "note": "Confere com p. 147: controle inicial com 'packing', reanimação e, se persistir, sutura, tachinhas estéreis, 'rectus muscle welding' e agentes hemostáticos. Os distratores (ligadura arterial, embolização, clampeamento da aorta) não constam do algoritmo e não se aplicam a sangramento venoso; essa justificativa da explicação é conhecimento geral correto, não texto do livro. Ressalva menor: alguns responderiam 'compressão digital direta'; o alias 'tamponamento' cobre a ideia e o livro só nomeia o tamponamento com compressas."
+    },
+    {
+      "key": "sindrome_compartimental_pressao",
+      "verdict": "approve",
+      "note": "Confere com p. 147: acima de 20 mmHg o compartimento deve ser descomprimido rapidamente, em geral por laparotomia; disfunção de múltiplos órgãos e mortalidade próxima de 50%. Valor exato, distratores fora da tolerância (12 mmHg define hipertensão intra-abdominal, não a indicação de descompressão)."
+    },
+    {
+      "key": "tev_anticoagulacao_contraindicada",
+      "verdict": "approve",
+      "note": "Confere com p. 147, fim da seção Venous Thromboembolism: quando a anticoagulação é contraindicada, considerar filtro de veia cava inferior para prevenir embolia fatal. A palavra 'dispositivo' torna a resposta única. A frase sobre trombólise na explicação é conhecimento geral correto, não do livro."
+    },
+    {
+      "key": "preparo_intestinal_isc",
+      "verdict": "approve",
+      "note": "Confere com p. 148 (preparo mecânico combinado com antibióticos orais, recomendado pela ASER, citado como medida suplementar do pacote de prevenção). Diretriz aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347: recomendação 6, seção Preadmission, 'mechanical bowel preparation combined with preoperative oral antibiotics is typically recommended', recomendação forte, evidência moderada, 1B. Título e DOI conferem; a publicação on-line é de dezembro de 2022 e o fascículo impresso de janeiro de 2023, de modo que o ano 2023 é aceitável."
+    },
+    {
+      "key": "isc_organoespacial_drenagem",
+      "verdict": "approve",
+      "note": "Confere com p. 148: infecções incisionais profundas e de órgão/espaço podem ser drenadas por via percutânea guiada por imagem; reoperação para as não drenáveis; antibiótico isolado em geral não resolve; abertura da incisão é o tratamento da infecção superficial. O enunciado (paciente estável, sem peritonite, coleção única e acessível) afasta a relaparotomia. A resposta coincide com o rótulo já existente no catálogo."
+    },
+    {
+      "key": "stitch_pontos_pequenos",
+      "verdict": "approve",
+      "note": "Confere com p. 149: pontos pequenos de 5 mm de aponeurose a cada 5 mm, contra 1 cm a cada 1 cm; hérnia incisional 13% contra 21%. Valor exato; unidade explícita no enunciado."
+    },
+    {
+      "key": "insuficiencia_respiratoria_horas",
+      "verdict": "approve",
+      "note": "Confere com p. 149 (ventilação pós-operatória por mais de 48 horas ou reintubação; ventilação prolongada em 3,3-4,3%) e com a linha 'On ventilator greater than 48 hours' da Tabela 8.1 (3,35-4,31%), conferida no PDF."
+    },
+    {
+      "key": "retencao_urinaria_profilaxia",
+      "verdict": "approve",
+      "note": "Confere com p. 150: tansulosina 3 dias antes e 3 dias depois, retenção de 25% para 6,7%; sexo masculino e peridural torácica como fatores independentes; tratamento por cateterismo. Resposta única por estar amarrada ao estudo citado. Os comentários sobre finasterida e oxibutinina na explicação são conhecimento geral correto, não do livro. Ressalva: o enunciado se apoia em percentuais de uma série isolada, o que o guia pede para evitar, mas o que se testa é o medicamento."
+    },
+    {
+      "key": "nervos_ejaculacao",
+      "verdict": "approve",
+      "note": "Confere com p. 151: nervos hipogástricos, fibras simpáticas de T10-L2, descem pelo retroperitônio na altura do promontório, lesados na dissecção posterior da excisão total do mesorreto ou na secção da artéria mesentérica inferior, com disfunção ejaculatória. 'Plexo hipogástrico superior' (item separado do catálogo) seria a alternativa mais próxima, mas o enunciado pede 'nervos', o que mantém a resposta única."
+    },
+    {
+      "key": "nervos_erecao",
+      "verdict": "approve",
+      "note": "Confere com p. 151: nervi erigentes (esplâncnicos pélvicos), ramos anteriores de S2-S4, ereção, avulsão por tração do reto ou lesão junto às vesículas seminais e à próstata. O nervo pudendo também tem raízes S2-S4, mas o livro afirma que não costuma ser lesado na proctectomia e o enunciado descreve o mecanismo de lesão, de modo que o distrator não é defensável. A explicação evita corretamente a frase do livro 'enter the sacral plexus', que parece erro de revisão."
+    }
+  ]
+}

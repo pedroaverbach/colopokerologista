@@ -1,0 +1,86 @@
+{
+  "chapter": 57,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch57.txt (capítulo lido por inteiro, p. 979-991, sem a lista de referências). Nenhuma resposta depende de tabela. As páginas 987-990 foram relidas também no PDF do capítulo (.book/pdf/ch57.pdf, p. 9-12) por extração de texto; as imagens das figuras 57.6 e 57.7 não puderam ser renderizadas (pdftoppm ausente), de modo que as questões de ultrassonografia foram conferidas pelo texto e pelas legendas. Diretrizes abertas e lidas: IAPWG/classificação de Londres em https://pmc.ncbi.nlm.nih.gov/articles/PMC6923590/ ; diretriz ASCRS de incontinência fecal 2023 (Dis Colon Rectum 2023;66:647-661, DOI 10.1097/DCR.0000000000002776) no PDF da URL registrada no lote, que é um espelho de terceiros (bucket S3), não a página da ASCRS nem da revista; Tabela 1 e a seção da recomendação 5 foram lidas.",
+  "items": [
+    {
+      "key": "dissinergia_impulso_contracao",
+      "verdict": "approve",
+      "note": "Confere com p. 982, lista dos quatro tipos: tipo I = impulso adequado com contração paradoxal; II = impulso inadequado com contração paradoxal; III e IV = relaxamento ausente ou incompleto (<20%). O enunciado dá os dois eixos (propulsão adequada, contração paradoxal) e amarra à classificação em quatro tipos; resposta única. Os três distratores são os outros tipos, excluídos pelo próprio enunciado."
+    },
+    {
+      "key": "indice_defecacao_normal",
+      "verdict": "owner_review",
+      "note": "O livro diz exatamente 'defecation index (normal >= 1.2)' na p. 983, e o enunciado está amarrado ao livro-texto, com tolerância 0. Dois motivos para não aprovar direto: (1) o livro cita Rao 1998/1999 como fonte, e, pelo que o revisor lembra (não conferido nesta sessão), a literatura de Rao costuma dar > 1,5 como normal; é ponto de corte que varia entre fontes e pode ser erro de revisão do livro; (2) a explicação diz que o índice é 'mais útil que o gradiente retoanal', comparação que o livro não faz (ele diz apenas que o índice é simples e útil e que o gradiente negativo perde valor diagnóstico). Se o dono mantiver a questão, convém reescrever essa frase."
+    },
+    {
+      "key": "expulsao_balao_tempo_limite",
+      "verdict": "approve",
+      "note": "Confere com p. 985, seção Balloon Expulsion Test: balão de 50 mL de água morna, paciente sentado em privacidade, alterado se não expele ou leva mais de 1 minuto; especificidade alta e sensibilidade de 50%. Outros protocolos usam limites diferentes (a diretriz do IAPWG aberta não fixa valor de referência), mas o enunciado está amarrado ao livro-texto e os distratores (5, 10, 15 min) ficam longe de qualquer limite usado na prática."
+    },
+    {
+      "key": "rair_plexo_mediador",
+      "verdict": "approve",
+      "note": "Confere com p. 984: o reflexo é mediado pelo plexo mioentérico; ausente em Hirschsprung, neuropatias mioentéricas adquiridas e após reconstrução retal; repetir com volumes maiores no megarreto; difícil de detectar com pressão de repouso muito baixa. 'Plexo nervoso da parede intestinal' restringe a resposta; plexo submucoso é o único distrator intramural e não é o que o livro afirma."
+    },
+    {
+      "key": "reflexo_arco_sacral_manometria",
+      "verdict": "approve",
+      "note": "Confere com p. 982, seção Cough Reflex: contração reflexa do esfíncter externo com o aumento súbito da pressão intra-abdominal, avalia o arco reflexo sacral, preservado nas lesões acima do nível sacral e ausente na cauda equina e na neuropatia pudenda. O reflexo bulbocavernoso também testa o arco sacral, mas não é desencadeado por aumento da pressão abdominal nem faz parte da manometria; não é defensável para o enunciado."
+    },
+    {
+      "key": "zona_alta_pressao_definicao",
+      "verdict": "approve",
+      "note": "Confere com p. 982, seção Resting Pressure: zona de alta pressão = comprimento do canal anal com pressão acima de metade da máxima de repouso. Os distratores são outros parâmetros definidos na mesma página (pressão média, incremento de contração) e na p. 983 (gradiente retoanal), nenhum deles uma medida de comprimento. Os aliases 'canal anal funcional' e 'comprimento funcional do canal anal' não constam do livro, mas são sinônimos de uso corrente."
+    },
+    {
+      "key": "classificacao_funcao_anorretal",
+      "verdict": "approve",
+      "note": "Confere com p. 985, seção London Protocol and Criteria: quatro partes, achados maiores e menores/inconclusivos como na explicação. Diretriz aberta (PMC6923590) confirma título, as quatro partes e a hierarquia dos achados (hipertonia anal = menor; dissinergia = inconclusiva). O enunciado não contém a resposta. Ressalva pequena: o alias 'protocolo de Londres' designa o protocolo de exame, não a classificação; como alias tolerante, não muda o gabarito."
+    },
+    {
+      "key": "padrao_ouro_esfincter_incontinencia",
+      "verdict": "fix",
+      "note": "O livro sustenta a resposta (p. 986: 'Anal ultrasound is the gold standard'; p. 987: substituiu o mapeamento eletromiográfico). A diretriz ASCRS 2023 foi aberta: a recomendação 5 diz apenas que a ultrassonografia endoanal 'may be useful' para avaliar a anatomia esfincteriana ao planejar um reparo (condicional, evidência muito baixa) e o texto a chama de ferramenta útil e sensível; não usa 'padrão-ouro'. Ela reforça a indicação, não o rótulo. Amarrei o rótulo ao livro no enunciado e ajustei o locator da diretriz para dizer o que ela de fato afirma. Observação: a URL registrada é um espelho de terceiros do PDF, não fonte oficial.",
+      "patch": {
+        "stem": "Na investigação da incontinência fecal, qual exame o livro-texto da ASCRS considera o padrão-ouro para avaliar a anatomia dos esfíncteres anais, tendo substituído o mapeamento eletromiográfico na identificação de defeitos esfincterianos passíveis de reparo?",
+        "guideline": {
+          "key": "ascrs_incontinencia_fecal_2023",
+          "locator": "recomendação 5 (Tabela 1): pode ser útil para avaliar a anatomia esfincteriana ao planejar o reparo (condicional, evidência muito baixa); a diretriz não usa o termo padrão-ouro"
+        }
+      }
+    },
+    {
+      "key": "us_canal_anal_alto_ferradura",
+      "verdict": "approve",
+      "note": "Confere com p. 987, seção Interpretation: o canal anal alto é identificado pelo aspecto hiperecoico em ferradura do puborretal; no canal médio, anéis íntegros do esfíncter interno (hipoecoico) e externo (hiperecoico); no distal, só o externo. O esfíncter externo é o distrator mais tentador, mas forma anel completo, não ferradura. Imagem da Fig. 57.6 não visualizada; legenda conferida."
+    },
+    {
+      "key": "us_anel_hipoecoico",
+      "verdict": "approve",
+      "note": "Confere com p. 986 (músculo liso do esfíncter interno, rico em água, hipoecoico; externo e puborretal hiperecoicos) e p. 987 (anel do interno no canal médio, ausente no distal). O enunciado dá duas pistas convergentes (hipoecoico e desaparece no canal distal); resposta única. Imagem da Fig. 57.7 não visualizada; legenda conferida."
+    },
+    {
+      "key": "oxford_prolapso_externo",
+      "verdict": "approve",
+      "note": "Confere com p. 989, seção Intussusception/Prolapse: cinco graus; I e II não descem ao canal anal, III e IV descem sem exteriorizar, V protrui pelo ânus; graus crescentes associam-se a mais incontinência, não a mais constipação. Resposta única pela descrição 'ultrapassa o ânus'."
+    },
+    {
+      "key": "descida_perineal_anormal",
+      "verdict": "approve",
+      "note": "Confere com p. 990, seção Pelvic Floor Descent: descida habitual menor que 3 cm, medida pela junção anorretal; anormal acima de 3,5 cm, por esforço crônico e constipação. O número é exatamente o do livro e o enunciado já informa os 3 cm, o que afasta essa resposta. Ressalva: o ponto de corte varia entre fontes (3, 3,5 ou 4 cm) e a tolerância é 0, de modo que a questão depende do valor específico do livro; por isso está corretamente amarrada a 'segundo o livro-texto da ASCRS'."
+    },
+    {
+      "key": "linha_referencia_assoalho_pelvico",
+      "verdict": "approve",
+      "note": "Confere com p. 988, seção Normal Evaluation: linha pubococcígea, entre o púbis e a ponta do cóccix, definição padrão do assoalho pélvico; o prolapso é definido pela descida dos órgãos abaixo dela; esforço sem evacuar o contraste. O enunciado descreve os dois pontos de referência, o que exclui as linhas H, M e médio-púbica."
+    },
+    {
+      "key": "us_dinamico_gel_retal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 991, seção Echodefecography (ultrassonografia 3D dinâmica com gel no reto, decúbito lateral esquerdo, três varreduras). O enunciado é unívoco. A explicação, porém, afirmava dois pontos que a seção não traz: que o exame 'usa a sonda endoanal tridimensional' e que a terceira varredura 'demonstra as alterações anatômicas' (o livro só diz que ela é feita em repouso/esforço/repouso com gel). Reescrevi a explicação para ficar no que o capítulo sustenta.",
+      "patch": {
+        "explanation": "A ecodefecografia é uma ultrassonografia tridimensional dinâmica feita após enema, em decúbito lateral esquerdo. A primeira varredura, em repouso e sem gel, avalia a integridade anatômica dos esfíncteres; a segunda, em repouso, esforço e repouso, ainda sem gel, mostra o relaxamento muscular e identifica anismo; a terceira repete a sequência com gel no reto. Detecta as mesmas disfunções anorretais da defecografia, sem radiação. A ultrassonografia transperineal usa transdutor convexo apoiado no períneo, e a defecorressonância é feita em decúbito dorsal."
+      }
+    }
+  ]
+}

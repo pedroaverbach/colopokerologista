@@ -1,0 +1,90 @@
+{
+  "chapter": 24,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch24.txt (pp. 429-447, sem a lista de referências) e cada questão conferida contra as páginas citadas. Tabelas 24.4 (p. 434), 24.5 (p. 435) e 24.7 (p. 443) conferidas em imagem das páginas 6, 7 e 15 de .book/pdf/ch24.pdf (renderizadas com Ghostscript, pois a leitura direta do PDF falhou); Tabela 24.2 (p. 433) conferida só no texto extraído, que está íntegro. Rótulos dos domínios fechados tnm_t e tnm_n conferidos em content/base/entities.json. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "crm_positiva_distancia_fascia",
+      "verdict": "approve",
+      "note": "Confere com pp. 438-439: a margem circunferencial é a menor distância do tumor à fáscia mesorretal e é positiva quando o tumor chega a 1 mm ou menos dela. O enunciado diz 'igual ou inferior', como o livro. A p. 442 fala em margem 'ameaçada (<1 mm)' no grupo 'Ugly', o que não muda o ponto de corte de 1 mm. Distratores 2, 5 e 10 mm fora do corte."
+    },
+    {
+      "key": "erus_t1_t2_excisao_local",
+      "verdict": "approve",
+      "note": "Confere com p. 438 (principal uso do ERUS é diferenciar T1 de T2; deve ser feito se excisão local é cogitada; limitação maior é não definir a fáscia mesorretal) e com Key Concepts, p. 429 (operador-dependente, menos usado, mantido para tumores precoces). As características do enunciado excluem a ressonância; resposta única. Distratores não defensáveis."
+    },
+    {
+      "key": "depositos_tumorais_sem_linfonodo",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 24.4 (p. 434, vista em imagem): N1c = nenhum linfonodo positivo, com depósitos tumorais; nota das categorias N: nódulos sem tecido linfonodal ou estruturas vasculares/neurais são depósitos tumorais (N1c), e o número de depósitos não altera a designação nem se soma aos linfonodos positivos. Rótulos N1c, N0, N1a e N1b existem no domínio tnm_n."
+    },
+    {
+      "key": "perfuracao_tumoral_serosa_categoria_t",
+      "verdict": "approve",
+      "note": "Confere com a nota 'T categories' da Tabela 24.4 (p. 434, vista em imagem): tumor perfurado com células em continuidade com a superfície serosa através da inflamação é T4a; T4b fica para invasão ou aderência direta a órgãos adjacentes. O enunciado exclui invasão de órgãos, logo T4b não é defensável. Rótulos existem no domínio tnm_t."
+    },
+    {
+      "key": "estadio_metastase_peritoneal",
+      "verdict": "fix",
+      "note": "Resposta sustentada pelas Tabelas 24.4 (M1c = metástase peritoneal com ou sem outros órgãos; M1a exige ausência de metástase peritoneal) e 24.5 (estádio IVC = M1c), pp. 434-435, vistas em imagem. Correção: retirei o alias 'M1c', que é a categoria M e não o estádio pedido no enunciado; mantê-lo aceitaria como certa uma resposta de outro tipo e poderia colidir com uma futura entidade da categoria M.",
+      "patch": {
+        "aliases": ["estádio IVC", "estágio IVC", "IVC", "stage IVC", "estadio 4C", "estádio 4C", "AJCC IVC"]
+      }
+    },
+    {
+      "key": "prefixo_estadiamento_pos_neoadjuvancia",
+      "verdict": "approve",
+      "note": "Confere com p. 433, seção TNM Staging: 'c' para o estádio clínico, 'p' para o histológico pós-operatório e 'yp' para o histológico após neoadjuvância. O enunciado pede estadiamento histológico na peça após neoadjuvância, o que exclui 'yc' (clínico) e 'p'. O prefixo 'yc' não aparece no capítulo, mas serve como distrator claramente errado."
+    },
+    {
+      "key": "marco_imagem_limite_reto_sigmoide",
+      "verdict": "approve",
+      "note": "Confere com p. 433 (consenso Delphi internacional adota o 'sigmoid takeoff' visto na imagem seccional, em lugar da medida do examinador) e com a Tabela 24.2 (decolagem do sigmoide = fim do mesorreto, vista como angulação aguda). O promontório sacral também é critério de imagem, mas o enunciado amarra ao consenso Delphi, ao término do mesorreto e à angulação, o que o exclui. Ressalva menor: 'Decolagem do sigmoide' é tradução pouco usada; os aliases em inglês cobrem o termo corrente."
+    },
+    {
+      "key": "exame_antes_da_tatuagem_retal",
+      "verdict": "approve",
+      "note": "Confere com p. 436, seção Tumor Localization: a tatuagem pode alterar o aspecto da parede retal na RM e causar linfonodomegalia reacional, com superestadiamento à RM; se o tumor não foi tatuado no diagnóstico, o ideal é fazer RM e TC de estadiamento antes da tinta. O livro cita RM e TC; o enunciado pede o exame 'locorregional', o que restringe à RM (a explicação menciona a TC). O ultrassom endorretal é o distrator mais próximo, mas o livro atribui o superestadiamento à RM e a define como método recomendado de estadiamento locorregional (p. 438)."
+    },
+    {
+      "key": "cea_corte_prognostico",
+      "verdict": "approve",
+      "note": "Confere com p. 436, seção Blood Work: CEA < 5 ng/mL tem melhor prognóstico, estádio por estádio, do que CEA >= 5 ng/mL; falha de normalização após ressecção sugere doença residual ou metastática; elevação no seguimento sugere recidiva. Valor exato, distratores fora do corte."
+    },
+    {
+      "key": "pet_falso_negativo_histologia",
+      "verdict": "approve",
+      "note": "Confere com p. 437, seção PET-CT: falso-negativos em tumores mucinosos pela baixa relação célula/volume tumoral e em lesões < 10 mm; falso-positivos em inflamação, adenomas e necrose pós-radioterapia; indicações restritas listadas. Um especialista poderia pensar em células em anel de sinete, mas o mecanismo descrito no enunciado aponta para o mucinoso e o anel de sinete não está entre os distratores."
+    },
+    {
+      "key": "subclasse_t3_esmo_profundidade",
+      "verdict": "approve",
+      "note": "Confere com p. 439: subclassificação da ESMO pela profundidade além da muscular própria até a borda externa do tumor, T3a < 1 mm, T3b 1-5 mm, T3c 6-15 mm, T3d > 15 mm; 3 mm cai em T3b sem ambiguidade de limite. Grupo de bom prognóstico (T1-T3a/b, N0, sem EMVI, margem livre) confere com p. 442."
+    },
+    {
+      "key": "mrtrg_fibrose_densa",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 24.7 (p. 443, vista em imagem): grau 2 = boa resposta, fibrose densa sem tumor residual evidente; graus 1, 3, 4 e 5 como na explicação. Legendas das Figs. 24.6e, 24.7c e 24.11b descrevem o sinal acentuadamente escuro em T2 por fibrose como grau 2. O escore patológico de 0 a 3 confere com a Tabela 24.9 (p. 445). A tabela grafa 'mTRG2', coberto pelos aliases."
+    },
+    {
+      "key": "emvi_rm_quimioterapia",
+      "verdict": "fix",
+      "note": "Resposta sustentada pela p. 446: EMVI = tumor na microvasculatura além da muscular própria; a EMVI vista na RM prediz metástases sincrônicas e risco quatro vezes maior de metástases metacrônicas em um ano, e faz considerar quimioterapia mesmo em T1/T2. Correção na explicação: o livro diz 'independentemente do estado linfonodal e da profundidade de invasão' a respeito da EMVI confirmada na histologia e de recidiva local e sobrevida, não das metástases detectadas por RM; reescrevi para não misturar as duas afirmações.",
+      "patch": {
+        "explanation": "A invasão vascular extramural vista na ressonância é interpretada como sinal de embolização tumoral para a circulação sistêmica: prediz metástases sincrônicas e um risco cerca de quatro vezes maior de metástases metacrônicas no primeiro ano. Quando confirmada na histologia, associa-se a mais recidiva local e a menor sobrevida, qualquer que seja o estado linfonodal ou a profundidade de invasão. A detecção por ressonância é muito específica e pouco sensível. Invasão perineural e brotamento tumoral são achados histológicos, não de imagem, e o linfonodo de parede pélvica lateral relaciona-se à recidiva local do tumor distal."
+      }
+    },
+    {
+      "key": "minimo_linfonodos_estadiamento",
+      "verdict": "approve",
+      "note": "Confere com p. 445, seção Lymph Node Positivity and Ratio (mínimo aceitável de 12 linfonodos para estadiamento acurado; menos linfonodos com idade, tumor de reto e neoadjuvância; mais em tumores MSI-H) e com p. 444 (>= 12 linfonodos como medida de desempenho do NAPRC). Valor exato."
+    },
+    {
+      "key": "colonoscopia_incompleta_exame_escolha",
+      "verdict": "fix",
+      "note": "Resposta sustentada pela p. 431: a colonografia por TC é o procedimento de escolha na colonoscopia incompleta por limitação técnica ou lesão obstrutiva, com resolução melhor que a do enema contrastado. Porém, sem alternativas, um especialista pode responder com acerto 'repetir a colonoscopia' (outro examinador, outro aparelho), e a cápsula de cólon, usada na prática justamente após colonoscopia incompleta, ficava defensável como distrator. Restringi o enunciado a exame radiológico e amarrei ao livro.",
+      "patch": {
+        "stem": "Colonoscopia de rastreamento interrompida no cólon transverso por dificuldade técnica, sem lesão encontrada até ali. Segundo o livro-texto da ASCRS, qual é o exame radiológico de escolha para avaliar o cólon que não foi examinado?"
+      }
+    }
+  ]
+}

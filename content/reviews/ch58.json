@@ -1,0 +1,91 @@
+{
+  "chapter": 58,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch58.txt (p. 995-1003, sem as referências) e cada questão conferida contra as páginas citadas. A Tabela 58.1 foi conferida pela extração de texto, que está completa e legível; o PDF (.book/pdf/ch58.pdf) não pôde ser renderizado neste ambiente (pdftoppm ausente), de modo que tabela e figuras não foram vistas como imagem. Diretriz AGA/ACG de 2023 sobre constipação idiopática crônica aberta em texto integral pelo conector PubMed (PMC10542656, https://pmc.ncbi.nlm.nih.gov/articles/PMC10542656/, DOI 10.1053/j.gastro.2023.03.214): lidas as Recomendações 2 (polietilenoglicol, forte), 4 (lactulose, condicional) e 7 (lubiprostona, condicional) e a seção Lubiprostone. Constatado no PubMed que existe diretriz da ASCRS de 2024 sobre constipação crônica (PMID 39250791, DOI 10.1097/DCR.0000000000003430), que substitui a de 2016 citada pelo livro; não há texto integral no PMC nem resumo, e ela não foi aberta.",
+  "items": [
+    {
+      "key": "roma_iv_sii_constipacao",
+      "verdict": "approve",
+      "note": "Confere com p. 995 (quatro subtipos de Roma IV) e Tabela 58.1, p. 996: dor ao menos 1 dia por semana ligada a dois de três itens e Bristol 1-2 em pelo menos 25% definem SII-C; na constipação funcional a dor é ausente, não predominante ou menor que 1 dia por semana. O enunciado afasta opioide e não traz exames de evacuação, o que exclui os outros subtipos. Resposta única."
+    },
+    {
+      "key": "roma_iv_disturbio_defecacao_testes",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 58.1, p. 996: evacuação retal prejudicada em dois dos três exames (expulsão do balão, manometria ou EMG de superfície, defecografia sem lesão estrutural). Resposta única e exata. Ressalva menor: o distrator 4 é impossível, já que o enunciado fala em três exames; não é defensável, mas não engana ninguém. A frase da explicação sobre discordância entre testes apoia-se na ref. 21, citada na p. 998 em outro contexto; é aceitável."
+    },
+    {
+      "key": "marcadores_retidos_dia_5",
+      "verdict": "fix",
+      "note": "O número confere com p. 997: cápsula única, mais de cinco marcadores (20%) retidos no dia 5. A última frase da explicação (o exame serve mais para identificar trânsito normal do que para prever sucesso cirúrgico) vem da p. 1000, não da página citada; ampliei a citação. Sem mudança de conteúdo.",
+      "patch": {
+        "pages": "997-1000",
+        "locator": "seção Diagnostic Testing e Fig. 58.1 (p. 997); seção Abdominal Colectomy, primeiro parágrafo (p. 1000)"
+      }
+    },
+    {
+      "key": "manometria_colonica_neuropatia_miopatia",
+      "verdict": "approve",
+      "note": "Confere com p. 997-998: padrão em pediatria, atividade pressórica intraluminal de cólon e reto, cateter pelo ânus até a junção ileocecal, invasiva e pouco disponível, ajuda a selecionar candidatos à cirurgia ao distinguir neuropatia de miopatia. Resposta única; a cápsula de pH e pressão também mede atividade motora, mas não usa cateter, e o enunciado exclui."
+    },
+    {
+      "key": "defecografia_rm_decubito",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 998 (decúbito dorsal, melhor para prolapso de órgãos pélvicos e marcos ósseos). Problema de catálogo: em content/base/entities.json a entidade genérica \"Defecografia\" (ex_defecografia, mesmo domínio exames) já tem o alias \"defecorressonância\"; o mesmo texto como alias desta resposta faz um termo apontar para duas entidades. Retirei o alias colidente e mantive os demais. Para o dono: o ideal é tirar \"defecorressonância\" da entidade genérica na base, o que este parecer não pode fazer. Ressalva menor: dois distratores (ultrassonografia endoanal e manometria anorretal) não são modalidades de defecografia, de modo que, com alternativas abertas, a escolha fica binária; nenhum é defensável.",
+      "patch": {
+        "aliases": ["defeco-RM", "defecografia por RM", "defecografia por ressonância", "ressonância magnética dinâmica do assoalho pélvico", "defecorressonância magnética", "MRI defecography", "MR defecography"]
+      }
+    },
+    {
+      "key": "peg_superior_lactulose",
+      "verdict": "approve",
+      "note": "Confere com p. 998: revisão Cochrane de dez ensaios, polietilenoglicol superior à lactulose em frequência, consistência e dor abdominal; sorbitol com efeito semelhante ao da lactulose; docusato inferior ao psyllium. Diretriz AGA/ACG 2023 aberta e conferida: Recomendação 2, polietilenoglicol, forte, certeza moderada; Recomendação 4, lactulose, condicional, certeza muito baixa. Resposta única."
+    },
+    {
+      "key": "melanose_colica_lipofuscina",
+      "verdict": "approve",
+      "note": "Confere com p. 998: pigmento acastanhado em poucos meses de uso regular, relacionado à lipofuscina liberada na apoptose e contida em macrófagos da mucosa, totalmente reversível. Resposta única; distratores claramente errados."
+    },
+    {
+      "key": "lubiprostona_canal_cloreto",
+      "verdict": "approve",
+      "note": "Confere com p. 999: lubiprostona é ativadora de canal de cloreto e a náusea foi o efeito adverso mais relatado; linaclotida e plecanatida são agonistas da guanilato ciclase C com diarreia; tenapanor inibe o trocador sódio-hidrogênio 3. Diretriz AGA/ACG 2023 aberta e conferida: Recomendação 7 e seção Lubiprostone (ativador de canal de cloreto; náusea é o evento adverso mais comum). Resposta única."
+    },
+    {
+      "key": "pamora_segunda_linha_opioide",
+      "verdict": "approve",
+      "note": "Confere com p. 999: laxativos comuns primeiro; sem resposta, segunda linha com antagonistas periféricos do receptor mu-opioide, que não cruzam a barreira hematoencefálica. O enunciado pede a classe, o que afasta resposta por fármaco isolado. Observação: o livro grafa \"nalexago\" (erro de revisão) e a explicação traz \"naloxegol\", correção evidente; o trecho seguinte do livro sobre \"naloxone\" como mais eficaz não foi usado, corretamente. Nenhuma diretriz foi citada nem conferida para este item."
+    },
+    {
+      "key": "colectomia_total_ileorretal",
+      "verdict": "owner_review",
+      "note": "A resposta confere com p. 1000-1002: o livro apoia a colectomia abdominal total com anastomose ileorretal como procedimento de escolha na diretriz da ASCRS de 2016 (recomendação forte, evidência de baixa qualidade) e descreve as limitações da ressecção segmentar, da bolsa ileal e das variantes cecorretais. Porém é questão de conduta cuja base é uma diretriz já substituída: a ASCRS publicou nova diretriz de constipação crônica em 2024 (PMID 39250791, DOI 10.1097/DCR.0000000000003430), não citada no lote e que não consegui abrir. Sem conferir a versão vigente não aprovo; o dono deve confirmar se a recomendação se mantém. Enunciado e distratores estão bons."
+    },
+    {
+      "key": "hipossensibilidade_retal_colectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 1000: hipossensibilidade retal à manometria associada a menor satisfação após a cirurgia; obstrução de saída coexistente por EMG ou defecografia também piora o resultado; achado anormal isolado não contraindica. O termo \"achado sensitivo\" torna a resposta única."
+    },
+    {
+      "key": "obstrucao_delgado_pos_colectomia",
+      "verdict": "fix",
+      "note": "Os números conferem com p. 1002 (obstrução de delgado em 20% numa série e 21% com internação na outra). Mas o enunciado original admitia outra resposta: o mesmo parágrafo relata incontinência moderada em 29% e grave em 21% no seguimento tardio, de modo que \"complicação tardia mais frequente, em cerca de um quinto\" também serve para incontinência fecal. Além disso, os 90% por via aberta são de uma única série (Zutshi), não das duas. Restringi o enunciado à complicação abdominal que motivou reinternação e reoperação e corrigi a explicação.",
+      "patch": {
+        "stem": "Nas séries com seguimento de mais de dez anos após colectomia abdominal total com anastomose ileorretal por constipação de trânsito lento, qual complicação abdominal tardia, causa de reinternação e de reoperação, ocorreu em cerca de um quinto dos pacientes?",
+        "explanation": "A obstrução de intestino delgado ocorreu em cerca de 20% dos pacientes nas duas séries de longo prazo, com reoperação em parte deles; em uma das séries foi a morbidade mais frequente, e nela 90% dos casos tinham sido operados por via aberta. As complicações anastomóticas e a hérnia incisional não aparecem com essa frequência. No plano funcional, a preocupação tardia é outra: diarreia e incontinência fecal."
+      }
+    },
+    {
+      "key": "megarreto_diametro_enema",
+      "verdict": "approve",
+      "note": "Confere com p. 1002: megarreto é dilatação maior que 6,5 cm na altura da borda pélvica ao enema contrastado, com pior resultado da colectomia por constipação recorrente; bolsa ileal só depois de esgotadas as outras opções. Valor exato e distratores fora de dúvida. A advertência sobre a bolsa ileal na explicação vem da diretriz da ASCRS de 2016 citada pelo livro; a de 2024 não foi conferida, mas a resposta (definição radiológica) não depende dela."
+    },
+    {
+      "key": "enema_anterogrado_reoperacao",
+      "verdict": "fix",
+      "note": "Confere com p. 1002: irrigação anterógrada por apendicostomia ou outro conduto, sucesso relativo em crianças, reoperação por estenose e vazamento próxima de 90% mesmo em centros especializados, reservada a pacientes muito selecionados e motivados. Resposta única: a apendicostomia exclui ileostomia e irrigação transanal. O dado da neuromodulação sacral na explicação (5% a 30%) está na p. 1003, fora da página citada; ampliei a citação. A reserva a pacientes selecionados vem da diretriz da ASCRS de 2016 citada pelo livro; a de 2024 não foi conferida.",
+      "patch": {
+        "pages": "1002-1003",
+        "locator": "seção Less Invasive Surgical Alternatives"
+      }
+    }
+  ]
+}

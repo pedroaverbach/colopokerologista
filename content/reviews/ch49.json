@@ -1,0 +1,86 @@
+{
+  "chapter": 49,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch49.txt (capítulo lido por inteiro, p. 835-848, sem a lista de referências). Páginas 836 (critérios de Truelove e Witts, em que o sinal '≥' some na extração de texto), 841 (Fig. 49.4) e 847 (Fig. 49.7) conferidas no PDF do capítulo, renderizadas como imagem. Diretriz ECCO Guidelines on Therapeutics in Ulcerative Colitis: Surgical Treatment (2022) aberta em https://um.edu.mt/library/oar/bitstream/123456789/119954/1/ECCO_guidelines_on_therapeutics_in_ulcerative_colitis_surgical_treatment_2022.pdf (DOI 10.1093/ecco-jcc/jjab177 conferido no cabeçalho) e lidos os Statements 1.2, 1.4, 3.2 e 5.3. Respostas e distratores comparados com os rótulos de content/base/entities.json.",
+  "items": [
+    {
+      "key": "vigilancia_inicio_anos_rcu",
+      "verdict": "approve",
+      "note": "Confere com p. 836: vigilância a cada 1-2 anos para diagnóstico de RCU há mais de 8 anos, com cromoendoscopia ou alta definição. Os riscos cumulativos da explicação (2%, 8% e 18% aos 10, 20 e 30 anos) estão no mesmo parágrafo. Valor exato do livro; distratores fora de qualquer leitura do texto."
+    },
+    {
+      "key": "displasia_invisivel_exame",
+      "verdict": "approve",
+      "note": "Confere com p. 836: a recomendação do SCENIC para displasia invisível confirmada por patologista gastrointestinal é o encaminhamento a centro de DII com experiência em cromoendoscopia e colonoscopia de alta definição. Como o enunciado já entrega 'alta definição', a técnica que resta é a cromoendoscopia; os três distratores não permitem biópsia dirigida da mucosa. A sequência descrita na explicação (lesão visível ressecável, alto grau, baixo grau) corresponde ao texto."
+    },
+    {
+      "key": "truelove_witts_evacuacoes",
+      "verdict": "approve",
+      "note": "Confere com p. 836, conferida no PDF porque o '≥' não aparece no arquivo de texto: frequência de evacuações com sangue ≥ 6 por dia com pelo menos um sinal sistêmico (FC > 90, temperatura > 37,8 °C, hemoglobina < 10,5 g/dL, VHS > 30 mm/h). Os 25% com episódio de colite aguda grave estão no mesmo parágrafo."
+    },
+    {
+      "key": "resgate_colite_grave_inibidor",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 836-837 (infliximabe ou ciclosporina como padrão na colite grave corticorrefratária; colectomia de 13-25% na internação e perto de 50% em 1 ano) e no Statement 1.2 da ECCO, aberto e lido ('Either infliximab or cyclosporine should be used'; eficácia equivalente no texto de apoio). Problema: a pista 'um inibidor de calcineurina' admite também o tacrolimo, que existe no catálogo de medicamentos e é citado pela própria ECCO no Statement 1.4 como inibidor de calcineurina de resgate. Amarrei o enunciado às duas fontes para que só a ciclosporina sirva.",
+      "patch": {
+        "stem": "Na colite ulcerativa aguda grave que não responde ao corticoide intravenoso, o livro-texto da ASCRS e a diretriz da ECCO apontam dois fármacos como resgate clínico hospitalar padrão: o infliximabe e um inibidor de calcineurina. Qual é esse inibidor de calcineurina?"
+      }
+    },
+    {
+      "key": "operacao_urgencia_colite",
+      "verdict": "fix",
+      "note": "Conteúdo correto: p. 837 dá a colectomia abdominal total com ileostomia terminal como operação preferida na urgência, com o reto deixado como coto de Hartmann e sem dissecção pélvica; megacólon com sinais de sepse como indicação de colectomia urgente está na p. 836. Problema de catálogo: a mesma operação já existe em content/base/entities.json como 'Colectomia subtotal com ileostomia terminal' (alias 'colectomia total com ileostomia'). Com a resposta escrita de outro modo, o build cria uma segunda entidade para a mesma conduta, descarta os aliases que colidem e marca como erro o jogador que escolher o item já existente. Troquei a resposta pelo rótulo do catálogo e passei a forma do livro para os aliases.",
+      "patch": {
+        "answer": "Colectomia subtotal com ileostomia terminal",
+        "aliases": ["colectomia total com ileostomia terminal", "colectomia abdominal total com ileostomia terminal", "colectomia total com ileostomia", "colectomia subtotal com ileostomia", "colectomia total e ileostomia à Brooke", "total abdominal colectomy with end ileostomy"]
+      }
+    },
+    {
+      "key": "corticoide_perioperatorio_dose",
+      "verdict": "approve",
+      "note": "Confere com p. 837, seção Preoperative Planning: fora da insuficiência adrenal documentada, a dose de estresse não é recomendada e pode aumentar complicações infecciosas; o paciente é mantido na dose pré-operatória, com desmame na alta. O enunciado amarra a resposta ao livro-texto da ASCRS, o que torna indefensável o distrator da dose de estresse, ainda praticada em muitos serviços."
+    },
+    {
+      "key": "prednisona_limiar_bolsa",
+      "verdict": "approve",
+      "note": "Confere com p. 843: corticoide pré-operatório acima de 20 mg/dia como indicação, na opinião dos autores, de colectomia total inicial com bolsa em estágios. Statement 3.2 da ECCO aberto e lido: mais de 20 mg de prednisolona por mais de 6 semanas, com desmame antes da cirurgia restauradora ou adiamento. Ressalva: o livro escreve só 'corticosteroids more than 20 mg/day', sem nomear o fármaco; 'mg de prednisona' do enunciado apoia-se na equivalência com a prednisolona da diretriz. Não muda a resposta."
+    },
+    {
+      "key": "albumina_limiar_bolsa",
+      "verdict": "approve",
+      "note": "Confere com p. 843: albumina sérica < 3 g/dL ao lado do corticoide em dose alta. O mesmo corte como preditor de colectomia na colite aguda grave está na p. 837 (albumina abaixo de 3,0 g/dL). Valor exato do livro."
+    },
+    {
+      "key": "arteria_perfusao_bolsa",
+      "verdict": "approve",
+      "note": "Confere com p. 838: dissecção do mesentério rente ao intestino com preservação da artéria ileocólica, 'in order to preserve the ileocolic pedicle and future perfusion to the ileal pouch'. Resposta e distratores coincidem com rótulos do catálogo de anatomia. Enunciado com resposta única."
+    },
+    {
+      "key": "nivel_seccao_retal_grampeada",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 840 e 841 e na legenda da Fig. 49.4a (reto seccionado ao nível do puborretal, com manguito de 1 a 2 cm de mucosa retal); a relação entre manguito longo e cuffite está na p. 845. Problema: sem alternativas, 'ao nível de qual músculo' admite 'Músculo elevador do ânus', que está no catálogo de anatomia e é a forma como muitos cirurgiões descrevem a secção no assoalho pélvico; seria dado como erro. Restringi o enunciado ao componente em alça.",
+      "patch": {
+        "stem": "Na anastomose bolsa ileal-anal duplo grampeada, o reto é grampeado e seccionado de modo a deixar um manguito de 1 a 2 cm de mucosa retal. A secção é feita ao nível de qual músculo, o componente do assoalho pélvico que forma uma alça por trás da junção anorretal?"
+      }
+    },
+    {
+      "key": "alternativa_reto_poupado",
+      "verdict": "approve",
+      "note": "Confere com p. 845-846: a ileorretoanastomose permite tempo único, dispensa a dissecção pélvica, em geral dispensa ileostomia de proteção, tem falha tardia de 18% a 49% e é considerada de forma seletiva em mulheres jovens que querem preservar a fertilidade, levando em conta a complacência do reto; câncer ou displasia de alto grau pesam contra. Statement 5.3 da ECCO aberto e lido: pacientes com reto minimamente acometido podem receber a opção de ileorretoanastomose, apesar do risco de displasia e câncer do reto. O enunciado exclui cada distrator (sem estoma, sem dissecção pélvica)."
+    },
+    {
+      "key": "ileostomia_continente_contraindicacao",
+      "verdict": "approve",
+      "note": "Confere com p. 846: a suspeita de doença de Crohn contraindica a ileostomia continente, pelo risco de recidiva na bolsa e de ressecção de cerca de 45 cm de delgado viável; câncer de reto aparece como situação em que a ileostomia continente é opção; obesidade e idade acima de 40 anos são contraindicações relativas. Observação menor: o distrator 'Polipose adenomatosa familiar' existe no catálogo em 'sindromes' e será criado de novo em 'diagnosticos'."
+    },
+    {
+      "key": "ileostomia_continente_complicacao",
+      "verdict": "approve",
+      "note": "Confere com p. 846: o deslizamento da válvula mamilar é a complicação mais comum (quase 30%), causa cateterização difícil, obstrução da via de saída e incontinência, e a correção cirúrgica é praticamente inevitável; bolsite em segundo lugar, com 25%. O quadro do enunciado e o 'mais comum' afastam bolsite e fístula. Observação menor: os 10% de fístulas citados na explicação estão na p. 848, fora das páginas indicadas."
+    },
+    {
+      "key": "kock_comprimento_valvula",
+      "verdict": "approve",
+      "note": "Confere com p. 846 e com a Fig. 49.7 (p. 847), vista no PDF: 45-50 cm de íleo terminal, 3-5 cm distais para a via de saída, 18 cm seguintes para a válvula mamilar e 30 cm para a bolsa, em três alças de 10 cm; peritonectomia sobre o mesentério da válvula para evitar o deslizamento. Valor exato; os distratores 5, 10 e 30 correspondem a outras medidas da mesma construção. Detalhe de operação pouco feita, coerente com a dificuldade 'expert'."
+    }
+  ]
+}

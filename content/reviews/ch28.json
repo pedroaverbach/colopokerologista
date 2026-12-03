@@ -1,0 +1,70 @@
+{
+  "chapter": 28,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch28.txt (pp. 492-503 lidas por inteiro, exceto referências). Tabela 28.1 (p. 495) e Fig. 28.10 (p. 502) conferidas em imagem das páginas 5 e 12 de .book/pdf/ch28.pdf. Respostas e aliases comparados com content/base/entities.json para detectar colisão com itens já existentes do catálogo. O lote não cita diretriz e eu não abri nenhuma (NCCN, ASCRS ou ESMO): nenhuma afirmação foi validada contra diretriz vigente; as questões numéricas de protocolo estão ancoradas ao livro no próprio enunciado.",
+  "items": [
+    {
+      "key": "resposta_patologica_completa_yptnm",
+      "verdict": "approve",
+      "note": "Confere com p. 492, primeiro parágrafo de Terminology and Definitions: pCR reservada a ypT0N0 após proctectomia (ou ypT0 após excisão local de espessura total sem evidência radiológica de doença mesorretal). O enunciado restringe a proctectomia e pede T e N, resposta única. Distratores claramente errados."
+    },
+    {
+      "key": "termo_recrescimento_local",
+      "verdict": "approve",
+      "note": "Confere com p. 492: reaparecimento na parede retal ou nos linfonodos regionais após cCR aparente é 'local regrowth'; 'local recurrence' fica para reaparecimento pélvico após cirurgia curativa. O enunciado já afasta 'recidiva local', o distrator mais tentador. Nenhum item conflitante no catálogo."
+    },
+    {
+      "key": "ciclos_folfox_tnt",
+      "verdict": "approve",
+      "note": "Confere com p. 492 (oito ciclos de FOLFOX ou cinco de CapeOX) e é coerente com a Fig. 28.11 (8 ciclos de mFOLFOX-6 de consolidação). Outros protocolos de TNT usam números diferentes (o distrator 6 seria discutível fora do livro), mas o enunciado ancora em 'segundo o livro-texto da ASCRS' e em 'regime completo', o que basta para resposta única. Não conferido contra diretriz."
+    },
+    {
+      "key": "localizacao_maior_beneficio_ww",
+      "verdict": "approve",
+      "note": "Confere com p. 494, seção Tumor Location e resumo final da seção Endoscopic Features: maior benefício no reto distal (anastomose baixa/coloanal ou colostomia definitiva) e acessível ao toque; tumores proximais tendem a proctectomia inicial. Aliases cobrem 'reto inferior/baixo'. Distratores não defensáveis."
+    },
+    {
+      "key": "semanas_primeira_avaliacao_resposta",
+      "verdict": "approve",
+      "note": "Confere com p. 495 ('6–8 weeks after completion of neoadjuvant therapy', duas vezes) e com a Fig. 28.10 (8 semanas entre neoadjuvância e avaliação, conferida no PDF). Valor 7 com tolerância 1 cobre exatamente o intervalo 6–8; distratores 2, 4 e 12 ficam fora. O 12 corresponde à reavaliação subsequente da Tabela 28.1, não à primeira avaliação."
+    },
+    {
+      "key": "categoria_resposta_ulcera_superficial",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 28.1 (conferida no PDF, p. 495): 'near-complete' = sem massa visível, só úlcera superficial/rasa, irregularidade mínima/duvidosa, mrTRG 2. A explicação descreve corretamente as outras duas categorias. Observação: o livro traz intervalos diferentes para a reavaliação da resposta quase completa (6–8 semanas no texto e na Fig. 28.10; 8–12 semanas na tabela); a explicação diz apenas 'em algumas semanas', o que evita o conflito."
+    },
+    {
+      "key": "mrtrg_resposta_clinica_completa",
+      "verdict": "approve",
+      "note": "Confere com p. 495 (critério radiológico: baixo sinal em T2, mrTRG1, sem restrição à difusão), Tabela 28.1 e pp. 499-500 (mrTRG1 = regressão máxima, mrTRG5 = sem regressão; critérios estritos incluem mrTRG1). Resposta única; mrTRG 2 é da resposta quase completa. Detalhe: a frase dos critérios estritos termina na p. 500, mas a resposta já está sustentada na p. 495."
+    },
+    {
+      "key": "exame_dispensavel_resposta_completa",
+      "verdict": "approve",
+      "note": "Confere com pp. 495-496: pela distribuição aleatória das células nas camadas da parede, biópsias endoscópicas são pouco úteis; biópsia negativa não é requisito para WW nem exclui tumor residual; biopsiar para convencer o paciente é arriscado. As três pistas do enunciado só cabem à biópsia; os distratores são os três pilares da avaliação."
+    },
+    {
+      "key": "intervalo_rm_vigilancia_ww",
+      "verdict": "approve",
+      "note": "Confere com p. 500, seção Local Reassessment After Achievement of a cCR: exame clínico e endoscópico a cada 3 meses; RM recomendada a cada 6 meses nos dois primeiros anos. Enunciado ancorado ao livro e já informa o intervalo de 3 meses do exame clínico, afastando o distrator 3. Não conferido contra diretriz."
+    },
+    {
+      "key": "anos_vigilancia_intensiva_ww",
+      "verdict": "approve",
+      "note": "Confere com pp. 500-501 (vigilância intensiva nos 2 primeiros anos; cCR sustentada por 2 anos = risco baixo de recrescimento; depois, reavaliação semestral por 3 anos e anual por tempo indeterminado) e com a Fig. 28.10 conferida no PDF. Observação para a montagem: o enunciado de intervalo_rm_vigilancia_ww cita 'nos dois primeiros anos' e entrega esta resposta; as duas têm o mesmo 'concept', o que deve impedir que saiam na mesma mão."
+    },
+    {
+      "key": "fator_risco_recrescimento_local",
+      "verdict": "approve",
+      "note": "Confere com p. 502, seção Local Regrowth: o único fator de risco até agora é o estádio T clínico inicial, com cerca de 20%, 30% e 40% em cT2, cT3 e cT4; efeito restrito aos 2 primeiros anos. O livro diz 'único', portanto N, altura e CEA não são defensáveis. Enunciado ancorado ao livro."
+    },
+    {
+      "key": "resgate_recrescimento_estadio_iii",
+      "verdict": "fix",
+      "note": "O conteúdo confere com p. 502 (resgate na maioria dos casos é proctectomia; excisão local transanal não é oferecida de rotina como primeira opção a quem tinha estádio II ou III). Dois problemas para quem responde sem alternativas: (1) no reto distal o especialista pode responder com a operação específica, e o catálogo já tem 'Amputação abdominoperineal do reto' e 'Ressecção anterior com excisão total do mesorreto', ambas defensáveis e que seriam dadas como erradas; (2) os aliases 'ETM' e 'TME' colidem com os aliases desse item do catálogo (cd_etm). Restringi o enunciado ao termo genérico e retirei os aliases em colisão. O livro fala apenas em 'proctectomy' (TME aparece na Fig. 28.10 para resposta incompleta); mantive a resposta. Se o dono preferir, a alternativa é trocar a resposta para o termo genérico 'Proctectomia' apenas.",
+      "patch": {
+        "stem": "Homem com adenocarcinoma de reto distal cT3N1 teve resposta clínica completa à neoadjuvância e entrou em watch and wait. Aos dez meses surge um recrescimento endoluminal pequeno, confirmado, sem doença à distância na tomografia de reestadiamento. Em termos genéricos, sem especificar se haverá ou não preservação esfincteriana, qual é a operação de resgate indicada como primeira opção?",
+        "aliases": ["proctectomia de resgate", "proctectomia", "proctectomia radical", "excisão total do mesorreto", "salvage proctectomy", "proctectomia com ETM", "proctectomia com TME"]
+      }
+    }
+  ]
+}

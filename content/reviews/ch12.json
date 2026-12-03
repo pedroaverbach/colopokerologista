@@ -1,0 +1,94 @@
+{
+  "chapter": 12,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch12.txt (capítulo lido por inteiro, p. 231-245, exceto referências). A Tabela 12.2 (p. 238, página 8 de .book/pdf/ch12.pdf) foi conferida pela extração do PDF com a ferramenta Mexerica, porque a renderização de páginas (pdftoppm) não está instalada; o conteúdo da tabela coincide com o do arquivo de texto. Respostas, aliases e distratores foram cruzados com content/base/entities.json e src/content/catalog/entities.json para detectar colisões. O lote não cita diretriz. Tentei abrir a diretriz vigente da ASCRS para fissura anal (Davids JS et al., Dis Colon Rectum 2023;66(2):190-199, PMID 36321851, DOI 10.1097/DCR.0000000000002664) pelo conector PubMed: só há metadados, sem resumo e sem texto integral no PMC; portanto nenhuma questão foi conferida contra diretriz.",
+  "items": [
+    {
+      "key": "fissura_localizacao_tipica",
+      "verdict": "approve",
+      "note": "Confere com p. 231 (90% na linha média posterior) e p. 232 (escassez de arteríolas na linha média posterior). Fissura anterior mais frequente em mulheres e lateral como atípica também conferem com a p. 231. Resposta única; distratores claramente errados."
+    },
+    {
+      "key": "fissura_cronica_semanas",
+      "verdict": "owner_review",
+      "note": "O número confere com o livro (p. 231, Key Concepts: aguda < 6 semanas; p. 232: crônica > 6 semanas; p. 237: 'more than 6 weeks') e o enunciado está amarrado ao livro-texto. Porém o ponto de corte de cronicidade varia entre fontes, e não consegui abrir a diretriz ASCRS 2023 de fissura anal (PMID 36321851, sem texto aberto) para confirmar a definição vigente; tenho lembrança, não verificada, de que as diretrizes da ASCRS usam 8 a 12 semanas. Se isso se confirmar, o distrator 12 fica defensável para quem responde pela diretriz e caberia registrar a divergência ou trocar o distrator (por exemplo, 3). Decisão do dono."
+    },
+    {
+      "key": "fissura_cronica_primeira_linha",
+      "verdict": "fix",
+      "note": "Resposta sustentada, mas não na página citada: a p. 233 só traz taxas de cicatrização; a afirmação de primeira linha está na p. 231 (Key Concepts) e na conclusão da p. 237. Corrigi pages e locator. Também retirei os aliases com nomes de fármacos: o enunciado pede a classe, e 'nifedipina'/'nifedipina tópica' já pertencem a outra entidade do catálogo (Nifedipina tópica, criada pelo lote do cap. 11), de modo que seriam ignorados na montagem e deixariam diltiazem aceito e nifedipina recusada. Distrator 'Nitrato tópico' é errado segundo o livro (mesma eficácia, mais efeitos adversos, raramente usado); diretriz ASCRS 2023 não pôde ser aberta para confirmar.",
+      "patch": {
+        "pages": "231",
+        "locator": "Key Concepts (repetido na conclusão, p. 237; dados em Topical Agents, p. 233)",
+        "aliases": ["bloqueadores dos canais de cálcio", "bloqueador de canal de cálcio", "bloqueador de canal de cálcio tópico", "BCC tópico", "BCC", "antagonista de canal de cálcio", "calcium channel blocker"]
+      }
+    },
+    {
+      "key": "toxina_efeito_adverso",
+      "verdict": "approve",
+      "note": "Confere com p. 233: efeito adverso mais comum é a incontinência temporária, sobretudo a flatos, em até 18%. Cefaleia como efeito dos nitratos confere com a mesma página. Nenhum distrator defensável."
+    },
+    {
+      "key": "fissura_segunda_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 233 (toxina botulínica como segunda linha ainda no tratamento clínico, com melhor resultado nessa posição), p. 231 e p. 237. Dilatação anal apenas histórica (p. 233) e fissurectomia/fissurotomia fora do padrão (p. 234) conferem. O enunciado restringe a 'antes da cirurgia', o que exclui a esfincterotomia."
+    },
+    {
+      "key": "esfincterotomia_sob_medida",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 234 (tailored = esfincterotomia até o ápice da fissura; preferida; menos incontinência e recidiva maior que a tradicional). Problema: o distrator 'Linha pectínea' é dado pelo próprio enunciado como o limite da técnica tradicional, de modo que quem compra as alternativas recebe uma já eliminada. Troquei por 'Sulco interesfinctérico', do mesmo tipo e claramente errado.",
+      "patch": {
+        "distractors": ["Sulco interesfinctérico", "Anel anorretal", "Margem anal"]
+      }
+    },
+    {
+      "key": "fissura_hipotonica_cirurgia",
+      "verdict": "approve",
+      "note": "Confere com p. 234 (retalhos locais de avanço, em geral anocutâneos, V-Y dérmico ou em casa, como primeira linha cirúrgica na fissura com pressão normal ou baixa, tipicamente pós-parto) e p. 232-233 e 237. Observação de catálogo, sem correção possível no lote: o livro fala genericamente em 'local advancement flaps', e o alias 'retalho de avanço' pertence hoje à entidade 'Retalho de avanço endorretal' em content/base/entities.json; quem digitar só 'retalho de avanço' cai na entidade errada. Vale o dono rever esse alias do catálogo."
+    },
+    {
+      "key": "fissura_hiv_longo_prazo",
+      "verdict": "approve",
+      "note": "Confere com p. 236-237: fissuras do HIV sem hipertonia do esfíncter interno; desbridamento e corticoide intralesional a curto prazo; otimização da terapia antirretroviral a longo prazo. Resposta única; distratores sem fundamento no caso."
+    },
+    {
+      "key": "estenose_causa_principal",
+      "verdict": "approve",
+      "note": "Confere com p. 237 (hemorroidectomia responde por cerca de 90% das estenoses), repetido nas p. 231 e 245; cenário das hemorroidas grau IV agudas também na p. 237. As referências numeradas nessa frase do livro ([41, 42]) parecem trocadas, mas a afirmação aparece três vezes no capítulo, sem contradição. 'Hemorroidectomia' já é alias de 'Hemorroidectomia excisional' no catálogo, sem conflito."
+    },
+    {
+      "key": "estenose_funcional_anestesia",
+      "verdict": "approve",
+      "note": "Confere com p. 237, seção Evaluation: relaxamento sob anestesia caracteriza estenose funcional; persistência indica estenose anatômica por fibrose do anoderma e, possivelmente, do esfíncter interno. Distratores 'congênita' e 'involutiva' são categorias etiológicas da mesma página e não respondem ao achado."
+    },
+    {
+      "key": "milsom_mazier_nivel",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 12.2 (p. 238), conferida na extração do PDF: baixa, pelo menos 0,5 cm distal à linha pectínea; média, dentro de 0,5 cm distal e proximal; alta, pelo menos 0,5 cm proximal. A escolha de retalho por nível citada na explicação confere com a p. 239."
+    },
+    {
+      "key": "retalho_retal_limite_distal",
+      "verdict": "approve",
+      "note": "Confere com p. 239, Rectal Advancement Flap: avançar o retalho só até o sulco interesfinctérico para evitar ectrópio mucoso; defeito distal fica aberto para cicatrização por segunda intenção. Resposta única."
+    },
+    {
+      "key": "anoplastia_fechamento_transversal",
+      "verdict": "approve",
+      "note": "Confere com p. 244 (incisão longitudinal e fechamento transversal 'in a Heineke-Mikulicz fashion'; áreas pequenas, alta chance de reestenose, eventual dilatação) e p. 239 (se houver tensão, retalho Y-V). A menção a piloroplastia e estricturoplastia na explicação não vem do capítulo; é conhecimento geral correto e não altera a resposta."
+    },
+    {
+      "key": "retalho_area_doadora_aberta",
+      "verdict": "approve",
+      "note": "Confere com p. 242, U Flap: ilha de base larga cuja área doadora não é fechada e cicatriza por segunda intenção, com curativos. Nos retalhos V-Y, em losango e em casa a área doadora é fechada (p. 241-242). Resposta única entre os retalhos insulares."
+    },
+    {
+      "key": "estenose_circunferencial_retalho",
+      "verdict": "approve",
+      "note": "Confere com p. 242 (S-plastia para defeitos da excisão de Paget/Bowen e após excisão circunferencial da cicatriz no canal anal distal) e p. 244. A p. 244 cita como alternativa 'retalhos maiores baseados em pedículos vasculares nomeados', mas a pista de Paget/Bowen no enunciado deixa a resposta única."
+    },
+    {
+      "key": "pontes_mucocutaneas_largura",
+      "verdict": "approve",
+      "note": "Confere com p. 245, Prevention: preservar pontes mucocutâneas viáveis (faixas > 1 cm), evitar a retirada de todo o tecido hemorroidário; ligadura e redução para dois quadrantes também na mesma página. Valor exato, distratores fora da tolerância."
+    }
+  ]
+}

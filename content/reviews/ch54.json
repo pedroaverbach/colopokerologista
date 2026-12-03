@@ -1,0 +1,92 @@
+{
+  "chapter": 54,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch54.txt (p. 907, 909-910, 912, 915-916, 921-926, 928-930, 933, 935-937, 939-943 relidas por inteiro). Nenhuma resposta depende exclusivamente de tabela ou figura; as Figs. 54.7, 54.21, 54.28, 54.29, 54.37 e a Tabela 54.4 foram conferidas pelo texto e pelas legendas extraídos, porque o PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente). O lote não cita diretriz; a diretriz ASCRS de estomas de 2022 (Davis et al., Dis Colon Rectum 2022;65:1173-1190) foi localizada por busca, mas o texto integral não foi aberto, de modo que nenhuma afirmação foi conferida contra ela.",
+  "items": [
+    {
+      "key": "protrusao_ileostomia_terminal",
+      "verdict": "approve",
+      "note": "Confere com p. 915 (maturada para protruir 2-3 cm; legenda da Fig. 54.7) e p. 916 (2-3 cm melhora a vedação; alturas < 2 cm associadas a problemas; altura inversamente proporcional a complicações). Valor 2,5 com tolerância 0,5 cobre exatamente a faixa do livro; distratores fora dela. A frase sobre colostomia (1-2 cm) confere com p. 912-913. Figura conferida só pela legenda (PDF não renderizável)."
+    },
+    {
+      "key": "deficiencia_b12_derivacao_proximal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 909-910 (derivação a mais de 100 cm da válvula ileocecal: esteatorreia e deficiência de B12) e única, pois o enunciado pede vitamina hidrossolúvel. A explicação, porém, trazia afirmações de memória que o capítulo não contém (locais de absorção de folato e tiamina; 'a vitamina C não depende do íleo terminal', afirmação discutível). Reescrevi a explicação apenas com o que o livro sustenta.",
+      "patch": {
+        "explanation": "Os nutrientes lipossolúveis são absorvidos no íleo terminal; quando a derivação fica a mais de 100 cm da válvula ileocecal, esse segmento sai do trânsito e o paciente pode evoluir com esteatorreia e deficiência de vitamina B12. Entre as vitaminas hidrossolúveis, a B12 é a única que o livro relaciona à exclusão do íleo terminal; folato, tiamina e vitamina C não são citados como consequência da derivação proximal."
+      }
+    },
+    {
+      "key": "teste_tubo_ensaio_isquemia",
+      "verdict": "approve",
+      "note": "Confere com p. 921: exame de beira de leito com tubo de ensaio de vidro lubrificado e lanterna para definir a extensão proximal da isquemia. O enunciado exclui o endoscópio, o que afasta a alternativa defensável (endoscopia flexível pelo estoma). ICG aparece na mesma página como avaliação intraoperatória. Distratores não defensáveis."
+    },
+    {
+      "key": "isquemia_subfascial_revisao",
+      "verdict": "approve",
+      "note": "Confere com p. 921: qualquer estoma com isquemia subfascial precoce deve ser revisado, pelo risco de necrose intraperitoneal e perfuração; observação só para colostomia viável acima da fáscia. O enunciado declara necrose abaixo da fáscia, o que torna 'Observação' indefensável. Explicação fiel, inclusive quanto à ileostomia terminal definitiva."
+    },
+    {
+      "key": "pioderma_gangrenoso_periestomal",
+      "verdict": "approve",
+      "note": "Confere com p. 923: nódulo rosado ou arroxeado sob a placa que ulcera rapidamente, úlcera dolorosa de borda elevada, violácea e descolada, pontes de epiderme, diagnóstico clínico, associação com atividade da doença de base e patergia. Descrição da candidíase (placas avermelhadas brilhantes com pápulas satélites) confere com p. 922. Texto próprio, sem cópia."
+    },
+    {
+      "key": "varizes_periestomais_tips",
+      "verdict": "approve",
+      "note": "Confere com p. 924-925: cerca de 85% ressangram após medidas locais; descompressão portal, mais comumente por TIPS, cerca de 5 vezes mais eficaz, com cura em quase 80%. 'O procedimento mais usado' para descompressão portal afasta transplante hepático. Desconexão mucocutânea e relocação descritas como na explicação. Escleroterapia é citada no livro como alternativa não operatória, mas não é descompressão portal, logo não é defensável."
+    },
+    {
+      "key": "prolapso_alca_temporaria_reversao",
+      "verdict": "approve",
+      "note": "Confere com p. 926: estomas em alça temporários com prolapso são mais bem tratados com reversão oportuna quando possível; amputação, ressecção e fixação são para estomas definitivos; relocação raramente beneficia o prolapso isolado. O enunciado informa que a anastomose está íntegra, o que torna a resposta única."
+    },
+    {
+      "key": "limite_debito_ileostomia",
+      "verdict": "fix",
+      "note": "O número 1.200 mL/24 h confere com p. 928 (abaixo disso é bem tolerado e não costuma exigir tratamento; 1.200-1.500 mL é limítrofe) e com a Fig. 54.21 (alto débito > 1.200-1.500 mL/dia). Dois problemas: (1) o enunciado era truncado e não amarrava a fonte, e um especialista pode responder 1.500 ou 2.000 mL, definições correntes de alto débito na literatura, com tolerância 0; restringi ao livro-texto e ao conceito de 'bem tolerado, sem tratamento'. (2) Aviso ao dono: o capítulo é inconsistente quanto à faixa normal (200-1.200 mL na p. 909; 800-1.200 mL na p. 928) e à definição de alto (> 1.200-2.000 no texto; > 1.200-1.500 na figura); o limite de 1.200 mL, porém, é o mesmo em todos os trechos, por isso a questão se sustenta. Figura conferida só pelo texto extraído.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, resolvido o íleo pós-operatório e atingido o estado estável, até quantos mL em 24 horas o débito de um estoma de delgado costuma ser bem tolerado e dispensa tratamento, sendo considerado limítrofe ou alto acima desse valor?"
+      }
+    },
+    {
+      "key": "alto_debito_primeiro_antimotilidade",
+      "verdict": "approve",
+      "note": "Confere com p. 928: a terapia medicamentosa começa pela titulação escalonada de antimotilidade, iniciando por loperamida e acrescentando difenoxilato-atropina, cerca de 30 minutos antes das refeições; codeína e tintura de ópio depois; octreotida para os casos mais recalcitrantes com intestino curto. Difenoxilato-atropina, a única alternativa próxima, não está entre os distratores. Fig. 54.21 e Tabela 54.4 conferidas pelo texto extraído (PDF não renderizável); a resposta não depende delas."
+    },
+    {
+      "key": "alto_debito_paradoxal_obstrucao",
+      "verdict": "approve",
+      "note": "Confere com p. 928: imagem seccional ou trânsito de delgado para excluir obstrução parcial, que pode causar débito paradoxalmente alto. O enunciado pede a causa mecânica, o que afasta Crohn, C. difficile e insuficiência pancreática (as outras causas listadas no mesmo parágrafo, usadas como distratores). 'Ileostomia antiga' é acréscimo do autor, sem distorção."
+    },
+    {
+      "key": "tempo_fechamento_ileostomia_alca",
+      "verdict": "approve",
+      "note": "Confere com p. 930: os autores recomendam, como padrão, fechar a ileostomia em alça por volta de 8-12 semanas; fechamento precoce (8-13 dias) só em pacientes muito selecionados, conforme o ensaio escandinavo. Valor 10 com tolerância 2 cobre exatamente 8-12; distratores 2, 4 e 24 fora da faixa. O enunciado exclui o fechamento precoce, o que torna o distrator de 2 semanas indefensável."
+    },
+    {
+      "key": "pele_bolsa_tabaco",
+      "verdict": "approve",
+      "note": "Confere com p. 933: a cerclagem cutânea em bolsa, que deixa pequena abertura central, tem taxas significativamente menores de infecção de ferida e maior satisfação do paciente; a diretriz da ASCRS citada pelo livro (2015) recomenda reaproximar a pele quando possível e reconhece vantagens da bolsa. A questão não cita diretriz em 'guideline'; a de 2022 não foi aberta, mas resumo de terceiros visto na busca vai no mesmo sentido (não conta como conferência)."
+    },
+    {
+      "key": "derivacao_temporaria_ileostomia_alca",
+      "verdict": "approve",
+      "note": "Confere com p. 907 (Key Concepts) e p. 937: ileostomia em alça preferida à transversostomia em alça para derivação temporária na maioria dos casos; exceções (obstrução distal, obesidade) foram excluídas no enunciado, que ainda amarra a resposta ao livro-texto. Perfis de complicação na explicação conferem. Ressalva: a recomendação do livro vem da diretriz ASCRS de 2015; a de 2022 não foi aberta nesta revisão. Como o enunciado pergunta o que o livro aponta, a questão permanece correta."
+    },
+    {
+      "key": "turnbull_blowhole",
+      "verdict": "approve",
+      "note": "Confere com p. 939-940 e 942: gestante com colite fulminante como exemplo; laparotomia mediana supraumbilical limitada, ileostomia em alça por trefina separada e transverso exteriorizado na incisão mediana, selado ao peritônio por sutura contínua em uma ou duas camadas antes de ser aberto e suturado à pele; estoma plano, sujeito a prolapso e de difícil adaptação; pode ser feito sob anestesia local. 'Sem eversão' decorre do caráter plano descrito. Distratores não defensáveis para a técnica descrita."
+    },
+    {
+      "key": "bolo_alimentar_irrigacao",
+      "verdict": "approve",
+      "note": "Confere com p. 943: alimentos de alto resíduo podem impactar e exigir irrigação da ileostomia; sonda de Foley ou de borracha até logo além da fáscia, balão não insuflado (p. 942-943), alíquotas de 30-50 mL, 1-2 horas. O enunciado pede a conduta à beira do leito para desfazer a impactação, o que afasta os distratores. A frase final da explicação (cirurgia não é a medida inicial) é inferência razoável, não afirmação literal do livro."
+    },
+    {
+      "key": "estoma_terminal_em_alca",
+      "verdict": "approve",
+      "note": "Confere com p. 936: o loop-end dá alcance adicional em obesos ou com mesentério encurtado, é útil quando a ponta do conduto está presa pelo mesentério e o intestino logo proximal é mais móvel, preserva o mesentério de todo o estoma e é exteriorizado com dreno de Penrose e maturado como alça. Prasad (duas bocas exteriorizadas) e estoma na incisão mediana conferem com a mesma página. O detalhe 'coto fechado dentro do abdome' vem das Figs. 54.28-54.29, que não pude ver (PDF não renderizável); é inerente à configuração. Atenção terminológica: o livro chama o Prasad de 'end-loop', nome quase idêntico; os aliases corretamente trazem só 'loop-end'."
+    }
+  ]
+}

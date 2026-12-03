@@ -1,0 +1,87 @@
+{
+  "chapter": 4,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch04.txt (pp. 53-73 lidas por inteiro, fora a lista de referências). A Tabela 4.1 (p. 59) foi conferida na imagem da página 9 de .book/pdf/ch04.pdf, renderizada com Ghostscript porque a ferramenta de leitura de PDF não funcionou neste ambiente (pdftoppm ausente); as figuras 4.4 a 4.6 foram conferidas apenas pelas legendas e pelo texto corrido da p. 55. Diretriz ACG/ASGE 'Quality indicators for colonoscopy' (Gastrointest Endosc 2024;100(3):352-381, DOI 10.1016/j.gie.2024.04.2905) aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC13192241/; o conector PubMed confirmou que o DOI corresponde ao PMC13192241 (PMID 39177519). Foram lidos os primeiros 200 mil caracteres da página (indicadores de ADR e de tempo de retirada, Tabela 3 e a discussão das intervenções para ADR baixa); o restante não foi lido.",
+  "items": [
+    {
+      "key": "eaus_anel_hipoecoico",
+      "verdict": "approve",
+      "note": "Confere com a p. 55: no canal anal médio aparecem o esfíncter externo hiperecoico e o interno hipoecoico (Fig. 4.5); no distal só o externo; no alto, o puborretal em U. O livro não usa as palavras 'anel' nem 'por dentro', mas a relação anatômica é inequívoca e não cria segunda resposta. Distratores indefensáveis: externo e puborretal são hiperecoicos, e o levantador não forma anel no canal médio."
+    },
+    {
+      "key": "erus_ut3_gordura",
+      "verdict": "approve",
+      "note": "Confere com a p. 56: uT3 atravessa a muscular própria até a gordura perirretal, com aspecto festonado ('scalloped'); uT1 na submucosa, uT2 dentro da muscular própria sem atravessá-la, uT4 com invasão direta de órgãos adjacentes. O enunciado exclui invasão de órgãos, o que afasta T4b. Rótulos T1, T2, T3 e T4b existem no domínio fechado tnm_t de content/base/entities.json."
+    },
+    {
+      "key": "eaus_realce_fistula",
+      "verdict": "approve",
+      "note": "Confere com a p. 54: o ultrassom endoanal caracteriza abscessos e fístulas, muitas vezes com peróxido de hidrogênio instilado pelo orifício externo. O enunciado amarra a pergunta ao realce ultrassonográfico, o que afasta o azul de metileno (usado para achar o orifício interno no intraoperatório, não como contraste de ultrassom). Resposta única."
+    },
+    {
+      "key": "distancia_lesao_borda_anal",
+      "verdict": "approve",
+      "note": "Confere com a p. 54 (proctoscopia rígida 'particularly useful' para a distância precisa da lesão à borda anal; aparelho graduado a cada 1 cm; medir da borda inferior da lesão) e com a p. 57 (a sigmoidoscopia flexível localiza o tumor, mas é 'somewhat less reliable than rigid proctoscopy'). A frase sobre a anuscopia confere com a p. 53. Ressalva para o dono, que não impede a aprovação: o catálogo já tem a entidade genérica 'Retossigmoidoscopia' (ex_retossigmoidoscopia); quem escolher o termo genérico na caixa de busca será dado como errado. O alias 'proctoscopia', sem 'rígida', é aceitável porque no livro o termo designa o exame rígido."
+    },
+    {
+      "key": "preparo_intervalo_sedacao",
+      "verdict": "approve",
+      "note": "Confere com a p. 58 (segunda dose 3 a 8 horas antes do início previsto, concluída pelo menos 2 horas antes da sedação, conforme a ASA, para evitar aspiração) e com a nota da Tabela 4.1, p. 59, conferida na imagem do PDF. Valor exato, tolerância 0 adequada; os distratores 1, 4 e 8 ficam fora."
+    },
+    {
+      "key": "preparo_evitar_g6pd",
+      "verdict": "approve",
+      "note": "Tabela 4.1 conferida na imagem do PDF (p. 59): a ressalva de deficiência de G6PD está na coluna 'Low-volume PEG-ELS with ascorbic acid' (Moviprep), e só nela. As restrições citadas na explicação para o sulfato de sódio oral (insuficiência cardíaca, renal, hepatopatia terminal) e para o picossulfato (insuficiência renal) também conferem com a tabela. Resposta única; nenhum distrator defensável."
+    },
+    {
+      "key": "preparo_mimetiza_dii",
+      "verdict": "approve",
+      "note": "Confere com a p. 58: o fosfato de sódio foi associado a inflamação e ulceração de mucosa que simulam doença inflamatória intestinal e por isso não é recomendado nesses pacientes; também a distúrbio eletrolítico e insuficiência renal aguda. PEG descrito como polímero inerte, sem absorção líquida, na mesma página. Nenhum dos distratores tem essa associação no capítulo."
+    },
+    {
+      "key": "reversor_benzodiazepinico",
+      "verdict": "approve",
+      "note": "Confere com a p. 61: na sedação moderada é essencial ter à mão naloxona para o opioide e flumazenil para o benzodiazepínico. O enunciado pede especificamente o reversor do benzodiazepínico, o que elimina a naloxona. Resposta única."
+    },
+    {
+      "key": "falso_ceco",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas pp. 63-64: a flexura hepática muito aguda é confundida pelo iniciante com o ceco ('fool's cecum'). Enunciado com resposta única e distratores indefensáveis. A explicação, porém, dizia que a flexura 'dá a impressão de fundo cego', mecanismo que o livro não descreve; retirei esse trecho e deixei só o que a p. 64 sustenta (óstio apendicular e válvula ileocecal como prova; transiluminação e compressão no quadrante inferior direito não servem). 'Falso ceco' é tradução livre de 'fool's cecum'; incluí o termo original na explicação.",
+      "patch": {
+        "explanation": "Quando a flexura hepática é muito aguda, o iniciante costuma tomá-la pelo ceco (\"fool's cecum\"). O exame só é completo com a identificação inequívoca do ceco, pela visão do óstio apendicular e da válvula ileocecal; transiluminação ou compressão do quadrante inferior direito do abdome não servem como prova."
+      }
+    },
+    {
+      "key": "colonoscopia_incompleta_imagem",
+      "verdict": "approve",
+      "note": "Confere com a p. 67: o enema de duplo contraste foi em grande parte substituído pela colonografia por TC, mais sensível; abortar o exame difícil e seguir direto para a colonografia poupa novo preparo; a colonografia por RM passou a ser usada pela preocupação com radiação; com preparo ruim, os exames de imagem não ajudam e repete-se a colonoscopia. O enunciado pergunta qual exame substituiu o enema, o que dá resposta única. Observação: o livro cita um estudo em que repetir a colonoscopia com endoscopista experiente foi superior, mas isso não altera a pergunta feita."
+    },
+    {
+      "key": "perfuracao_trauma_direto",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 68: o sigmoide é o local mais comum de perfuração por trauma direto; barotrauma tipicamente no ceco e no cólon ascendente, de parede fina. Enunciado com resposta única (pede segmento do cólon, o que afasta 'junção retossigmoide'). Correção na explicação: o livro diz que o sigmoide responde por 64-74% 'das perfurações', sem deixar claro que o denominador são só as por trauma direto; a explicação afirmava esse denominador. Reescrevi com o número do livro e sem essa afirmação.",
+      "patch": {
+        "explanation": "O sigmoide é o local mais comum de perfuração por trauma direto, com 64% a 74% das perfurações nas séries citadas pelo livro; em geral por manobras às cegas em angulações ou pela pressão lateral do aparelho ao forçar uma alça. O ceco e o cólon ascendente, de parede fina, são o local típico de outro mecanismo: o barotrauma por hiperdistensão."
+      }
+    },
+    {
+      "key": "sindrome_pos_polipectomia",
+      "verdict": "approve",
+      "note": "Confere com a p. 69: dor, febre e leucocitose de 1 a 5 dias após polipectomia com eletrocautério, sinais peritoneais localizados, sem ar livre; na TC, espessamento parietal acentuado sem ar extraluminal; tratamento com hidratação venosa, antibiótico de amplo espectro e repouso intestinal, cirurgia quase nunca. O caso traz todos os elementos, e a ausência de ar extraluminal afasta a perfuração. O alias 'queimadura transmural' é o mecanismo, não o nome do diagnóstico, mas não cria erro."
+    },
+    {
+      "key": "lesao_esplenica_ligamento",
+      "verdict": "approve",
+      "note": "Confere com a p. 70: tração sobre a parede do cólon com avulsão do ligamento esplenocólico; padrão mais típico, hematoma subcapsular; mais relatada em mulheres (70,8%) e em quem teve cirurgia abdominopélvica (63,8%). O enunciado nomeia o mecanismo (tração sobre a parede do cólon), o que leva a um único ligamento. Distratores plausíveis e não sustentados pelo capítulo."
+    },
+    {
+      "key": "adr_meta_minima",
+      "verdict": "approve",
+      "note": "Livro, p. 71: ADR de 30% em homens, 20% em mulheres e 25% na população mista, medida em primeira colonoscopia de rastreamento a partir de 50 anos; confere com o campo divergence. Diretriz aberta em PMC13192241: mínimo de 35% (40% em homens, 30% em mulheres), em pessoas de 45 anos ou mais, em colonoscopias de rastreamento, vigilância ou diagnóstico, excluídos teste não colonoscópico positivo, síndromes genéticas, DII e terapêutica de neoplasia conhecida; a diretriz também prevê intervenções para quem fica abaixo do limiar. O enunciado pede a taxa 'mínima' e cita o documento de 2024, o que afasta tanto os 25% do livro quanto qualquer meta aspiracional. Não verifiquei se há documento posterior a 2024 que substitua este."
+    },
+    {
+      "key": "tempo_retirada_minimo",
+      "verdict": "approve",
+      "note": "Livro, p. 71: referência de pelo menos 6 minutos (USMSTF, 2002) e estudos sugerindo benefício com 9 minutos; confere com o campo divergence. Diretriz aberta em PMC13192241: meta de 8 minutos ou mais, como média nas colonoscopias normais sem biópsia nem polipectomia, em pessoas de 45 anos ou mais, medida do óstio apendicular ao fim da retroflexão no reto. A frase final da explicação é compatível com a diretriz, que trata ADR baixa com tempo de retirada curto como sinal de técnica de retirada ineficaz a corrigir. O enunciado cita o documento de 2024, o que afasta os 6 minutos do livro."
+    }
+  ]
+}

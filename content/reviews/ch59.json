@@ -1,0 +1,72 @@
+{
+  "chapter": 59,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch59.txt (capítulo lido por inteiro, p. 1007-1016, sem a lista de referências). A Tabela 59.1 e a Fig. 59.8 foram conferidas pelo texto extraído, que está completo e legível para as linhas usadas; o PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente). O lote não cita diretriz. Localizei no PubMed a diretriz vigente da ASCRS sobre constipação crônica (Alavi et al., Dis Colon Rectum 2024;67:1244-1257, doi 10.1097/DCR.0000000000003430), mas ela não tem resumo nem texto integral aberto no PMC e não foi lida; por isso não foi usada para confirmar nem contradizer nenhuma questão.",
+  "items": [
+    {
+      "key": "retocele_grande_ponto_corte",
+      "verdict": "approve",
+      "note": "Confere com p. 1009, seção Rectocele: pequena < 2 cm, moderada 2-4 cm, grande > 4 cm. Valor exato do livro; os distratores 2, 3 e 6 são cortes de outras faixas e não são defensáveis. A explicação (tamanho isolado não indica cirurgia) está sustentada na mesma página."
+    },
+    {
+      "key": "enterocele_terceiro_grau_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 1009, seção Enterocele: primeiro grau acima da linha pubococcígea, segundo entre a pubococcígea e a isquiococcígea, terceiro abaixo da isquiococcígea. Resposta única; a linha pubococcígea separa o primeiro do segundo grau e não é defensável."
+    },
+    {
+      "key": "enterocele_grande_ponto_corte",
+      "verdict": "approve",
+      "note": "Confere com p. 1009, seção Enterocele: pequena < 3 cm, moderada 3-6 cm, grande > 6 cm, pela maior distância entre a linha pubococcígea e o ponto mais inferior do saco, na cinedefecografia ou na RM dinâmica. Valor exato do livro."
+    },
+    {
+      "key": "dissinergia_diagnostico_toque",
+      "verdict": "approve",
+      "note": "Confere com p. 1008, seção Dyssynergic Defecation: a observação clínica do puborretal que não relaxa ou se contrai é mais bem feita pelo toque retal; manometria e cinedefecografia são os testes. O enunciado pede 'manobra do exame físico', o que afasta manometria e defecografia como respostas alternativas."
+    },
+    {
+      "key": "rair_ausente_hirschsprung",
+      "verdict": "fix",
+      "note": "Resposta sustentada na Tabela 59.1, p. 1008 (perda do reflexo tipicamente em pacientes com Hirschsprung). Mas, sem alternativas, um coloproctologista brasileiro pode responder megacólon chagásico, em que o reflexo inibitório retoanal também está ausente; a resposta seria correta e computada como erro. Restringi o enunciado à doença congênita. Ressalva menor: as frases da explicação sobre anismo, inércia colônica e períneo descendente não vêm do capítulo, embora estejam corretas.",
+      "patch": {
+        "stem": "Na manometria anorretal de um paciente com constipação e dificuldade evacuatória, a ausência do reflexo inibitório retoanal é o achado típico de qual doença congênita?"
+      }
+    },
+    {
+      "key": "transito_marcadores_difusos",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 59.1, p. 1008: distribuição difusa dos marcadores é típica de trânsito lento; acúmulo na pelve é sinal de evacuação obstruída. 'Inércia colônica' está nos aliases, de modo que os dois nomes usados pelo livro são aceitos. Nenhum distrator é defensável."
+    },
+    {
+      "key": "dissinergia_kegel_erro",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 1012: a fisioterapia muitas vezes se concentrou em exercícios de Kegel, o contrário do pretendido. O trecho 'exatamente o oposto do tratamento pretendido' era tradução literal da frase do livro; reescrevi o enunciado com texto próprio, sem alterar o que se pede. Distratores são componentes do tratamento correto citados na mesma página e não são defensáveis.",
+      "patch": {
+        "stem": "Uma paciente com contração paradoxal do puborretal volta sem melhora depois de várias sessões de fisioterapia pélvica. Ao detalhar o que foi feito, descobre-se que as sessões se concentraram em exercícios que treinam a contração do assoalho pélvico, quando o objetivo era ensinar o relaxamento. Que exercícios são esses?"
+      }
+    },
+    {
+      "key": "botox_intervalo_repeticao",
+      "verdict": "approve",
+      "note": "Confere com p. 1013: as injeções podem ser repetidas a intervalos de 3 meses se o resultado for bom; fisioterapia mantida durante o efeito; não se sabe se o efeito diminui com a repetição. O livro reconhece que dose e técnica não são padronizadas entre centros, mas o enunciado amarra a resposta ao livro-texto."
+    },
+    {
+      "key": "botox_esfincter_interno_aviso",
+      "verdict": "approve",
+      "note": "Confere com p. 1013: se o esfíncter interno hipertônico for incluído na injeção, a paciente deve ser avisada de incontinência fecal temporária. Resposta única; retenção urinária, dispareunia e estenose não constam como efeito dessa injeção."
+    },
+    {
+      "key": "dissinergia_ultimo_recurso",
+      "verdict": "approve",
+      "note": "Confere com p. 1013: quem falha a todos os tratamentos pode receber derivação fecal como último recurso; colectomia (eventualmente com ileostomia) fica para a associação com trânsito lento. O enunciado informa trânsito normal, o que afasta a colectomia. A miomectomia do puborretal, citada na mesma página como técnica de resultado incerto e não difundida, não se encaixa em 'último recurso' e não está entre os distratores. Ressalva: a diretriz ASCRS de 2024 sobre constipação não pôde ser aberta para conferir esta conduta."
+    },
+    {
+      "key": "retocele_via_preferencial",
+      "verdict": "owner_review",
+      "note": "A frase está na p. 1014 (em metanálise, o reparo transvaginal com tecido nativo é preferencialmente recomendado), e a recidiva de 7,1%, o risco do reparo transanal e os 40% do STARR conferem. Mas é escolha entre vias em disputa: o próprio capítulo lista as quatro vias sem hierarquia no texto e na Fig. 59.8, a preferência repousa em uma única frase apoiada em revisão sistemática uroginecológica (ref. 29), e a diretriz ASCRS vigente sobre constipação (2024) existe e não pôde ser aberta para verificar se mantém essa preferência. Conduta dependente de diretriz não conferida; o dono do conteúdo deve decidir."
+    },
+    {
+      "key": "enterocele_reparo_preferido",
+      "verdict": "approve",
+      "note": "Confere com p. 1014, seção Treatment of an Enterocele/Sigmoidocele: o reparo preferido é a sacrocolpopexia com tela, com plano feito junto à uroginecologia e sem indicação por achado radiológico isolado; a Fig. 59.8 (p. 1012) acrescenta 'com ou sem retopexia ventral'. O enunciado amarra a resposta ao livro-texto e a retopexia ventral, que seria defensável, não está entre os distratores. Delorme, retossigmoidectomia perineal e reparo transanal não se aplicam à enterocele."
+    }
+  ]
+}

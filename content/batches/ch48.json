@@ -1,0 +1,463 @@
+{
+  "chapter": 48,
+  "guidelines": [
+    {
+      "key": "ascrs_crohn_cirurgia_2020",
+      "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Surgical Management of Crohn's Disease",
+      "organization": "ASCRS",
+      "year": 2020,
+      "url": "https://escholarship.org/content/qt94k245g8/qt94k245g8.pdf",
+      "doi": "10.1097/DCR.0000000000001716"
+    }
+  ],
+  "questions": [
+    {
+      "key": "corticodependencia_dose_limiar",
+      "concept": "Definição de corticodependência na doença de Crohn",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Na doença de Crohn, considera-se corticodependente o paciente que não consegue reduzir o corticoide, sem reativação da doença, abaixo do equivalente a quantos mg de prednisolona por dia (ou que recai até 3 meses depois de suspendê-lo)?",
+      "value": 10,
+      "tolerance": 0,
+      "unit": "mg/dia",
+      "distractorValues": [
+        5,
+        20,
+        40
+      ],
+      "explanation": "A corticodependência é definida pela impossibilidade de baixar a dose para menos de 10 mg/dia de prednisolona sem reativação, ou pela recaída em até 3 meses após a suspensão. Já a corticorrefratariedade é doença ativa apesar de até 1 mg/kg/dia por 4 semanas. Os 20 mg são a meta de desmame pré-operatório e os 40 mg, a faixa de maior risco infeccioso, não critérios de dependência.",
+      "pages": "814",
+      "locator": "seção Failed Medical Therapy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estenose_anastomotica_curta_endoscopia",
+      "concept": "Tratamento não cirúrgico da estenose fibrótica curta na doença de Crohn",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com doença de Crohn, já submetido a ileocolectomia, tem sintomas obstrutivos por estenose fibrótica da anastomose, única, de 3 cm, sem angulação da luz, fístula ou abscesso. Qual tratamento endoscópico pode adiar ou até evitar uma nova operação?",
+      "domain": "condutas",
+      "answer": "Dilatação endoscópica com balão",
+      "aliases": [
+        "dilatação endoscópica",
+        "dilatação com balão",
+        "dilatação balonada",
+        "dilatação pneumática endoscópica",
+        "dilatação hidrostática com balão",
+        "endoscopic balloon dilation",
+        "EBD"
+      ],
+      "distractors": [
+        "Prótese metálica autoexpansível",
+        "Ressecção da anastomose com nova anastomose",
+        "Derivação ileocólica (bypass)"
+      ],
+      "explanation": "O candidato ideal à dilatação endoscópica com balão tem estenose anastomótica ou estenose fibrótica única e curta (menos de 4 cm no livro-texto, menos de 5 cm na diretriz), sem angulação acentuada, fístula ou abscesso. O sucesso técnico fica perto de 90%, mas a maioria precisa repetir a dilatação e parte acaba operada; a doença estenosante multifocal prediz falha. A ressecção fica para a falha ou para a estenose não acessível, e a prótese não faz parte da conduta descrita.",
+      "pages": "815",
+      "locator": "seção Bowel Obstruction",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Stricture, recomendação 1 (1C)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "abscesso_abdominal_maior_3cm",
+      "concept": "Abscesso intra-abdominal na doença de Crohn penetrante",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com doença de Crohn ileocecal, estável e sem peritonite, tem na tomografia um abscesso intra-abdominal de 5 cm, único e acessível. Além de iniciar antibióticos, qual é o procedimento inicial habitualmente indicado?",
+      "domain": "condutas",
+      "answer": "Drenagem percutânea guiada por imagem",
+      "aliases": [
+        "drenagem percutânea",
+        "drenagem percutânea guiada por tomografia",
+        "drenagem percutânea guiada por ultrassom",
+        "drenagem guiada por imagem",
+        "percutaneous drainage"
+      ],
+      "distractors": [
+        "Ileocolectomia de urgência",
+        "Laparotomia com drenagem aberta",
+        "Ileostomia em alça derivativa"
+      ],
+      "explanation": "Abscessos acessíveis com mais de 3 cm de diâmetro médio costumam ser drenados por via percutânea, com antibiótico; o sucesso técnico passa de 90%. A drenagem prévia reduz as complicações sépticas de uma ressecção posterior e pode até evitá-la em parte dos casos. Ressecção imediata fica para falha do controle do foco; coleções pequenas e fleimões são tratados só com antibiótico.",
+      "pages": "816",
+      "locator": "seção Penetrating Disease: Fistula and Abscess Formation",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Penetrating Disease, recomendação 2 (2B) e texto de apoio"
+      },
+      "divergence": null
+    },
+    {
+      "key": "cancer_colite_gene_precoce",
+      "concept": "Carcinogênese do câncer colorretal associado à colite",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "No câncer colorretal associado à colite, as alterações moleculares são as mesmas do câncer esporádico, mas com outra cronologia: a perda do APC, precoce no esporádico, é tardia. A perda de função de qual gene supressor de tumor, em contrapartida, acontece precocemente no câncer associado à colite?",
+      "domain": "genes",
+      "answer": "TP53",
+      "aliases": [
+        "p53",
+        "gene p53",
+        "TP 53"
+      ],
+      "distractors": [
+        "APC",
+        "KRAS",
+        "MLH1"
+      ],
+      "explanation": "No câncer esporádico a perda de função do APC é um evento inicial; no câncer associado à colite ela é tardia, e o que ocorre cedo é a perda de função do p53. A atividade inflamatória acelera o processo, e o diagnóstico acontece cerca de 20 anos mais cedo que na população geral. KRAS e MLH1 não são os genes cuja cronologia o texto usa para distinguir as duas vias.",
+      "pages": "817",
+      "locator": "seção Cancer and Dysplasia",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "colite_toxica_crohn_operacao",
+      "concept": "Operação de urgência na colite de Crohn",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com colite tóxica por doença de Crohn piora clinicamente apesar da terapia de resgate. O reto também está inflamado. Qual é a operação indicada nesse momento?",
+      "domain": "condutas",
+      "answer": "Colectomia total com ileostomia terminal",
+      "aliases": [
+        "colectomia total abdominal com ileostomia terminal",
+        "colectomia subtotal com ileostomia terminal",
+        "colectomia total com ileostomia",
+        "colectomia total abdominal com ileostomia",
+        "total abdominal colectomy with end ileostomy",
+        "colectomia subtotal com ileostomia"
+      ],
+      "distractors": [
+        "Proctocolectomia total com ileostomia terminal",
+        "Colectomia segmentar com anastomose primária",
+        "Ileostomia em alça derivativa isolada"
+      ],
+      "explanation": "Na colite tóxica que não responde ao tratamento clínico, a operação é a colectomia total abdominal com ileostomia terminal, com ou sem fístula mucosa, qualquer que seja o estado do reto. Ela retira o cólon doente sem dissecção pélvica nem anastomose; a decisão entre ileorretoanastomose e proctectomia fica para depois. A proctocolectomia na urgência acrescenta morbidade pélvica e perineal desnecessária.",
+      "pages": "817",
+      "locator": "seção Toxic Colitis",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Site-Specific Operations, recomendação 3 (1C)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "hemorragia_crohn_corante_segmento",
+      "concept": "Localização do sangramento na hemorragia por doença de Crohn",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na hemorragia digestiva grave por doença de Crohn, quando a arteriografia mesentérica localiza o sangramento, qual substância pode ser injetada pelo cateter para corar o segmento intestinal envolvido e facilitar sua identificação na operação?",
+      "domain": "medicamentos",
+      "answer": "Azul de metileno",
+      "aliases": [
+        "cloreto de metiltionínio",
+        "methylene blue",
+        "azul de metileno intra-arterial"
+      ],
+      "distractors": [
+        "Indocianina verde",
+        "Tinta nanquim",
+        "Fluoresceína"
+      ],
+      "explanation": "No Crohn o sangramento costuma vir de uma erosão focal em um vaso, de modo que localizar a fonte evita ressecções desnecessárias. A injeção de azul de metileno pelo cateter da arteriografia cora tipicamente 10 a 40 cm de intestino, que o cirurgião reconhece e resseca. O nanquim é marcador endoscópico submucoso, e a indocianina verde e a fluoresceína servem à avaliação de perfusão, não a essa marcação.",
+      "pages": "818",
+      "locator": "seção Bleeding",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "margem_macroscopica_resseccao",
+      "concept": "Margem de ressecção intestinal na doença de Crohn",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Na ressecção ileocólica por doença de Crohn, a quantos centímetros da área macroscopicamente doente basta seccionar o intestino, já que margens mais amplas não reduzem a recorrência?",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        5,
+        10,
+        12
+      ],
+      "explanation": "O ensaio randomizado que comparou margem proximal de 2 cm com margem de 12 cm não encontrou diferença de recorrência, nem mesmo quando havia doença microscópica na borda. Por isso a ressecção se limita ao intestino macroscopicamente doente, com cerca de 2 cm de margem, preservando comprimento intestinal. Buscar margens microscopicamente livres não cura e é contraproducente.",
+      "pages": "818",
+      "locator": "seção Surgical Considerations",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Stricture, recomendação 2, e Site-Specific Operations, recomendação 2 (texto de apoio)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "desnutricao_grave_imc_corte",
+      "concept": "Critérios de déficit nutricional grave antes da cirurgia de Crohn",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Ao lado da perda de peso acima de 10% em 3 a 6 meses e da albumina abaixo de 30 g/L, abaixo de qual índice de massa corporal, em kg/m², o paciente com doença de Crohn tem déficit nutricional grave e se beneficia de suporte nutricional intensivo antes da operação?",
+      "value": 18.5,
+      "tolerance": 0,
+      "unit": "kg/m²",
+      "distractorValues": [
+        16,
+        20,
+        22
+      ],
+      "explanation": "Os três marcadores de déficit nutricional grave são perda ponderal acima de 10% em 3 a 6 meses, IMC abaixo de 18,5 kg/m² e albumina abaixo de 30 g/L. Nesses pacientes, o suporte enteral ou parenteral intensivo antes da operação reduz infecção de sítio cirúrgico e complicações sépticas. A desnutrição é fator de risco independente de morbimortalidade, qualquer que seja a imunossupressão em uso.",
+      "pages": "818",
+      "locator": "seção Nutritional Support and Total Parenteral Nutrition",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Preoperative Considerations, recomendação 3 (2C)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "corticoide_alvo_pre_operatorio",
+      "concept": "Desmame de corticoide antes da cirurgia eletiva de Crohn",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Antes de uma operação eletiva por doença de Crohn, quando não é possível suspender por completo o corticoide, o desmame deve visar uma dose diária de prednisolona (ou equivalente) abaixo de quantos mg?",
+      "value": 20,
+      "tolerance": 0,
+      "unit": "mg/dia",
+      "distractorValues": [
+        5,
+        10,
+        40
+      ],
+      "explanation": "O risco de complicação infecciosa cresce com a dose de corticoide e é máximo acima de 40 mg de prednisolona. O ideal é o paciente chegar à operação sem corticoide há 1 semana; se isso não for possível, a meta é a menor dose possível, abaixo de 20 mg/dia. Doses de estresse elevadas no perioperatório são desnecessárias e podem aumentar o risco.",
+      "pages": "820",
+      "locator": "seção Perioperative Medical Management",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Preoperative Considerations, recomendação 1 (1C)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "kono_s_luz_transversal_delgado",
+      "concept": "Técnica da anastomose de Kono-S",
+      "difficulty": "expert",
+      "type": "number",
+      "stem": "Na anastomose de Kono-S feita no intestino delgado, a enterotomia longitudinal antimesentérica de cada coto, iniciada a no máximo 1 cm da linha de grampos, é dimensionada para que a anastomose fechada transversalmente tenha uma luz de quantos centímetros?",
+      "value": 7,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        2,
+        4,
+        12
+      ],
+      "explanation": "Depois de unir as duas linhas de grampos para formar a coluna de sustentação, abre-se cada coto longitudinalmente na borda antimesentérica, a não mais de 1 cm dos grampos, o bastante para uma luz transversal de 7 cm no delgado (perto de 8 cm no cólon). O fechamento transversal em dois planos produz uma anastomose ampla, afastada do mesentério. Aberturas pequenas anulam a vantagem do calibre largo.",
+      "pages": "821",
+      "locator": "seção Anastomotic Type; Fig. 48.5",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "recorrencia_endoscopica_um_ano",
+      "concept": "Recorrência pós-operatória na anastomose ileocólica",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Depois de uma ressecção ileocólica com anastomose por doença de Crohn, em aproximadamente que porcentagem dos pacientes a endoscopia mostra recorrência no local da anastomose em 1 ano?",
+      "value": 80,
+      "tolerance": 10,
+      "unit": "%",
+      "distractorValues": [
+        20,
+        40,
+        55
+      ],
+      "explanation": "A recorrência endoscópica na anastomose é a regra: aparece em 70 a 90% dos pacientes em 1 ano, e 20 a 30% deles voltam a ser operados em 5 anos. É esse dado que justifica a estratificação de risco, a colonoscopia precoce e a profilaxia medicamentosa pós-operatória. A recorrência clínica e a cirúrgica são bem menos frequentes que a endoscópica.",
+      "pages": "823",
+      "locator": "seção Disease Recurrence Trends and Surveillance",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Postoperative Considerations, recomendação 1 (1B), texto de apoio"
+      },
+      "divergence": null
+    },
+    {
+      "key": "bypass_duodenal_procedimento_dispensavel",
+      "concept": "Derivação para estenose gastroduodenal por doença de Crohn",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Ao fazer uma gastrojejunostomia por estenose duodenal da doença de Crohn, qual procedimento, classicamente associado à derivação para prevenir úlcera marginal, não reduz essa complicação nesses pacientes e não precisa ser feito?",
+      "domain": "condutas",
+      "answer": "Vagotomia",
+      "aliases": [
+        "vagotomia troncular",
+        "vagotomia seletiva",
+        "vagotomy",
+        "vagotomia associada"
+      ],
+      "distractors": [
+        "Piloroplastia",
+        "Antrectomia",
+        "Jejunostomia alimentar"
+      ],
+      "explanation": "As derivações para estenose duodenal por Crohn são seguras, mas de um quarto a um terço dos pacientes é reoperado por úlcera marginal ou recorrência da doença. A vagotomia não diminui a taxa de úlcera marginal nessa população e, portanto, é dispensada. Piloroplastia e antrectomia não fazem parte da derivação descrita para essa indicação.",
+      "pages": "824",
+      "locator": "seção Gastroduodenal Disease",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estricturoplastia_estenose_curta",
+      "concept": "Escolha da técnica de estricturoplastia pelo comprimento da estenose",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com doença de Crohn jejunoileal e ressecções prévias tem uma estenose fibrótica crônica de 6 cm, sem fleimão nem fístula. Qual é a técnica de estricturoplastia mais adequada, e a mais usada, para esse comprimento?",
+      "domain": "condutas",
+      "answer": "Estricturoplastia de Heineke-Mikulicz",
+      "aliases": [
+        "Heineke-Mikulicz",
+        "estenoplastia de Heineke-Mikulicz",
+        "plastia de Heineke-Mikulicz",
+        "estricturoplastia à Heineke-Mikulicz",
+        "Heineke-Mikulicz strictureplasty",
+        "Heineke Mikulicz"
+      ],
+      "distractors": [
+        "Estricturoplastia de Finney",
+        "Estricturoplastia de Jaboulay",
+        "Estricturoplastia isoperistáltica laterolateral"
+      ],
+      "explanation": "A Heineke-Mikulicz, incisão longitudinal antimesentérica que ultrapassa 2 cm de cada lado da estenose e é fechada no sentido transversal, serve às estenoses curtas, com menos de 10 cm, e é a estricturoplastia mais realizada. Finney e Jaboulay ficam para estenoses de 10 a 25 cm e trazem risco de estase e supercrescimento bacteriano. A isoperistáltica laterolateral é reservada a segmentos longos.",
+      "pages": "825",
+      "locator": "seção Upper Small Bowel Disease; Fig. 48.8",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Stricture, recomendação 2 (1C), texto de apoio"
+      },
+      "divergence": null
+    },
+    {
+      "key": "estricturoplastia_segmento_longo",
+      "concept": "Escolha da técnica de estricturoplastia pelo comprimento da estenose",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com risco de síndrome do intestino curto tem um segmento de 45 cm de íleo com várias estenoses curtas em sequência, o que torna inseguro fazer múltiplas plastias curtas. Qual técnica não ressectiva, proposta por Michelassi, é indicada para esse segmento?",
+      "domain": "condutas",
+      "answer": "Estricturoplastia isoperistáltica laterolateral",
+      "aliases": [
+        "estricturoplastia de Michelassi",
+        "Michelassi",
+        "estenoplastia isoperistáltica laterolateral",
+        "estricturoplastia laterolateral isoperistáltica",
+        "side-to-side isoperistaltic strictureplasty",
+        "SSIS",
+        "plastia de Michelassi"
+      ],
+      "distractors": [
+        "Estricturoplastia de Heineke-Mikulicz",
+        "Estricturoplastia de Finney",
+        "Estricturoplastia de Jaboulay"
+      ],
+      "explanation": "Na técnica isoperistáltica laterolateral, o intestino e seu mesentério são seccionados no meio do segmento doente, as duas alças são sobrepostas no mesmo sentido peristáltico e unidas por uma longa enterotomia, com as extremidades afiladas para não deixar coto cego. Ela trata segmentos longos ou estenoses em série sem sacrificar intestino. Finney ou Jaboulay em segmento tão longo criariam grande alça cega, com estase e supercrescimento bacteriano.",
+      "pages": "825",
+      "locator": "seção Upper Small Bowel Disease; Fig. 48.10",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Stricture, recomendação 2 (1C), texto de apoio"
+      },
+      "divergence": null
+    },
+    {
+      "key": "coto_retal_menor_morbidade",
+      "concept": "Manejo do coto retal após colectomia de urgência",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Após colectomia total com ileostomia terminal por colite grave, com reto muito inflamado, há várias formas de lidar com o coto retal. Segundo a revisão sistemática citada no livro-texto da ASCRS, qual delas se associa à menor morbidade?",
+      "domain": "condutas",
+      "answer": "Coto retal no subcutâneo",
+      "aliases": [
+        "posicionamento subcutâneo do coto retal",
+        "coto retal subcutâneo",
+        "implantação subcutânea do coto",
+        "coto retal suprafascial",
+        "coto extrafascial",
+        "sepultamento subcutâneo do coto retal",
+        "subcutaneous placement"
+      ],
+      "distractors": [
+        "Coto retal intraperitoneal fechado",
+        "Coto intraperitoneal com sonda retal",
+        "Fístula mucosa"
+      ],
+      "explanation": "Quando o coto é fixado acima da fáscia, no subcutâneo da linha média inferior, uma deiscência da linha de grampos se manifesta como abscesso de parede, e não como abscesso pélvico; a revisão sistemática, feita em retocolite ulcerativa, apontou essa opção como a de menor morbidade. Deixar o coto intraperitoneal, mesmo com sonda retal de descompressão, mantém o risco de sepse pélvica. A fístula mucosa é alternativa válida, mas não foi a de melhor resultado.",
+      "pages": "828",
+      "locator": "seção Colonic and Rectal Disease",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Site-Specific Operations, recomendação 3, texto de apoio (posicionamento extrafascial do coto)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "colite_crohn_reto_acometido",
+      "concept": "Operação eletiva na colite de Crohn refratária com reto doente",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente bem nutrido, sem corticoide, tem colite de Crohn extensa refratária ao tratamento clínico, com acometimento também do reto. Qual é a operação eletiva tipicamente indicada, a única que minimiza o risco de recorrência?",
+      "domain": "condutas",
+      "answer": "Proctocolectomia total com ileostomia terminal",
+      "aliases": [
+        "proctocolectomia total com ileostomia definitiva",
+        "proctocolectomia total",
+        "proctocolectomia com ileostomia terminal",
+        "total proctocolectomy with end ileostomy",
+        "proctocolectomia total com ileostomia"
+      ],
+      "distractors": [
+        "Colectomia total com ileorretoanastomose",
+        "Colectomia segmentar",
+        "Proctocolectomia restauradora com bolsa ileal"
+      ],
+      "explanation": "Com o reto doente não há alvo distal sadio para uma anastomose, de modo que ressecções limitadas e a ileorretoanastomose ficam excluídas; a operação é a proctocolectomia total com ileostomia terminal. Mesmo assim, até 39% recorrem no intestino delgado. A bolsa ileal só é cogitada em casos muito selecionados, sem doença perianal nem de delgado, e com risco maior de falha.",
+      "pages": "829",
+      "locator": "seção Colonic and Rectal Disease",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Site-Specific Operations, recomendação 5 (1C)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "fistula_ileossigmoide_sigmoide_sadio",
+      "concept": "Tratamento do sigmoide na fístula ileossigmoide",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na ileocolectomia por doença de Crohn do íleo terminal, acha-se uma fístula ileossigmoide. O sigmoide não tem doença, o orifício é pequeno, distante do mesentério e sem fibrose ao redor. Desfeita a aderência e ressecado o íleo, qual é a conduta para o sigmoide?",
+      "domain": "condutas",
+      "answer": "Desbridamento e sutura primária",
+      "aliases": [
+        "fechamento primário do sigmoide",
+        "sutura primária do sigmoide",
+        "rafia primária",
+        "desbridamento e fechamento simples",
+        "fechamento simples",
+        "sutura simples do orifício",
+        "simple closure",
+        "reparo primário"
+      ],
+      "distractors": [
+        "Sigmoidectomia com anastomose primária",
+        "Operação de Hartmann",
+        "Colectomia total abdominal"
+      ],
+      "explanation": "Na maioria das fístulas ileossigmoides o sigmoide é apenas a víscera-alvo, sem Crohn próprio: cerca de 75% se resolvem com ressecção do íleo, desbridamento do orifício e fechamento simples. A sigmoidectomia fica para os casos em que o sigmoide também está doente, o orifício é grande, há fibrose extensa ou o trajeto entra junto ao mesentério. Como mais da metade dessas fístulas só é descoberta na operação, o cirurgião precisa estar preparado.",
+      "pages": "830",
+      "locator": "seção Ileosigmoid Fistula",
+      "guideline": {
+        "key": "ascrs_crohn_cirurgia_2020",
+        "locator": "Penetrating Disease, recomendação 3 (1C), texto de apoio"
+      },
+      "divergence": null
+    }
+  ]
+}

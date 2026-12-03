@@ -1,0 +1,60 @@
+{
+  "chapter": 14,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch14.txt (capítulo lido por inteiro, p. 271-279, exceto referências). A p. 273 (página 3 de .book/pdf/ch14.pdf) foi renderizada para conferir a Fig. 14.1 (algoritmo): critérios de fístula simples e complexa, ramo do cateter uretral, critérios para cirurgia abdominal e ramo do retalho de interposição transperineal. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "etiologia_mais_comum_fru",
+      "verdict": "approve",
+      "note": "Confere com p. 271 (Key Concepts e primeiro parágrafo de Etiology) e p. 279 (Conclusion). Resposta única; reto e canal anal aparecem na p. 272 como causas menos frequentes e bexiga não é citada."
+    },
+    {
+      "key": "fascia_entre_uretra_e_reto",
+      "verdict": "approve",
+      "note": "Confere com p. 271: uretra prostática separada do reto apenas pela fáscia de Denonvilliers e pela cápsula prostática. O enunciado já exclui a cápsula, o que deixa resposta única; distratores são fáscias posteriores ou do mesorreto."
+    },
+    {
+      "key": "local_fistula_pos_prostatectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 271 ('typically occur at the vesicourethral anastomosis'). O enunciado pede o ponto da reconstrução urinária, o que afasta respostas como colo vesical ou uretra; nenhum distrator é defensável."
+    },
+    {
+      "key": "rivera_irradiado_menor_2cm",
+      "verdict": "approve",
+      "note": "Confere com a lista da p. 272: estágio 3 = fístula < 2 cm em irradiado, qualquer que seja a distância. A distância de 5 cm é isca legítima para o estágio 2, que é só de não irradiados. Rótulos dos cinco estágios conferidos."
+    },
+    {
+      "key": "corte_simples_complexa",
+      "verdict": "approve",
+      "note": "Confere com p. 272 (simples < 1 cm; complexa > 1 cm) e com a Fig. 14.1 na p. 273 ('Large (>1cm)'), conferida no PDF. Os distratores 2 e 4 são os cortes de Rivera e o enunciado restringe à divisão simples/complexa."
+    },
+    {
+      "key": "conduta_inicial_fru_simples",
+      "verdict": "owner_review",
+      "note": "A resposta está sustentada no texto (p. 272-273: manejo inicial da fístula simples é cateter urinário por 2-3 meses) e na Fig. 14.1 (ramo SIMPLE RUF: KEEP URETHRAL CATHETER), conferida no PDF. Porém o distrator 'Colostomia derivativa' é defensável para quem responde sem alternativas: o próprio capítulo afirma que até 45% das fístulas simples cicatrizam só com derivação fecal (Key Concepts, p. 271; 14-46% na p. 272) e a Conclusão (p. 279) fala em bom resultado 'with diversion alone'; na prática, muitos serviços derivam de início. Além disso o texto diz 2-3 meses de cateter e a figura diz 2 meses. Sugiro, no mínimo, amarrar o enunciado ao algoritmo do livro (patch proposto) e trocar o distrator da colostomia; cabe ao dono decidir se a questão fica.",
+      "patch": {
+        "stem": "Três semanas após prostatectomia robótica, homem não irradiado apresenta pneumatúria leve. A investigação mostra fístula retouretral de 5 mm, sem sepse pélvica e sem reparo prévio. Segundo o algoritmo do livro-texto da ASCRS para a fístula simples, qual é a conduta inicial, antes de qualquer derivação fecal ou reparo cirúrgico?",
+        "distractors": ["Reparo transperineal com retalho de dartos", "Retalho de avanço endorretal", "Interposição de músculo grácil"]
+      }
+    },
+    {
+      "key": "via_escolha_fru_complexa",
+      "verdict": "approve",
+      "note": "Confere com p. 274 (transperineal é a via preferida quando se precisa interpor tecido vascularizado; cerca de 90% de fechamento mesmo com radiação; boa exposição para reto baixo e médio), p. 278 (favorecida para a maioria das complexas; procedimento de escolha sem complicação intrapélvica) e com a Fig. 14.1. O enunciado exclui explicitamente os critérios de via abdominal; via posterior está em desuso segundo p. 277-278."
+    },
+    {
+      "key": "musculo_interposicao_irradiada",
+      "verdict": "approve",
+      "note": "Confere com p. 276 (grácil preferível nas fístulas maiores, mais altas ou irradiadas), p. 278-279 (retalho mais usado) e Conclusão. Dartos é para fístula baixa e pequena (p. 274-275); puborretal tem volume limitado (p. 278); reto abdominal é citado na via abdominal (p. 278)."
+    },
+    {
+      "key": "via_margem_positiva",
+      "verdict": "approve",
+      "note": "Confere com p. 278 ('require a transabdominal approach for definitive management'), p. 273 e com a caixa MEETS CRITERIA da Fig. 14.1, conferida no PDF. As operações listadas na explicação são as da p. 278. Resposta única."
+    },
+    {
+      "key": "eponimo_via_transesfincterica",
+      "verdict": "approve",
+      "note": "Confere com p. 277: York-Mason = divisão sagital posterior de esfíncteres, elevadores e parede posterior do reto, com fechamento camada a camada; Kraske = parassacral com ressecção do cóccix (p. 277-278). O enunciado descreve a técnica com palavras próprias, embora próximo do texto original, e pede o epônimo, o que garante resposta única."
+    }
+  ]
+}

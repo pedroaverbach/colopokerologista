@@ -1,0 +1,89 @@
+{
+  "chapter": 50,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch50.txt (p. 851-862, sem as referências) e cada questão conferida contra as páginas citadas. Nenhuma resposta depende de tabela; as figuras citadas (Fig. 50.6 e 50.7) só ilustram e foram conferidas pelas legendas no texto, sem abrir o PDF. Diretriz da AGA de 2024 sobre bolsite aberta em texto integral pelo conector PubMed (PMC11163976, https://pmc.ncbi.nlm.nih.gov/articles/PMC11163976/, DOI 10.1053/j.gastro.2023.10.015): lidas a Recomendação 3 com as Implementation Considerations e a Recomendação 13 com as Implementation Considerations.",
+  "items": [
+    {
+      "key": "causa_mais_comum_perda_bolsa",
+      "verdict": "approve",
+      "note": "Confere com p. 851: Key Concepts e seção Risk Factors (sepse pélvica em até 25%, 30% desses com falha da bolsa, causa mais comum de perda). Resposta única; a bolsite é a complicação mais comum, não a que mais leva à perda, e o enunciado pergunta pela perda."
+    },
+    {
+      "key": "ileostomia_distancia_da_bolsa",
+      "verdict": "fix",
+      "note": "O número confere com p. 853 (segmento mais pendente, pelo menos 15 cm a montante da bolsa, para a enterotomia servir a nova anastomose bolsa-anal). A última frase da explicação (estoma muito proximal desperdiça intestino e aumenta o débito) não está no capítulo; retirei.",
+      "patch": {
+        "explanation": "A ileostomia deve ser feita no segmento mais pendente do delgado e a pelo menos 15 cm a montante da bolsa. Assim, a abertura do estoma pode ser aproveitada como local da nova anastomose bolsa-anal numa eventual revisão ou reconfecção da bolsa. Ao derivar uma bolsa disfuncional, o cirurgião já deve pensar nas próximas operações possíveis."
+      }
+    },
+    {
+      "key": "abscesso_pelvico_baixo_via_drenagem",
+      "verdict": "approve",
+      "note": "Confere com p. 854: abscesso pélvico baixo ligado à deiscência pede exame sob anestesia e dreno mushroom pelo defeito; via transanal preferida à percutânea para não criar fístula complexa; exploração cirúrgica só na peritonite ou instabilidade. O enunciado exclui os distratores (paciente estável, sem peritonite, pelve baixa)."
+    },
+    {
+      "key": "seio_assintomatico_antes_fechamento",
+      "verdict": "approve",
+      "note": "Confere com p. 855: seio achado na avaliação antes do fechamento da ileostomia tende a cicatrizar com conduta conservadora; adiar o fechamento por 3 a 6 meses e repetir o pouchograma. Sinusotomia e revisão ficam para os seios persistentes. O paciente do enunciado está derivado, então não cabe a opção de deixar sem intervenção, que o livro reserva aos não derivados."
+    },
+    {
+      "key": "vazamento_ponta_do_j_apresentacao",
+      "verdict": "approve",
+      "note": "Confere com p. 855, seção Tip of J Pouch Leak: abscesso na pelve alta ou ferida mediana inferior com drenagem persistente e fístula enterocutânea de baixo débito. O canal comum dá abscesso na pelve média (p. 855-856), o que afasta o distrator mais próximo."
+    },
+    {
+      "key": "rotacao_mesenterica_correcao",
+      "verdict": "approve",
+      "note": "Confere com p. 856: a correção exige soltar por completo e refazer a anastomose bolsa-anal; risco maior na via laparoscópica ou robótica. A pexia é indicada na p. 854 para angulação sem rotação e bolsa redundante, o que torna o distrator errado para o caso."
+    },
+    {
+      "key": "bolsite_antibiotico_inicial",
+      "verdict": "fix",
+      "note": "O livro (p. 857) inicia com 2 semanas de ciprofloxacino e metronidazol orais; resposta única. A diretriz da AGA foi aberta e confirma a Recomendação 3: ciprofloxacino e/ou metronidazol são os preferidos, por 2 a 4 semanas, e vancomicina oral é alternativa. Mas a diretriz admite um só antibiótico de início e reserva a associação a quem não responde à monoterapia; o enunciado apresentava a associação como regra geral. Amarrei o enunciado ao algoritmo do livro e ajustei a explicação. Não é contradição, por isso sem divergence.",
+      "patch": {
+        "stem": "No algoritmo do livro-texto da ASCRS para a bolsite, o tratamento começa com 2 semanas de metronidazol por via oral associado a qual outro antibiótico?",
+        "explanation": "O algoritmo do livro-texto começa com 2 semanas de ciprofloxacino e metronidazol por via oral. A diretriz da AGA mantém esses dois como os antibióticos preferidos, isolados ou associados, em cursos de 2 a 4 semanas, e lembra que a associação pode servir a quem não responde a um só. A vancomicina oral é alternativa para quem não responde ou não tolera o esquema inicial. Quem segue sintomático apesar do antibiótico deve ser investigado para citomegalovírus, Clostridioides difficile e bolsite imunomediada."
+      }
+    },
+    {
+      "key": "bolsite_colangite_esclerosante",
+      "verdict": "fix",
+      "note": "Confere com p. 857, parágrafo das três categorias (imunomediada: colangite esclerosante primária ou outras doenças autoimunes, corpo da bolsa e alça aferente, às vezes com cuffite). Enunciado amarrado ao livro-texto, resposta única. Único reparo: o primeiro alias repetia a própria resposta; retirei.",
+      "patch": {
+        "aliases": ["bolsite autoimune", "pouchite imunomediada", "immune-mediated pouchitis", "bolsite associada à colangite esclerosante"]
+      }
+    },
+    {
+      "key": "cuffite_diagnostico",
+      "verdict": "approve",
+      "note": "Confere com p. 857-858: inflamação sintomática do manguito retal após anastomose grampeada, até 6% no duplo grampeamento, confundida com bolsite refratária; tratamento tópico; mucosectomia com avanço da bolsa nos refratários, melhor se a anastomose estiver a até 3 a 4 cm da linha denteada. Diretriz da AGA aberta: a Recomendação 13 e suas considerações confirmam terapia tópica (mesalazina ou corticoide) como primeira linha."
+    },
+    {
+      "key": "crohn_bolsa_tempo_manifestacao",
+      "verdict": "approve",
+      "note": "Confere com p. 858, seção Diagnosis with Exam Under Anesthesia: sepse pélvica em 3 a 6 meses do fechamento da ileostomia é provável complicação pós-operatória; doença de Crohn da bolsa tende a aparecer mais de 12 meses após a bolsa. Enunciado amarrado ao livro-texto; distratores fora do valor."
+    },
+    {
+      "key": "excisao_bolsa_ferida_perineal",
+      "verdict": "fix",
+      "note": "Confere com p. 859 (ferida perineal que não cicatriza, com seio perineal, em até 40%; pode ser mais difícil de tratar que a bolsa in situ; derivação com excisão estadiada pode reduzir o risco) e com p. 861 (40% aos 6 meses). O livro a chama de complicação mórbida, não de 'a mais temida'; corrigi o exagero na explicação e troquei 'bem menos frequente' pelo dado da p. 861.",
+      "patch": {
+        "explanation": "A ferida perineal que não fecha, com formação de seio perineal persistente, é uma complicação mórbida da excisão da bolsa e ocorre em até 40% dos casos. Por isso o risco de má cicatrização pesa na escolha entre excisar a bolsa e apenas derivar com a bolsa mantida, e a excisão estadiada após a derivação pode reduzi-lo. A hérnia perineal também é descrita, mas em pequena parte das complicações da ferida."
+      }
+    },
+    {
+      "key": "sindrome_bolsa_irritavel",
+      "verdict": "approve",
+      "note": "Confere com p. 860, seção Functional Complications: diarreia, urgência, dor pélvica e cólicas sem inflamação endoscópica ou histológica, com complicações pós-operatórias, bolsite e doença de Crohn excluídas; tratamento descrito corretamente. A ausência de inflamação afasta a cuffite, e os sintomas não são os da defecação dissinérgica."
+    },
+    {
+      "key": "displasia_bolsa_localizacao",
+      "verdict": "approve",
+      "note": "Confere com p. 860, seção Neoplasia of the Pouch: displasia principalmente na zona de transição anal ou no manguito retal; adenocarcinoma na zona de transição anal em 64% e no corpo da bolsa em 19%. O livro trata as duas regiões em conjunto, então aceitar 'manguito retal' como alias é correto."
+    },
+    {
+      "key": "ileostomia_continente_complicacao",
+      "verdict": "approve",
+      "note": "Confere com p. 861: o deslizamento da válvula mamilar é a complicação mais comum e a indicação de reoperação na ileostomia continente; sobrevida do reservatório próxima de 80%."
+    }
+  ]
+}

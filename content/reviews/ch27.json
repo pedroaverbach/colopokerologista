@@ -1,0 +1,77 @@
+{
+  "chapter": 27,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch27.txt (pp. 479-487, lidas por inteiro, sem a lista de referências). Tabelas 27.1 (p. 481) e 27.3 (p. 482) conferidas em imagem das páginas 3 e 4 de .book/pdf/ch27.pdf. Diretriz SEOM-GEMCAD-TTD 2021 aberta em texto integral pelo conector PubMed (PMC8986677, https://pmc.ncbi.nlm.nih.gov/articles/PMC8986677/, DOI https://doi.org/10.1007/s12094-022-02816-9) e lida na seção 'Management of resectable localized disease'. Respostas e aliases também confrontados com content/base/entities.json e com a regra de montagem de scripts/build-content.mjs (alias que já pertence a outra entidade é ignorado).",
+  "items": [
+    {
+      "key": "espessura_excisao_cancer",
+      "verdict": "approve",
+      "note": "Confere com p. 483 (seção Transanal Excision: câncer conhecido ou fortemente suspeito pede dissecção de espessura total; espessura parcial, inclusive por ESD, para lesão de aspecto benigno) e com o Key Concept da p. 479 (dissecção em bloco de espessura total). O enunciado pede a profundidade da ressecção na excisão transanal, o que exclui as técnicas endoscópicas dos distratores. Resposta única, enunciado não entrega a resposta."
+    },
+    {
+      "key": "tamanho_maximo_excisao_local",
+      "verdict": "approve",
+      "note": "Confere com p. 485 (critérios: T1 bem ou moderadamente diferenciado, sem invasão linfovascular ou perineural, menos de 3 cm) e com p. 479 (<3 cm). O limite de circunferência diverge entre as duas páginas (<40% na p. 479, menos de um terço na p. 485), mas a questão não usa esse dado. Valor exato, distratores fora do valor."
+    },
+    {
+      "key": "distancia_borda_anal_transanal",
+      "verdict": "approve",
+      "note": "Confere com p. 479, Introduction: excisão transanal convencional ideal para lesões a até 8 cm da borda anal. O enunciado amarra ao livro-texto e especifica 'sem plataforma endoscópica'. A explicação (TEM e TAMIS para vencer o limite anatômico) está no mesmo parágrafo."
+    },
+    {
+      "key": "plataforma_portal_unico",
+      "verdict": "owner_review",
+      "note": "Conteúdo correto: p. 484 descreve a TAMIS como plataforma de portal único flexível e descartável, com insuflação, câmera e instrumentos de laparoscopia; custo e posicionamento conferem (p. 484), limitações da TEM conferem (p. 479 e 483). O problema é de catálogo: em content/base/entities.json a entidade 'Excisão local transanal' (cd_excisao_local, domínio condutas) já tem os aliases 'TEM' e 'TAMIS'. Na montagem, o alias 'TAMIS' desta questão é ignorado, e o jogador que digitar 'TAMIS' (a forma mais provável de responder) cai na entidade genérica e erra, embora esteja certo. Antes de aprovar, o dono precisa retirar 'TEM' e 'TAMIS' dos aliases de cd_excisao_local (ou registrar a consolidação em content/entity-merges.json). Feito isso, a questão pode ser aprovada como está."
+    },
+    {
+      "key": "kikuchi_equivale_t2",
+      "verdict": "approve",
+      "note": "Confere com p. 481, seção Depth of Invasion: Kikuchi divide a submucosa em terços, risco linfonodal de 3% em SM1 e até 23% em SM3, excisão local reservada a lesões superficiais ou médias, e SM3 semelhante ao T2 em metástase linfonodal e recidiva local. A afirmação de que o nível só é medido na peça e serve para decidir proctectomia de complemento ou quimiorradioterapia adjuvante também está na p. 481. Enunciado nomeia a classificação; sm1 e sm2 são claramente errados."
+    },
+    {
+      "key": "preditor_histologico_mais_forte",
+      "verdict": "approve",
+      "note": "Confere com p. 481 (invasão linfovascular: achado histológico mais consistente; na série de 943 pT1-pT2, a variável mais fortemente associada a linfonodo positivo, razão de chances 11,5). Tabela 27.1 conferida no PDF: pT1 sem invasão linfovascular e sem baixa diferenciação 18/241 (7,5%); pT1 com invasão linfovascular isolada 9/15 (60%). Recorrência sistêmica: p. 481-482. O livro dá risco relativo de 4,9 para baixa diferenciação e não compara numericamente o brotamento; a frase 'associação menos forte' é aceitável porque o texto aponta a invasão linfovascular como a mais forte. Enunciado amarrado ao livro-texto, resposta única."
+    },
+    {
+      "key": "budding_numero_celulas",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 27.3 (p. 482), conferida no PDF: enunciado 1 do ITBCC 2016, célula isolada ou agrupamento de quatro células tumorais ou menos. Demais afirmações da explicação estão na mesma tabela (contagem em H&E, um hotspot no front invasivo, sistema de três níveis, preditor independente no pT1, diferente do grau, deve constar do laudo). Valor exato."
+    },
+    {
+      "key": "conduta_padrao_t2",
+      "verdict": "owner_review",
+      "note": "Conteúdo correto e diretriz conferida: p. 483 (ressecção radical continua sendo a recomendação padrão no T2, salvo comorbidade proibitiva ou recusa; 30-40% de linfonodo oculto), p. 486 (adjuvância após excisão local inferior à cirurgia radical) e p. 487 (T2 de baixo risco: excisão local só com intenção paliativa ou em ensaio clínico). A diretriz SEOM-GEMCAD-TTD 2021, aberta no PMC, diz que o cT2N0M0 deve ser tratado de início com TME, sem tratamento perioperatório, e que TEM com quimiorradioterapia pré-operatória só pode ser avaliada em casos de baixo risco. O que impede a aprovação é o catálogo: (1) os aliases 'ETM' e 'TME' já pertencem à entidade de base 'Ressecção anterior com excisão total do mesorreto' (cd_etm) e são ignorados na montagem, de modo que quem digitar 'ETM' ou 'TME' cai em outra entidade e erra; (2) para um tumor do reto distal, o especialista que responde sem alternativas pode escolher no catálogo 'Ressecção anterior com excisão total do mesorreto' ou 'Amputação abdominoperineal do reto', ambas formas da resposta pretendida e hoje recusadas; (3) o lote do cap. 30 usa 'Proctectomia' como resposta com os mesmos aliases. O dono precisa consolidar essas entidades (content/entity-merges.json ou ajuste dos aliases de cd_etm) antes de a carta entrar no jogo."
+    },
+    {
+      "key": "posicao_tumor_anterior",
+      "verdict": "approve",
+      "note": "Confere com p. 483, seção Transanal Excision: muitos cirurgiões querem o tumor na posição dependente; tumor anterior, paciente em posição prona. A preferência oposta na TEM ('towards the sky') está na p. 483 e a menor restrição de posição na TAMIS, na p. 484. As posições atribuídas a tumores posteriores e laterais são dedução do princípio enunciado, não texto do livro, mas não distorcem a fonte. O enunciado explicita o princípio, o que torna a resposta única. O lote do cap. 32 usa 'Decúbito ventral em canivete' no mesmo domínio; pela ordem de montagem as duas viram a mesma entidade, sem prejuízo ao jogador."
+    },
+    {
+      "key": "orientacao_fechamento_defeito",
+      "verdict": "approve",
+      "note": "Confere com p. 483: o defeito deve ser fechado no sentido transversal para evitar estenose; se o fechamento não for possível e não houve entrada no peritônio, pode cicatrizar por segunda intenção. Fechar ou deixar aberto a critério do cirurgião: p. 484-485. Resposta única; nenhum distrator é defensável."
+    },
+    {
+      "key": "entrada_peritoneal_acesso",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 483 (TEM) e 484 (TAMIS): diante de entrada peritoneal confirmada ou suspeita, a assistência laparoscópica pode ser necessária para fechar o defeito e fazer o teste pneumático, como em uma anastomose colorretal; defeito que viola o peritônio tem de ser fechado (p. 484). A explicação trazia uma afirmação que o capítulo não contém (o acesso transacral não permite avaliar a cavidade); retirei essa frase e mantive só o que o livro sustenta.",
+      "patch": {
+        "explanation": "Defeito que viola o peritônio tem de ser fechado. Se houver entrada peritoneal confirmada ou suspeita durante TEM ou TAMIS, a assistência laparoscópica pode ser necessária para fechar o defeito e testar a sutura com insuflação, como se faz em uma anastomose colorretal. O livro não indica laparotomia nem outro acesso para esse fim."
+      }
+    },
+    {
+      "key": "complicacao_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 484, seção Complications: o livro afirma textualmente que a complicação mais comum é a retenção urinária pós-operatória, em até 5%, por pressão sobre a uretra, dilatação anal, edema e dor, em geral autolimitada. Sangramento também em até 5%, dias depois; estenose e fístula retovaginal listadas como incomuns; abscesso pélvico 'pode ocorrer'. Enunciado amarrado ao livro-texto, o que resolve a concorrência com o sangramento."
+    },
+    {
+      "key": "problema_excisao_pos_radioterapia",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 486, seção Neoadjuvant Therapy and Local Excision: uma das principais desvantagens é o problema de cicatrização, pois não é raro o fechamento da parede retal se desfazer no campo irradiado; a dúvida sobre a utilidade em quem teve resposta clínica completa está no mesmo parágrafo. Sem alternativas, porém, o especialista poderia citar outro problema conhecido da literatura (dor anorretal, por exemplo), que o capítulo não menciona. Amarrei o enunciado ao livro-texto e à parede retal para garantir resposta única.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, qual complicação da ferida operatória na parede do reto é uma das principais desvantagens da excisão local feita depois de quimiorradioterapia neoadjuvante para câncer de reto?"
+      }
+    }
+  ]
+}

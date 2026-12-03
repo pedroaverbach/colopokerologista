@@ -1,0 +1,84 @@
+{
+  "chapter": 46,
+  "method": "Capítulo relido (p. 783-795, sem as referências) em .book/chapters/ch46.txt e cada questão conferida contra as páginas citadas. Tabela 46.4 (p. 785), Tabela 46.7 e Fig. 46.1 (p. 787) e Fig. 46.2 (p. 793) conferidas em imagem renderizada das páginas 5, 7 e 13 de .book/pdf/ch46.pdf. Diretriz ECCO 2024 (Medical Treatment) aberta em https://academic.oup.com/ecco-jcc/article/18/10/1531/7693895: título, ano e DOI conferem, e os Statements 2.1, 5.3, 9.1 e 9.2 foram lidos.",
+  "items": [
+    {
+      "key": "nutricao_enteral_exclusiva_criancas",
+      "verdict": "approve",
+      "note": "Confere com p. 783-784 (seção Exclusive Enteral Nutrition): dieta líquida única com suplemento comercial, superior aos corticoides na indução em crianças, não reproduzido em adultos, uso durante desmame pré-operatório. Resposta única; nutrição parenteral e as dietas restritivas não se encaixam na descrição. Observação: 'mais eficaz que os corticoides' é a formulação do livro; a resposta não depende desse grau de comparação."
+    },
+    {
+      "key": "sulfassalazina_acido_folico",
+      "verdict": "approve",
+      "note": "Confere com p. 784 (Side-Effects and Perioperative Management do 5-ASA): quem usa sulfassalazina deve tomar ácido fólico 1 mg/dia porque o fármaco depleta as reservas. Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "budesonida_ileal_leve_moderada",
+      "verdict": "approve",
+      "note": "Confere com p. 784 (Topical Corticosteroids): cápsula entérica, alto metabolismo de primeira passagem, 3 mg até 9 mg/dia, menos eficaz e mais segura que corticoide convencional, sem eficácia em manutenção (Cochrane), recomendada por ACG/ECCO para doença ileal ou de cólon direito leve a moderada. Diretriz aberta: Statement 2.1 da ECCO 2024 recomenda budesonida para indução na doença leve a moderada limitada ao íleo e/ou cólon ascendente. Beclometasona não é defensável para essa indicação; mesalazina não é glicocorticoide."
+    },
+    {
+      "key": "equivalencia_prednisona_hidrocortisona",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 46.4 (p. 785, conferida na imagem do PDF): cortisona 25, hidrocortisona 20, prednisona 5, prednisolona 5, metilprednisolona 4. Distratores 4, 25 e 50 fora do valor. Observação: a coluna de potência relativa da tabela traz hidrocortisona 0,8/0,8 e cortisona 1/1 (aparentemente trocadas), mas a questão usa só a coluna de dose equivalente, que é coerente."
+    },
+    {
+      "key": "tpmt_antes_tiopurina",
+      "verdict": "approve",
+      "note": "Confere com p. 787: texto ('Clinical TPMT activity testing is critically important') e nota da Fig. 46.1 (deficiente em 1 em 300, mielossupressão grave previsível, avaliar antes de iniciar AZA/6MP), conferida na imagem. Resposta única. Observação: o parágrafo vizinho do livro tem afirmações farmacológicas duvidosas (TPMT convertendo em 6TG; atividade intermediária exigindo dose maior; deficientes 'não respondem'), mas a questão e a explicação não as usam."
+    },
+    {
+      "key": "alopurinol_shunters",
+      "verdict": "approve",
+      "note": "Confere com p. 787 (TP Pharmacokinetics): o desvio é contornado com alopurinol, que inibe a produção dos metabólitos secundários, prescrevendo 25% da dose usual. Resposta única; distratores não defensáveis. A questão não reproduz a atribuição do livro do desvio a 'TPMT hiperativa em ~10%', que é discutível."
+    },
+    {
+      "key": "tiopurina_pancreatite",
+      "verdict": "fix",
+      "note": "P. 787-788 e Tabela 46.7 (conferida na imagem) sustentam: pancreatite idiossincrática é o efeito independente da dose mais comum (<15%); hepatite (<30%), dose-dependente, é o mais comum no geral. Porém a classificação é própria do livro: fora dele, hepatotoxicidade e intolerância gastrointestinal também são descritas como reações idiossincráticas e são mais frequentes, de modo que um especialista sem alternativas poderia responder outra coisa e o distrator 'Hepatite medicamentosa' ficaria defensável. Amarrei o enunciado ao livro-texto e ajustei 'até 15%' para 'menos de 15%', como na tabela.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, qual é o efeito adverso idiossincrático, isto é, independente da dose, mais comum das tiopurinas?",
+        "explanation": "No livro-texto, a pancreatite é o efeito independente da dose mais frequente das tiopurinas (menos de 15%) e é investigada com lipase. A hepatite é o efeito adverso mais comum no geral, mas é classificada como dependente da dose, assim como a leucopenia e a agranulocitose, relacionadas à atividade da TPMT."
+      }
+    },
+    {
+      "key": "metotrexato_teratogenico",
+      "verdict": "approve",
+      "note": "Confere com p. 788 (Methotrexate e Side-Effects; Tabela 46.8): 25 mg SC/IM semanal na doença ativa, 15 mg na manutenção, 5 mg de ácido fólico semanal; teratogênico e abortivo, efeito sobre espermatozoides. Resposta única (dose semanal exclui tiopurinas e ciclosporina). A frase final da explicação sobre tiopurinas na gestação não vem do capítulo, mas não altera a resposta."
+    },
+    {
+      "key": "infliximabe_fistulizante",
+      "verdict": "approve",
+      "note": "Confere com p. 789 (Antitumor Necrosis Factor Agents): IFX é o único agente com estudo de fase 3 demonstrando eficácia na doença fistulizante, em particular perianal; quimérico, 5 mg/kg nas semanas 0, 2 e 6 e a cada 8 semanas. Enunciado amarrado ao livro-texto, o que protege contra dados posteriores a 2022. Distratores não defensáveis."
+    },
+    {
+      "key": "sonic_azatioprina",
+      "verdict": "approve",
+      "note": "Confere com p. 789 (Combination Therapy): SONIC comparou IFX + AZA com cada um isolado em pacientes virgens; mais cicatrização mucosa e remissão clínica em 26 semanas, com menos eventos adversos graves. Diretriz aberta: Statement 5.3 da ECCO 2024 recomenda associar tiopurina ao iniciar infliximabe. Resposta única; metotrexato não foi o fármaco do SONIC."
+    },
+    {
+      "key": "natalizumabe_virus_jc",
+      "verdict": "approve",
+      "note": "Confere com p. 790 (Leukocyte-Trafficking Agents): natalizumabe bloqueia α4 sem seletividade intestinal, risco de LEMP pelo vírus JC de até 1 em 100 nos soropositivos, vigilância antes e a cada 6 meses, abandono do fármaco; vedolizumabe sem risco conhecido. Resposta única; vírus BK não causa LEMP."
+    },
+    {
+      "key": "ustequinumabe_p40",
+      "verdict": "approve",
+      "note": "Confere com p. 790 (Interleukin-12 and -23 Antagonist): alvo na subunidade p40 de IL-12 e IL-23, indução IV em torno de 6 mg/kg, manutenção 90 mg SC a cada 8 semanas. Diretriz aberta: Statements 9.1 e 9.2 da ECCO 2024 recomendam ustequinumabe para indução e manutenção na doença moderada a grave, e o texto descreve a ligação à p40. Risanquizumabe (p19) aparece só na explicação, não no capítulo, e não é defensável como resposta."
+    },
+    {
+      "key": "nivel_vale_infliximabe",
+      "verdict": "fix",
+      "note": "P. 792 (Therapeutic Drug Monitoring) sustenta ≥5 µg/mL para IFX, ≥7,5 para ADA e ≥20 para certolizumabe, no contexto do algoritmo da AGA para recidiva em manutenção. Mas o próprio capítulo diz que não há consenso e cita, na p. 793, a faixa-alvo de 3-7 µg/mL do TAXIT e o gatilho <3 µg/mL do TAILORIX: sem alternativas, um especialista poderia responder 3. Amarrei o enunciado ao livro-texto e ao cenário reativo e acrescentei a distinção na explicação. Valor e distratores mantidos (3 não está entre eles).",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, na monitorização terapêutica reativa de paciente em manutenção com infliximabe que apresenta recidiva da doença, a partir de qual concentração sérica de vale, em µg/mL, o nível é definido como adequado?",
+        "explanation": "O livro-texto, com base no algoritmo da AGA para recidiva durante a manutenção com anti-TNF, define como adequados níveis de vale de pelo menos 5 µg/mL para infliximabe, 7,5 µg/mL para adalimumabe e 20 µg/mL para certolizumabe pegol. Não há consenso sobre a concentração ideal: o estudo TAXIT usou a faixa-alvo de 3 a 7 µg/mL, e a doença perianal pode exigir níveis mais altos."
+      }
+    },
+    {
+      "key": "tdm_anticorpos_altos",
+      "verdict": "approve",
+      "note": "Confere com p. 792 (texto: ADAs altos pedem troca por outro TNFi; lista: 'If ADAs are high then switch medications') e com a Fig. 46.2 (p. 793, conferida na imagem): nível zero ou baixo, anticorpos em título alto, 'Switch Anti-TNF', com nota de considerar imunomodulador. Enunciado amarrado ao algoritmo do livro-texto, o que afasta a resposta alternativa de trocar de classe; intensificação e encurtamento de intervalo cabem ao ramo de títulos baixos. Observação: a figura tem um ramo inconsistente ('Drug levels present / Low levels / Dose escalation'), que não afeta o cenário perguntado."
+    }
+  ]
+}

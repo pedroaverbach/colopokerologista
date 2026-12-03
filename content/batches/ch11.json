@@ -1,0 +1,421 @@
+{
+  "chapter": 11,
+  "guidelines": [],
+  "questions": [
+    {
+      "key": "grau_reducao_manual",
+      "concept": "Graduação das hemorroidas internas",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente relata que a hemorroida interna exterioriza à evacuação e só retorna ao canal anal quando ele a empurra com o dedo. Qual é o grau dessa hemorroida interna?",
+      "domain": "goligher",
+      "answer": "Grau III",
+      "aliases": [],
+      "distractors": [
+        "Grau I",
+        "Grau II",
+        "Grau IV"
+      ],
+      "explanation": "O grau III é o da hemorroida que prolapsa e precisa de redução manual. No grau II a redução é espontânea; no grau IV o prolapso não é redutível; no grau I há apenas ingurgitamento, sem prolapso abaixo da linha pectínea.",
+      "pages": "209",
+      "locator": "seção Anatomy; Fig. 11.2",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "limite_interna_externa",
+      "concept": "Anatomia das hemorroidas",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual reparo anatômico do canal anal define se uma hemorroida é classificada como interna (proximal a ele) ou externa (distal a ele)?",
+      "domain": "anatomia",
+      "answer": "Linha pectínea",
+      "aliases": [
+        "linha denteada",
+        "linha dentada",
+        "dentate line",
+        "pectinate line"
+      ],
+      "distractors": [
+        "Esfíncter anal interno",
+        "Músculo puborretal",
+        "Esfíncter anal externo"
+      ],
+      "explanation": "A classificação em interna ou externa depende da relação com a linha pectínea: as internas ficam proximais, recobertas por mucosa colunar e com inervação visceral; as externas ficam distais, recobertas por anoderma e com inervação somática. Os músculos esfincterianos e o puborretal não entram nessa definição.",
+      "pages": "209",
+      "locator": "seção Anatomy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "contribuicao_continencia",
+      "concept": "Função dos coxins hemorroidários",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Os coxins hemorroidários funcionam como um tampão passivo do canal anal. Segundo o capítulo, eles respondem por até quantos por cento da continência basal?",
+      "value": 20,
+      "tolerance": 0,
+      "unit": "%",
+      "distractorValues": [
+        5,
+        40,
+        60
+      ],
+      "explanation": "As hemorroidas contribuem com até 20% da continência basal e ainda ingurgitam à manobra de Valsalva, reforçando o efeito. Por isso, procedimentos hemorroidários podem piorar a função em quem já tem continência limítrofe.",
+      "pages": "211",
+      "locator": "seção Anatomy (inervação e continência)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "sepse_pos_ligadura",
+      "concept": "Complicações da ligadura elástica",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Poucos dias depois de uma ligadura elástica, o paciente retorna com febre, retenção urinária, dor e edema perineal. Qual complicação rara, de evolução rápida e potencialmente fatal, precisa ser reconhecida de imediato?",
+      "domain": "diagnosticos",
+      "answer": "Sepse pélvica",
+      "aliases": [
+        "sepse perineal",
+        "sepse pós-ligadura",
+        "sepse pélvica pós-ligadura",
+        "pelvic sepsis",
+        "sepse perianal"
+      ],
+      "distractors": [
+        "Trombose hemorroidária externa",
+        "Fecaloma",
+        "Úlcera pós-ligadura"
+      ],
+      "explanation": "Febre, retenção urinária, edema e dor depois da ligadura caracterizam a sepse pélvica, rara, mas que pode progredir rapidamente e matar se não for identificada logo. A úlcera no local da banda é evolução esperada e o risco de sangramento atinge o pico entre o 5º e o 7º dia, sem esse quadro sistêmico.",
+      "pages": "214",
+      "locator": "seção Internal Hemorrhoids (rubber band ligation)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ambulatorial_anticoagulado",
+      "concept": "Procedimentos ambulatoriais para hemorroidas internas",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Entre os procedimentos de consultório para hemorroidas internas sangrantes, qual o capítulo destaca como seguro em pacientes que estão em uso de anticoagulante?",
+      "domain": "condutas",
+      "answer": "Escleroterapia",
+      "aliases": [
+        "injeção esclerosante",
+        "escleroterapia hemorroidária",
+        "sclerotherapy",
+        "esclerose hemorroidária"
+      ],
+      "distractors": [
+        "Ligadura elástica",
+        "Hemorroidectomia excisional",
+        "Hemorroidopexia grampeada"
+      ],
+      "explanation": "A segurança em pacientes anticoagulados é apontada como uma vantagem da escleroterapia, usada nos graus I a III. Para a ligadura elástica, a recomendação convencional é suspender a anticoagulação, pois há risco de sangramento quando a banda se desprende. As duas opções cirúrgicas não são procedimentos de consultório.",
+      "pages": "214-215",
+      "locator": "seção Internal Hemorrhoids (sclerotherapy)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "janela_excisao_trombose",
+      "concept": "Trombose hemorroidária externa",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Na trombose hemorroidária externa, a maioria dos pacientes começa a melhorar espontaneamente depois de certo tempo, e operar além dele tende apenas a prolongar a dor. Até quantas horas do início dos sintomas a excisão costuma ser vantajosa?",
+      "value": 72,
+      "tolerance": 0,
+      "unit": "horas",
+      "distractorValues": [
+        12,
+        120,
+        168
+      ],
+      "explanation": "A melhora espontânea costuma começar em até 72 horas do início do quadro; depois disso a excisão pode aumentar a intensidade e a duração da dor. A exceção é o pequeno grupo que mantém dor e nódulo palpável por dias a semanas, sem melhora, que ainda pode se beneficiar da excisão.",
+      "pages": "216",
+      "locator": "seção Thrombosed Hemorrhoid Excision; Fig. 11.8",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "topico_trombose_tardia",
+      "concept": "Trombose hemorroidária externa",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Paciente com trombose hemorroidária externa chega fora do período em que a excisão é vantajosa. Qual medicamento tópico melhora a dor nesse cenário por reduzir o espasmo esfincteriano associado?",
+      "domain": "medicamentos",
+      "answer": "Nifedipina tópica",
+      "aliases": [
+        "nifedipina",
+        "nifedipino tópico",
+        "nifedipino",
+        "topical nifedipine",
+        "pomada de nifedipina"
+      ],
+      "distractors": [
+        "Hidrocortisona tópica",
+        "Lidocaína tópica",
+        "Pramoxina tópica"
+      ],
+      "explanation": "Para quem não tem critério de excisão, a nifedipina tópica reduz os escores de dor ao diminuir o espasmo do esfíncter. Corticoide, lidocaína e pramoxina são componentes comuns de preparações de venda livre, sem evidência de qualidade e sem ação sobre o espasmo.",
+      "pages": "216",
+      "locator": "seção Thrombosed Hemorrhoid Excision",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tecnica_aberta_eponimo",
+      "concept": "Técnicas de hemorroidectomia excisional",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual é o epônimo da hemorroidectomia excisional em que, depois da ligadura do pedículo e da ressecção do mamilo, as feridas são deixadas sem sutura para cicatrizar por segunda intenção?",
+      "domain": "condutas",
+      "answer": "Hemorroidectomia de Milligan-Morgan",
+      "aliases": [
+        "Milligan-Morgan",
+        "Milligan Morgan",
+        "hemorroidectomia aberta",
+        "técnica aberta",
+        "técnica de Milligan-Morgan"
+      ],
+      "distractors": [
+        "Hemorroidectomia de Ferguson",
+        "Hemorroidectomia de Whitehead",
+        "Hemorroidopexia grampeada"
+      ],
+      "explanation": "A técnica aberta é a de Milligan-Morgan. Na de Ferguson a ferida é fechada com sutura contínua absorvível; a de Whitehead é uma excisão circunferencial, hoje abandonada; a hemorroidopexia grampeada não é excisional clássica.",
+      "pages": "217",
+      "locator": "seção Excisional Hemorrhoidectomy Open Technique (Milligan-Morgan); Fig. 11.11",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "deformidade_whitehead",
+      "concept": "Complicações da hemorroidectomia circunferencial",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "A hemorroidectomia circunferencial de Whitehead foi abandonada pela maioria dos centros por suas complicações. A que alteração corresponde a chamada \"deformidade de Whitehead\"?",
+      "domain": "achados",
+      "answer": "Ectrópio mucoso",
+      "aliases": [
+        "ectrópio de mucosa",
+        "ectrópio da mucosa retal",
+        "mucosal ectropion",
+        "ectrópio",
+        "ânus úmido"
+      ],
+      "distractors": [
+        "Estenose anal",
+        "Fístula retovaginal",
+        "Ânus em buraco de fechadura"
+      ],
+      "explanation": "A deformidade de Whitehead é o ectrópio mucoso, com mucosa exteriorizada na margem anal após a excisão circunferencial. A estenose anal também é complicação dessa operação, mas não recebe esse nome; a fístula retovaginal é complicação típica do grampeamento.",
+      "pages": "218-219",
+      "locator": "seção Whitehead Hemorrhoidectomy; Fig. 11.12",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "altura_bolsa_grampeada",
+      "concept": "Técnica da hemorroidopexia grampeada",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Na hemorroidopexia grampeada, a sutura em bolsa circunferencial é passada na submucosa a aproximadamente quantos centímetros acima da linha pectínea?",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        0.5,
+        4,
+        6
+      ],
+      "explanation": "A sutura em bolsa é passada de forma circunferencial na submucosa, cerca de 2 cm acima da linha pectínea, pelo anuscópio translúcido que acompanha o grampeador. Ela é amarrada na haste do aparelho e tracionada durante o fechamento, o que leva ao grampeador o anel de tecido redundante a ser ressecado.",
+      "pages": "219",
+      "locator": "seção Stapled Hemorrhoidopexy; Fig. 11.14",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "vagina_antes_disparo",
+      "concept": "Complicações da hemorroidopexia grampeada",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na hemorroidopexia grampeada em mulheres, a vagina deve ser inspecionada e palpada antes do disparo do grampeador. Qual complicação específica dessa técnica essa manobra pretende evitar?",
+      "domain": "diagnosticos",
+      "answer": "Fístula retovaginal",
+      "aliases": [
+        "fístula reto-vaginal",
+        "FRV",
+        "rectovaginal fistula",
+        "fístula retovaginal pós-grampeamento"
+      ],
+      "distractors": [
+        "Estenose na linha de grampos",
+        "Perfuração retal",
+        "Incontinência fecal"
+      ],
+      "explanation": "A palpação vaginal confirma que a parede posterior da vagina não foi incluída no grampeador, o que resultaria em fístula retovaginal. Estenose e sangramento na linha de grampos e perfuração retal também são complicações descritas da técnica, mas não são prevenidas por essa manobra.",
+      "pages": "220",
+      "locator": "seção Stapled Hemorrhoidopexy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tecnica_recorrencia_grau_iv",
+      "concept": "Técnicas cirúrgicas não excisionais",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Qual técnica cirúrgica sem ressecção de tecido tem bons resultados em curto prazo, porém recorrência maior, sobretudo no grau IV, e não se mostrou custo-efetiva em comparação com a ligadura elástica nos graus II e III?",
+      "domain": "condutas",
+      "answer": "Desarterialização hemorroidária",
+      "aliases": [
+        "THD",
+        "HAL",
+        "DG-HAL",
+        "ligadura arterial hemorroidária guiada por Doppler",
+        "desarterialização hemorroidária transanal",
+        "ligadura das artérias hemorroidárias",
+        "HAL-RAR"
+      ],
+      "distractors": [
+        "Hemorroidopexia grampeada",
+        "Hemorroidectomia excisional",
+        "Escleroterapia"
+      ],
+      "explanation": "A ligadura arterial guiada por Doppler, com ou sem mucopexia, preserva o tecido e dói menos que a excisão, mas a recorrência agrupada é de cerca de 17,5%, maior no grau IV. Em ensaio randomizado contra a ligadura elástica nos graus II e III, os resultados foram semelhantes, com mais dor precoce e custo maior. A hemorroidopexia grampeada resseca um anel de mucosa e a excisional é a de menor recorrência.",
+      "pages": "220-222",
+      "locator": "seção Doppler-Guided Hemorrhoidectomy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "bloqueio_pos_hemorroidectomia",
+      "concept": "Analgesia na hemorroidectomia",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "O bloqueio anestésico de qual nervo é considerado essencial para o controle da dor pós-hemorroidectomia, seja a operação feita sob anestesia geral ou sob sedação?",
+      "domain": "anatomia",
+      "answer": "Nervo pudendo",
+      "aliases": [
+        "pudendo",
+        "bloqueio pudendo",
+        "bloqueio do nervo pudendo",
+        "pudendal nerve"
+      ],
+      "distractors": [
+        "Nervo obturador",
+        "Nervos esplâncnicos pélvicos",
+        "Nervos hipogástricos"
+      ],
+      "explanation": "O bloqueio do nervo pudendo com anestésico local é descrito como essencial para a analgesia pós-operatória, tanto sob anestesia geral quanto sob sedação, dentro de uma estratégia multimodal que limita opioides. A mistura habitual é lidocaína a 1% com bupivacaína a 0,25% em partes iguais, 40 a 60 mL. Os demais nervos listados não são alvo desse bloqueio.",
+      "pages": "222",
+      "locator": "seção Pain Management and Postoperative Care",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "bupivacaina_lipossomal_mistura",
+      "concept": "Analgesia na hemorroidectomia",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "A bupivacaína lipossomal pode ter o volume expandido com bupivacaína convencional. Com qual anestésico local de uso rotineiro ela não pode ser misturada, porque este desloca a bupivacaína dos lipossomos e pode causar toxicidade?",
+      "domain": "medicamentos",
+      "answer": "Lidocaína",
+      "aliases": [
+        "lidocaína a 1%",
+        "xilocaína",
+        "lidocaine",
+        "lignocaína"
+      ],
+      "distractors": [
+        "Bupivacaína a 0,25%",
+        "Epinefrina",
+        "Dexametasona"
+      ],
+      "explanation": "A lidocaína compete com a bupivacaína e a expulsa dos lipossomos, liberando a dose de uma vez e gerando risco de toxicidade. A expansão de volume deve ser feita com bupivacaína a 0,25%, como os autores fazem (20 mL de cada). Epinefrina e dexametasona são adjuvantes, não o anestésico incompatível.",
+      "pages": "222",
+      "locator": "seção Pain Management and Postoperative Care (liposomal bupivacaine)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "falha_alta_ambulatorial",
+      "concept": "Complicações da hemorroidectomia",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual complicação da hemorroidectomia, mais frequente após raquianestesia e atenuada pela restrição de líquidos intravenosos, é a causa mais comum de o paciente não receber alta no regime ambulatorial?",
+      "domain": "diagnosticos",
+      "answer": "Retenção urinária",
+      "aliases": [
+        "retenção urinária aguda",
+        "retenção urinária pós-operatória",
+        "urinary retention",
+        "bexigoma",
+        "RUA"
+      ],
+      "distractors": [
+        "Sangramento pós-operatório tardio",
+        "Fecaloma",
+        "Estenose anal"
+      ],
+      "explanation": "A retenção urinária ocorre em 1 a 15% das hemorroidectomias e é o principal motivo de falha da alta ambulatorial. É mais comum após raquianestesia e após desarterialização, e o risco cai com menos de 500 mL de líquidos intravenosos e uso criterioso de anestesia local. O sangramento tardio e a estenose são complicações posteriores.",
+      "pages": "224",
+      "locator": "seção Complications of Hemorrhoidectomy: Urinary Retention",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estranguladas_com_necrose",
+      "concept": "Hemorroidas estranguladas",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente de baixo risco cirúrgico apresenta hemorroidas internas prolapsadas, encarceradas e com áreas de necrose. Qual é a conduta obrigatória nesse cenário?",
+      "domain": "condutas",
+      "answer": "Hemorroidectomia excisional",
+      "aliases": [
+        "hemorroidectomia de urgência",
+        "hemorroidectomia",
+        "hemorroidectomia excisional de urgência",
+        "excisional hemorrhoidectomy",
+        "hemorroidectomia convencional"
+      ],
+      "distractors": [
+        "Redução sob anestesia local e repouso",
+        "Ligadura elástica",
+        "Hemorroidopexia grampeada"
+      ],
+      "explanation": "Nas hemorroidas estranguladas a melhor opção é a hemorroidectomia excisional precoce, aberta ou fechada, e na presença de necrose a excisão é obrigatória. A redução com infiltração anestésica e repouso só cabe quando não há necrose, e parte desses pacientes acaba operada depois.",
+      "pages": "225",
+      "locator": "seção Special Patient Populations: Strangulated Hemorrhoids",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "posicao_gestante",
+      "concept": "Hemorroidas na gestação",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Quando uma gestante precisa ser operada por hemorroidas estranguladas, sob anestesia local, em qual posição ela deve ser colocada para evitar a compressão da veia cava inferior?",
+      "domain": "termos",
+      "answer": "Decúbito lateral esquerdo",
+      "aliases": [
+        "lateral esquerdo",
+        "posição de Sims",
+        "Sims",
+        "left lateral decubitus",
+        "DLE"
+      ],
+      "distractors": [
+        "Posição de litotomia",
+        "Posição de canivete",
+        "Decúbito lateral direito"
+      ],
+      "explanation": "Na gestante, a operação fica reservada a hemorroidas estranguladas ou, ocasionalmente, a tromboses externas muito sintomáticas, pois os sintomas quase sempre regridem após o parto. Quando necessária, é feita com anestesia local e em decúbito lateral esquerdo, justamente para não comprimir a veia cava inferior.",
+      "pages": "225",
+      "locator": "seção Hemorrhoids in Pregnancy",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

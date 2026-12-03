@@ -1,0 +1,57 @@
+{
+  "chapter": 43,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch43.txt (capítulo lido por inteiro, p. 743-749, sem a lista de referências). Nenhuma resposta depende de tabela ou figura (a Tabela 43.1 e as Figs. 43.1 e 43.2 não são citadas por nenhuma questão), por isso o PDF não foi aberto. O lote não cita diretriz, e nenhuma foi consultada: o capítulo é de patobiologia, sem conduta. Aliases e respostas foram cotejados com content/base/entities.json e com os demais lotes para detectar colisões de catálogo.",
+  "items": [
+    {
+      "key": "primeiro_gene_suscetibilidade_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 744 (seção Genetics: NOD2 foi o primeiro gene de suscetibilidade à DC, descoberto em 2001; receptor intracelular de produtos bacterianos em monócitos; ativa NF-kB) e p. 745 (gene CARD-15 codifica a proteína NOD2). Enunciado com resposta única; ATG16L1, IRGM e IL23R são citados no texto como outros genes, nenhum descrito como o primeiro nem como receptor de produtos bacterianos."
+    },
+    {
+      "key": "concordancia_monozigoticos_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 744, primeiro parágrafo de Genetics: 50% de concordância em monozigóticos na DC, <10% em dizigóticos, 10-15% em monozigóticos na RCU. Os distratores 12 (faixa da RCU), 26 (risco relativo entre irmãos) e 90 ficam fora da tolerância de 5. Ressalva: a literatura fora do livro traz faixas mais largas (cerca de 20-50%); o enunciado está corretamente amarrado a 'segundo o livro-texto da ASCRS', o que mantém a resposta única."
+    },
+    {
+      "key": "processo_celular_atg16l1_irgm",
+      "verdict": "approve",
+      "note": "Confere com p. 744 (IRGM e ATG16L1 como genes relacionados à autofagia; células dendríticas com defeito de NOD2 deficientes na indução de autofagia) e p. 745 (autofagia como processo de degradação de patógenos intracelulares, processamento de antígenos e homeostase de células T). 'Fagocitose', também citada no texto, não é defensável para esses dois genes nem para a descrição do enunciado. Observação menor: o alias 'xenofagia' é um subtipo de autofagia, não sinônimo, e não consta do capítulo; aceitável como alias, mas pode ser removido."
+    },
+    {
+      "key": "citocina_monogenica_colite_perianal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 744 (defeitos da IL-10 ou de uma das subunidades de seu receptor causam inflamação extensa do cólon e da região perianal; defeitos monogênicos levam a início precoce, <5 anos, e muito precoce, <2 anos). Enunciado com resposta única e distratores não defensáveis. Corrigi só a explicação: (1) o livro apresenta defeito de sinalização da IL-10 OU atividade disfuncional de células T reguladoras como mecanismos alternativos, e a explicação os fundia em relação causal; (2) 'alvos de tratamento' para IL-12, IL-23 e TNF-alfa não está no capítulo (veio de memória).",
+      "patch": {
+        "explanation": "Entre os defeitos monogênicos que causam doença inflamatória intestinal de início precoce (antes dos 5 anos) e muito precoce (antes dos 2 anos), os da interleucina-10 ou de uma das subunidades de seu receptor comprometem a sinalização dessa citocina e produzem inflamação extensa do cólon e da região perianal. IL-12, IL-23 e TNF-α são citocinas pró-inflamatórias que participam da doença poligênica convencional, mas não são o defeito monogênico associado a esse fenótipo."
+      }
+    },
+    {
+      "key": "perfil_t_helper_retocolite",
+      "verdict": "approve",
+      "note": "Confere com p. 745 (seção Immunity: RCU frequentemente descrita como doença mediada por Th2 e DC como Th1, com a ressalva de mecanismos inter-relacionados e mais complexos, que a explicação preserva). A restrição 'classicamente descrita' afasta Th9 e Th17, que aparecem no texto apenas como participantes do equilíbrio da mucosa."
+    },
+    {
+      "key": "filo_aumentado_disbiose_dii",
+      "verdict": "approve",
+      "note": "Confere com p. 743 (Key Concepts) e p. 745 (Intestinal Microbiome: Fusobacterium e membros do filo Proteobacteria - Enterobacteriaceae, E. coli - aumentados; Firmicutes e Bacteroidetes reduzidos; menor diversidade). A menção a Enterobacteriaceae/E. coli no enunciado torna a resposta única e exclui Actinobacteria. O alias 'Pseudomonadota' (nome taxonômico atual) não está no livro, mas é sinônimo correto."
+    },
+    {
+      "key": "antibiotico_sem_associacao_crohn",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 746 (seção Antibiotics: todos os antibióticos, exceto a penicilina, associaram-se à DC; OR 1,74 para DC e 1,08 para RCU; metronidazol e fluoroquinolonas com associação mais forte com DII). Corrigi os aliases: 'penicilina G' colide com o item de catálogo 'Penicilina G benzatina' já usado como resposta em outro lote, e 'penicilina V'/'penicilina G' são fármacos específicos que o livro não nomeia. Ressalva para o dono: é detalhe de uma única metanálise, de baixo rendimento clínico (o guia pede evitar dados de séries isoladas); mantive por estar marcada como 'expert' e por ser literal no livro.",
+      "patch": {
+        "aliases": ["penicilinas", "penicillin", "penicillins"]
+      }
+    },
+    {
+      "key": "fator_ambiental_efeito_divergente",
+      "verdict": "approve",
+      "note": "Confere com p. 747 (seção Smoking: tabagismo ativo e passivo com OR 1,76 para DC; mais fístulas, estenoses e cirurgia; fumantes atuais com menor incidência de RCU, OR 0,58). A descrição de fístulas, estenoses e cirurgia afasta outras respostas com efeito divergente não tratadas no capítulo (ex.: apendicectomia). Afirmações da explicação sobre antibióticos (p. 746), carne (p. 748) e AINEs (p. 747-748) conferem."
+    },
+    {
+      "key": "doenca_base_bolsite_rara",
+      "verdict": "approve",
+      "note": "Confere com p. 748 (seção Pouchitis Pathobiology: bolsite em cerca de 50% dos pacientes com RCU e raramente, ou nunca, na polipose adenomatosa familiar; maior diversidade bacteriana nas bolsas de polipose). 'Indicação clássica' torna a resposta única; a polipose associada ao MUTYH é o distrator mais próximo, mas não é indicação clássica nem é citada no capítulo. O livro fala em 'componente genético'; a explicação acrescenta 'imunológica', coerente com o restante da seção."
+    }
+  ]
+}

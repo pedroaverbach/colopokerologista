@@ -1,0 +1,301 @@
+{
+  "chapter": 36,
+  "guidelines": [],
+  "questions": [
+    {
+      "key": "margem_distal_minima_tme",
+      "concept": "Margem distal na ressecção anterior com excisão total do mesorreto",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Na ressecção anterior laparoscópica com excisão total do mesorreto para adenocarcinoma de reto médio ou distal, qual é a margem distal mínima, em centímetros, que a operação deve garantir segundo o livro-texto da ASCRS?",
+      "value": 1,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        0.5,
+        3,
+        5
+      ],
+      "explanation": "Nos tumores dos terços médio e distal, a ressecção anterior com excisão total do mesorreto deve assegurar pelo menos 1 cm de margem distal. Por isso a localização exata do tumor, por endoscopia flexível ou ao menos retoscopia rígida intraoperatória, é obrigatória antes de seccionar o reto ou o mesorreto.",
+      "pages": "621",
+      "locator": "seção Laparoscopic Proctectomy, Indications; reiterado na p. 625, seção Mesorectal Mobilization Using TME Principles",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "mesorreto_terco_superior",
+      "concept": "Extensão da excisão do mesorreto conforme a altura do tumor",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Adenocarcinoma ressecável do terço superior do reto, com margem distal adequada assegurada. Na ressecção anterior, qual é a extensão da excisão do mesorreto a ser considerada, em vez da excisão total reservada aos tumores dos terços médio e distal?",
+      "domain": "condutas",
+      "answer": "Excisão parcial do mesorreto",
+      "aliases": [
+        "excisão mesorretal parcial",
+        "ressecção anterior com excisão parcial do mesorreto",
+        "excisão tumor-específica do mesorreto",
+        "partial mesorectal excision",
+        "PME"
+      ],
+      "distractors": [
+        "Excisão total do mesorreto",
+        "Ressecção interesfinctérica",
+        "Amputação abdominoperineal"
+      ],
+      "explanation": "Para tumores do terço superior, a ressecção anterior pode ser feita com excisão parcial do mesorreto, desde que a margem distal seja adequada. A excisão total do mesorreto é a indicação nos tumores médios e distais; a ressecção interesfinctérica fica para tumores muito baixos que acometem o esfíncter interno, e a amputação abdominoperineal para os que não permitem preservação esfincteriana.",
+      "pages": "621",
+      "locator": "seção Laparoscopic Proctectomy, Indications",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "contraindicacao_absoluta_lap_reto",
+      "concept": "Seleção de pacientes para ressecção anterior laparoscópica",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Segundo o livro-texto da ASCRS, qual é a única contraindicação absoluta à ressecção anterior do reto por via laparoscópica?",
+      "domain": "termos",
+      "answer": "Intolerância ao pneumoperitônio e Trendelenburg",
+      "aliases": [
+        "intolerância ao pneumoperitônio",
+        "incapacidade de tolerar pneumoperitônio",
+        "incapacidade de tolerar pneumoperitônio e Trendelenburg acentuado",
+        "não tolerar pneumoperitônio",
+        "intolerância ao Trendelenburg acentuado",
+        "inability to tolerate pneumoperitoneum"
+      ],
+      "distractors": [
+        "Obesidade mórbida",
+        "Cirurgia pélvica prévia",
+        "Doença cardiopulmonar grave"
+      ],
+      "explanation": "A única contraindicação absoluta é o paciente não suportar o pneumoperitônio associado à posição de Trendelenburg acentuada, indispensáveis à operação. Obesidade mórbida, cirurgia pélvica prévia, doença cardiopulmonar grave e aderências maciças conhecidas ou suspeitas são contraindicações apenas relativas.",
+      "pages": "621",
+      "locator": "seção Laparoscopic Proctectomy, Preoperative Considerations",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "orgao_em_risco_sob_vmi",
+      "concept": "Estruturas em risco na dissecção medial para lateral do mesocólon esquerdo",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na proctectomia laparoscópica com abordagem medial para lateral, a dissecção avança por baixo da veia mesentérica inferior, descolando o mesocólon descendente do retroperitônio em direção cranial. Qual víscera sólida está em risco de lesão nesse passo?",
+      "domain": "anatomia",
+      "answer": "Cauda do pâncreas",
+      "aliases": [
+        "cauda pancreática",
+        "pâncreas",
+        "pâncreas distal",
+        "pancreatic tail"
+      ],
+      "distractors": [
+        "Baço",
+        "Rim esquerdo",
+        "Glândula suprarrenal esquerda"
+      ],
+      "explanation": "Ao progredir sob a veia mesentérica inferior, afastando o mesocólon descendente do retroperitônio, o cuidado indicado é com a cauda do pâncreas, que fica no limite cranial desse descolamento. A veia é depois isolada junto ao ligamento de Treitz, na borda inferior do pâncreas. Baço, rim e suprarrenal não são apontados como estruturas em risco nesse passo.",
+      "pages": "623",
+      "locator": "seção Access to the Abdomen and Vessel Ligation; Fig. 36.6",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ponto_critico_retossigmoide",
+      "concept": "Pontos críticos da irrigação colorretal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual é o epônimo do ponto crítico de irrigação situado na junção retossigmoide, vulnerável à isquemia por ficar distal à última conexão colateral com as artérias proximais?",
+      "domain": "anatomia",
+      "answer": "Ponto de Sudeck",
+      "aliases": [
+        "Sudeck",
+        "ponto crítico de Sudeck",
+        "Sudeck's point",
+        "Sudek"
+      ],
+      "distractors": [
+        "Ponto de Griffiths",
+        "Arco de Riolan",
+        "Artéria marginal de Drummond"
+      ],
+      "explanation": "O ponto de Sudeck corresponde à junção retossigmoide, além da última anastomose colateral com os ramos proximais. O ponto de Griffiths é o do ângulo esplênico, onde a artéria marginal pode ser tênue ou ausente (em até 5% das pessoas). A artéria marginal de Drummond e o arco de Riolan são vias colaterais, não pontos críticos.",
+      "pages": "624",
+      "locator": "Fig. 36.8",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "nervos_hipogastricos_distancia_ureter",
+      "concept": "Preservação nervosa autonômica na excisão total do mesorreto",
+      "difficulty": "hard",
+      "type": "number",
+      "stem": "No início da dissecção posterior do mesorreto, os nervos hipogástricos são identificados cruzando em sentido anterolateral a bifurcação aórtica. A aproximadamente quantos centímetros medialmente aos ureteres eles passam, de cada lado?",
+      "value": 2,
+      "tolerance": 0.5,
+      "unit": "cm",
+      "distractorValues": [
+        0.5,
+        4,
+        6
+      ],
+      "explanation": "Os nervos hipogástricos correm cerca de 2 cm mediais aos ureteres ao cruzar a bifurcação da aorta, e devem ser reconhecidos no promontório antes de a dissecção descer. Manter-se rente à fáscia própria do reto preserva os hipogástricos atrás, o plexo pélvico de lado e o plexo cavernoso à frente.",
+      "pages": "625",
+      "locator": "seção Mesorectal Mobilization Using TME Principles",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estrutura_seccionada_abaixo_s3",
+      "concept": "Planos fasciais da dissecção posterior do mesorreto",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na dissecção posterior da excisão total do mesorreto, qual estrutura fascial é seccionada abaixo do nível de S3 para que o plano possa seguir a curvatura do sacro até o assoalho pélvico?",
+      "domain": "anatomia",
+      "answer": "Fáscia retossacral",
+      "aliases": [
+        "ligamento retossacral",
+        "fáscia de Waldeyer",
+        "Waldeyer",
+        "rectosacral ligament",
+        "Waldeyer's fascia"
+      ],
+      "distractors": [
+        "Fáscia de Denonvilliers",
+        "Ligamento anococcígeo",
+        "Fáscia pré-sacral"
+      ],
+      "explanation": "Abaixo de S3, o ligamento retossacral (fáscia de Waldeyer) precisa ser seccionado para que a dissecção siga a curva do sacro até o assoalho pélvico. A dissecção romba deve ser evitada, pois pode rasgar o mesorreto ou a fáscia pré-sacral e lesar o plexo venoso pré-sacral. A fáscia de Denonvilliers pertence ao plano anterior.",
+      "pages": "625",
+      "locator": "seção Mesorectal Mobilization Using TME Principles",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "plano_anterior_tumor_anterior",
+      "concept": "Plano de dissecção anterior do reto no homem",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Homem com adenocarcinoma na parede anterior do reto submetido a excisão total do mesorreto. A dissecção anterior deve ser conduzida à frente de qual fáscia, expondo as vesículas seminais dos dois lados?",
+      "domain": "anatomia",
+      "answer": "Fáscia de Denonvilliers",
+      "aliases": [
+        "Denonvilliers",
+        "fáscia retoprostática",
+        "septo retoprostático",
+        "fáscia retovesical",
+        "Denonvilliers' fascia"
+      ],
+      "distractors": [
+        "Fáscia retossacral",
+        "Fáscia própria do reto",
+        "Fáscia pré-sacral"
+      ],
+      "explanation": "O plano anterior, à frente ou logo atrás da fáscia de Denonvilliers, é escolhido conforme a posição do tumor: quando ele está na parede anterior, disseca-se à frente dessa fáscia, deixando as vesículas seminais expostas dos dois lados. A fáscia retossacral e a pré-sacral são estruturas do plano posterior, e a fáscia própria é o envoltório do mesorreto ao longo do qual se disseca.",
+      "pages": "625",
+      "locator": "seção Mesorectal Mobilization Using TME Principles; Fig. 36.9",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tecnica_elimina_duas_orelhas",
+      "concept": "Variações técnicas da anastomose colorretal grampeada",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "Na anastomose colorretal após secção do reto com grampeador linear, qual manobra, descrita por um apelido, faz o espigão do grampeador circular sair no centro do coto, logo atrás da linha de grampos, e depois angula o aparelho para a frente, de modo que toda a linha linear seja excisada e as duas \"orelhas de cachorro\" desapareçam?",
+      "domain": "termos",
+      "answer": "Técnica do sorriso invertido",
+      "aliases": [
+        "sorriso invertido",
+        "manobra do sorriso invertido",
+        "sorriso reverso",
+        "reverse smile",
+        "técnica reverse smile"
+      ],
+      "distractors": [
+        "Técnica da raquete de tênis",
+        "Duplo grampeamento convencional",
+        "Triplo grampeamento"
+      ],
+      "explanation": "No \"sorriso invertido\", o espigão perfura o centro do coto logo atrás da linha linear; ao recuar e angular o grampeador para a frente, as duas pontas da linha são trazidas para a linha média, atrás do espigão, e toda ela sai no anel, convertendo na prática o duplo grampeamento em grampeamento único. A \"raquete de tênis\" passa o espigão por uma das extremidades e elimina só uma das interseções. É preciso cuidado para não aprisionar a vagina, e o benefício ainda carece de estudo em larga escala.",
+      "pages": "626",
+      "locator": "seção Mesorectal Mobilization Using TME Principles; Figs. 36.11, 36.12 e 36.14",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estrutura_ressecada_interesfincterica",
+      "concept": "Ressecção interesfinctérica",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na ressecção interesfinctérica para câncer de reto muito baixo, a incisão transanal circunferencial é feita no sulco interesfinctérico, distal à linha pectínea. Qual músculo é retirado em bloco com o reto?",
+      "domain": "anatomia",
+      "answer": "Esfíncter anal interno",
+      "aliases": [
+        "esfíncter interno",
+        "esfíncter interno do ânus",
+        "EAI",
+        "internal anal sphincter"
+      ],
+      "distractors": [
+        "Esfíncter anal externo",
+        "Músculo puborretal",
+        "Músculo elevador do ânus"
+      ],
+      "explanation": "A ressecção interesfinctérica retira o reto em bloco com o esfíncter interno, com extração transanal da peça e anastomose coloanal manual, em geral protegida por estoma. O esfíncter externo e os elevadores são preservados; se estiverem invadidos, o procedimento não se aplica. Exige avaliação pré-operatória da função esfincteriana e esclarecimento sobre o resultado funcional.",
+      "pages": "626-627",
+      "locator": "seção Intersphincteric Resection",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estrutura_risco_anterior_tatme",
+      "concept": "Complicações próprias da excisão total do mesorreto transanal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na excisão total do mesorreto por via transanal em homens, qual estrutura da linha média anterior está sob risco de lesão quando a dissecção não se mantém posterior à próstata, complicação raramente descrita nas vias abdominais?",
+      "domain": "anatomia",
+      "answer": "Uretra",
+      "aliases": [
+        "uretra masculina",
+        "urethra"
+      ],
+      "distractors": [
+        "Ureter esquerdo",
+        "Colo vesical",
+        "Ducto deferente"
+      ],
+      "explanation": "Na dissecção de baixo para cima, o plano anterior errado leva à frente da próstata e à uretra, na linha média; por isso a dissecção começa anterolateralmente e fica sempre atrás da próstata. A lesão uretral e a embolia por dióxido de carbono estão entre as críticas à técnica. Lateralmente, às 2 e às 10 horas, o risco é dos feixes neurovasculares.",
+      "pages": "636-637",
+      "locator": "seção Transanal Approach, subseção Mesorectal Mobilization; críticas à técnica na p. 634, seção Transanal Total Mesorectal Excision (TaTME)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "incisao_hals_conversao_provavel",
+      "concept": "Acesso na proctectomia laparoscópica assistida com a mão",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Proctectomia laparoscópica assistida com a mão em paciente com alta probabilidade de conversão para cirurgia aberta. Qual incisão é preferida para instalar o dispositivo de acesso manual?",
+      "domain": "termos",
+      "answer": "Incisão mediana infraumbilical",
+      "aliases": [
+        "mediana infraumbilical",
+        "laparotomia mediana infraumbilical",
+        "incisão mediana inferior",
+        "linha média inferior",
+        "lower midline incision"
+      ],
+      "distractors": [
+        "Incisão de Pfannenstiel",
+        "Incisão transversa na fossa ilíaca esquerda",
+        "Incisão periumbilical"
+      ],
+      "explanation": "Quando a conversão é provável, o dispositivo é colocado por incisão mediana infraumbilical, que facilita a conversão para laparotomia mediana e pode ser prolongada diretamente, até mesmo antes de criar o pneumoperitônio ou abrir material descartável. A incisão de Pfannenstiel é a alternativa habitual quando não se espera converter.",
+      "pages": "638",
+      "locator": "seção Hand-Assisted Laparoscopic Proctectomy, Access to the Abdomen and Vessel Ligation",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

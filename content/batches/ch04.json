@@ -1,0 +1,377 @@
+{
+  "chapter": 4,
+  "guidelines": [
+    {
+      "key": "acg_asge_qualidade_colonoscopia_2024",
+      "title": "Quality indicators for colonoscopy",
+      "organization": "ACG/ASGE",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192241/",
+      "doi": "10.1016/j.gie.2024.04.2905"
+    }
+  ],
+  "questions": [
+    {
+      "key": "eaus_anel_hipoecoico",
+      "concept": "Anatomia ultrassonográfica do canal anal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "No ultrassom endoanal, ao nível do canal anal médio, qual estrutura aparece como um anel hipoecoico (escuro) situado por dentro de um anel hiperecoico?",
+      "domain": "anatomia",
+      "answer": "Esfíncter anal interno",
+      "aliases": [
+        "EAI",
+        "esfíncter interno do ânus",
+        "internal anal sphincter",
+        "IAS"
+      ],
+      "distractors": [
+        "Esfíncter anal externo",
+        "Músculo puborretal",
+        "Músculo levantador do ânus"
+      ],
+      "explanation": "No canal anal médio veem-se os dois esfíncteres: o interno, hipoecoico, e o externo, hiperecoico, por fora dele. No canal anal distal só o esfíncter externo é visível, e o canal anal alto é marcado pelo puborretal em forma de U, não por um anel completo.",
+      "pages": "55",
+      "locator": "seção Endoanal/Endorectal Ultrasound; Fig. 4.5",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "erus_ut3_gordura",
+      "concept": "Estadiamento ultrassonográfico do câncer de reto",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "No ultrassom endorretal, um tumor de reto atravessa toda a camada hipoecoica da muscular própria e alcança a gordura perirretal, com contorno externo de aspecto festonado, sem invadir órgãos vizinhos. Qual é a categoria T ultrassonográfica (uT)?",
+      "domain": "tnm_t",
+      "answer": "T3",
+      "aliases": [
+        "uT3"
+      ],
+      "distractors": [
+        "T1",
+        "T2",
+        "T4b"
+      ],
+      "explanation": "A lesão que ultrapassa a muscular própria e entra na gordura perirretal é uT3, e o contorno festonado é o sinal característico. A uT1 fica restrita à submucosa, a uT2 entra na muscular própria sem atravessá-la, e a uT4 invade diretamente órgãos adjacentes, como bexiga ou vagina.",
+      "pages": "56",
+      "locator": "seção Endoanal/Endorectal Ultrasound",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "eaus_realce_fistula",
+      "concept": "Ultrassom endoanal nas fístulas anais",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Durante o ultrassom endoanal para estudo de uma fístula anal, qual substância costuma ser instilada pelo orifício externo para realçar o trajeto fistuloso?",
+      "domain": "medicamentos",
+      "answer": "Peróxido de hidrogênio",
+      "aliases": [
+        "água oxigenada",
+        "H2O2",
+        "hydrogen peroxide"
+      ],
+      "distractors": [
+        "Azul de metileno",
+        "Contraste iodado",
+        "Solução salina"
+      ],
+      "explanation": "O ultrassom endoanal identifica e caracteriza abscessos e fístulas anais, muitas vezes com peróxido de hidrogênio instilado pelo orifício externo para destacar o trajeto. Azul de metileno, contraste iodado e solução salina não são o recurso descrito para esse exame.",
+      "pages": "54",
+      "locator": "seção Endoanal/Endorectal Ultrasound",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "distancia_lesao_borda_anal",
+      "concept": "Medida da altura de uma lesão retal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Segundo o livro-texto da ASCRS, qual exame endoscópico é o mais confiável para determinar com precisão a distância entre a borda inferior de um tumor de reto e a borda anal?",
+      "domain": "exames",
+      "answer": "Retossigmoidoscopia rígida",
+      "aliases": [
+        "proctoscopia rígida",
+        "retoscopia rígida",
+        "rigid proctoscopy",
+        "proctoscopia"
+      ],
+      "distractors": [
+        "Retossigmoidoscopia flexível",
+        "Colonoscopia",
+        "Anuscopia"
+      ],
+      "explanation": "O aparelho rígido, reto e graduado de centímetro em centímetro, é apontado como particularmente útil para medir a distância exata da lesão à borda anal. O aparelho flexível também localiza o tumor, mas o livro o considera menos confiável para essa medida; a anuscopia só alcança o canal anal e o reto distal.",
+      "pages": "54-57",
+      "locator": "seções Proctoscopy e Flexible Sigmoidoscopy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "preparo_intervalo_sedacao",
+      "concept": "Preparo intestinal em dose fracionada",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "No preparo de cólon em dose fracionada, a segunda dose precisa estar concluída pelo menos quantas horas antes da sedação, para reduzir o risco de aspiração?",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "horas",
+      "distractorValues": [
+        1,
+        4,
+        8
+      ],
+      "explanation": "A segunda dose é dada de 3 a 8 horas antes do início previsto do exame, mas tem de terminar ao menos 2 horas antes da sedação, conforme as diretrizes da Sociedade Americana de Anestesiologistas. Oito horas é o limite superior da janela de administração, não o intervalo mínimo de segurança.",
+      "pages": "58-59",
+      "locator": "seção Bowel Preparation; nota da Tabela 4.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "preparo_evitar_g6pd",
+      "concept": "Contraindicações dos preparos intestinais",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Qual preparo intestinal para colonoscopia deve ser evitado em pacientes com deficiência de glicose-6-fosfato desidrogenase (G6PD)?",
+      "domain": "medicamentos",
+      "answer": "PEG com ácido ascórbico",
+      "aliases": [
+        "PEG-ELS de baixo volume com ácido ascórbico",
+        "polietilenoglicol com ácido ascórbico",
+        "PEG + ascorbato",
+        "Moviprep",
+        "PEG 2 L com ácido ascórbico"
+      ],
+      "distractors": [
+        "PEG-ELS de 4 litros",
+        "Sulfato de sódio oral",
+        "Picossulfato de sódio com citrato de magnésio"
+      ],
+      "explanation": "A formulação de baixo volume (2 L) de PEG com eletrólitos associada a ácido ascórbico é a que traz a restrição na deficiência de G6PD. As restrições das outras são diferentes: o sulfato de sódio oral é evitado em insuficiência cardíaca, renal ou hepática avançada, e o picossulfato na insuficiência renal; o PEG-ELS de 4 L não tem essa ressalva.",
+      "pages": "59",
+      "locator": "Tabela 4.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "preparo_mimetiza_dii",
+      "concept": "Efeitos adversos dos preparos intestinais",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual agente de preparo intestinal pode provocar inflamação e ulcerações de mucosa que simulam doença inflamatória intestinal à colonoscopia, motivo pelo qual não é recomendado nesses pacientes?",
+      "domain": "medicamentos",
+      "answer": "Fosfato de sódio",
+      "aliases": [
+        "fosfato de sódio oral",
+        "fosfossoda",
+        "sodium phosphate",
+        "NaP",
+        "Osmoprep"
+      ],
+      "distractors": [
+        "Polietilenoglicol",
+        "Sulfato de sódio oral",
+        "Citrato de magnésio"
+      ],
+      "explanation": "O fosfato de sódio é o agente associado a lesões de mucosa que imitam doença inflamatória intestinal, além de distúrbios eletrolíticos e insuficiência renal aguda, que restringiram seu uso. O polietilenoglicol é inerte e não é absorvido; o sulfato de sódio e o citrato de magnésio têm outras ressalvas, sobretudo renais e cardíacas.",
+      "pages": "58",
+      "locator": "seção Bowel Preparation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "reversor_benzodiazepinico",
+      "concept": "Sedação moderada em endoscopia",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na sedação moderada com benzodiazepínico e opioide para colonoscopia, qual fármaco deve estar prontamente disponível para reverter o efeito do benzodiazepínico?",
+      "domain": "medicamentos",
+      "answer": "Flumazenil",
+      "aliases": [
+        "flumazenila",
+        "Lanexat"
+      ],
+      "distractors": [
+        "Naloxona",
+        "Neostigmina",
+        "Sugamadex"
+      ],
+      "explanation": "O flumazenil é o antagonista dos benzodiazepínicos. A naloxona também precisa estar disponível na sala, mas reverte o opioide, não o benzodiazepínico; neostigmina e sugamadex não têm papel na reversão da sedação moderada.",
+      "pages": "61",
+      "locator": "seção Sedation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "falso_ceco",
+      "concept": "Reparos anatômicos na colonoscopia",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na colonoscopia, qual segmento do cólon, quando muito angulado, é com frequência confundido com o ceco pelo endoscopista iniciante, o chamado \"falso ceco\"?",
+      "domain": "anatomia",
+      "answer": "Flexura hepática",
+      "aliases": [
+        "ângulo hepático",
+        "flexura direita do cólon",
+        "flexura cólica direita",
+        "hepatic flexure"
+      ],
+      "distractors": [
+        "Flexura esplênica",
+        "Junção retossigmoide",
+        "Cólon transverso"
+      ],
+      "explanation": "Uma flexura hepática muito aguda dá a impressão de fundo cego e engana o iniciante. O ceco verdadeiro só é confirmado pela visão do óstio apendicular e da válvula ileocecal; transiluminação ou compressão na fossa ilíaca direita não servem como prova.",
+      "pages": "63-64",
+      "locator": "seção Colonoscopy Technique",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "colonoscopia_incompleta_imagem",
+      "concept": "Conduta após colonoscopia incompleta",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Após uma colonoscopia incompleta por impossibilidade técnica de alcançar o ceco, com preparo adequado, qual exame de imagem substituiu em grande parte o enema opaco de duplo contraste para avaliar o cólon não examinado?",
+      "domain": "exames",
+      "answer": "Colonografia por tomografia computadorizada",
+      "aliases": [
+        "colonografia por TC",
+        "colonoscopia virtual",
+        "colono-TC",
+        "CT colonography",
+        "colonografia tomográfica"
+      ],
+      "distractors": [
+        "Colonografia por ressonância magnética",
+        "Trânsito intestinal",
+        "Tomografia de abdome convencional"
+      ],
+      "explanation": "A colonografia por TC é mais sensível que o enema de duplo contraste e ocupou o lugar dele; pode até ser feita no mesmo dia, aproveitando o preparo. A colonografia por RM começa a ser usada para evitar radiação, mas não é o exame que substituiu o enema. Se a falha foi por preparo ruim, nenhum exame de imagem ajuda: repete-se o preparo e a colonoscopia.",
+      "pages": "67",
+      "locator": "seção Incomplete Colonoscopy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "perfuracao_trauma_direto",
+      "concept": "Perfuração colonoscópica",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual é o segmento do cólon mais acometido pelas perfurações colonoscópicas causadas por trauma mecânico direto do aparelho?",
+      "domain": "anatomia",
+      "answer": "Cólon sigmoide",
+      "aliases": [
+        "sigmoide",
+        "sigmoid colon",
+        "sigmóide"
+      ],
+      "distractors": [
+        "Ceco",
+        "Cólon transverso",
+        "Flexura esplênica"
+      ],
+      "explanation": "O sigmoide responde por cerca de dois terços a três quartos das perfurações por trauma direto, em geral por manobras às cegas em angulações ou pela pressão lateral do aparelho ao forçar uma alça. O ceco e o cólon ascendente, de parede fina, são o local típico de outro mecanismo: o barotrauma por hiperdistensão.",
+      "pages": "68",
+      "locator": "seção Procedural Complications, Perforation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "sindrome_pos_polipectomia",
+      "concept": "Complicações da polipectomia",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Três dias após a ressecção com alça diatérmica de um pólipo séssil do cólon direito, o paciente apresenta febre, leucocitose e dor com defesa localizada na fossa ilíaca direita. A tomografia mostra espessamento parietal acentuado no local, sem ar extraluminal. Qual é o diagnóstico?",
+      "domain": "diagnosticos",
+      "answer": "Síndrome pós-polipectomia",
+      "aliases": [
+        "síndrome da eletrocoagulação pós-polipectomia",
+        "síndrome pós-polipectomia por eletrocoagulação",
+        "postpolypectomy syndrome",
+        "post-polypectomy syndrome",
+        "queimadura transmural"
+      ],
+      "distractors": [
+        "Perfuração do cólon",
+        "Colite isquêmica",
+        "Apendicite aguda"
+      ],
+      "explanation": "Dor, febre e leucocitose de 1 a 5 dias após polipectomia com eletrocautério, sem ar livre, caracterizam a síndrome pós-polipectomia: queimadura transmural com peritonite localizada. A ausência de ar extraluminal é o que a separa da perfuração. O tratamento é clínico, com hidratação venosa, antibiótico de amplo espectro e repouso intestinal; cirurgia quase nunca é necessária.",
+      "pages": "69",
+      "locator": "seção Post-polypectomy Syndrome",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "lesao_esplenica_ligamento",
+      "concept": "Lesão esplênica na colonoscopia",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "A lesão esplênica durante a colonoscopia resulta tipicamente de tração sobre a parede do cólon, com avulsão de qual ligamento?",
+      "domain": "anatomia",
+      "answer": "Ligamento esplenocólico",
+      "aliases": [
+        "ligamento lienocólico",
+        "splenocolic ligament",
+        "esplenocólico"
+      ],
+      "distractors": [
+        "Ligamento gastroesplênico",
+        "Ligamento esplenorrenal",
+        "Ligamento frenocólico"
+      ],
+      "explanation": "O mecanismo descrito é a tração sobre a parede do cólon arrancando o ligamento esplenocólico, e o padrão de lesão mais comum é o hematoma subcapsular, embora possa haver ruptura com hemoperitônio e choque. Os demais ligamentos citados não são os implicados nesse mecanismo. A lesão é mais relatada em mulheres e em quem já teve cirurgia abdominopélvica.",
+      "pages": "70",
+      "locator": "seção Splenic Injury",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "adr_meta_minima",
+      "concept": "Indicadores de qualidade da colonoscopia",
+      "difficulty": "hard",
+      "type": "number",
+      "stem": "Segundo os indicadores de qualidade para colonoscopia da ACG/ASGE de 2024, qual é a taxa mínima de detecção de adenomas (ADR), em porcentagem, que o colonoscopista deve atingir numa população mista de homens e mulheres?",
+      "value": 35,
+      "tolerance": 0,
+      "unit": "%",
+      "distractorValues": [
+        15,
+        25,
+        50
+      ],
+      "explanation": "O documento de 2024 fixa o mínimo em 35% (40% em homens e 30% em mulheres), medido em pessoas de 45 anos ou mais em colonoscopias de rastreamento, vigilância ou diagnóstico. O valor de 25% é a meta antiga, citada no livro-texto de 2022. Quem fica abaixo do mínimo deve adotar medidas corretivas.",
+      "pages": "71",
+      "locator": "seção Adenoma Detection Rate",
+      "guideline": {
+        "key": "acg_asge_qualidade_colonoscopia_2024",
+        "locator": "seção Adenoma detection rate (priority indicator); performance target ≥ 35%"
+      },
+      "divergence": "O livro (2022) dá como meta de ADR 25% na população mista (30% em homens, 20% em mulheres), medida em primeiras colonoscopias de rastreamento a partir de 50 anos. Os indicadores ACG/ASGE de 2024 elevaram o mínimo para 35% (40% em homens, 30% em mulheres) e passaram a medir em pessoas de 45 anos ou mais, incluindo exames de rastreamento, vigilância e diagnóstico (excluídos teste de rastreamento não colonoscópico positivo, síndromes genéticas, DII e terapêutica de neoplasia conhecida)."
+    },
+    {
+      "key": "tempo_retirada_minimo",
+      "concept": "Indicadores de qualidade da colonoscopia",
+      "difficulty": "hard",
+      "type": "number",
+      "stem": "Segundo os indicadores de qualidade para colonoscopia da ACG/ASGE de 2024, qual é o tempo médio mínimo de retirada do aparelho, em minutos, nas colonoscopias normais, sem biópsia nem polipectomia?",
+      "value": 8,
+      "tolerance": 0,
+      "unit": "minutos",
+      "distractorValues": [
+        3,
+        6,
+        12
+      ],
+      "explanation": "A meta atual é uma média de pelo menos 8 minutos nos exames normais, do óstio apendicular ao fim da retroflexão no reto. Os 6 minutos são o valor de referência anterior, ainda citado no livro-texto de 2022, que já mencionava ganho de detecção com 9 minutos. O tempo de retirada não substitui a ADR: serve para investigar a técnica de quem detecta pouco.",
+      "pages": "71",
+      "locator": "seção Withdrawal Time",
+      "guideline": {
+        "key": "acg_asge_qualidade_colonoscopia_2024",
+        "locator": "seção Withdrawal time; performance target ≥ 8 minutes"
+      },
+      "divergence": "O livro (2022) apresenta como referência o tempo de retirada de pelo menos 6 minutos e cita estudos que sugerem benefício com 9 minutos. Os indicadores ACG/ASGE de 2024 passaram a recomendar média mínima de 8 minutos nas colonoscopias normais sem biópsia ou polipectomia, em pessoas de 45 anos ou mais."
+    }
+  ]
+}

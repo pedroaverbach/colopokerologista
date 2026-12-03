@@ -1,0 +1,317 @@
+{
+  "chapter": 32,
+  "guidelines": [],
+  "questions": [
+    {
+      "key": "tratamento_curativo_recidiva_local",
+      "concept": "Tratamento com intenção curativa da recidiva local do câncer de reto",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com recidiva pélvica isolada de adenocarcinoma de reto, confirmada e sem metástases à distância. Qual é a operação considerada tratamento de escolha e única chance de cura nessa situação?",
+      "domain": "condutas",
+      "answer": "Exenteração pélvica",
+      "aliases": [
+        "cirurgia exenterativa",
+        "exenteração",
+        "exenteração pélvica total",
+        "pelvic exenteration",
+        "ressecção radical estendida"
+      ],
+      "distractors": [
+        "Excisão total do mesorreto",
+        "Excisão local transanal",
+        "Colostomia derivativa isolada"
+      ],
+      "explanation": "A recidiva local nasce fora do plano mesorretal já dissecado (assoalho pélvico, fáscia pré-sacral, parede lateral), de modo que repetir o plano da excisão total do mesorreto leva a margens comprometidas. Só a ressecção exenterativa em bloco, com margens livres, oferece chance de cura, com sobrevida global em 5 anos de 40% a 50% quando se obtém R0. Derivação e ressecções limitadas são paliativas.",
+      "pages": "561",
+      "locator": "seção Introduction",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "neoadjuvancia_recidiva_sem_rt_previa",
+      "concept": "Neoadjuvância na recidiva local do câncer de reto",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com recidiva local ressecável de câncer de reto que não recebeu nenhum tratamento neoadjuvante no tumor primário. Qual tratamento é recomendado antes da cirurgia de resgate?",
+      "domain": "condutas",
+      "answer": "Quimiorradioterapia neoadjuvante de curso longo",
+      "aliases": [
+        "quimiorradioterapia de curso longo",
+        "quimiorradiação neoadjuvante",
+        "QRT neoadjuvante",
+        "radioquimioterapia de curso longo",
+        "long-course chemoradiotherapy",
+        "quimiorradioterapia pré-operatória"
+      ],
+      "distractors": [
+        "Braquiterapia intraoperatória",
+        "Quimioterapia adjuvante isolada",
+        "Cirurgia de resgate imediata"
+      ],
+      "explanation": "Todo paciente com recidiva local que não foi irradiado no tratamento do tumor primário deve receber quimiorradioterapia de curso longo antes da exenteração. Já a reirradiação, a braquiterapia intraoperatória e a quimioterapia adjuvante seguem controversas, sem equilíbrio definido entre morbidade adicional e ganho de controle local.",
+      "pages": "565",
+      "locator": "seção Neoadjuvant and Intraoperative Treatment",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "exame_fibrose_actinica_versus_recidiva",
+      "concept": "Imagem na suspeita de recidiva local do câncer de reto",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na investigação de recidiva local de câncer de reto, a ressonância magnética não consegue distinguir alterações pós-radioterapia de tumor viável, e a biópsia é arriscada pelo trajeto. Qual exame de imagem é útil para essa diferenciação e também para detectar pequenas metástases não vistas na tomografia?",
+      "domain": "exames",
+      "answer": "PET-CT",
+      "aliases": [
+        "PET",
+        "PET/CT",
+        "PET-TC",
+        "tomografia por emissão de pósitrons",
+        "PET com FDG",
+        "FDG-PET"
+      ],
+      "distractors": [
+        "Ultrassonografia endorretal",
+        "Cintilografia óssea",
+        "Tomografia computadorizada da pelve"
+      ],
+      "explanation": "A combinação de PET-CT com ressonância é a base da avaliação da recidiva local. O PET ajuda quando a ressonância não separa fibrose actínica de tumor e pode revelar metástases pequenas que escapam à tomografia; quando a biópsia é perigosa, alteração radiológica com captação de FDG pode bastar para iniciar o tratamento. A ressonância continua indispensável para o planejamento cirúrgico.",
+      "pages": "563-564",
+      "locator": "seções Patient Selection and Treatment Planning e Imaging",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "centro_compartimento_lateral",
+      "concept": "Marcos anatômicos dos compartimentos pélvicos na exenteração",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na anatomia cirúrgica da exenteração pélvica, qual marco ósseo é considerado o centro do compartimento lateral da pelve, ponto de inserção do ligamento sacroespinhal e junto ao qual o nervo ciático deixa a pelve?",
+      "domain": "anatomia",
+      "answer": "Espinha isquiática",
+      "aliases": [
+        "espinha ciática",
+        "espinha do ísquio",
+        "ischial spine"
+      ],
+      "distractors": [
+        "Tuberosidade isquiática",
+        "Promontório sacral",
+        "Ramo púbico inferior"
+      ],
+      "explanation": "A espinha isquiática é o centro de cada compartimento lateral: o ligamento sacroespinhal vai do sacro até ela, e o nervo ciático sai da pelve em posição posterolateral a esse marco. Se necessário para a margem, ela pode ser ressecada em bloco. O centro do compartimento anterior, por sua vez, é o orifício uretral no assoalho pélvico.",
+      "pages": "561",
+      "locator": "Key Concepts (centro do compartimento lateral); saída do nervo ciático e ressecção da espinha: p. 570, seção Lateral Neurovascular Resection",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "musculo_leito_plexo_sacral",
+      "concept": "Anatomia da parede lateral da pelve na ressecção neurovascular",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na ressecção do compartimento lateral da pelve, depois de ligar os vasos ilíacos internos junto à origem e seus ramos laterais, o cirurgião expõe o músculo sobre o qual repousam o tronco lombossacral e as raízes sacrais, cobertos pela fáscia desse músculo. Que músculo é esse?",
+      "domain": "anatomia",
+      "answer": "Músculo piriforme",
+      "aliases": [
+        "piriforme",
+        "piriformis",
+        "músculo piramidal da pelve"
+      ],
+      "distractors": [
+        "Músculo obturador interno",
+        "Músculo psoas maior",
+        "Músculo levantador do ânus"
+      ],
+      "explanation": "Ligar os vasos ilíacos internos na origem dá acesso ao plano virgem lateral a eles, sobre a fáscia do piriforme. O tronco lombossacral e as raízes sacrais ficam sobre o piriforme, sob sua fáscia, que precisa ser incisada para dissecá-los até a espinha isquiática. O obturador interno fica mais anterior, na fossa obturatória, e o psoas fica lateral aos vasos ilíacos comuns e externos.",
+      "pages": "570",
+      "locator": "seção Lateral Neurovascular Resection (ver também p. 565, seção Resectability)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "nervo_entre_cabecas_psoas",
+      "concept": "Identificação de nervos na ressecção lateral estendida da pelve",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Em uma ressecção lateral estendida que inclui o músculo psoas, qual nervo é identificado com mais facilidade logo acima do ligamento inguinal, lateral à artéria ilíaca externa, e, mais acima, entre as cabeças anterior e posterior do psoas?",
+      "domain": "anatomia",
+      "answer": "Nervo femoral",
+      "aliases": [
+        "femoral",
+        "nervo crural",
+        "femoral nerve"
+      ],
+      "distractors": [
+        "Nervo obturatório",
+        "Nervo genitofemoral",
+        "Nervo ciático"
+      ],
+      "explanation": "Quando o tumor ultrapassa o compartimento lateral verdadeiro, pode ser preciso ressecar o psoas e dissecar ou ressecar o nervo femoral. Ele é achado incisando a fáscia do iliopsoas logo acima e paralelamente ao ligamento inguinal, lateral ao ponto em que a artéria ilíaca externa vira femoral comum; em L4–L5 ou acima, corre entre a cabeça anterior maior e a posterior menor do psoas. O obturatório atravessa a fossa obturatória, e o ciático sai posterolateral à espinha isquiática.",
+      "pages": "570",
+      "locator": "seção Lateral Neurovascular Resection; Fig. 32.11",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "conduta_veia_iliaca_ressecada",
+      "concept": "Ressecção em bloco dos vasos ilíacos comuns e externos",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Durante exenteração por recidiva lateral, foi necessário ressecar em bloco um segmento da veia ilíaca externa. Segundo o livro-texto da ASCRS, qual conduta deve ser considerada para o eixo venoso, em vista da alta taxa de oclusão dos enxertos venosos?",
+      "domain": "condutas",
+      "answer": "Ligadura venosa sem reconstrução",
+      "aliases": [
+        "ligadura da veia ilíaca",
+        "ligadura sem enxerto",
+        "ligadura venosa simples",
+        "ligadura da veia sem reconstrução",
+        "venous ligation"
+      ],
+      "distractors": [
+        "Enxerto de interposição com veia autóloga",
+        "Enxerto de interposição com prótese de PTFE",
+        "Derivação venosa femorofemoral cruzada"
+      ],
+      "explanation": "Os enxertos arteriais têm ótima perviedade em longo prazo, mas os venosos ocluem com frequência, com risco de trombose e embolia pulmonar. Por isso se propõe ligar a veia ilíaca comum ou externa ressecada, sem interposição. As colaterais já formadas pela obstrução tumoral favorecem a trombose do enxerto e, ao mesmo tempo, limitam o edema do membro depois da ligadura.",
+      "pages": "565",
+      "locator": "seção Resectability (ver também Key Concepts, p. 561)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "material_preferido_reconstrucao_iliaca",
+      "concept": "Reconstrução vascular após ressecção dos vasos ilíacos",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na reconstrução da artéria ilíaca comum ou externa ressecada em bloco com uma recidiva local de câncer de reto, qual é o material de enxerto preferido, pelo receio de infecção do enxerto?",
+      "domain": "condutas",
+      "answer": "Enxerto venoso autólogo",
+      "aliases": [
+        "veia autóloga",
+        "enxerto de veia autóloga",
+        "enxerto autólogo de veia",
+        "veia safena autóloga",
+        "veia femoral autóloga",
+        "autologous vein graft"
+      ],
+      "distractors": [
+        "Prótese de PTFE",
+        "Prótese de Dacron",
+        "Aloenxerto arterial criopreservado"
+      ],
+      "explanation": "Prefere-se enxerto venoso autólogo pelo receio de infecção quando se usa material sintético; por isso os membros inferiores são preparados até os joelhos, para colheita de veia na virilha e na coxa. O pericárdio bovino é citado apenas como alternativa. A reconstrução é feita logo após a secção do vaso, para encurtar a isquemia do membro.",
+      "pages": "570",
+      "locator": "seção Lateral Neurovascular Resection (preparo dos membros: p. 566, seção Positioning)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "posicao_sacrectomia_alta",
+      "concept": "Técnica da sacrectomia na exenteração pélvica",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Quando a recidiva posterior exige sacrectomia alta, com secção do sacro na junção S2/S3 ou acima dela, a peça não pode ser retirada só pela via abdominolitotômica. Em que posição o paciente é recolocado para a secção do sacro?",
+      "domain": "termos",
+      "answer": "Decúbito ventral em canivete",
+      "aliases": [
+        "posição de canivete",
+        "canivete",
+        "posição prona em canivete",
+        "decúbito ventral",
+        "prona",
+        "jackknife",
+        "prone jackknife",
+        "Kraske"
+      ],
+      "distractors": [
+        "Lloyd-Davies modificada",
+        "Decúbito lateral direito",
+        "Trendelenburg acentuado em litotomia"
+      ],
+      "explanation": "A sacrectomia baixa, com amputação abaixo de S3, pode ser feita inteira em posição abdominolitotômica, o que mantém o controle vascular e facilita o acesso ao nervo ciático. A sacrectomia alta pede um tempo em decúbito ventral em canivete, com cirurgião de coluna: incisão longitudinal sobre o sacro, confirmação do nível por fluoroscopia, laminectomia e osteotomias transversas. A posição de Lloyd-Davies modificada é a do tempo abdominoperineal.",
+      "pages": "570-571",
+      "locator": "seção Posterior Recurrences",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "sacrectomia_cortical_anterior",
+      "concept": "Opções técnicas para recidiva com extensão sacral alta",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "Recidiva central de câncer de reto aderida à fáscia pré-sacral e à face anterior do sacro em S1–S2, na linha média entre os forames, sem infiltração profunda do corpo vertebral na ressonância. Qual técnica de ressecção óssea, feita com osteotomias de espessura parcial, permite margem livre preservando as raízes sacrais?",
+      "domain": "condutas",
+      "answer": "Sacrectomia cortical anterior",
+      "aliases": [
+        "sacrectomia anterior parcial",
+        "sacrectomia subcortical alta",
+        "sacrectomia cortical",
+        "ressecção cortical anterior do sacro",
+        "anterior cortical sacrectomy",
+        "high subcortical sacrectomy"
+      ],
+      "distractors": [
+        "Sacrectomia alta em decúbito ventral",
+        "Hemissacrectomia",
+        "Sacrectomia total"
+      ],
+      "explanation": "Quando o acometimento alto é central, entre os forames, e superficial, podem-se fazer osteotomias de espessura parcial ao redor do ponto envolvido, retirando só a cortical anterior e poupando as raízes sacrais. A ressecção pode continuar em sentido caudal com secção de espessura total abaixo da articulação sacroilíaca (S3), sem sair da posição abdominolitotômica. A sacrectomia alta transversa sacrificaria raízes e aumentaria sangramento e complicações.",
+      "pages": "571-572",
+      "locator": "seção Posterior Recurrences",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "deteccao_precoce_fistula_urinaria",
+      "concept": "Pós-operatório da exenteração com conduto urinário",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "No pós-operatório de exenteração pélvica com conduto urinário, qual dosagem laboratorial, feita no líquido do dreno abdominal no 1º e no 5º dias, serve para detectar precocemente fístula urinária?",
+      "domain": "exames",
+      "answer": "Creatinina do líquido do dreno",
+      "aliases": [
+        "creatinina do dreno",
+        "dosagem de creatinina no dreno",
+        "creatinina no líquido de drenagem",
+        "creatinina",
+        "drain fluid creatinine"
+      ],
+      "distractors": [
+        "Amilase do líquido do dreno",
+        "Bilirrubina do líquido do dreno",
+        "Triglicerídeos do líquido do dreno"
+      ],
+      "explanation": "Em quem tem conduto urinário, a creatinina do líquido do dreno abdominal é dosada nos dias 1 e 5 para flagrar cedo um vazamento de urina. Os cateteres ureterais que atravessam o conduto saem entre o 10º e o 14º dias, com ou sem exame contrastado sob fluoroscopia antes, para excluir vazamento subclínico. Os outros marcadores de dreno não identificam urina.",
+      "pages": "572",
+      "locator": "seção Postoperative Management",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "derivacao_urina_fezes_em_continuidade",
+      "concept": "Opções de derivação urinária após cistectomia total na exenteração",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Entre as opções de derivação após exenteração pélvica total, como se chama aquela em que os ureteres são implantados no cólon em continuidade, de modo que urina e fezes saem pelo mesmo estoma?",
+      "domain": "termos",
+      "answer": "Colostomia úmida",
+      "aliases": [
+        "wet colostomy",
+        "colostomia úmida em continuidade",
+        "colostomia urofecal"
+      ],
+      "distractors": [
+        "Conduto ileal",
+        "Conduto colônico isolado",
+        "Ureterossigmoidostomia"
+      ],
+      "explanation": "Depois da cistectomia total há quatro opções: conduto ileal isolado, conduto colônico isolado, colostomia com conduto em continuidade (a colostomia úmida) e colostomia e conduto colônicos separados com saída comum. Os condutos colônicos evitam uma anastomose intestinal e o risco de deiscência; a escolha depende do dano actínico ao delgado, de ressecções prévias e da preferência da urologia.",
+      "pages": "572-573",
+      "locator": "seção Reconstruction; Fig. 32.14",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

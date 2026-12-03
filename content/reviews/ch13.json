@@ -1,0 +1,108 @@
+{
+  "chapter": 13,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch13.txt (p. 249-264, sem a lista de referências) e cada questão conferida contra as páginas citadas. As páginas 251, 252, 254 e 257 do PDF do capítulo (.book/pdf/ch13.pdf, páginas 3, 4, 6 e 9) foram renderizadas com Ghostscript para conferir as Figs. 13.3, 13.4, 13.5, 13.6 e 13.8 e suas legendas; a Fig. 13.9 (p. 258) foi conferida só pela legenda no texto. Todas as respostas estão em texto corrido, nenhuma depende de tabela. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão; o critério de fístula complexa e as recomendações contra antibiótico de rotina foram conferidos apenas como o livro os relata (refs. 19 e 53 do capítulo).",
+  "items": [
+    {
+      "key": "abscesso_conduta_primaria",
+      "verdict": "approve",
+      "note": "Confere com p. 249 (Key Concepts) e p. 250, seção Treatment: o tratamento primário é incisão e drenagem imediata. Resposta única; nenhum distrator é defensável em abscesso flutuante sem celulite nem sepse. A explicação usa também dados das p. 251 (drenagem em consultório; via transabdominal guiada por imagem para supraelevador de origem abdominal) e 252 (indicações de antibiótico), que conferem, embora fora do intervalo citado."
+    },
+    {
+      "key": "abscesso_interesfincterico_drenagem",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 250 (drenagem interna na linha pectínea por esfincterotomia quando não há flutuação externa); o enunciado já traz essa condição. A explicação, porém, afirmava que a incisão cutânea atravessaria o esfíncter externo e poderia criar fístula, e que se secciona o esfíncter interno: nada disso está no capítulo, que diz apenas 'sphincterotomy'. Reescrevi a explicação só com o que o livro sustenta. Os aliases com 'esfincterotomia interna' ficam como formas aceitas, mas vão além do texto do livro.",
+      "patch": {
+        "explanation": "Sem área de flutuação externa, o abscesso interesfinctérico costuma exigir drenagem interna, para dentro do canal anal, na altura da linha pectínea, por esfincterotomia sobre a coleção. A incisão na pele é a via dos abscessos perianais e isquiorretais, feita sobre a flutuação, que aqui não existe. Antibiótico isolado não trata abscesso anorretal."
+      }
+    },
+    {
+      "key": "supraelevador_extensao_interesfincterica",
+      "verdict": "approve",
+      "note": "Confere com p. 251: supraelevador por extensão cefálica via espaço interesfinctérico drena-se por via transretal; o de origem isquiorretal, por via transcutânea; o de origem intra-abdominal, por via transabdominal com radiologia intervencionista ou transretal. O enunciado fixa a origem, então a resposta é única e o distrator transcutâneo é exatamente o erro que o livro quer evitar (fístula supraesfinctérica iatrogênica). Fig. 13.3 conferida no PDF."
+    },
+    {
+      "key": "ferradura_espaco",
+      "verdict": "fix",
+      "note": "Confere com p. 250 e 251: o abscesso em ferradura típico cruza pelo espaço pós-anal profundo até as duas fossas isquiorretais; a variante pelo pós-anal superficial vem de abscesso perianal e a supraelevadora é outra forma, como diz a explicação. 'Típico' e 'duas fossas isquiorretais' excluem as variantes. Única correção: a Fig. 13.4, citada no locator, está na p. 252; ampliei o intervalo de páginas.",
+      "patch": {
+        "pages": "250-252"
+      }
+    },
+    {
+      "key": "ferradura_ligamento",
+      "verdict": "fix",
+      "note": "Confere com p. 251: drenagem isquiorretal bilateral mais drenagem posterior por divisão do ligamento anococcígeo para alcançar o espaço pós-anal profundo. Distratores indefensáveis; a Fig. 13.4 (conferida no PDF) mostra o ligamento, o elevador e a fáscia de Waldeyer em plano pré-sacral, coerente com a explicação. Única correção: a figura citada está na p. 252.",
+      "patch": {
+        "pages": "251-252"
+      }
+    },
+    {
+      "key": "abscesso_evolucao_fistula",
+      "verdict": "approve",
+      "note": "Confere: 'at least one-third' (p. 249), 'approximately one-third' (p. 250), '~30-35%' (p. 251 e 253). Valor 33 com tolerância 3 cobre 30 a 36, compatível com as três formulações; distratores 10, 60 e 80 ficam fora. O enunciado diz 'aproximadamente', coerente com a tolerância."
+    },
+    {
+      "key": "transesfincterica_limite_30",
+      "verdict": "approve",
+      "note": "Confere com p. 253 (30% ou menos do esfíncter externo = baixa; mais de 30% = alta) e p. 257 (critério de fístula complexa). O enunciado amarra o número ao livro-texto, o que justifica tolerância 0 mesmo havendo quem use 'um terço' na prática."
+    },
+    {
+      "key": "fistula_supraesfincterica_trajeto",
+      "verdict": "fix",
+      "note": "Resposta correta e única (p. 253; Fig. 13.5, tipo 3, conferida no PDF, na p. 254). Dois reparos: o enunciado era tradução quase literal da frase do livro que descreve a fístula supraesfinctérica, o que fere o critério de não copiar trecho; reescrevi com palavras próprias sem mudar o conteúdo. E a figura citada está na p. 254, então ampliei as páginas.",
+      "patch": {
+        "stem": "Uma fístula criptoglandular tem orifício interno na linha pectínea. Depois de vencer o esfíncter interno, o trajeto ascende no plano interesfinctérico, contorna por cima o esfíncter externo inteiro e só então ganha a fossa isquiorretal. Como essa fístula é classificada?",
+        "pages": "253-254"
+      }
+    },
+    {
+      "key": "goodsall_posterior",
+      "verdict": "fix",
+      "note": "Confere com p. 253: orifício externo posterior à linha transversal do ânus corresponde a orifício interno na linha média posterior; anterior, a orifício radial. Os números da explicação (cerca de 80% no geral; 91% nas posteriores contra 69% nas anteriores) conferem. Distratores indefensáveis para orifício posterior. Única correção: a Fig. 13.6 citada (conferida no PDF) está na p. 254.",
+      "patch": {
+        "pages": "253-254"
+      }
+    },
+    {
+      "key": "imagem_fistula_padrao",
+      "verdict": "approve",
+      "note": "Confere com p. 255: a ressonância é chamada de padrão-ouro e de 'standard of care' para a avaliação pré-operatória quando indicada; o cenário (fístula recidivada com operações prévias) é indicação de imagem segundo a p. 254. As limitações da ultrassonografia endoanal (extensões secundárias 67-80% contra 90%, dependência do operador, visão limitada longe do canal) e o juízo sobre fistulografia e tomografia conferem com p. 254-255. O enunciado amarra a resposta ao livro-texto, o que afasta a ultrassonografia como resposta alternativa."
+    },
+    {
+      "key": "fistula_simples_conduta",
+      "verdict": "approve",
+      "note": "Confere com p. 257: fístula que cai claramente na classificação simples pode receber operação definitiva com divisão esfincteriana, e a fistulotomia é a única opção cirúrgica recomendada para fístula simples. O caso exclui todos os critérios de complexidade listados na mesma página. Sedenho cortante (p. 259), plug e cola (p. 259-260) não são defensáveis aqui."
+    },
+    {
+      "key": "fistulotomia_marsupializacao",
+      "verdict": "approve",
+      "note": "Confere com p. 257: marsupialização das bordas reduz o tamanho da ferida, o tempo de cicatrização (6 contra 10 semanas) e o sangramento (36% contra 46%). O que a explicação diz sobre fistulectomia confere com o parágrafo seguinte. Fig. 13.8 conferida no PDF. 'Nas bordas da ferida' torna a resposta única sem entregá-la."
+    },
+    {
+      "key": "fistula_complexa_primeiro_passo",
+      "verdict": "approve",
+      "note": "Confere com p. 257 (fístula anterior em mulher é complexa; as não simples começam, em geral, por sedenho de drenagem) e p. 258 (sedenho frouxo quando a inflamação impede definir o envolvimento esfincteriano; drenagem, controle da sepse e maturação do trajeto, com risco muito baixo). Sepse não drenada como contraindicação do retalho confere com p. 260. Nenhum distrator é defensável no cenário."
+    },
+    {
+      "key": "hanley_modificado",
+      "verdict": "fix",
+      "note": "Resposta correta e única (p. 258; legenda da Fig. 13.9 conferida no texto). O enunciado, porém, reproduzia quase palavra por palavra a definição entre parênteses do livro; reescrevi como cenário, com o mesmo conteúdo e incluindo a indicação que os autores dão (falha das técnicas poupadoras). A explicação confere: incontinência relativamente baixa apesar do esfíncter externo dividido, e procedimento reservado pelos autores para falhas.",
+      "patch": {
+        "stem": "Paciente com fístula em ferradura posterior em quem falharam as técnicas poupadoras de esfíncter. O cirurgião decide abrir o espaço pós-anal profundo pela linha média posterior, dividindo o esfíncter de uma vez ou aos poucos com sedenho cortante, e drenar os dois braços laterais por contra-aberturas. Como se chama essa operação?"
+      }
+    },
+    {
+      "key": "lift_falha_tipo",
+      "verdict": "approve",
+      "note": "Confere com p. 262: a falha do LIFT resulta, na maioria das vezes, em drenagem pela incisão interesfinctérica como fístula interesfinctérica persistente, tratável depois por fistulotomia simples. 'Parks tipo 1' confere com a legenda da Fig. 13.5. A frase da explicação sobre o segmento do esfíncter externo ficar excluído é interpretação do autor, não texto do livro, mas não altera a resposta."
+    },
+    {
+      "key": "seguimento_minimo_sucesso",
+      "verdict": "fix",
+      "note": "O número confere com p. 249 (Key Concepts: a maioria dos estudos indica ao menos 12 meses de seguimento) e os dados do ensaio LIFT versus retalho com p. 262 (94% e 91% iniciais; 74% e 66% em um ano). Porém, com tolerância 0 e sem alternativas, o enunciado não dizia de onde vem o número: 6 ou 24 meses são respostas que um especialista poderia defender com outras fontes. Amarrei o enunciado ao livro-texto.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, a maioria dos estudos indica que é preciso um seguimento de pelo menos quantos meses para afirmar que o tratamento de uma fístula anal teve sucesso?"
+      }
+    }
+  ]
+}

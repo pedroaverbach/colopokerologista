@@ -1,0 +1,1649 @@
+[
+ {
+  "id": "q01_elevador_lesao_parto",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "anatomia_cirurgia",
+  "subtopicId": "s01",
+  "conceptIds": [
+   "c01_subdivisoes_do_elevador_do_anus"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Anatomia e embriologia",
+  "stem": "Segundo o livro-texto da ASCRS, qual subdivisão do músculo elevador do ânus contorna o reto inferior, a uretra e a vagina, formando o hiato do elevador, e é a tipicamente lesada no parto vaginal traumático?",
+  "answerType": "entity",
+  "answerDomain": "anatomia",
+  "acceptedAnswerSets": [
+   [
+    "e_anat_musculo_pubococcigeo"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_anat_musculo_pubococcigeo"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "an_puborretal"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_anat_musculo_iliococcigeo"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_anat_musculo_coccigeo"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O pubococcígeo (ou pubovisceral) contorna o reto inferior, a uretra e a vagina, delimitando o hiato do elevador, e é a porção do elevador habitualmente lesada no parto vaginal traumático. O puborretal forma a alça responsável pelo ângulo anorretal, e o iliococcígeo, mais lateral e posterior, participa da elevação do assoalho pélvico.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "1",
+    "page": "6",
+    "locator": "seção Pubococcygeus Muscle"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q06_reversor_inibidores_xa",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "perioperatorio",
+  "subtopicId": "s06",
+  "conceptIds": [
+   "c06_reversao_dos_anticoagulantes_orais_diret"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Avaliação pré-operatória",
+  "stem": "Qual é o agente reversor específico aprovado para sangramento grave em pacientes que usam apixabana, edoxabana ou rivaroxabana?",
+  "answerType": "entity",
+  "answerDomain": "medicamentos",
+  "acceptedAnswerSets": [
+   [
+    "e_medi_andexanet_alfa"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_medi_andexanet_alfa"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_medi_idarucizumabe"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_medi_protamina"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_medi_acido_tranexamico"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O andexanet alfa foi aprovado para reverter os anticoagulantes orais diretos apixabana, edoxabana e rivaroxabana. O idarucizumabe é específico para a dabigatrana e a protamina, para a heparina. Carvão ativado, suporte e concentrado de complexo protrombínico de quatro fatores são medidas adjuvantes, não reversores específicos.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "6",
+    "page": "100-101",
+    "locator": "Tabela 6.4 (DOAC); seção Preoperative Anticoagulation"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q07_anemia_ferro_intravenoso",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "perioperatorio",
+  "subtopicId": "s07",
+  "conceptIds": [
+   "c07_correcao_da_anemia_ferropriva_pre_operat"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Recuperação otimizada (ERAS)",
+  "stem": "Paciente com câncer de cólon tem hemoglobina de 9,8 g/dL e ferritina sérica de 40 µg/L. A ressecção eletiva está marcada para daqui a três semanas. Qual é a forma de reposição indicada no pré-operatório?",
+  "answerType": "entity",
+  "answerDomain": "medicamentos",
+  "acceptedAnswerSets": [
+   [
+    "e_medi_ferro_intravenoso"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_medi_ferro_intravenoso"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_medi_sulfato_ferroso_oral"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_medi_eritropoetina"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_medi_vitamina_b12_subcutanea"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "Ferritina abaixo de 100 µg/L caracteriza a anemia como ferropriva. Quando a operação ocorrerá em menos de 6 semanas, não há tempo para a reposição oral fazer efeito e a via indicada é a intravenosa; o ferro oral fica para quem tem mais de 6 semanas até a cirurgia. Vitamina B12 e folato só entram na investigação da anemia com ferritina acima de 100 µg/L.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "7",
+    "page": "127-128",
+    "locator": "seção Preoperative Anemia; Fig. 7.9"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q07_balanco_hidrico_alvo",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "perioperatorio",
+  "subtopicId": "s07",
+  "conceptIds": [
+   "c07_meta_de_balanco_hidrico_intraoperatorio"
+  ],
+  "difficulty": "expert",
+  "cardLabel": "Recuperação otimizada (ERAS)",
+  "stem": "Segundo a diretriz ASCRS/SAGES de recuperação otimizada em cirurgia colorretal (2023), o balanço hídrico ao fim de uma ressecção eletiva deve ser positivo em aproximadamente quantos litros?",
+  "answerType": "number",
+  "numeric": {
+   "value": 1,
+   "tolerance": 0.25,
+   "unit": "L"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 1
+   },
+   {
+    "id": "b",
+    "value": 0
+   },
+   {
+    "id": "c",
+    "value": 2
+   },
+   {
+    "id": "d",
+    "value": 3
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A diretriz recomenda evitar tanto a sobrecarga quanto a restrição excessiva e fixa como meta um balanço positivo de cerca de 1 litro ao fim da cirurgia, suficiente para evitar hipovolemia e lesão renal sem ganho de peso importante. O balanço zero melhora a função gastrointestinal, mas em ensaio com 3000 pacientes associou-se a mais lesão renal aguda (8,6% contra 5,0%). Nota: O livro (2022) lista como princípio a hidratação intraoperatória de balanço zero baseada no peso e relativiza o ensaio que mostrou mais lesão renal aguda no braço restritivo. A diretriz ASCRS/SAGES de 2023 aceita esse achado e passa a recomendar balanço positivo de cerca de 1 L ao fim da cirurgia.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "7",
+    "page": "131",
+    "locator": "seção Intentional Fluid Management"
+   },
+   {
+    "sourceId": "g_ascrs_sages_eras_2023",
+    "chapter": null,
+    "page": null,
+    "locator": "recomendação 13, texto de apoio"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q11_ambulatorial_anticoagulado",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "orificiais",
+  "subtopicId": "s11",
+  "conceptIds": [
+   "c11_procedimentos_ambulatoriais_para_hemorro"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Doença hemorroidária",
+  "stem": "Entre os procedimentos de consultório para hemorroidas internas sangrantes, qual o capítulo destaca como seguro em pacientes que estão em uso de anticoagulante?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_escleroterapia"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_escleroterapia"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "cd_ligadura"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "cd_hemorroidectomia"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "cd_pph"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A segurança em pacientes anticoagulados é apontada como uma vantagem da escleroterapia, usada nos graus I a III. Para a ligadura elástica, a recomendação convencional é suspender a anticoagulação, pois há risco de sangramento quando a banda se desprende. As duas opções cirúrgicas não são procedimentos de consultório.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "11",
+    "page": "214-215",
+    "locator": "seção Internal Hemorrhoids (sclerotherapy)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q11_altura_bolsa_grampeada",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "orificiais",
+  "subtopicId": "s11",
+  "conceptIds": [
+   "c11_tecnica_da_hemorroidopexia_grampeada"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Doença hemorroidária",
+  "stem": "Na hemorroidopexia grampeada, segundo a descrição técnica do capítulo, a sutura em bolsa circunferencial é passada na submucosa a aproximadamente quantos centímetros acima da linha pectínea?",
+  "answerType": "number",
+  "numeric": {
+   "value": 2,
+   "tolerance": 0,
+   "unit": "cm"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 2
+   },
+   {
+    "id": "b",
+    "value": 0.5
+   },
+   {
+    "id": "c",
+    "value": 6
+   },
+   {
+    "id": "d",
+    "value": 8
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A sutura em bolsa é passada de forma circunferencial na submucosa, cerca de 2 cm acima da linha pectínea, pelo anuscópio translúcido que acompanha o grampeador. Ela é amarrada na haste do aparelho e tracionada durante o fechamento, o que leva ao grampeador o anel de tecido redundante a ser ressecado.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "11",
+    "page": "219",
+    "locator": "seção Stapled Hemorrhoidopexy; Fig. 11.14"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q12_fissura_cronica_semanas",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "orificiais",
+  "subtopicId": "s12",
+  "conceptIds": [
+   "c12_definicao_de_fissura_anal_cronica"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Fissura e estenose anal",
+  "stem": "Segundo o livro-texto da ASCRS, a partir de quantas semanas de duração dos sintomas a fissura anal deixa de ser aguda e passa a ser considerada crônica?",
+  "answerType": "number",
+  "numeric": {
+   "value": 6,
+   "tolerance": 0,
+   "unit": "semanas"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 6
+   },
+   {
+    "id": "b",
+    "value": 2
+   },
+   {
+    "id": "c",
+    "value": 4
+   },
+   {
+    "id": "d",
+    "value": 12
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O livro adota o corte de 6 semanas: fissura aguda tem sintomas há menos de 6 semanas, e a crônica persiste além disso. Ao exame, a cronicidade se traduz em bordas endurecidas, fibras do esfíncter interno visíveis no leito, papila hipertrófica proximal e plicoma sentinela distal.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "12",
+    "page": "231-232",
+    "locator": "Key Concepts; seção Definition, Clinical Presentation, and Etiology"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q14_conduta_inicial_fru_simples",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "orificiais",
+  "subtopicId": "s14",
+  "conceptIds": [
+   "c14_manejo_inicial_da_fistula_retouretral_si"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Fístula retouretral e fístulas complexas",
+  "stem": "Três semanas após prostatectomia robótica, homem não irradiado apresenta pneumatúria leve. A investigação mostra fístula retouretral de 5 mm, sem sepse pélvica e sem reparo prévio. Segundo o algoritmo do livro-texto da ASCRS para a fístula simples, qual é a conduta inicial, antes de qualquer derivação fecal ou reparo cirúrgico?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_drenagem_por_cateter_uretral"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_drenagem_por_cateter_uretral"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_reparo_transperineal_com_retalho_de_dartos"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "cd_retalho"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_interposicao_do_musculo_gracil"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A fístula simples (pequena, não irradiada, pouco sintomática) é tratada inicialmente apenas com drenagem urinária por cateter, mantida por dois a três meses; se cicatrizar, basta retirar o cateter. O retalho local fica para a fístula que persiste, e a derivação fecal só entra se o retalho falhar. A interposição de grácil é recurso das fístulas complexas ou recidivadas.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "14",
+    "page": "272-273",
+    "locator": "seção Management of Rectourethral Fistula; Fig. 14.1"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q16_hs_clindamicina_rifampicina",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "orificiais",
+  "subtopicId": "s16",
+  "conceptIds": [
+   "c16_antibioticoterapia_sistemica_da_hidraden"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Doença pilonidal e hidradenite",
+  "stem": "Na hidradenite supurativa, o esquema antibiótico oral combinado clássico, usado por até 10 semanas, associa clindamicina 300 mg duas vezes ao dia a qual fármaco?",
+  "answerType": "entity",
+  "answerDomain": "medicamentos",
+  "acceptedAnswerSets": [
+   [
+    "e_medi_rifampicina"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_medi_rifampicina"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "md_metronidazol"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_medi_tetraciclina"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "md_ciprofloxacino"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A associação estudada é clindamicina com rifampicina (600 mg ao dia, em dose única ou dividida), que além do efeito antibacteriano parece ter ação imunomoduladora; a resposta inicial é boa, mas boa parte dos pacientes recai meses após a suspensão. O livro-texto da ASCRS a coloca como primeira linha na doença moderada a grave; diretriz mais recente a reserva para doença leve e controle de crises e põe os biológicos como primeira linha na doença moderada a grave. A tetraciclina é usada sozinha na doença leve mais disseminada. Nota: O livro (2022) indica clindamicina + rifampicina como opção de primeira linha na hidradenite moderada a grave, por até 10 semanas. A diretriz australasiana de 2025 lista a combinação para doença leve e manejo de crises de curto prazo (recomendação C), admite clindamicina em monoterapia como alternativa e define biológicos (adalimumabe, secuquinumabe, bimequizumabe) como primeira linha na doença moderada a grave.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "16",
+    "page": "304",
+    "locator": "seção Systemic Antibiotics"
+   },
+   {
+    "sourceId": "g_australasia_hs_2025",
+    "chapter": null,
+    "page": null,
+    "locator": "Tabela 3, Rifampicin + Clindamycin"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q23_conduta_fragmentada_maligno",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s23",
+  "conceptIds": [
+   "c23_conduta_apos_resseccao_endoscopica_fragm"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Pólipos malignos",
+  "stem": "Pólipo séssil de 25 mm do sigmoide, retirado por mucosectomia em fragmentos em paciente de 58 anos, sem comorbidades. A histologia mostra adenocarcinoma bem diferenciado com invasão da submucosa, sem invasão linfovascular nem brotamento; margens e profundidade de invasão não são avaliáveis pela fragmentação. Segundo o capítulo, que cita a NCCN, qual é a conduta?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_colectomia_oncologica"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_colectomia_oncologica"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_vigilancia_colonoscopica_em_6_meses"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_disseccao_submucosa_da_cicatriz"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_quimioterapia_adjuvante"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A fragmentação compromete a orientação da peça e a leitura das margens e da profundidade, com alto risco de subestadiamento. Por isso, mesmo com características histológicas favoráveis, o pólipo maligno retirado em fragmentos é tido como ressecção não curativa e o paciente segue para cirurgia. Vigiar ou reabordar a cicatriz por endoscopia cabe na recidiva de lesão benigna.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "23",
+    "page": "421",
+    "locator": "seção Outcomes of EMR of Colorectal Polyps"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q25_ureter_nivel_lesao_sigmoidectomia",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s25",
+  "conceptIds": [
+   "c25_lesao_ureteral_na_resseccao_do_sigmoide"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Colectomia oncológica",
+  "stem": "Segundo o livro-texto da ASCRS, durante a mobilização do sigmoide e a ligadura dos vasos na ressecção anterior, a maioria das lesões do ureter esquerdo ocorre na altura de qual artéria?",
+  "answerType": "entity",
+  "answerDomain": "anatomia",
+  "acceptedAnswerSets": [
+   [
+    "e_anat_arteria_iliaca"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_anat_arteria_iliaca"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "an_ami"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_anat_arteria_uterina"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_anat_arteria_gonadal"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O ureter esquerdo deve ser identificado e preservado antes da ligadura vascular, e o ponto em que mais se lesa é o cruzamento com a artéria ilíaca. A dissecção logo abaixo do arco dos vasos retais superiores mantém no retroperitônio os nervos hipogástricos, o ureter e os vasos gonadais. A origem da mesentérica inferior é outro ponto de atenção, mas não é o local mais frequente segundo o texto.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "25",
+    "page": "459",
+    "locator": "seção Sigmoid Colon Cancer, Technical Aspects"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q25_obstrucao_enema_hidrossoluvel",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s25",
+  "conceptIds": [
+   "c25_avaliacao_do_cancer_de_colon_obstrutivo"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Colectomia oncológica",
+  "stem": "Paciente com obstrução aguda do cólon por provável neoplasia já fez tomografia de abdome e pelve e não tem colonoscopia recente. Segundo o livro-texto da ASCRS, que exame deve ser considerado como próximo passo, por confirmar o diagnóstico, avaliar lesões sincrônicas distais e ainda limpar o cólon distal para eventual colonoscopia intraoperatória?",
+  "answerType": "entity",
+  "answerDomain": "exames",
+  "acceptedAnswerSets": [
+   [
+    "e_exam_enema_com_contraste_hidrossoluvel"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_exam_enema_com_contraste_hidrossoluvel"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_exam_enema_baritado"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_exam_colonografia_por_tomografia_computadorizada"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "ex_rm_pelve"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O enema com contraste hidrossolúvel, feito com urgência, costuma confirmar a obstrução, mostra se há lesões sincrônicas distais e prepara o segmento distal para uma colonoscopia intraoperatória. Saber que não há lesão distal grande é o que permite, por exemplo, deixar o coto distal fechado na cavidade.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "25",
+    "page": "460",
+    "locator": "seção Obstructing or Perforated Colon Cancer: Principles of Surgical Resection"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q26_esmo_ct3_precoce_mm",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s26",
+  "conceptIds": [
+   "c26_selecao_para_cirurgia_sem_neoadjuvancia"
+  ],
+  "difficulty": "expert",
+  "cardLabel": "Neoadjuvância no câncer de reto",
+  "stem": "Segundo o livro-texto da ASCRS, a ESMO admite proctectomia isolada, sem neoadjuvância, no tumor cT3 precoce. Abaixo de quantos milímetros de invasão além da muscular própria o cT3 é considerado precoce?",
+  "answerType": "number",
+  "numeric": {
+   "value": 5,
+   "tolerance": 0,
+   "unit": "mm"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 5
+   },
+   {
+    "id": "b",
+    "value": 1
+   },
+   {
+    "id": "c",
+    "value": 10
+   },
+   {
+    "id": "d",
+    "value": 15
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A diretriz europeia aceita cirurgia isolada para o cT3 que invade menos de 5 mm além da muscular própria, e até para doença cN1 do reto médio e superior, desde que a margem circunferencial pareça livre na imagem. O valor de 1 mm é o limiar de margem circunferencial ameaçada, não o de profundidade de invasão.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "26",
+    "page": "464",
+    "locator": "seção Rectal Cancer Staging"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q27_plataforma_portal_unico",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s27",
+  "conceptIds": [
+   "c27_plataformas_de_cirurgia_endoscopica_tran"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Excisão local no câncer de reto",
+  "stem": "Qual técnica de excisão local de tumores retais usa um portal único flexível e descartável colocado no canal anal, com insuflação, óptica e instrumentos de laparoscopia convencional?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_cirurgia_transanal_minimamente_invasiva"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_cirurgia_transanal_minimamente_invasiva"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_microcirurgia_endoscopica_transanal"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_excisao_transanal_convencional"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_disseccao_endoscopica_da_submucosa"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A TAMIS adapta um portal único de laparoscopia ao canal anal e usa insuflador, câmera e pinças laparoscópicas comuns, com custo menor e menos restrição de posicionamento. A microcirurgia endoscópica transanal (TEM) usa um proctoscópio operatório rígido fixado à mesa e instrumental próprio, com custo alto e curva de aprendizado longa. A excisão convencional não usa insuflação, e a dissecção da submucosa é feita com endoscópio flexível.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "27",
+    "page": "484",
+    "locator": "seção Transanal Minimally Invasive Surgery (TAMIS) (também Introduction, p. 479)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q27_conduta_padrao_t2",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s27",
+  "conceptIds": [
+   "c27_tratamento_do_cancer_de_reto_t2"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Excisão local no câncer de reto",
+  "stem": "Paciente de 58 anos, sem comorbidades, com adenocarcinoma do reto distal estadiado como cT2N0M0, pede preservação do órgão, mas aceita a cirurgia que lhe for recomendada. Qual é a conduta padrão?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_proctectomia_com_excisao_total_do_mesorreto"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_proctectomia_com_excisao_total_do_mesorreto"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_excisao_local_transanal_isolada"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_excisao_local_com_quimiorradioterapia_adjuva"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_quimiorradioterapia_neoadjuvante_e_excisao_l"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "No T2 a metástase linfonodal oculta chega a 30 a 40%, e a excisão local isolada tem recidiva locorregional inaceitável. A ressecção radical continua sendo o padrão, salvo comorbidade proibitiva ou recusa do paciente. Excisão local com tratamento adjuvante é inferior à cirurgia radical, e a sequência neoadjuvância mais excisão local, embora promissora, fica para pacientes selecionados, intenção paliativa ou ensaio clínico.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "27",
+    "page": "483",
+    "locator": "seção T2 (também Conclusion, p. 487)"
+   },
+   {
+    "sourceId": "g_seom_reto_localizado_2021",
+    "chapter": null,
+    "page": null,
+    "locator": "texto sobre tumores cT2N0M0 (TME inicial como padrão)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q30_neoadjuvancia_colon_categoria_t",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s30",
+  "conceptIds": [
+   "c30_quimioterapia_neoadjuvante_no_cancer_de"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Adjuvância e seguimento",
+  "stem": "Segundo o livro-texto da ASCRS, os dados sugerem que a quimioterapia neoadjuvante no câncer de cólon localmente avançado pode melhorar a sobrevida em apenas uma categoria T clínica. Qual?",
+  "answerType": "entity",
+  "answerDomain": "tnm_t",
+  "acceptedAnswerSets": [
+   [
+    "t_4b"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "t_4b"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "t_3"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "t_4a"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "t_2"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O possível ganho de sobrevida com quimioterapia sistêmica pré-operatória foi observado nos tumores cT4b, que invadem órgãos ou estruturas adjacentes; não se viu o mesmo em T3 nem em T4a. Nos demais tumores localmente avançados, o que se demonstrou foi redução do estádio e menos margens positivas, sem aumento de morbidade.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "30",
+    "page": "532",
+    "locator": "seção Neoadjuvant Chemotherapy and Radiation for Colon Cancer"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q32_conduta_veia_iliaca_ressecada",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s32",
+  "conceptIds": [
+   "c32_resseccao_em_bloco_dos_vasos_iliacos_com"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Recidiva local do câncer de reto",
+  "stem": "Durante exenteração por recidiva lateral, foi necessário ressecar em bloco um segmento da veia ilíaca externa. Segundo o livro-texto da ASCRS, qual conduta deve ser considerada para o eixo venoso, em vista da alta taxa de oclusão dos enxertos venosos?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_ligadura_venosa_sem_reconstrucao"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_ligadura_venosa_sem_reconstrucao"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_enxerto_venoso_autologo"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_protese_de_ptfe"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_derivacao_venosa_femorofemoral_cruzada"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "Os enxertos arteriais têm ótima perviedade em longo prazo, mas os venosos ocluem com frequência, com risco de trombose e embolia pulmonar. Por isso se propõe ligar a veia ilíaca comum ou externa ressecada, sem interposição. As colaterais já formadas pela obstrução tumoral favorecem a trombose do enxerto e, ao mesmo tempo, limitam o edema do membro depois da ligadura.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "32",
+    "page": "565",
+    "locator": "seção Resectability (ver também Key Concepts, p. 561)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q33_adenoca_t2_apos_apendicectomia",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s33",
+  "conceptIds": [
+   "c33_tratamento_cirurgico_do_adenocarcinoma_d"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Neoplasias do apêndice",
+  "stem": "Paciente hígido, operado por suspeita de apendicite aguda. O anatomopatológico mostra adenocarcinoma do apêndice invadindo a muscular própria, com margens livres, e o estadiamento não mostra doença à distância. Segundo o livro-texto da ASCRS, qual operação está recomendada a seguir?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "cd_hemicolectomia_d"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "cd_hemicolectomia_d"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_vigilancia_sem_nova_operacao"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_cecectomia_parcial"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "cd_hipec"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A apendicectomia simples só é aceita como tratamento definitivo no tumor limitado à submucosa (T1 bem diferenciado) ou em paciente com comorbidades proibitivas. Nos demais, os autores recomendam hemicolectomia direita, por considerarem o risco da operação aceitável diante do risco de metástase linfonodal, embora reconheçam que o tema é controverso. A ressecção do ceco não trata a drenagem linfática, e citorredução com HIPEC é reservada à doença peritoneal.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "33",
+    "page": "578",
+    "locator": "seção Adenocarcinoma; Key Concepts (p. 577)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q36_margem_distal_minima_tme",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "oncologia",
+  "subtopicId": "s36",
+  "conceptIds": [
+   "c36_margem_distal_na_resseccao_anterior_com"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Cirurgia minimamente invasiva oncológica",
+  "stem": "Na ressecção anterior laparoscópica com excisão total do mesorreto para adenocarcinoma de reto médio ou distal, qual é a margem distal mínima, em centímetros, que a operação deve garantir segundo o livro-texto da ASCRS?",
+  "answerType": "number",
+  "numeric": {
+   "value": 1,
+   "tolerance": 0,
+   "unit": "cm"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 1
+   },
+   {
+    "id": "b",
+    "value": 0.5
+   },
+   {
+    "id": "c",
+    "value": 3
+   },
+   {
+    "id": "d",
+    "value": 5
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "Nos tumores dos terços médio e distal, a ressecção anterior com excisão total do mesorreto deve assegurar pelo menos 1 cm de margem distal. Por isso a localização exata do tumor, por endoscopia flexível ou ao menos retoscopia rígida intraoperatória, é obrigatória antes de seccionar o reto ou o mesorreto.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "36",
+    "page": "621",
+    "locator": "seção Laparoscopic Proctectomy, Indications; reiterado na p. 625, seção Mesorectal Mobilization Using TME Principles"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q38_dieta_diverticulite_nao_complicada",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "diverticular_colites",
+  "subtopicId": "s38",
+  "conceptIds": [
+   "c38_dieta_na_diverticulite_aguda_nao_complic"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Doença diverticular",
+  "stem": "Paciente em tratamento ambulatorial de diverticulite aguda não complicada pergunta o que pode comer. Que orientação dietética o livro-texto da ASCRS recomenda nessa fase?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_dieta_normal_conforme_tolerancia"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_dieta_normal_conforme_tolerancia"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_dieta_liquida_clara"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_jejum_com_hidratacao_venosa"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_dieta_pobre_em_residuos"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "Há poucos dados de que restringir a dieta mude a evolução da diverticulite aguda não complicada; por isso o paciente deve receber dieta normal, conforme tolerar. Jejum, líquidos claros e dieta pobre em resíduos são hábitos tradicionais sem respaldo.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "38",
+    "page": "670",
+    "locator": "seção Dietary Changes"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q39_volvo_ceco_operacao",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "especiais",
+  "subtopicId": "s39",
+  "conceptIds": [
+   "c39_operacao_de_escolha_no_volvo_de_ceco"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Obstrução do intestino grosso",
+  "stem": "Mulher de 45 anos, estável e sem sinais de sepse, tem volvo de ceco confirmado por tomografia. Qual é a operação mais realizada para tratar e prevenir a recidiva nesse caso?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_ileocolectomia"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_ileocolectomia"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "cd_descompressao_endoscopica"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_cecopexia"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_cecostomia"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "Ao contrário do sigmoide, a destorção endoscópica do volvo de ceco raramente funciona, e o consenso é não atrasar a operação: o quadro é urgência cirúrgica mesmo sem sepse. A ressecção ileocólica com anastomose é o procedimento mais comum; se a anastomose for arriscada, faz-se ileostomia terminal. Destorção simples, cecopexia e cecostomia existem, mas trazem morbidade e recidiva.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "39",
+    "page": "691-692",
+    "locator": "seção Cecal Volvulus; Key Concepts (p. 681)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q41_recorrencia_tratamento_clinico",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "especiais",
+  "subtopicId": "s41",
+  "conceptIds": [
+   "c41_recorrencia_da_endometriose_apos_cirurgi"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Endometriose",
+  "stem": "Dois anos após excisão laparoscópica de endometriose, a paciente volta a ter dor pélvica cíclica, sem obstrução intestinal nem ureteral. Qual é a abordagem inicial para a recorrência?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_tratamento_clinico"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_tratamento_clinico"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_nova_laparoscopia_com_excisao_das_lesoes"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_histerectomia_com_anexectomia_bilateral"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_resseccao_segmentar_do_retossigmoide"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A recorrência é frequente mesmo após cirurgia agressiva (as taxas relatadas variam muito conforme o critério: dor, infertilidade ou lesão vista de novo), e a recomendação é tratá-la primeiro com medicação. A reoperação fica para a falha do tratamento clínico ou para complicações como obstrução. O principal fator prognóstico é a completude da primeira cirurgia.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "41",
+    "page": "725-726",
+    "locator": "seção Recurrence After Surgery"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q47_fissura_tipica_crohn_cirurgia",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "dii",
+  "subtopicId": "s47",
+  "conceptIds": [
+   "c47_tratamento_cirurgico_da_fissura_anal_no"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Doença de Crohn anorretal",
+  "stem": "Paciente com doença de Crohn e reto livre de doença tem fissura anal única, típica, na linha média posterior, com esfíncter interno hipertônico, refratária ao tratamento clínico. Segundo o livro-texto da ASCRS, qual procedimento cirúrgico é apropriado nesse cenário?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "cd_eli"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "cd_eli"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "cd_retalho"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_derivacao_fecal"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_dilatacao_anal"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A fissura de aspecto idiopático no paciente com Crohn segue o mesmo algoritmo do paciente sem Crohn; com fissura única na linha média, hipertonia e reto sem doença, a esfincterotomia lateral interna é considerada apropriada. Já as fissuras atípicas (múltiplas, fora da linha média, sem hipertonia) decorrem da inflamação da doença: nelas, medidas que reduzem o tônus não ajudam e ameaçam a continência.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "47",
+    "page": "805-806",
+    "locator": "seção Anal Fissures and Ulcers"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q57_indice_defecacao_normal",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "funcionais",
+  "subtopicId": "s57",
+  "conceptIds": [
+   "c57_indice_de_defecacao_na_manometria_anorre"
+  ],
+  "difficulty": "expert",
+  "cardLabel": "Exames do assoalho pélvico",
+  "stem": "O índice de defecação é a razão entre a pressão intrarretal máxima e a pressão residual do esfíncter anal durante a evacuação simulada. Segundo o livro-texto da ASCRS, a partir de que valor (adimensional) ele é considerado normal?",
+  "answerType": "number",
+  "numeric": {
+   "value": 1.2,
+   "tolerance": 0,
+   "unit": ""
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 1.2
+   },
+   {
+    "id": "b",
+    "value": 0.5
+   },
+   {
+    "id": "c",
+    "value": 2
+   },
+   {
+    "id": "d",
+    "value": 3
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O índice de defecação normal é igual ou superior a 1,2: a pressão propulsiva do reto precisa superar com folga a pressão residual do canal anal. É uma medida quantitativa simples da coordenação retoanal, mais útil que o gradiente retoanal, que é negativo na maioria das mulheres assintomáticas.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "57",
+    "page": "983",
+    "locator": "seção Push/Simulated Evacuation"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q58_colectomia_total_ileorretal",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "funcionais",
+  "subtopicId": "s58",
+  "conceptIds": [
+   "c58_cirurgia_de_escolha_na_constipacao_de_tr"
+  ],
+  "difficulty": "easy",
+  "cardLabel": "Constipação",
+  "stem": "Em paciente com constipação de trânsito lento isolada, refratária ao tratamento clínico, sem disfunção de saída nem megarreto, e bem selecionado em avaliação multidisciplinar, qual é o procedimento cirúrgico de escolha?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_colectomia_total_com_anastomose_ileorretal"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_colectomia_total_com_anastomose_ileorretal"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_colectomia_segmentar_guiada_pelo_transito"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "cd_bolsa_ileal"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_colectomia_com_anastomose_cecorretal_antiper"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "A colectomia abdominal total com anastomose ileorretal é o procedimento mais estudado e o recomendado, com satisfação em longo prazo em pacientes bem selecionados. A ressecção segmentar esbarra na dificuldade de isolar o segmento doente e em falhas relatadas. A bolsa ileal só cabe depois de esgotadas as outras opções, e as variantes cecorretais têm poucos estudos comparativos.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "58",
+    "page": "1000-1002",
+    "locator": "seção Abdominal Colectomy"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q59_retocele_via_preferencial",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "funcionais",
+  "subtopicId": "s59",
+  "conceptIds": [
+   "c59_via_de_acesso_para_o_reparo_da_retocele"
+  ],
+  "difficulty": "hard",
+  "cardLabel": "Evacuação obstruída",
+  "stem": "Mulher com retocele sintomática que não esvazia na defecografia e exige apoio digital vaginal para evacuar tem indicação de correção cirúrgica. Segundo o livro-texto da ASCRS, com base em metanálise, qual via de reparo com tecido nativo é recomendada preferencialmente sobre as demais?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_reparo_transvaginal"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_reparo_transvaginal"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_reparo_transanal"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_reparo_transperineal"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_resseccao_retal_transanal_grampeada"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O reparo transvaginal com tecido nativo (plicatura da fáscia retovaginal por incisão vaginal) é o preferido, com recidiva em torno de 7%. O reparo transanal alivia os sintomas, mas eles tendem a recidivar e há risco de incontinência e fístula retovaginal. A ressecção transanal grampeada tem recidiva de sintomas em cerca de 40% dos casos no longo prazo e está em declínio.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "59",
+    "page": "1014",
+    "locator": "seção Treatment of ODS Due to Rectocele/Enterocele/Sigmoidocele"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q62_lars_acesso_enema_anterogrado",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "funcionais",
+  "subtopicId": "s62",
+  "conceptIds": [
+   "c62_via_de_acesso_para_enema_anterogrado_na"
+  ],
+  "difficulty": "expert",
+  "cardLabel": "Síndrome da ressecção anterior baixa",
+  "stem": "Entre as vias de acesso ao cólon para enemas anterógrados de continência, qual foi a utilizada na série que incluiu pacientes submetidos a proctectomia restauradora, com sucesso relatado em 90% deles, segundo o livro-texto da ASCRS, que ainda considera investigacionais os demais tipos de acesso na síndrome da ressecção anterior baixa?",
+  "answerType": "entity",
+  "answerDomain": "condutas",
+  "acceptedAnswerSets": [
+   [
+    "e_cond_cecostomia_endoscopica_percutanea"
+   ]
+  ],
+  "options": [
+   {
+    "id": "a",
+    "answerEntityIds": [
+     "e_cond_cecostomia_endoscopica_percutanea"
+    ]
+   },
+   {
+    "id": "b",
+    "answerEntityIds": [
+     "e_cond_apendicostomia_de_malone"
+    ]
+   },
+   {
+    "id": "c",
+    "answerEntityIds": [
+     "e_cond_neoapendicostomia_ileal"
+    ]
+   },
+   {
+    "id": "d",
+    "answerEntityIds": [
+     "e_cond_colostomia_em_alca_de_sigmoide"
+    ]
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "O dado específico para pacientes operados do reto vem de uma série com cecostomia endoscópica percutânea, em que o sucesso foi de 90% nos submetidos a proctectomia, com queda do escore de incontinência aos 6 meses e piora parcial aos 2 anos. O acesso de Malone e os demais tubos têm dados muito mais limitados e são tidos como investigacionais nessa síndrome. O enema anterógrado fica reservado ao paciente motivado, depois da falha das outras opções e antes do estoma definitivo.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "62",
+    "page": "1052",
+    "locator": "seção Antegrade Continence Enemas (ACE)"
+   },
+   {
+    "sourceId": "g_manuel_lars_2021",
+    "chapter": null,
+    "page": null,
+    "locator": "Section VII: When irrigation fails – Antegrade irrigation"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ },
+ {
+  "id": "q71_adjuvancia_colon_prazo_inicio",
+  "version": 1,
+  "status": "needs_review",
+  "topicId": "especiais",
+  "subtopicId": "s71",
+  "conceptIds": [
+   "c71_prazo_para_iniciar_a_quimioterapia_adjuv"
+  ],
+  "difficulty": "medium",
+  "cardLabel": "Qualidade em cirurgia",
+  "stem": "O intervalo entre a colectomia e o início da quimioterapia adjuvante no câncer de cólon estádio III é um indicador clássico de processo. Segundo as diretrizes atuais, a adjuvância deve começar em até quantas semanas depois da operação?",
+  "answerType": "number",
+  "numeric": {
+   "value": 8,
+   "tolerance": 0,
+   "unit": "semanas"
+  },
+  "options": [
+   {
+    "id": "a",
+    "value": 8
+   },
+   {
+    "id": "b",
+    "value": 2
+   },
+   {
+    "id": "c",
+    "value": 12
+   },
+   {
+    "id": "d",
+    "value": 16
+   }
+  ],
+  "correctOptionIds": [
+   "a"
+  ],
+  "explanation": "As diretrizes atuais recomendam iniciar a adjuvância assim que o paciente se recupera da cirurgia e antes de 8 semanas; atrasos além disso se associam a pior sobrevida. O livro-texto usa a janela mais larga de 3 meses (cerca de 12 semanas) como exemplo de medida de processo, valor que hoje é considerado tardio. Por depender de uma prática com evidência clara e de uma lacuna real de adesão, esse intervalo é um bom alvo para medir e melhorar. Nota: O livro (2022) afirma que iniciar a quimioterapia em até 3 meses da cirurgia se associa a melhor sobrevida no câncer de cólon estádio III. A diretriz SEOM-GEMCAD-TTD 2023 recomenda fortemente o início antes de 8 semanas (II, A). A questão segue a diretriz.",
+  "sources": [
+   {
+    "sourceId": "ascrs_textbook_4ed",
+    "chapter": "71",
+    "page": "1163",
+    "locator": "seção Process"
+   },
+   {
+    "sourceId": "g_seom_adjuvancia_colon_2023",
+    "chapter": null,
+    "page": null,
+    "locator": "recomendações para estádio III (início da quimioterapia adjuvante, nível II, grau A)"
+   }
+  ],
+  "reviewedAt": null,
+  "reviewDueAt": null
+ }
+]

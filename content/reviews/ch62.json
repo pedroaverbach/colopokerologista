@@ -1,0 +1,60 @@
+{
+  "chapter": 62,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch62.txt (p. 1047–1053), lidas por inteiro. O texto das Figs. 62.1, 62.2 e 62.3 foi conferido pela extração presente no arquivo do capítulo; a renderização do PDF (.book/pdf/ch62.pdf) não foi possível nesta máquina (pdftoppm ausente), mas nenhuma resposta depende só de figura. Diretriz MANUEL (Christensen et al., Colorectal Dis 2021, doi 10.1111/codi.15517) aberta em texto integral pelo conector PubMed/PMC (PMC7986060, https://pmc.ncbi.nlm.nih.gov/articles/PMC7986060/); seções VI e VII lidas.",
+  "items": [
+    {
+      "key": "lars_inicio_rastreio_sintomas",
+      "verdict": "approve",
+      "note": "Confere com p. 1050 (primeira frase de Diagnosis) e Key Concepts, p. 1047: cerca de 3 meses após restabelecer a continuidade intestinal. O dado de 'mais da metade' na explicação corresponde aos 58% aos 3 meses da p. 1047. Distratores (1, 6, 12) não defensáveis."
+    },
+    {
+      "key": "lars_nomograma_pre_operatorio",
+      "verdict": "approve",
+      "note": "Confere com p. 1049, seção Prediction of LARS: nomograma on-line Pre-Operative LARS (POLARS). Resposta única; o escore LARS (Fig. 62.2) mede gravidade pós-operatória e não é nomograma preditivo, portanto não é defensável."
+    },
+    {
+      "key": "lars_like_ma_absorcao_sais_biliares",
+      "verdict": "approve",
+      "note": "Confere com p. 1050, seção Diagnosis (teste com colestiramina para reduzir e regular a frequência) e com o texto da Fig. 62.3 (p. 1053). O 'segundo o livro-texto da ASCRS' afasta outro sequestrante (colesevelam) como resposta alternativa. Ressalva menor: a explicação atribui pancreatina e rifaximina às outras condições que simulam a síndrome; o livro cita as condições, não esses tratamentos (conhecimento geral, correto)."
+    },
+    {
+      "key": "lars_farmaco_apos_falha_antidiarreicos",
+      "verdict": "fix",
+      "note": "Resposta e dose conferem com p. 1050, seção Medical Therapy (amitriptilina 10–25 mg à noite após falha das etapas anteriores). Porém a explicação afirmava 'antagonistas da serotonina, como a ramosetrona': o livro (p. 1051) escreve 'serotonin receptor agonists' (provável erro de revisão; a referência 26 fala em antagonistas 5-HT3) e não cita ramosetrona. Reescrevi a explicação para não afirmar o que a página não sustenta. O distrator Ramosetrona pode ficar.",
+      "patch": {
+        "explanation": "A sequência medicamentosa começa por dieta e água, passa por agentes formadores de bolo e depois por antimotilidade (loperamida, difenoxilato com atropina, tintura de ópio); na falha, recomenda-se um teste com amitriptilina, 10 a 25 mg à noite, conforme a tolerância. Os fármacos que atuam nos receptores de serotonina foram testados na síndrome com efeito apenas modesto e não fazem parte dessa sequência."
+      }
+    },
+    {
+      "key": "lars_biofeedback_sintoma_que_melhora",
+      "verdict": "approve",
+      "note": "Confere com p. 1051, seção Biofeedback: no ensaio aberto a melhora se concentrou na incontinência fecal, sem mudança do escore LARS; opção razoável sobretudo quando o sintoma principal é incontinência; suspender após 6–8 sessões sem melhora nos demais fenótipos. Distratores são justamente os sintomas em que o livro não vê benefício."
+    },
+    {
+      "key": "lars_irrigacao_transanal_indicacao",
+      "verdict": "approve",
+      "note": "Confere com p. 1051, seção Retrograde Colonic Irrigation (qualquer sintoma predominante, princípio da irrigação de colostomia, 500–1000 mL, esvaziamento diário no mesmo horário); contradições sobre a estimulação tibial conferem com p. 1052. Diretriz MANUEL aberta: a seção VI indica a irrigação transanal quando o suporte clínico é insuficiente, com 500 mL até 1 L, o que reforça a questão. O livro usa 'retrograde colonic irrigation', coberto pelos aliases. O enunciado cita 'irrigação de colostomia', pista aceitável para questão fácil."
+    },
+    {
+      "key": "lars_irrigacao_tempo_minimo_teste",
+      "verdict": "approve",
+      "note": "Confere com p. 1052: teste mínimo de 6 meses depois que o paciente consegue fazer a irrigação, antes de escalonar para tratamento mais agressivo ou cirurgia. Valor exato, distratores fora."
+    },
+    {
+      "key": "lars_primeira_opcao_cirurgica",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1052 (minimamente invasiva, fase de teste, pode ser tentada em todos os que falharam nas outras opções, melhora mediana de 67%, terapia aditiva) e com a Fig. 62.3 (SNS antes de ACE e estoma). Diretriz MANUEL aberta: seção VII descreve o procedimento em dois estágios e o reserva para falha das medidas conservadoras; confirma. Problema: a última frase da explicação ('operações sobre o esfíncter não têm papel, pois a síndrome não decorre de defeito esfincteriano reparável') não está no capítulo; troquei por texto sustentado pela página.",
+      "patch": {
+        "explanation": "Por ser pouco invasiva e ter fase de teste, a neuromodulação sacral pode ser tentada em todo paciente em que as demais opções falharam, com melhora mediana de cerca de dois terços dos sintomas nas séries reunidas; ela se soma aos tratamentos já instituídos, sem substituí-los. No algoritmo do livro-texto da ASCRS ela vem antes do enema anterógrado e do estoma, que ficam para o fim; reparo ou substituição do esfíncter não fazem parte desse algoritmo."
+      }
+    },
+    {
+      "key": "lars_acesso_enema_anterogrado",
+      "verdict": "owner_review",
+      "note": "O texto da p. 1052 sustenta a resposta (série francesa: 10 pacientes pós-proctectomia com cecostomia endoscópica percutânea, sucesso de 90%; escore 14,3 para 2,7 aos 6 meses e 10,4 aos 2 anos; tubo MACE e outros considerados investigacionais). Motivos para decisão do dono: (1) a questão se apoia em percentual de uma série isolada de 10 pacientes, que o guia manda evitar; (2) o livro cita essa série como [35–37], referências que não correspondem a ela (erro de revisão do livro); (3) a diretriz MANUEL, aberta, lista cecostomia endoscópica, apendicostomia e neoapendicostomia ileal como acessos possíveis, cita série maior (25 pacientes) e não chama o acesso de Malone de investigacional: não contradiz, mas também não confirma o recorte da questão. Além disso, o enunciado original nomeava o acesso de Malone e assim eliminava o distrator 'Apendicostomia de Malone'; se a questão for mantida, usar o enunciado do patch.",
+      "patch": {
+        "stem": "Entre as vias de acesso ao cólon para enemas anterógrados de continência, qual foi a utilizada na série que incluiu pacientes submetidos a proctectomia restauradora, com sucesso relatado em 90% deles, segundo o livro-texto da ASCRS, que ainda considera investigacionais os demais tipos de acesso na síndrome da ressecção anterior baixa?"
+      }
+    }
+  ]
+}

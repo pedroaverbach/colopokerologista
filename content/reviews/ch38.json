@@ -1,0 +1,112 @@
+{
+  "chapter": 38,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch38.txt (pp. 665-674 lidas por inteiro; lista de referências não lida). A ferramenta Read não renderiza .book/pdf/ch38.pdf nesta máquina (pdftoppm ausente): a Tabela 38.1 (p. 672) foi conferida só pela extração de texto do arquivo do capítulo, e a Fig. 38.1 não foi vista; nenhuma resposta depende de número de tabela ou de figura. Diretriz WSES 2020 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7206757/, doi 10.1186/s13017-020-00313-4) aberta em texto integral pelo conector PubMed e conferida para as quatro questões que a citam. Também aberto em texto integral, pelo PubMed, o AGA Clinical Practice Update 2021 sobre diverticulite (PMC7878331, https://doi.org/10.1053/j.gastro.2020.09.059), usado para checar dieta, intervalo da colonoscopia e episódio de maior risco. A diretriz ASCRS 2020 de diverticulite não foi aberta. Rótulos comparados com content/base/entities.json e com os demais lotes.",
+  "items": [
+    {
+      "key": "hinchey_abscesso_distante",
+      "verdict": "approve",
+      "note": "Confere com p. 666, seção Histology and Pathology: estágio I = abscesso pericólico; estágio II = abscesso à distância, pélvico ou retroperitoneal; III e IV = peritonite purulenta e fecal. Rótulos idênticos aos do domínio fechado 'hinchey' em content/base/entities.json. Resposta única; nenhum distrator defensável."
+    },
+    {
+      "key": "hinchey_modificada_abscesso_pericolico",
+      "verdict": "approve",
+      "note": "Confere com p. 669, seção Diagnostic Evaluation: grau 0 = espessamento sem borramento; 1a = espessamento e borramento; 1b = abscesso pericólico ou mesocólico; 2 = abscessos à distância intra-abdominais ou pélvicos; 3 e 4 = peritonite purulenta e fecal, mal distinguidas pela TC. O livro grafa '1a/1b' no texto e 'Ib' no título da p. 671; os aliases cobrem as duas grafias. O enunciado diz 'modificada', o que afasta a resposta 'Hinchey I' da classificação original. Observação menor: aliases nus 'Ib' e '1b' são genéricos no catálogo de classificações, mas o build ignora colisões."
+    },
+    {
+      "key": "classificacao_ambrosetti",
+      "verdict": "approve",
+      "note": "Confere com p. 669: primeiro sistema tomográfico de gravidade para orientar a conduta, proposto por Ambrosetti; leve = espessamento localizado (>5 mm) e inflamação da gordura pericólica; grave = o mesmo com abscesso, ar ou contraste extraluminal; achados graves com mais operação (33% vs. 15%) e mais recorrência. Resposta única. Hansen-Stock e WSES não constam do capítulo, mas nenhum dos dois é o 'primeiro' sistema tomográfico em duas categorias leve/grave; não são defensáveis."
+    },
+    {
+      "key": "sudd_definicao",
+      "verdict": "approve",
+      "note": "Confere com p. 665 (SUDD = diverticulose com dor abdominal crônica, sem colite clinicamente evidente) e p. 669 (dor persistente, não em cólica, difícil de separar da síndrome do intestino irritável; muitas vezes sem achado de imagem correspondente). Resposta única: o livro chama o grupo de doença 'crônica' ou atípica, mas a denominação que ele dá é SUDD. Distratores não defensáveis (o enunciado exclui colite e achado de imagem). Ressalva formal: 'pages' 665-669 lê-se como intervalo, mas o conteúdo está só nas pp. 665 e 669; o validador não aceita lista de páginas e o 'locator' esclarece."
+    },
+    {
+      "key": "exame_escolha_diverticulite",
+      "verdict": "approve",
+      "note": "Confere com p. 669: a tomografia é o exame de escolha, estadia a gravidade e serve de roteiro para drenagem percutânea; radiografia inespecífica, ultrassom pouco aceito nos EUA, enema contrastado raramente usado (hidrossolúvel na suspeita de estenose obstrutiva). Ressalva menor: o livro diz que o ultrassom 'não ganhou ampla aceitação nos EUA'; a 'dependência de operador' citada na explicação não está no capítulo. Diretriz conferida: diretriz WSES 2020 aberta em texto integral (PMC7206757): TC de abdome com contraste como exame de primeira escolha (recomendação fraca, 2B). Confirma."
+    },
+    {
+      "key": "ar_bexiga_fistula_colovesical",
+      "verdict": "approve",
+      "note": "Confere com p. 670 (na era da TC, ar na bexiga sem instrumentação pode ser considerado diagnóstico; cistoscopia e cistografia já foram usadas) e p. 673 (ar na bexiga ou urocultura com vários germes intestinais costuma ser diagnóstico). O enunciado exclui instrumentação prévia, como o livro exige. Distratores inespecíficos, não defensáveis."
+    },
+    {
+      "key": "intervalo_colonoscopia_pos_diverticulite",
+      "verdict": "approve",
+      "note": "Confere com p. 670: espera de 6 semanas após a resolução dos sintomas, para não converter microperfuração bloqueada em perfuração livre; colonoscopia na fase aguda pode ser segura, mas muitas ficam incompletas; malignidade mais frequente após doença complicada (7,9% vs. 1,3%). O enunciado está amarrado ao livro-texto e os distratores (1, 2, 12) ficam fora de qualquer faixa usada. Para o dono saber: outras fontes abertas nesta revisão dão faixas, não um número único (WSES 2020: 4-6 semanas após abscesso tratado sem operação; AGA 2021, PMC7878331: 6-8 semanas). Com tolerância 0, quem responder 8 erra; a amarração ao livro torna isso aceitável."
+    },
+    {
+      "key": "nao_complicada_sem_antibiotico",
+      "verdict": "approve",
+      "note": "Confere com p. 670, seção Antibiotics: DIABOLO e AVOD, em pacientes imunocompetentes e estáveis, sem diferença em evolução para doença complicada nem em recorrência; complicações do antibiótico em até 8% no DIABOLO; diretriz ASCRS 2020 citada no livro admite tratar pacientes selecionados sem antibiótico. A menção aos dois ensaios torna a resposta única (o 'componente dispensado' é o antibiótico, não a internação). Diretriz conferida: diretriz WSES 2020 aberta em texto integral (PMC7206757): em imunocompetentes com diverticulite não complicada sem sinais de inflamação sistêmica, recomenda não prescrever antibiótico (forte, 1A). Confirma."
+    },
+    {
+      "key": "dieta_diverticulite_nao_complicada",
+      "verdict": "owner_review",
+      "note": "A resposta confere com p. 670, seção Dietary Changes (poucos dados de que mudar a dieta altere o curso; dieta normal conforme tolerância), e o enunciado está amarrado ao livro-texto. Porém o distrator 'Dieta líquida clara' é exatamente o que recomenda o AGA Clinical Practice Update 2021 (Peery, Shaukat, Strate; Gastroenterology; https://doi.org/10.1053/j.gastro.2020.09.059, aberto em texto integral pelo PubMed, PMC7878331), Best Practice Advice 5: dieta líquida clara na fase aguda da diverticulite não complicada, progredindo conforme os sintomas, com objetivo de conforto. A WSES 2020 só diz que nenhum estudo avaliou restrição dietética. Há, portanto, divergência entre sociedades, e a explicação chama os distratores de 'hábitos tradicionais sem respaldo', o que contraria uma orientação vigente. Se o dono mantiver a questão, sugiro trocar o distrator 'Dieta líquida clara' (por exemplo, por 'Dieta rica em fibras') e ajustar a explicação."
+    },
+    {
+      "key": "lavagem_laparoscopica_estagio",
+      "verdict": "approve",
+      "note": "Confere com p. 665 (Key Concepts: lavagem em alguns pacientes com Hinchey III), p. 671 (ensaios LOLA, SCANDIV, DILALA: mais abscessos e reintervenções precoces) e p. 672 (morbimortalidade em 1 ano semelhante à da ressecção; eficaz se a perfuração está bloqueada; Hinchey IV exige ressecção). Abscessos tratados com antibiótico ou drenagem: p. 671. Resposta única no domínio fechado. Diretriz conferida: diretriz WSES 2020 aberta em texto integral (PMC7206757): lavagem e drenagem laparoscópicas apenas em pacientes muito selecionados com peritonite generalizada, não como primeira linha (fraca, 2A); o texto da diretriz discute os ensaios em Hinchey III. Confirma."
+    },
+    {
+      "key": "falha_lavagem_cancer_perfurado",
+      "verdict": "approve",
+      "note": "Confere com p. 672, seção Technique: a lavagem costuma funcionar se a perfuração está selada; falha precoce por Hinchey IV não diagnosticada ou câncer colorretal perfurado, ambos exigindo sigmoidectomia. Quatro pacientes lavados com adenocarcinoma no SCANDIV: p. 671. O enunciado já exclui a primeira causa, logo a resposta é única. Crohn, colite isquêmica e apendicite não são citados como causa de falha."
+    },
+    {
+      "key": "anastomose_primaria_peritonite",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 672, seção Hinchey IV Diverticulitis: no paciente estável e imunocompetente, anastomose após sigmoidectomia, com ou sem ileostomia em alça, é segura e tem taxa muito maior de fechamento do estoma; Tabela 38.1 conferida pela extração de texto (fechamento do estoma AP vs. Hartmann: 90/57, 65/60, 96/65, 95/72). Diretriz conferida: diretriz WSES 2020 aberta em texto integral (PMC7206757): ressecção com anastomose, com ou sem estoma, no paciente clinicamente estável sem comorbidades (fraca, 2B); Hartmann no paciente crítico ou com múltiplas comorbidades. Problema na explicação: descartava a lavagem dizendo que ela 'não serve para a peritonite fecal', mas o enunciado fala em peritonite difusa sem dizer se é purulenta ou fecal, e a lavagem também foi comparada ao Hartmann em ensaio randomizado (DILALA, p. 671). O que a afasta é o próprio enunciado (fechamento posterior do estoma: a lavagem não cria estoma) e o fato de ser opção só na peritonite purulenta. Além disso, a indicação do Hartmann no instável vem da diretriz, não do capítulo; atribuí corretamente. Reescrevi a explicação; enunciado, resposta e distratores ficam como estão.",
+      "patch": {
+        "explanation": "No paciente estável e imunocompetente, a sigmoidectomia com anastomose, com ou sem ileostomia em alça de proteção, é segura e leva a muito mais reconstrução do trânsito do que o Hartmann. Pela diretriz da WSES, o Hartmann fica para o paciente crítico ou com múltiplas comorbidades. A lavagem laparoscópica não cria estoma a ser fechado e só é opção em casos selecionados de peritonite purulenta, nunca na fecal; derivar sem ressecar não controla o foco."
+      }
+    },
+    {
+      "key": "episodio_maior_risco_complicacao",
+      "verdict": "approve",
+      "note": "Confere com p. 672, seção Chronic Uncomplicated Disease: a ressecção eletiva era recomendada após o segundo episódio, mas as complicações são mais prováveis no primeiro, e a cirurgia profilática não se justifica; decisão compartilhada e individualizada; confirmação tomográfica (p. 673). Reforço aberto nesta revisão: AGA 2021 (PMC7878331), Best Practice Advice 12, diz o mesmo. Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "stent_estenose_diverticular",
+      "verdict": "approve",
+      "note": "Confere com p. 673, seção Obstruction: obstrução por diverticulite é tratada com cirurgia; o stent colônico em geral não tem sucesso em condições benignas; é preciso diferenciar de câncer. 'Usado em obstruções malignas' torna a resposta única (dilatação com balão e estricturotomia não são recursos da obstrução maligna). Observação de catálogo: outros lotes (ch05, ch31) usam 'Stent metálico autoexpansível' como rótulo, com 'stent colônico' como alias; o build une as duas grafias na mesma entidade, sem prejuízo."
+    },
+    {
+      "key": "margem_distal_sigmoidectomia",
+      "verdict": "fix",
+      "note": "Confere com p. 674, seção Transection Margins: margem distal no reto proximal; anastomose colorretal recidiva menos que a colocólica; margem proximal onde não há espessamento, e não pela presença de divertículos. A frase 'não há motivo para descer ao reto médio ou distal' é inferência razoável, não texto do livro. Problema: o alias 'reto', sozinho, aceita uma resposta imprecisa em uma questão cujos distratores são 'Reto médio' e 'Reto distal', e 'Reto' é item próprio do catálogo de anatomia em outros lotes (ch05, ch22, ch34, ch66). Removi esse alias.",
+      "patch": {
+        "aliases": [
+          "reto superior",
+          "reto alto",
+          "terço superior do reto",
+          "proximal rectum",
+          "upper rectum"
+        ]
+      }
+    },
+    {
+      "key": "ligadura_alta_suspeita_cancer",
+      "verdict": "approve",
+      "note": "Confere com p. 674, seção Inferior Mesenteric Artery Preservation (suspeita de malignidade: ressecção oncológica com ligadura proximal dos vasos mesentéricos inferiores; sem suspeita, ressecção mesentérica ampla desnecessária; preservação com melhor função e taxa de deiscência igual ou menor) e com p. 672 (ressecção oncológica com ligadura alta se houver suspeita). Resposta única; os distratores são as condutas da doença benigna, erradas no cenário descrito."
+    },
+    {
+      "key": "diverticulo_direito_verdadeiro",
+      "verdict": "fix",
+      "note": "Confere com p. 674, seção Right-Sided Diverticulitis: divertículos esquerdos são falsos (protrusão da mucosa); os direitos são, na maioria, verdadeiros, com todas as camadas; mais comuns na Ásia; curso menos complicado; manejo da forma complicada semelhante. O enunciado dá a definição e pede o termo, aceitável para 'easy'. Problema: o alias 'divertículo congênito' não é sinônimo de 'verdadeiro' (classifica pela origem, não pela constituição da parede, que é o que o enunciado pergunta) e não está no capítulo. Removi. O termo 'de pulsão' da explicação também não é do livro, mas é correto e fica.",
+      "patch": {
+        "aliases": [
+          "divertículos verdadeiros",
+          "verdadeiro",
+          "verdadeiros",
+          "true diverticulum",
+          "true diverticula"
+        ]
+      }
+    }
+  ]
+}

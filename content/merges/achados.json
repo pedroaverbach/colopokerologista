@@ -1,0 +1,23 @@
+[
+  {
+    "keep": "Abscessos de cripta",
+    "merge": [
+      "Abscesso de cripta"
+    ],
+    "why": "Singular/plural do mesmo achado histológico."
+  },
+  {
+    "keep": "Granulomas não caseosos",
+    "merge": [
+      "Granuloma não caseoso"
+    ],
+    "why": "Singular/plural do mesmo achado histológico."
+  },
+  {
+    "keep": "Endometrioma ovariano",
+    "merge": [
+      "Cisto de chocolate"
+    ],
+    "why": "'Cisto de chocolate' é o nome descritivo do endometrioma ovariano."
+  }
+]

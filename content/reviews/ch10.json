@@ -1,0 +1,92 @@
+{
+  "chapter": 10,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch10.txt (capítulo lido por inteiro, p. 189-202, sem a lista de referências). Nenhuma resposta depende de tabela; as figuras citadas (10.1, 10.8, 10.11) foram conferidas pelas legendas no texto, porque o PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente). Diretriz ASCRS/SAGES de recuperação otimizada (2023) aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347 e conferida quanto à recomendação 6 (preparo mecânico combinado com antibióticos orais, 1B).",
+  "items": [
+    {
+      "key": "preparo_mecanico_antibiotico_oral",
+      "verdict": "approve",
+      "note": "Confere com p. 189 (Key Concepts) e p. 190 (análises do NSQIP: preparo mecânico e antibióticos orais juntos associam-se a menos fístula). Diretriz aberta: recomendação 6, seção Preadmission Nutrition and Bowel Preparation, 'mechanical bowel preparation combined with preoperative oral antibiotics is typically recommended', forte, 1B. O distrator 'Antibióticos orais isolados' tem alguma literatura a favor, mas o enunciado amarra a resposta à recomendação da ASCRS, o que o torna indefensável."
+    },
+    {
+      "key": "agente_colagenase_mmp9",
+      "verdict": "approve",
+      "note": "Confere com p. 190: E. faecalis degrada colágeno e ativa MMP9; cepas mais colagenolíticas predominam em anastomoses com vazamento em ratos. 'Gram-positiva' afasta a Pseudomonas aeruginosa, também citada no livro. Ressalva menor: os aliases 'enterococo' e 'Enterococcus' aceitam o gênero sem a espécie."
+    },
+    {
+      "key": "exame_maior_acuracia_fistula",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 190 (extravasamento de contraste retrógrado na TC tem a maior sensibilidade e especificidade). Mas, sem alternativas, o especialista tende a responder 'tomografia de abdome e pelve' ou 'tomografia com contraste venoso', que não são sinônimos da resposta e seriam dados como erro; o enunciado não pedia a via do contraste. Restringi o enunciado para exigir a via de administração. O dia de pós-operatório (6º) é coerente com a ressalva do livro sobre TC nos primeiros 4 dias.",
+      "patch": {
+        "stem": "No 6º dia após retossigmoidectomia, o paciente tem febre, leucocitose e íleo prolongado. Qual exame de imagem, especificando a via de administração do contraste, mostra o achado de maior sensibilidade e especificidade para fístula de anastomose colorretal?"
+      }
+    },
+    {
+      "key": "abscesso_limite_antibiotico",
+      "verdict": "approve",
+      "note": "Confere com p. 191: vazamento contido com abscesso pequeno, < 3 cm, pode ser tratado só com antibiótico de amplo espectro; maiores podem exigir drenagem percutânea. Valor exato do livro."
+    },
+    {
+      "key": "peritonite_fecal_defeito_colorretal",
+      "verdict": "approve",
+      "note": "Confere com p. 191 (anastomose colorretal com defeito significativo: o mais seguro é desfazer a anastomose e fazer colostomia terminal) e com a legenda da Fig. 10.1. O enunciado traz as três condições que tornam a resposta única: anastomose exposta com segurança, colorretal, defeito grande. O distrator 'Ileostomia em alça com drenagem' é a conduta do livro apenas quando as aderências impedem o acesso, o que o enunciado exclui."
+    },
+    {
+      "key": "intervalo_reoperacao_fistula",
+      "verdict": "approve",
+      "note": "Confere com p. 191: ideal esperar pelo menos 3 meses para a resolução das aderências inflamatórias; esperar mais costuma permitir a cicatrização. 'No mínimo' no enunciado impede que 6 ou 12 sejam defensáveis."
+    },
+    {
+      "key": "septotomia_seio_pre_sacral",
+      "verdict": "approve",
+      "note": "Confere com p. 192: septotomia associada a derivação fecal, por via transanal direta ou por plataforma endoscópica transanal, repetida ao longo de semanas a meses; cola de fibrina e vácuo endoluminal como alternativas. Ressalva: a descrição do procedimento no enunciado acompanha de perto a frase do livro (destelhar o trajeto e incorporar a cavidade à luz); é tradução próxima, não cópia literal."
+    },
+    {
+      "key": "fistula_imediata_grampeador_vagina",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 193. Porém o enunciado entregava a resposta: 'elimina fezes pela vagina' e pergunta qual estrutura entrou no grampeamento (alias aceito: 'vagina'). Reescrevi sem citar a vagina e com 'mais comumente', porque o livro diz que ureteres e uretra também podem ser incluídos na anastomose (o que tornava 'Ureter esquerdo' e 'Bexiga' menos claramente errados sem esse qualificador).",
+      "patch": {
+        "stem": "Mulher submetida a ressecção anterior baixa com anastomose por grampeador circular apresenta fístula da anastomose para um órgão vizinho já no pós-operatório imediato, o que aponta para falha técnica e não para vazamento. Qual estrutura, quando não é adequadamente separada da parede anterior do reto, é a mais comumente incluída no disparo do grampeador?"
+      }
+    },
+    {
+      "key": "retalho_omento_fistula_recorrente",
+      "verdict": "approve",
+      "note": "Confere com p. 194: retalho de omento na pelve como barreira física entre a anastomose e as outras linhas de sutura pode reduzir o risco de fístula recorrente. O livro diz 'may decrease'; a explicação mantém o 'pode reduzir'. Dreno, ileostomia e sonda retal não criam barreira entre as suturas."
+    },
+    {
+      "key": "sindrome_alca_cega",
+      "verdict": "approve",
+      "note": "Confere com p. 194 (seção Blind Loop Syndrome): saco cego da anastomose laterolateral antiperistáltica dilata com os anos, causa supercrescimento bacteriano e pseudo-obstrução com exames pouco reveladores; tratamento é ressecção com anastomose término-terminal. Quadro e tempo de evolução coerentes com o texto."
+    },
+    {
+      "key": "sangramento_tardio_deiscencia",
+      "verdict": "approve",
+      "note": "Confere com p. 189 (Key Concepts), p. 195 (maioria dos sangramentos significativos em 24-48 h; no sangramento tardio considerar deiscência e avaliar a integridade por endoscopia ou imagem) e legenda da Fig. 10.8 (sangramento no 9º dia com abscesso pélvico e deiscência). Os aliases cobrem 'fístula anastomótica'."
+    },
+    {
+      "key": "sangramento_pulsatil_linha_grampos",
+      "verdict": "approve",
+      "note": "Confere com p. 197 e legenda da Fig. 10.11: sangramento pulsátil na linha de grampos, evitar cautério, ponto em oito que também everte a anastomose. Ressalva: o distrator 'Eletrocoagulação monopolar' é eliminado pelo próprio enunciado ('o eletrocautério deve ser evitado'), de modo que as alternativas pagas ficam com três opções reais; não compromete a correção."
+    },
+    {
+      "key": "estenose_definicao_colonoscopio",
+      "verdict": "approve",
+      "note": "Confere com p. 198: definição mais comum é o estreitamento que não deixa passar colonoscópio de 12 mm ou retoscópio rígido; com ela a incidência é provavelmente menor que 10%, e a estimativa de até 30% inclui estenoses sem significado clínico."
+    },
+    {
+      "key": "estenose_pos_cancer_biopsia",
+      "verdict": "approve",
+      "note": "Confere com p. 189 (Key Concepts: biópsia endoscópica e imagem) e p. 199 (afastar recidiva com biópsias; repetir se a suspeita persistir; CEA e PET-CT). O enunciado pede o 'procedimento', o que afasta a resposta por exame de imagem."
+    },
+    {
+      "key": "estenose_benigna_primeira_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 199 (dilatação endoscópica com balão como primeira linha preferida, sucesso de 67% a 100%, melhor nas estenoses curtas) e p. 201 (stents migram; revisão cirúrgica para estenoses longas, irregulares ou anguladas). 'Fora do alcance do toque' afasta a dilatação digital, que o livro reserva às estenoses junto ao canal anal."
+    },
+    {
+      "key": "estenose_comprimento_limite",
+      "verdict": "approve",
+      "note": "Confere com p. 199 (curtas, < 2 cm, são as que melhor respondem à dilatação) e p. 201 (longas, > 2 cm, irregulares e anguladas falham ou não são adequadas aos métodos endoscópicos). Valor exato do livro."
+    }
+  ]
+}

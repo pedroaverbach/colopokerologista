@@ -1,0 +1,119 @@
+{
+  "chapter": 19,
+  "method": "Conferência independente de cada questão contra as páginas citadas em .book/chapters/ch19.txt (pp. 343-351). Fig. 19.1, Fig. 19.3, Tabela 19.1 e Fig. 19.6 conferidas em imagem das páginas 2, 4, 7 e 9 de .book/pdf/ch19.pdf (renderizadas com Ghostscript). Rótulos de resposta e distratores comparados com content/base/entities.json. O lote não cita diretriz; nenhuma foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "last_nia1_condiloma",
+      "verdict": "approve",
+      "note": "Confere com p. 343 (segundo parágrafo da introdução) e com a Fig. 19.1 (p. 344), vista no PDF: LSIL = condiloma e NIA-1; HSIL = NIA-2 e NIA-3. Resposta única; ASC-US e ASC-H são categorias citológicas e não são defensáveis."
+    },
+    {
+      "key": "e6_e7_supressor",
+      "verdict": "approve",
+      "note": "Confere com p. 344, seção Epidemiology: E6 e E7 inibem p53 e Rb. O enunciado já entrega a Rb, o que deixa TP53 como resposta única. Rótulo coincide com o catálogo-base (gene_tp53)."
+    },
+    {
+      "key": "hpv_cec_anal_tipos",
+      "verdict": "approve",
+      "note": "Confere com p. 344: 79% dos carcinomas espinocelulares anais atribuíveis aos tipos 16 ou 18; 6 e 11 causam 90% das verrugas genitais. Resposta única. A frase da explicação sobre a participação menor de 31, 33, 35 e 45 não está escrita no capítulo, mas decorre do próprio número de 79%."
+    },
+    {
+      "key": "hpv_resolucao_anos",
+      "verdict": "approve",
+      "note": "Confere com p. 344: resolução sem tratamento em até 2 anos no imunocompetente. A frase do livro é mal redigida (mistura 90% assintomáticos com a resolução), mas o número pedido, 2 anos, está inequívoco e os distratores 1, 5 e 10 não são defensáveis."
+    },
+    {
+      "key": "primeiro_exame_rastreamento",
+      "verdict": "approve",
+      "note": "Confere com p. 345: a citologia deve ser colhida antes de qualquer instrumentação e antes do lubrificante; toque retal e anuscopia vêm depois. Resposta única; os três distratores são exatamente os exames que o livro manda fazer depois."
+    },
+    {
+      "key": "ascus_proximo_passo",
+      "verdict": "fix",
+      "note": "O texto da p. 346 sustenta a resposta (ASC-US ou mais grave costuma ser encaminhado para anuscopia de alta resolução), mas a Fig. 19.3, citada no locator e conferida no PDF, traz duas setas saindo de ASCUS: uma para 'Repeat in 6 months' (junto com a amostra insuficiente) e outra para a anuscopia de alta resolução. Sem alternativas, 'repetir a citologia em 6 meses' seria resposta defensável pelo próprio algoritmo do livro. Restringi o enunciado ao que o texto afirma e registrei a outra via na explicação.",
+      "patch": {
+        "stem": "Homem de 42 anos, HIV positivo, tem citologia anal de rastreamento com células escamosas atípicas de significado indeterminado (ASC-US). Toque retal sem alterações. Segundo o livro-texto da ASCRS, a citologia com esse resultado ou com alteração mais grave costuma ser encaminhada para qual exame?",
+        "explanation": "Citologia com ASC-US ou qualquer alteração mais grave costuma ser encaminhada para anuscopia de alta resolução com biópsia dirigida, pois qualquer citologia anormal pode esconder lesão de alto grau e a citologia se correlaciona mal com a histologia. O algoritmo do livro também admite, para o ASC-US, repetir a citologia em 6 meses, mas no paciente de maior risco, como o HIV positivo, a avaliação detalhada é o caminho habitual. Colonoscopia, ultrassonografia endoanal e ressonância não servem para examinar o epitélio da zona de transição.",
+        "locator": "seção Screening and Surveillance (texto); Fig. 19.3 mostra também a via de repetir a citologia"
+      }
+    },
+    {
+      "key": "aar_acetobranqueamento",
+      "verdict": "approve",
+      "note": "Confere com p. 348, seção Diagnosis: ácido acético a 3-5% por 2 a 5 minutos, epitélio displásico esbranquiçado. Resposta única; o Lugol age de modo oposto e os corantes azuis não são citados."
+    },
+    {
+      "key": "aar_corante_iodo",
+      "verdict": "approve",
+      "note": "Confere com p. 348: só o epitélio sadio absorve o Lugol; o displásico fica amarelado; os autores preferem não usá-lo. Resposta única. Observação menor: o livro descreve o tecido normal como de aspecto 'wood-like'; 'escurece' é paráfrase aceitável."
+    },
+    {
+      "key": "ablacao_profundidade",
+      "verdict": "approve",
+      "note": "Confere com p. 350, seção Local Ablative Therapies: sem margens, doença limitada à epiderme, desnecessário destruir a derme. O enunciado fala em lesão perianal, o que torna 'epiderme' o termo certo; 'epitélio' está nos aliases. O livro diz 'desnecessário' e o enunciado diz 'deve ficar restrita': reforço leve, coerente com a recomendação de evitar cicatriz e estenose na mesma seção."
+    },
+    {
+      "key": "hsil_imunocompetente_tratamento",
+      "verdict": "fix",
+      "note": "Confere com pp. 350-351 (Treatment Summary) e com a Fig. 19.6 vista no PDF: no imunocompetente com HSIL, a ablação dirigida por anuscopia de alta resolução é a mais eficaz. Problema: o livro define a ablação local como fulguração com eletrocautério ou coagulação infravermelha; quem responde sem alternativas pode digitar 'coagulação infravermelha' ou 'eletrocautério', que são a mesma modalidade, e essas formas existiam como entidades separadas (distratores de tratamento_historico_abandonado). Acrescentei-as aos aliases; a outra questão foi ajustada em conjunto. Atenção do responsável: o livro é anterior ao resultado do estudo ANCHOR e o lote não cita diretriz; não abri diretriz nesta revisão.",
+      "patch": {
+        "aliases": [
+          "ablação dirigida",
+          "ablação",
+          "ablação guiada por AAR",
+          "ablação guiada por HRA",
+          "eletrofulguração dirigida",
+          "eletrofulguração",
+          "eletrocauterização dirigida",
+          "fulguração dirigida por AAR",
+          "coagulação infravermelha",
+          "fotocoagulação infravermelha dirigida",
+          "IRC",
+          "ablação local",
+          "HRA-targeted ablation",
+          "targeted ablation",
+          "destruição dirigida por anuscopia de alta resolução",
+          "ablação dirigida por anuscopia de alta resolução"
+        ]
+      }
+    },
+    {
+      "key": "tratamento_historico_abandonado",
+      "verdict": "fix",
+      "note": "Confere com p. 350, seção Wide Local Excision: pilar histórico, recidiva de 9 a 63%, estenose e incontinência, não recomendada nem na doença difusa. Resposta única. Corrigi só os distratores: 'Eletrofulguração dirigida' e 'Coagulação infravermelha' são formas da 'Ablação local dirigida' (resposta de hsil_imunocompetente_tratamento) e colidiriam com os aliases dela no catálogo; troquei por entidades já existentes no lote e no catálogo-base e ajustei a explicação.",
+      "patch": {
+        "distractors": [
+          "Ablação local dirigida",
+          "Imiquimode tópico",
+          "Amputação abdominoperineal do reto"
+        ],
+        "explanation": "As biópsias de mapeamento seguidas de excisão local ampla retiravam grande quantidade de tecido não acometido, tinham recidiva de 9 a 63% e, com a repetição, levavam a estenose e incontinência, sobretudo nas lesões circunferenciais. Com as técnicas dirigidas disponíveis, não são mais recomendadas. A ablação local dirigida e o imiquimode tópico são justamente opções atuais, e a amputação abdominoperineal não figura entre os tratamentos da lesão intraepitelial."
+      }
+    },
+    {
+      "key": "topico_mais_estudado",
+      "verdict": "fix",
+      "note": "Confere com pp. 349-350, seção Imiquimod: agente tópico mais testado, creme a 5% autoaplicado, dois ensaios randomizados e uma coorte prospectiva. Resposta única por causa de 'o mais estudado'. Dois ajustes: (1) a explicação dizia que a 5-fluoruracila tem 'apenas séries pequenas', mas a p. 350 (Treatment Summary) descreve um ensaio randomizado com 5-FU a 2%, imiquimode e eletrocautério; (2) o distrator '5-fluoruracila' duplicaria a entidade 'Fluoruracila' do catálogo-base.",
+      "patch": {
+        "distractors": [
+          "Fluoruracila",
+          "Cidofovir",
+          "Ácido tricloroacético"
+        ],
+        "explanation": "O imiquimode a 5% é o tópico com mais evidência (dois ensaios randomizados e uma coorte prospectiva), com resposta superior ao placebo e boa aceitação; o efeito adverso típico é a reação local com eritema, prurido e ardor. A fluoruracila e o cidofovir têm evidência mais escassa, baseada sobretudo em estudos pequenos, e o ácido tricloroacético é aplicado pelo médico, não pelo paciente. Em todos, a recidiva após a suspensão é frequente."
+      }
+    },
+    {
+      "key": "topico_aplicado_pelo_medico",
+      "verdict": "fix",
+      "note": "Confere com p. 349, seção Trichloroacetic Acid: aplicado pelo profissional, sem efeitos sistêmicos descritos, dispensa adesão, inadequado para doença volumosa ou extensa. Resposta única. Único ajuste: o distrator '5-fluoruracila' duplicaria a entidade 'Fluoruracila' do catálogo-base; troquei o rótulo.",
+      "patch": {
+        "distractors": [
+          "Imiquimode",
+          "Fluoruracila",
+          "Cidofovir"
+        ]
+      }
+    }
+  ]
+}

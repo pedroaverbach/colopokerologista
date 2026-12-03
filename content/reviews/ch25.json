@@ -1,0 +1,89 @@
+{
+  "chapter": 25,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch25.txt (pp. 451-461 lidas por inteiro, exceto a lista de referências). Figuras 25.4 (p. 456), 25.6 e 25.7 (p. 458) e 25.9 (p. 460) conferidas em imagem das páginas 6, 8 e 10 de .book/pdf/ch25.pdf. Respostas comparadas com o catálogo de content/base/entities.json e com respostas de outros lotes, para detectar itens vizinhos que o jogador poderia escolher. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão; nada foi validado contra diretriz.",
+  "items": [
+    {
+      "key": "margem_longitudinal_colectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 452, seção Extent of Resection: margem de pelo menos 5 cm proximal e distal, vaso nutridor ligado na origem, e a observação de que a ligadura alta já leva a margens maiores pela isquemia. Valor exato, distratores (1, 2, 10) fora da resposta; 2 cm é margem de reto, não de cólon. Resposta única."
+    },
+    {
+      "key": "minimo_linfonodos_colon",
+      "verdict": "approve",
+      "note": "Confere com p. 453, seção Lymphadenectomy: vasos na origem e pelo menos 12 linfonodos retirados e examinados; número e razão linfonodal associados ao prognóstico. Valor exato e universalmente aceito; nenhum distrator defensável."
+    },
+    {
+      "key": "tatuagem_camada_injecao",
+      "verdict": "approve",
+      "note": "Confere com p. 452, seção Preoperative Tumor Localization: alvo é o plano submucoso; bolha de 0,5-1,0 mL de soro e 0,75-1,0 mL de tinta; injeção de espessura total espalha tinta; três ou mais quadrantes. O enunciado não entrega a camada. Distratores são camadas da parede e nenhum é defensável."
+    },
+    {
+      "key": "tatuagem_posicao_relativa",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 452 (preferível tatuar só distal ao tumor; nunca no tumor; registrar a posição no laudo). Porém a mesma página diz que a tinta deve ir 'na parede oposta ou logo distal' ao tumor, de modo que 'em que posição, em relação à lesão' admitia também 'parede oposta'. Restringi o enunciado ao eixo longitudinal do cólon, sem citar as opções. 'Proximal e distal' segue como distrator: o livro o descarta explicitamente e o enunciado está amarrado ao livro-texto.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, a tatuagem endoscópica de um câncer de cólon que será operado não deve ser feita no próprio tumor. Considerando o eixo longitudinal do cólon, de que lado da lesão a tinta deve ser injetada de preferência?"
+      }
+    },
+    {
+      "key": "cme_vaso_lesao_temida",
+      "verdict": "fix",
+      "note": "Confere com p. 453, seção Mesocolic Excision: a complicação mais temida da CME é a lesão da veia mesentérica superior, principal drenagem do delgado, em cerca de 1,6% das hemicolectomias direitas. 'Mais temida' é juízo do livro; sem alternativas, um especialista poderia responder tronco gastrocólico de Henle (sangramento mais frequente na ligadura central) ou artéria mesentérica superior, que o próprio texto cita como estrutura crítica. Amarrei o enunciado ao livro-texto e à drenagem do delgado; a explicação já usa essa fórmula.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, na colectomia direita com excisão completa do mesocólon e ligadura vascular central, a lesão de qual vaso, principal via de drenagem do intestino delgado, é a complicação mais temida?"
+      }
+    },
+    {
+      "key": "aderencias_malignas_percentual",
+      "verdict": "approve",
+      "note": "Confere com p. 453, seção Adjacent Tissue or Organ Invasion: aderências do tumor a outras estruturas são malignas em cerca de 40% dos casos. O livro dá valor aproximado ('about'), o que justifica a tolerância de 5; distratores 5, 15 e 80 ficam fora. É percentual sem referência no texto, mas é o número que sustenta a regra da ressecção em bloco. Divide o conceito com conduta_aderencia_duvidosa, cuja explicação repete o dado sem conflito."
+    },
+    {
+      "key": "conduta_aderencia_duvidosa",
+      "verdict": "approve",
+      "note": "Confere com pp. 453-454: na incerteza entre invasão e contato, prefere-se a ressecção em bloco, com margem circunferencial livre; sem ela, mais recidiva e menor sobrevida; parede abdominal ressecada em bloco e reconstruída. Distratores não defensáveis: lise e biópsia violam o plano tumoral, derivação não cabe em doença ressecável com intenção curativa."
+    },
+    {
+      "key": "direita_estendida_tronco_vascular",
+      "verdict": "fix",
+      "note": "Conteúdo confere: p. 454 (direita clássica liga ileocólica, cólica direita se presente e ramo direito da cólica média; estendida vai do íleo terminal ao transverso distal) e p. 455 (a divisão vascular pode incluir o tronco principal da cólica média se houver fluxo retrógrado adequado da mesentérica inferior para a flexura esplênica). Resposta única; distratores são vasos ligados também na direita clássica ou o vaso a preservar. Corrigi apenas a citação: a Fig. 25.4 está na p. 456, fora do intervalo citado (conferida em imagem: mostra cólica média, cólica direita e ileocólica).",
+      "patch": {
+        "pages": "454-456"
+      }
+    },
+    {
+      "key": "flexura_esplenica_arteria_origem",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 457: colectomia esquerda para flexura esplênica e descendente proximal com ligadura alta da cólica esquerda e do ramo esquerdo da cólica média; anastomose transverso-sigmoide; raiz da mesentérica inferior e hemorroidária superior preservadas; mesentérica inferior ligada na aorta se o sigmoide sai e a anastomose é colorretal. O enunciado exclui os distratores ao dizer que a raiz da mesentérica inferior e a retal superior ficam intactas. Corrigi apenas a citação: a Fig. 25.6 está na p. 458 (conferida em imagem: ramo esquerdo da cólica média e cólica esquerda).",
+      "patch": {
+        "pages": "457-458"
+      }
+    },
+    {
+      "key": "anastomose_retroileal_alcance",
+      "verdict": "approve",
+      "note": "Confere com p. 457, Technical Aspects: na colectomia esquerda formal retira-se do transverso distal ao topo do reto; para alcance, ligadura proximal da veia mesentérica inferior, mobilização do transverso e liberação do omento do estômago; anastomose retroileal em pacientes selecionados. O trecho 'definido pelo trajeto do cólon em relação ao intestino delgado' exclui a anastomose ileorretal e a transposição do cólon direito (Deloyers), que seriam respostas reais, sem entregar o termo. Aviso ao dono: o lote do cap. 9 já tem a resposta 'Passagem retroileal de Toupet' no mesmo domínio; são o mesmo item de catálogo com rótulos diferentes e convém unificar. O alias 'técnica de Toupet' não vem deste capítulo, mas é sustentado pelo cap. 9."
+    },
+    {
+      "key": "ureter_nivel_lesao_sigmoidectomia",
+      "verdict": "owner_review",
+      "note": "A frase existe na p. 459 ('a maioria das lesões do ureter ocorre no nível da artéria ilíaca'), mas é uma afirmação isolada, sem referência, e o livro não diz qual ilíaca. Problemas: (1) a origem/ligadura da artéria mesentérica inferior, usada como distrator, é ponto clássico de lesão ureteral na sigmoidectomia e o próprio capítulo manda identificar o ureter ao isolar a mesentérica inferior (p. 457), de modo que o distrator é defensável para um especialista e só o 'segundo o livro-texto' o afasta; (2) o rótulo 'Artéria ilíaca' é impreciso: o ureter cruza a bifurcação da ilíaca comum ou o início da externa, o catálogo só tem 'Artéria ilíaca interna', e quem digitar 'artéria ilíaca externa' erra sem que o livro autorize essa distinção (os aliases assumem 'ilíaca comum', que o texto não diz). Se o dono mantiver, sugiro trocar o distrator 'Artéria mesentérica inferior' e incluir 'artéria ilíaca externa' e 'bifurcação da ilíaca comum' nos aliases."
+    },
+    {
+      "key": "obstrucao_enema_hidrossoluvel",
+      "verdict": "owner_review",
+      "note": "O texto da p. 460 sustenta literalmente a resposta: salvo colonoscopia recente, enema com contraste hidrossolúvel de urgência como próximo passo após a tomografia, por confirmar o diagnóstico, avaliar lesões sincrônicas distais e preparar o cólon distal para colonoscopia intraoperatória; e o coto distal fechado só se não houver lesão distal grande. Resposta única e distratores não defensáveis (bário é evitado na obstrução). Não aprovo porque é conduta de 'próximo passo' que suspeito não refletir a rotina atual, em que a tomografia com contraste costuma bastar para decidir; o lote não cita diretriz e não abri nenhuma para confirmar ou contradizer. Cabe ao dono decidir se a recomendação do livro vale como carta ou conferir contra a diretriz vigente de câncer de cólon obstrutivo."
+    },
+    {
+      "key": "obstrucao_distal_colon_isquemico",
+      "verdict": "fix",
+      "note": "Confere com p. 460 e Fig. 25.9 (conferida em imagem): obstrução distal com isquemia do cólon proximal leva a considerar fortemente a colectomia subtotal, com decisão sobre anastomose ileossigmoide ou ileorretal; Hartmann quando o proximal está só dilatado e a prótese não é opção. Problema: com o tumor no sigmoide, a ressecção leva o sigmoide e a anastomose é ileorretal, o que muitos chamam de colectomia total abdominal; o catálogo tem 'Colectomia total abdominal' (cap. 39) e 'Colectomia total com anastomose ileorretal' (cap. 58) como itens distintos, e o jogador que os escolhesse erraria com resposta defensável. Mudei o tumor para o cólon descendente (o livro fala em obstrução 'mais distal no cólon'), caso em que o sigmoide fica e 'subtotal' é o termo exato; ajustei o distrator de anastomose primária, retirei o alias com anastomose ileorretal e adaptei a explicação.",
+      "patch": {
+        "stem": "Câncer obstrutivo do cólon descendente, operado de urgência. Na laparotomia, o ceco e o cólon ascendente estão muito distendidos e com sinais de isquemia; o sigmoide e o reto estão normais. Qual extensão de ressecção deve ser fortemente considerada?",
+        "aliases": ["colectomia subtotal oncológica", "subtotal colectomy", "colectomia abdominal subtotal", "colectomia subtotal com anastomose ileossigmoide"],
+        "distractors": ["Operação de Hartmann", "Colectomia esquerda com anastomose primária", "Colostomia em alça do transverso"],
+        "explanation": "Na obstrução distal com isquemia do cólon proximal, a ressecção tem de incluir o segmento comprometido junto com o tumor, o que leva à colectomia subtotal; anastomosar o íleo ao sigmoide ou ao reto, ou não anastomosar, depende do estado do intestino e do paciente. A operação de Hartmann, a colectomia esquerda e a colostomia em alça deixariam no abdome o cólon isquêmico. Hartmann é a opção quando o cólon proximal está apenas dilatado e a prótese como ponte não é possível ou não é a escolha."
+      }
+    }
+  ]
+}

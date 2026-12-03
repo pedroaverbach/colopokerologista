@@ -1,0 +1,344 @@
+{
+  "chapter": 19,
+  "guidelines": [],
+  "questions": [
+    {
+      "key": "last_nia1_condiloma",
+      "concept": "Nomenclatura LAST das lesões escamosas anais",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na nomenclatura em dois níveis do projeto LAST para lesões associadas ao HPV, a NIA-1 e o condiloma anal correspondem a qual categoria histológica?",
+      "domain": "classificacoes",
+      "answer": "LAST: LSIL (baixo grau)",
+      "aliases": [
+        "LSIL",
+        "lesão intraepitelial escamosa de baixo grau",
+        "lesão escamosa intraepitelial de baixo grau",
+        "low-grade squamous intraepithelial lesion",
+        "LIEBG",
+        "baixo grau"
+      ],
+      "distractors": [
+        "LAST: HSIL (alto grau)",
+        "Bethesda: ASC-US",
+        "Bethesda: ASC-H"
+      ],
+      "explanation": "O projeto LAST unificou a nomenclatura em LSIL e HSIL. No canal anal, LSIL equivale a NIA-1 ou condiloma (displasia leve, expressão da infecção), enquanto HSIL reúne NIA-2 e NIA-3 (displasia moderada e grave, o verdadeiro precursor do câncer). ASC-US e ASC-H são categorias citológicas de atipia, não diagnósticos histológicos.",
+      "pages": "343-344",
+      "locator": "seção Introduction; Fig. 19.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "e6_e7_supressor",
+      "concept": "Oncogênese pelo HPV de alto risco",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "As proteínas E6 e E7 dos HPV de alto risco inibem duas proteínas supressoras de tumor. Uma delas é a Rb. Qual gene codifica a outra?",
+      "domain": "genes",
+      "answer": "TP53",
+      "aliases": [
+        "p53",
+        "proteína p53"
+      ],
+      "distractors": [
+        "APC",
+        "PTEN",
+        "SMAD4"
+      ],
+      "explanation": "Os sorotipos de alto risco (16, 18, 31, 33, 35 e 45) produzem E6 e E7, que inibem os supressores de tumor p53 e Rb e abrem caminho para a progressão da displasia. APC, PTEN e SMAD4 são supressores ligados a outras vias de carcinogênese e não são os alvos descritos dessas oncoproteínas.",
+      "pages": "344",
+      "locator": "seção Epidemiology",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "hpv_cec_anal_tipos",
+      "concept": "Tipos de HPV e doença anogenital",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Quais dois tipos de HPV, em conjunto, são responsáveis por cerca de 79% dos carcinomas espinocelulares do ânus?",
+      "domain": "agentes",
+      "answer": "HPV 16 e 18",
+      "aliases": [
+        "16 e 18",
+        "HPV-16 e HPV-18",
+        "HPV16 e HPV18",
+        "HPV 16/18",
+        "tipos 16 e 18"
+      ],
+      "distractors": [
+        "HPV 6 e 11",
+        "HPV 31 e 33",
+        "HPV 35 e 45"
+      ],
+      "explanation": "Os tipos 16 e 18 respondem por aproximadamente 79% dos carcinomas espinocelulares anais. Os tipos 6 e 11 são de baixo risco e causam cerca de 90% das verrugas genitais. Os tipos 31, 33, 35 e 45 também são de alto risco, mas têm participação bem menor.",
+      "pages": "344",
+      "locator": "seção Epidemiology",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "hpv_resolucao_anos",
+      "concept": "História natural da infecção pelo HPV",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "No indivíduo imunocompetente, a infecção pelo HPV costuma resolver-se espontaneamente, sem tratamento, dentro de quantos anos?",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "anos",
+      "distractorValues": [
+        1,
+        5,
+        10
+      ],
+      "explanation": "Cerca de 90% dos imunocompetentes permanecem assintomáticos e eliminam o vírus sem tratamento em até 2 anos. A persistência da infecção, o aparecimento de condiloma e a evolução para neoplasia dependem sobretudo do estado imunológico, o que explica o peso do HIV e do transplante como fatores de risco.",
+      "pages": "344",
+      "locator": "seção Epidemiology",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "primeiro_exame_rastreamento",
+      "concept": "Técnica do rastreamento da neoplasia anal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na consulta de rastreamento da neoplasia anal, qual exame precisa ser realizado em primeiro lugar, antes de qualquer instrumentação do ânus e antes do uso de lubrificante?",
+      "domain": "exames",
+      "answer": "Citologia anal",
+      "aliases": [
+        "citologia oncótica anal",
+        "Papanicolau anal",
+        "esfregaço anal",
+        "anal Pap",
+        "anal cytology",
+        "colpocitologia anal"
+      ],
+      "distractors": [
+        "Toque retal",
+        "Anuscopia convencional",
+        "Anuscopia de alta resolução"
+      ],
+      "explanation": "A citologia é colhida com swab de Dacron umedecido e sem lubrificante, introduzido 3 a 4 cm e retirado em movimento circular, de preferência em meio líquido. Lubrificante e manipulação prévia comprometem a amostra; por isso o toque retal e a anuscopia vêm depois. Não é necessário preparo intestinal.",
+      "pages": "345",
+      "locator": "seção Screening and Surveillance",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ascus_proximo_passo",
+      "concept": "Conduta diante de citologia anal alterada",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Homem de 42 anos, HIV positivo, tem citologia anal de rastreamento com células escamosas atípicas de significado indeterminado (ASC-US). Toque retal sem alterações. Qual exame está indicado a seguir?",
+      "domain": "exames",
+      "answer": "Anuscopia de alta resolução",
+      "aliases": [
+        "AAR",
+        "HRA",
+        "high-resolution anoscopy",
+        "anuscopia de alta resolução com biópsia",
+        "anuscopia com magnificação"
+      ],
+      "distractors": [
+        "Colonoscopia",
+        "Ultrassonografia endoanal",
+        "Ressonância magnética da pelve"
+      ],
+      "explanation": "Citologia com ASC-US ou qualquer alteração mais grave costuma ser encaminhada para anuscopia de alta resolução com biópsia dirigida, pois qualquer citologia anormal pode esconder lesão de alto grau e a citologia se correlaciona mal com a histologia. Colonoscopia, ultrassonografia endoanal e ressonância não avaliam o epitélio da zona de transição com a magnificação necessária.",
+      "pages": "346",
+      "locator": "seção Screening and Surveillance; Fig. 19.3",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "aar_acetobranqueamento",
+      "concept": "Técnica da anuscopia de alta resolução",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na anuscopia de alta resolução, qual solução é aplicada por 2 a 5 minutos antes do exame com magnificação para que o epitélio displásico se torne esbranquiçado e se destaque do tecido vizinho?",
+      "domain": "medicamentos",
+      "answer": "Ácido acético",
+      "aliases": [
+        "ácido acético 3%",
+        "ácido acético 5%",
+        "ácido acético a 3-5%",
+        "acetic acid",
+        "vinagre"
+      ],
+      "distractors": [
+        "Solução de Lugol",
+        "Azul de toluidina",
+        "Azul de metileno"
+      ],
+      "explanation": "O ácido acético a 3–5%, aplicado por 2 a 5 minutos, produz o acetobranqueamento do epitélio displásico; quanto maior o grau, mais desorganizado o padrão vascular e mais friável o tecido. O Lugol age de modo oposto (cora o epitélio sadio) e é complementar; os corantes azuis não fazem parte da técnica descrita.",
+      "pages": "348",
+      "locator": "seção Diagnosis",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "aar_corante_iodo",
+      "concept": "Técnica da anuscopia de alta resolução",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Durante a anuscopia de alta resolução, qual corante é captado apenas pelo epitélio sadio, que escurece, enquanto o tecido displásico não o absorve e fica amarelado?",
+      "domain": "medicamentos",
+      "answer": "Solução de Lugol",
+      "aliases": [
+        "Lugol",
+        "lugol",
+        "iodo de Lugol",
+        "solução iodada de Lugol",
+        "iodo",
+        "Lugol's solution",
+        "Lugol's iodine"
+      ],
+      "distractors": [
+        "Ácido acético",
+        "Azul de toluidina",
+        "Índigo-carmim"
+      ],
+      "explanation": "O Lugol, à base de iodo, é absorvido somente pelo epitélio normal; as áreas displásicas não coram e aparecem amareladas. Os autores do livro-texto da ASCRS preferem não usá-lo, por entenderem que atrapalha a distinção entre NIA-1 e NIA-2/3, e consideram suficiente o acetobranqueamento. O ácido acético, ao contrário, marca o tecido displásico, tornando-o branco.",
+      "pages": "348",
+      "locator": "seção Diagnosis",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ablacao_profundidade",
+      "concept": "Técnica da ablação local da NIA",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na ablação dirigida de uma lesão intraepitelial escamosa de alto grau perianal, não há necessidade de margens. A destruição tecidual deve ficar restrita a qual camada?",
+      "domain": "anatomia",
+      "answer": "Epiderme",
+      "aliases": [
+        "epitélio",
+        "epitélio escamoso",
+        "camada epidérmica",
+        "epidermis"
+      ],
+      "distractors": [
+        "Derme reticular",
+        "Tecido subcutâneo",
+        "Esfíncter anal interno"
+      ],
+      "explanation": "A NIA é, por definição, limitada ao epitélio: a ablação mira apenas a área displásica, sem margens, e não precisa atingir a derme. Aprofundar ou ampliar o tratamento só acrescenta cicatriz e risco de estenose em um paciente que provavelmente precisará de novas sessões, sem ganho oncológico.",
+      "pages": "350",
+      "locator": "seção Local Ablative Therapies",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "hsil_imunocompetente_tratamento",
+      "concept": "Escolha do tratamento da NIA de alto grau",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Mulher de 55 anos, imunocompetente, com HSIL (NIA-3) de canal anal confirmada por biópsia, em área limitada. Segundo o livro-texto da ASCRS, qual modalidade de tratamento é a mais eficaz para erradicar a displasia nesse perfil de paciente?",
+      "domain": "condutas",
+      "answer": "Ablação local dirigida",
+      "aliases": [
+        "ablação dirigida",
+        "ablação guiada por AAR",
+        "ablação guiada por HRA",
+        "eletrofulguração dirigida",
+        "fulguração dirigida por AAR",
+        "ablação local",
+        "HRA-targeted ablation",
+        "targeted ablation",
+        "destruição dirigida por anuscopia de alta resolução",
+        "ablação dirigida por anuscopia de alta resolução"
+      ],
+      "distractors": [
+        "Imiquimode tópico",
+        "Excisão local ampla com mapeamento",
+        "Conduta expectante"
+      ],
+      "explanation": "No imunocompetente com HSIL, a ablação dirigida pela anuscopia de alta resolução (eletrocautério ou coagulação infravermelha) é a opção mais eficaz e bem tolerada. As terapias tópicas têm cura pobre e recidiva alta ao suspender, ficando para quem não pode ser ablacionado ou como adjuvante. A excisão ampla com mapeamento foi abandonada pela morbidade, e a conduta expectante é reservada sobretudo à LSIL em paciente aderente.",
+      "pages": "350-351",
+      "locator": "seção Treatment Summary; Fig. 19.6; Tabela 19.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tratamento_historico_abandonado",
+      "concept": "Tratamento cirúrgico da NIA",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual procedimento, que historicamente foi o pilar do tratamento da neoplasia intraepitelial anal, deixou de ser recomendado, mesmo na doença difusa, por remover muito tecido sadio e causar estenose anal e incontinência fecal?",
+      "domain": "condutas",
+      "answer": "Excisão local ampla com mapeamento",
+      "aliases": [
+        "excisão local ampla",
+        "excisão ampla",
+        "ressecção local ampla",
+        "biópsias de mapeamento com excisão ampla",
+        "mapeamento com excisão local ampla",
+        "wide local excision",
+        "WLE",
+        "excisão ampla com mapeamento"
+      ],
+      "distractors": [
+        "Eletrofulguração dirigida",
+        "Coagulação infravermelha",
+        "Amputação abdominoperineal"
+      ],
+      "explanation": "As biópsias de mapeamento seguidas de excisão local ampla retiravam grande quantidade de tecido não acometido, tinham recidiva de 9 a 63% e, com a repetição, levavam a estenose e incontinência, sobretudo nas lesões circunferenciais. Com as técnicas dirigidas disponíveis, não são mais recomendadas. Eletrofulguração e coagulação infravermelha são justamente as alternativas atuais; a amputação abdominoperineal não figura entre as opções para lesão intraepitelial.",
+      "pages": "350",
+      "locator": "seção Wide Local Excision",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "topico_mais_estudado",
+      "concept": "Terapia tópica da NIA",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual é o agente tópico mais estudado no tratamento das lesões intraepiteliais escamosas anais, autoaplicado pelo paciente em creme a 5% e avaliado em ensaios randomizados?",
+      "domain": "medicamentos",
+      "answer": "Imiquimode",
+      "aliases": [
+        "imiquimod",
+        "imiquimode 5%",
+        "imiquimode creme",
+        "Aldara"
+      ],
+      "distractors": [
+        "5-fluoruracila",
+        "Cidofovir",
+        "Ácido tricloroacético"
+      ],
+      "explanation": "O imiquimode a 5% é o tópico com mais evidência (dois ensaios randomizados e uma coorte prospectiva), com resposta superior ao placebo e boa aceitação; o efeito adverso típico é a reação local com eritema, prurido e ardor. A 5-fluoruracila e o cidofovir têm apenas séries pequenas, e o ácido tricloroacético é aplicado pelo médico, não pelo paciente. Em todos, a recidiva após a suspensão é frequente.",
+      "pages": "349-350",
+      "locator": "seção Imiquimod",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "topico_aplicado_pelo_medico",
+      "concept": "Terapia tópica da NIA",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Entre os agentes tópicos usados na neoplasia intraepitelial anal de alto grau, qual é aplicado pelo próprio médico no consultório, dispensando a adesão do paciente à autoaplicação, e não tem efeitos colaterais sistêmicos descritos?",
+      "domain": "medicamentos",
+      "answer": "Ácido tricloroacético",
+      "aliases": [
+        "ATA",
+        "TCA",
+        "trichloroacetic acid",
+        "tricloroacético"
+      ],
+      "distractors": [
+        "Imiquimode",
+        "5-fluoruracila",
+        "Cidofovir"
+      ],
+      "explanation": "O ácido tricloroacético é aplicado pelo profissional, é bem tolerado e pode resolver a lesão com poucas aplicações, mas não serve para doença volumosa ou extensa. Imiquimode, 5-fluoruracila e cidofovir são autoaplicados em esquemas de semanas a meses, dependem de adesão e causam irritação local com frequência.",
+      "pages": "349",
+      "locator": "seção Trichloroacetic Acid (TCA)",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

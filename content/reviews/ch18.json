@@ -1,0 +1,99 @@
+{
+  "chapter": 18,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch18.txt (p. 326-336 relidas por inteiro). Tabela 18.2 (p. 325, página 3 de .book/pdf/ch18.pdf) e Tabela 18.8 (p. 335, página 13) renderizadas e conferidas. Diretrizes do CDC (STI Treatment Guidelines, 2021) abertas nesta revisão: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm, https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm, https://www.cdc.gov/std/treatment-guidelines/lgv.htm, https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm e https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm. A página de proctite listada em \"guidelines\" não é usada por nenhuma questão e não foi aberta.",
+  "items": [
+    {
+      "key": "gonorreia_retal_dose_ceftriaxona",
+      "verdict": "approve",
+      "note": "Página do CDC aberta: ceftriaxona 500 mg IM em dose única para < 150 kg, 1 g para ≥ 150 kg, doxiciclina 7 dias se a clamídia não foi excluída. O livro (p. 330, Fig. 18.1 e Tabela 18.2) traz 250 mg + azitromicina 1 g; a divergência está descrita corretamente. O enunciado amarra a diretriz e o peso, o que afasta o distrator de 1.000 mg. Observação menor: a Tabela 18.2 citada no locator está na p. 325, não na p. 330."
+    },
+    {
+      "key": "clamidia_retal_primeira_linha",
+      "verdict": "approve",
+      "note": "Página do CDC aberta: doxiciclina 100 mg 2x/dia por 7 dias é o esquema recomendado; azitromicina 1 g e levofloxacino são alternativas. O livro (p. 328-329) dá azitromicina como preferencial e admite falha de até 20% na infecção retal; divergência bem descrita. 'Primeira linha' e 'diretriz vigente do CDC' tornam a resposta única; o quadro sem úlceras nem adenopatia afasta linfogranuloma. A nota b da Tabela 18.2 está na p. 325."
+    },
+    {
+      "key": "lgv_duracao_doxiciclina",
+      "verdict": "fix",
+      "note": "21 dias confere com p. 329, com a Tabela 18.2 e com a página do CDC aberta. Porém o caso é de HIV positivo e a mesma p. 329 diz que esses pacientes recebem a mesma terapia inicial, mas podem precisar de curso mais longo; 'por quantos dias se mantém' admite contestação. Restringi o enunciado à duração padrão do esquema e corrigi o locator (a tabela fica na p. 325).",
+      "patch": {
+        "stem": "Homem que faz sexo com homens, HIV positivo, tem proctite ulcerada e teste retal positivo para Chlamydia trachomatis, devendo ser tratado empiricamente como linfogranuloma venéreo. Qual é a duração padrão, em dias, do esquema inicial de doxiciclina 100 mg duas vezes ao dia?",
+        "locator": "seção Lymphogranuloma Venereum, Treatment; Tabela 18.2 (p. 325)"
+      }
+    },
+    {
+      "key": "lgv_mimetiza_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 328 (sorovares L1-L3: úlceras, abscessos, fístulas e fissuras que simulam Crohn) e p. 329 (bubão inguinal/femoral unilateral doloroso; biópsia com abscessos de cripta e granulomas). A clamídia retal positiva e a falha do tratamento afastam Crohn; sífilis e herpes não explicam o swab. Resposta única."
+    },
+    {
+      "key": "sifilis_precoce_tratamento",
+      "verdict": "approve",
+      "note": "Confere com p. 331 e Tabela 18.2 (penicilina G benzatina 2,4 milhões UI IM em dose única); página do CDC aberta confirma. 'Dose única intramuscular' e ausência de sinais neurológicos afastam a cristalina; explicação sustentada pelo texto. A tabela citada fica na p. 325."
+    },
+    {
+      "key": "sifilis_reacao_febril",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 331 (reação febril aguda com cefaleia e mialgia nas primeiras 24 h, tratamento de suporte, risco de parto prematuro na gestante). A explicação afirmava 'não é alergia e não contraindica a penicilina', que o capítulo não diz; reescrevi só com o que o texto sustenta.",
+      "patch": {
+        "explanation": "É uma reação febril aguda, com cefaleia e mialgia, que surge nas primeiras 24 horas do tratamento da sífilis precoce e tem manejo apenas de suporte. O quadro descrito não tem urticária, broncoespasmo nem hipotensão, o que o afasta da anafilaxia, e o início em horas não combina com doença do soro. O paciente deve ser avisado antes do tratamento; na gestante a reação pode desencadear trabalho de parto prematuro."
+      }
+    },
+    {
+      "key": "sifilis_estagio_exantema",
+      "verdict": "approve",
+      "note": "Confere com p. 331: fase secundária com febre, mal-estar, artralgia, linfonodomegalia difusa e exantema maculopapular palmoplantar; no HIV positivo a primária costuma ser assintomática. Os outros estágios não comportam o quadro. Resposta única."
+    },
+    {
+      "key": "cancroide_agente",
+      "verdict": "approve",
+      "note": "Confere com p. 332: úlceras múltiplas dolorosas de bordas irregulares com exsudato, adenite inguinal unilateral supurativa, bacilos gram-negativos em cadeia ('school of fish'), sensibilidade do Gram de 40-60%, tratamento com ceftriaxona 250 mg IM ou azitromicina 1 g. O Gram descrito exclui os três distratores. Ressalva menor: 'cancro sifilítico costuma ser único' não está no capítulo (o texto só diz indolor), mas não afeta a resposta."
+    },
+    {
+      "key": "donovanose_quadro",
+      "verdict": "approve",
+      "note": "Confere com p. 332: úlcera indolor, vermelho-viva, sangrante pela vascularização, lesões subcutâneas/pseudobubões, corpúsculos de Donovan em grandes mononucleares no Giemsa; azitromicina por 3 semanas, até cicatrizar (Tabela 18.2, nota e, p. 325). O enunciado não nomeia os corpúsculos. Cancroide é doloroso; sífilis e linfogranuloma não têm o achado do esfregaço."
+    },
+    {
+      "key": "herpes_proctite_radiculopatia",
+      "verdict": "approve",
+      "note": "Confere com p. 333: sintomas 4-21 dias após a exposição, dor e ardor perianais, exame difícil pela dor, sintomas sistêmicos no primeiro episódio, ulcerações difusas no reto distal e radiculopatia lombossacral com disfunção urinária e parestesia sacral. Aliases cobrem HSV-1 e HSV-2. Distratores não explicam a radiculopatia."
+    },
+    {
+      "key": "herpes_extensao_proctite",
+      "verdict": "fix",
+      "note": "10 cm confere literalmente com p. 333 ('limited to the distal 10 cm of the rectum'); distratores fora do valor. A última frase da explicação (inflamação acima disso sugere outros agentes ou doença inflamatória intestinal) é inferência que o capítulo não faz; retirei.",
+      "patch": {
+        "explanation": "Segundo o livro, a proctite herpética é uma doença do reto distal: a mucosa friável e as ulcerações difusas ficam tipicamente restritas aos últimos 10 cm. Vesículas e pústulas, vistas na pele perianal e no canal anal, são menos comuns na proctite. O quadro pode vir com fezes mucoides, hematoquezia, tenesmo e radiculopatia lombossacral."
+      }
+    },
+    {
+      "key": "hpv_tipos_condiloma",
+      "verdict": "approve",
+      "note": "Confere com p. 334 (tipos 6 e 11 nos condilomas benignos; 16 e 18 em displasia e carcinoma) e p. 334-335 (tipagem não recomendada). Página do CDC aberta confirma: 90% das verrugas por HPV 6 ou 11 e teste de HPV não recomendado para o diagnóstico. 'Os dois tipos mais frequentes' dá resposta única."
+    },
+    {
+      "key": "imiquimode_autoaplicado",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 335 e Tabela 18.8 (imunomodulador que estimula interferon e citocinas de resposta T; creme ao deitar, 3x/semana) e com a página do CDC aberta (imiquimode 5% ao deitar, 3x/semana, até 16 semanas). Mecanismo e posologia excluem podofilox, sinecatequinas e ácido tricloroacético. Detalhe: o livro manda remover após 6-8 h e o CDC, que a questão cita, após 6-10 h; ajustei a explicação para não afirmar um número que a diretriz citada não repete.",
+      "patch": {
+        "explanation": "O imiquimode a 5% é um imunomodulador: induz interferon e citocinas da resposta mediada por células T, é aplicado ao deitar três vezes por semana e removido com lavagem horas depois (6 a 8 horas no livro; 6 a 10 horas no CDC). O podofilox é antimitótico, usado duas vezes ao dia por três dias em ciclos; as sinecatequinas são extrato de chá verde. O ácido tricloroacético é cáustico e aplicado pelo médico. Nenhum tópico autoaplicado é aprovado para lesão intra-anal."
+      }
+    },
+    {
+      "key": "anuscopia_alta_resolucao_acetico",
+      "verdict": "approve",
+      "note": "Confere com p. 335 ('application of 3% acetic acid or Lugol's solution'; acetobranco, pontilhado, mosaico, padrão vascular). O enunciado amarra ao livro-texto, e os distratores evitam 5%, que seria defensável na prática. A menção aos 80-90% do ácido tricloroacético confere com a Tabela 18.8."
+    },
+    {
+      "key": "condiloma_gigante_margem",
+      "verdict": "approve",
+      "note": "Confere com p. 336: excisão local ampla com margem de 1 cm como tratamento de escolha, recidiva de 65%, transformação maligna em até 56%, cicatrização por segunda intenção ou retalhos/enxertos. Enunciado amarrado ao livro; distratores fora do valor."
+    },
+    {
+      "key": "condiloma_gigante_esfincter",
+      "verdict": "approve",
+      "note": "Confere com p. 336 ('Abdominoperineal resection is required if the anal sphincter is involved'); quimiorradioterapia isolada fica para maus candidatos cirúrgicos ou margens inatingíveis, e o enunciado diz bom estado geral e 'segundo o livro-texto'. Rótulo igual ao do catálogo (cd_aap). As justificativas da explicação sobre margens e fulguração são inferências leves, coerentes com o texto."
+    }
+  ]
+}

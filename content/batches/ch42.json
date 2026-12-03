@@ -1,0 +1,351 @@
+{
+  "chapter": 42,
+  "guidelines": [
+    {
+      "key": "east_colon_penetrante_2019",
+      "title": "Management of penetrating intraperitoneal colon injuries: A meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma",
+      "organization": "EAST",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30789470/",
+      "doi": "10.1097/TA.0000000000002146"
+    },
+    {
+      "key": "east_reto_extraperitoneal_2016",
+      "title": "Management of penetrating extraperitoneal rectal injuries: An Eastern Association for the Surgery of Trauma practice management guideline",
+      "organization": "EAST",
+      "year": 2016,
+      "url": "https://experts.arizona.edu/en/publications/management-of-penetrating-extraperitoneal-rectal-injuries-an-east/",
+      "doi": "10.1097/TA.0000000000000953"
+    }
+  ],
+  "questions": [
+    {
+      "key": "reparo_primario_nao_destrutiva",
+      "concept": "Conduta na lesão não destrutiva do cólon",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Homem de 24 anos, estável, é operado 2 horas após ferimento por arma branca. Há uma única laceração de espessura total no cólon sigmoide, de bordas limpas, que ocupa cerca de um quarto da circunferência, sem lesão do mesentério e com pouca contaminação. Qual é a conduta recomendada para essa lesão?",
+      "domain": "condutas",
+      "answer": "Reparo primário",
+      "aliases": [
+        "sutura primária",
+        "rafia primária",
+        "colorrafia",
+        "colorrafia primária",
+        "primary repair",
+        "reparo primário sem derivação"
+      ],
+      "distractors": [
+        "Ressecção com anastomose primária",
+        "Colostomia em alça",
+        "Operação de Hartmann"
+      ],
+      "explanation": "Lesão não destrutiva (menos de 50% da circunferência e sem desvascularização) trata-se com reparo primário, inclusive no cólon esquerdo: o dogma de colostomia obrigatória à esquerda foi abandonado. Ressecção fica para as lesões destrutivas, e os ensaios randomizados mostraram mais complicações com a derivação do que com o reparo.",
+      "pages": "731-733",
+      "locator": "seções Operative Management: When to Repair, Resect, or Divert e Evidence and Practice Guidelines; Tabela 42.3",
+      "guideline": {
+        "key": "east_colon_penetrante_2019",
+        "locator": "resumo, conclusões: recomendação para pacientes de baixo risco"
+      },
+      "divergence": null
+    },
+    {
+      "key": "limiar_lesao_destrutiva",
+      "concept": "Definição de lesão destrutiva do cólon e do reto",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "No trauma de cólon e de reto, a lesão é chamada destrutiva quando há desvascularização do segmento ou quando a laceração ultrapassa que percentual da circunferência da alça?",
+      "value": 50,
+      "tolerance": 0,
+      "unit": "%",
+      "distractorValues": [
+        25,
+        33,
+        75
+      ],
+      "explanation": "A divisão clássica separa lesões destrutivas (mais de 50% da circunferência ou segmento desvascularizado), tratadas com ressecção, das não destrutivas, tratadas com reparo primário. O mesmo critério vale para o reto.",
+      "pages": "731",
+      "locator": "seção Operative Management: When to Repair, Resect, or Divert (repetido na p. 736, Rectal Trauma: Diagnosis)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "alca_de_balde_resseccao",
+      "concept": "Lesão mesentérica em alça de balde",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na laparotomia de uma vítima de colisão com desaceleração brusca, encontra-se uma ampla desinserção do mesentério junto à borda mesentérica do cólon (deformidade em \"alça de balde\"). A parede do cólon nesse trecho parece íntegra e sem perfuração. Qual é a conduta para esse segmento?",
+      "domain": "condutas",
+      "answer": "Ressecção do segmento",
+      "aliases": [
+        "ressecção segmentar",
+        "ressecção do segmento desvascularizado",
+        "colectomia segmentar",
+        "ressecção",
+        "segmental resection"
+      ],
+      "distractors": [
+        "Sutura da laceração do mesentério",
+        "Observação com reoperação programada",
+        "Colostomia em alça proximal"
+      ],
+      "explanation": "Na deformidade em alça de balde a alça engana: parece normal, mas perdeu a irrigação em um trecho extenso. Deve ser ressecada para evitar necrose isquêmica, perfuração tardia ou fístula. Fechar a brecha do mesentério serve para lacerações pequenas, sem desvascularização; derivar não trata a isquemia.",
+      "pages": "732",
+      "locator": "seção Operative Management: When to Repair, Resect, or Divert; Fig. 42.2; Tabela 42.5 (p. 735)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "estreitamento_luz_resseccao",
+      "concept": "Critérios para ressecar em vez de suturar a lesão de cólon",
+      "difficulty": "expert",
+      "type": "number",
+      "stem": "Segundo o livro-texto da ASCRS, entre os fatores que favorecem a ressecção em vez do reparo primário de uma lesão traumática do cólon está o estreitamento da luz que a sutura provocaria. Acima de que percentual de redução da luz se prefere ressecar?",
+      "value": 25,
+      "tolerance": 0,
+      "unit": "%",
+      "distractorValues": [
+        10,
+        50,
+        75
+      ],
+      "explanation": "O reparo primário só serve se deixar a luz amplamente pérvia; se o fechamento estreitar a luz em mais de 25%, o livro indica ressecção. Não confundir com o limiar de 50% da circunferência, que define a lesão destrutiva.",
+      "pages": "732",
+      "locator": "Tabela 42.3",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "antibiotico_duracao_trauma",
+      "concept": "Duração do antibiótico no trauma colorretal",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Paciente operado nas primeiras horas após ferimento penetrante de cólon, com contaminação fecal volumosa da cavidade, mas sem infecção intra-abdominal estabelecida. Por quantas horas, no máximo, o antibiótico precisa ser mantido?",
+      "value": 24,
+      "tolerance": 0,
+      "unit": "horas",
+      "distractorValues": [
+        48,
+        72,
+        168
+      ],
+      "explanation": "O antibiótico deve começar assim que se suspeita da lesão ou se decide operar e não precisa passar de 24 horas, mesmo com grande contaminação: prolongar não traz benefício. A exceção é a apresentação tardia, com sepse e infecção intra-abdominal já instalada, em que o tratamento passa a ser terapêutico.",
+      "pages": "730-731",
+      "locator": "seção Preoperative Consideration",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "intervalo_controle_de_danos",
+      "concept": "Reoperação após laparotomia de controle de danos",
+      "difficulty": "hard",
+      "type": "number",
+      "stem": "Na laparotomia de controle de danos, o cólon lesado foi ressecado e os cotos ficaram grampeados, em descontinuidade. Segundo o livro-texto da ASCRS, qual é o intervalo máximo, em horas, que se deve deixar passar até a reoperação nessa situação?",
+      "value": 48,
+      "tolerance": 0,
+      "unit": "horas",
+      "distractorValues": [
+        12,
+        72,
+        96
+      ],
+      "explanation": "Não há intervalo padrão entre as operações: a volta ao centro cirúrgico depende da correção da acidose, da hipotermia e da coagulopatia. Mas, com intestino grampeado e em descontinuidade, os autores recomendam não passar de 48 horas, porque a alça proximal dilata e edemacia e a necessidade de volume aumenta.",
+      "pages": "734",
+      "locator": "seção Technical Considerations",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "aast_colon_grau_v",
+      "concept": "Escala de lesão de cólon da AAST",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Um ferimento por projétil de alta velocidade secciona completamente o cólon transverso e leva consigo um segmento da alça (transecção com perda segmentar de tecido). Como essa lesão é graduada na escala de lesão de cólon da AAST?",
+      "domain": "classificacoes",
+      "answer": "AAST cólon grau V",
+      "aliases": [
+        "grau V",
+        "grau 5",
+        "AAST V",
+        "AAST grau V",
+        "AAST colon grade V",
+        "grade V"
+      ],
+      "distractors": [
+        "AAST cólon grau II",
+        "AAST cólon grau III",
+        "AAST cólon grau IV"
+      ],
+      "explanation": "Na escala da AAST para o cólon, o grau I é contusão, hematoma ou laceração de espessura parcial; os graus II e III são lacerações que ocupam menos ou mais da metade da circunferência; o grau IV é a transecção; e o grau V, a transecção com perda segmentar de tecido.",
+      "pages": "730",
+      "locator": "Tabela 42.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "aast_reto_grau_iv",
+      "concept": "Escala de lesão de reto da AAST",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "Após queda com empalamento, um paciente tem laceração de espessura total do reto que se estende ao períneo, sem desvascularização do segmento. Como essa lesão é graduada na escala de lesão de reto da AAST?",
+      "domain": "classificacoes",
+      "answer": "AAST reto grau IV",
+      "aliases": [
+        "grau IV",
+        "grau 4",
+        "AAST IV",
+        "AAST grau IV",
+        "AAST rectum grade IV",
+        "grade IV"
+      ],
+      "distractors": [
+        "AAST reto grau II",
+        "AAST reto grau III",
+        "AAST reto grau V"
+      ],
+      "explanation": "Na escala da AAST para o reto, a extensão da laceração de espessura total ao períneo define o grau IV. Os graus II e III dependem da fração da circunferência acometida, e o grau V é reservado ao segmento desvascularizado.",
+      "pages": "736",
+      "locator": "Tabela 42.6",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "retossigmoidoscopia_trauma_retal",
+      "concept": "Investigação da suspeita de lesão retal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente estável, com ferimento por arma de fogo de trajeto transpélvico e sangue vivo ao toque retal. O toque não confirma nem exclui a lesão. Que exame, feito com insuflação e progressão cuidadosas, deve ser realizado para inspecionar diretamente toda a circunferência da parede retal?",
+      "domain": "exames",
+      "answer": "Retossigmoidoscopia",
+      "aliases": [
+        "sigmoidoscopia",
+        "retossigmoidoscopia rígida",
+        "retossigmoidoscopia flexível",
+        "proctoscopia rígida",
+        "retoscopia",
+        "proctossigmoidoscopia",
+        "sigmoidoscopy",
+        "proctoscopy"
+      ],
+      "distractors": [
+        "Enema com contraste hidrossolúvel",
+        "Colonoscopia completa",
+        "Ultrassonografia endorretal"
+      ],
+      "explanation": "Sangue ao toque sugere lesão retal, mas o achado não tem sensibilidade nem especificidade suficientes. A retossigmoidoscopia, rígida ou flexível, tem acurácia esperada de 80 a 95% e deve examinar os 360 graus da parede: muitas vezes o único sinal é um pequeno hematoma. Em caso de dúvida, a tomografia com triplo contraste complementa a avaliação.",
+      "pages": "736",
+      "locator": "seção Rectal Trauma: Diagnosis",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ileostomia_protecao_reto_baixo",
+      "concept": "Lesão destrutiva do reto intraperitoneal",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Uma lesão destrutiva do reto intraperitoneal exige ressecção segmentar que precisa descer até o terço médio do reto. Opta-se por anastomose primária. Segundo o livro-texto da ASCRS, que estoma deve acompanhar essa anastomose?",
+      "domain": "condutas",
+      "answer": "Ileostomia em alça",
+      "aliases": [
+        "ileostomia em alça de proteção",
+        "ileostomia protetora",
+        "ileostomia de proteção",
+        "ileostomia derivativa em alça",
+        "loop ileostomy",
+        "diverting loop ileostomy"
+      ],
+      "distractors": [
+        "Colostomia terminal",
+        "Cecostomia com sonda",
+        "Colostomia em alça de sigmoide"
+      ],
+      "explanation": "A lesão do reto intraperitoneal é tratada como a do cólon, e a derivação deixou de ser obrigatória. Quando, porém, a ressecção chega ao terço médio ou inferior do reto, os autores recomendam anastomose protegida por ileostomia em alça, que pode ser fechada por acesso local em 4 a 6 semanas, sem nova laparotomia.",
+      "pages": "737",
+      "locator": "seção Management of Intraperitoneal Rectal Injuries",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "derivacao_reto_extraperitoneal",
+      "concept": "Tratamento da lesão do reto extraperitoneal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Ferimento por arma de fogo com lesão do reto extraperitoneal distal, que não pode ser alcançada sem dissecção pélvica extensa. Dos quatro componentes clássicos do tratamento do trauma retal (os \"4 Ds\"), qual é o mais importante e deve ser realizado neste caso?",
+      "domain": "condutas",
+      "answer": "Derivação fecal proximal",
+      "aliases": [
+        "derivação proximal",
+        "derivação fecal",
+        "colostomia",
+        "colostomia em alça",
+        "colostomia derivativa",
+        "desvio do trânsito",
+        "proximal diversion",
+        "diversion"
+      ],
+      "distractors": [
+        "Drenagem pré-sacral",
+        "Lavagem do reto distal",
+        "Reparo direto da lesão"
+      ],
+      "explanation": "A derivação proximal, de preferência colostomia em alça, é a base do tratamento da lesão extraperitoneal inacessível ou destrutiva. O reparo direto só se faz quando a lesão é facilmente acessível, sem dissecção importante. Drenagem pré-sacral e lavagem distal não são rotina e, no estudo multicêntrico da AAST, associaram-se a mais complicações abdominais.",
+      "pages": "737-738",
+      "locator": "seções Management of Extraperitoneal Rectum e Guidelines",
+      "guideline": {
+        "key": "east_reto_extraperitoneal_2016",
+        "locator": "resumo: recomendação condicional a favor da derivação proximal e contra drenagem pré-sacral e lavagem distal de rotina"
+      },
+      "divergence": null
+    },
+    {
+      "key": "manometria_antes_fechar_colostomia",
+      "concept": "Avaliação antes de fechar a colostomia após trauma esfincteriano",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com lesão traumática complexa do períneo e dos esfíncteres anais foi tratado com desbridamento, colostomia e reparo esfincteriano tardio. Que exame, capaz de predizer o resultado funcional, deve ser feito antes de fechar a colostomia?",
+      "domain": "exames",
+      "answer": "Manometria anorretal",
+      "aliases": [
+        "manometria anal",
+        "manometria",
+        "eletromanometria anorretal",
+        "anorectal manometry"
+      ],
+      "distractors": [
+        "Ultrassonografia endoanal",
+        "Latência motora terminal do nervo pudendo",
+        "Defecografia"
+      ],
+      "explanation": "No trauma anal, a manometria anorretal mostrou predizer o resultado funcional e deve preceder o fechamento da colostomia. Os outros exames avaliam anatomia, inervação ou dinâmica evacuatória, mas não são o que o livro recomenda para essa decisão.",
+      "pages": "739",
+      "locator": "seção Anal Trauma: Management",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "colostomia_definitiva_esfincter",
+      "concept": "Esfíncter não funcionante após trauma anal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Meses depois de um trauma perineal extenso, um paciente derivado apresenta complexo esfincteriano não funcionante, sem tônus de repouso nem contração voluntária, e já tinha incontinência fecal antes do acidente. Segundo o livro-texto da ASCRS, qual costuma ser a melhor opção definitiva para esse paciente?",
+      "domain": "condutas",
+      "answer": "Colostomia definitiva",
+      "aliases": [
+        "colostomia permanente",
+        "manter a colostomia",
+        "estoma definitivo",
+        "permanent colostomy"
+      ],
+      "distractors": [
+        "Esfincteroplastia tardia",
+        "Neuromodulação sacral",
+        "Biofeedback do assoalho pélvico"
+      ],
+      "explanation": "Fisioterapia do assoalho pélvico e biofeedback ajudam nas lesões esfincterianas menores, e o reparo tardio tem bons resultados quando há músculo aproveitável. Com esfíncter pouco ou nada funcionante, ou incontinência prévia, a colostomia definitiva costuma servir melhor ao paciente.",
+      "pages": "741",
+      "locator": "seção Anal Trauma: Management (final)",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

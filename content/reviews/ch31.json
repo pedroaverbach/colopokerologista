@@ -1,0 +1,92 @@
+{
+  "chapter": 31,
+  "method": "Revisão independente: guia de autoria lido por inteiro; cada questão conferida contra as páginas citadas em .book/chapters/ch31.txt (pp. 547-557 lidas por inteiro, exceto a lista de referências). A ferramenta Read não conseguiu renderizar .book/pdf/ch31.pdf (pdftoppm ausente): a Tabela 31.1 (p. 554) e a Fig. 31.3 (p. 551) foram conferidas apenas pela extração de texto do arquivo do capítulo, que está legível e coerente com o corpo do texto; as imagens das páginas não foram vistas. Diretriz ASCO 2023 (Treatment of Metastatic Colorectal Cancer: ASCO Guideline) aberta em texto integral pelo conector PubMed (PMC10506310, doi 10.1200/JCO.22.01690) e conferida para a questão que a cita. Rótulos de resposta comparados com os outros lotes e com content/base/entities.json. NCCN e diretrizes da ASCRS vigentes não foram abertas.",
+  "items": [
+    {
+      "key": "sitio_mais_comum_metastase",
+      "verdict": "approve",
+      "note": "Confere com p. 547, Key Concepts e seção Introduction: fígado é o sítio dominante (75%), seguido do pulmão (22%); mais de 70% dos pacientes com metástase pulmonar têm metástase hepática. Resposta única, distratores não defensáveis. Observação: 'Fígado' também é resposta em ch30 e ch34 (outros conceitos); sem repetição dentro deste lote."
+    },
+    {
+      "key": "primario_assintomatico_meta_irressecavel",
+      "verdict": "approve",
+      "note": "Confere com p. 549-550, seção Unresectable Synchronous Metastases: NCCN e ASCRS recomendam quimioterapia sistêmica com sintomas mínimos do primário; cirurgia reservada a obstrução iminente, sangramento importante ou perfuração; menos de 20% precisam de intervenção paliativa; benefício da ressecção só em dados retrospectivos. O enunciado exclui os cenários em que stent, derivação ou ressecção seriam defensáveis. Os ensaios prospectivos que o livro cita como em andamento não foram conferidos nesta revisão, mas a conduta testada é a já recomendada."
+    },
+    {
+      "key": "obstrucao_doenca_incuravel_stent",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 549 (ASCRS recomenda considerar stent descompressivo antes de colectomia ou derivação no câncer de cólon obstrutivo com doença metastática incurável; menor morbidade de curto prazo e menor intervalo até a quimioterapia, sem impacto na sobrevida global). Os demais dados da explicação (reto distal, patência mediana de 106 dias, erosão, ressecção se expectativa de pelo menos 6 meses) conferem. Porém o enunciado dizia 'cólon esquerdo', restrição que o livro não faz: a recomendação citada é para câncer de cólon obstrutivo, sem lateralidade. Retirei 'esquerdo'. Rótulo igual ao de ch05; 'Stent colônico' (ch38) está nos aliases. A diretriz ASCRS vigente não foi aberta; o enunciado já amarra a resposta às diretrizes citadas no livro.",
+      "patch": {
+        "stem": "Em paciente com câncer de cólon obstrutivo e doença metastática incurável, qual intervenção as diretrizes da ASCRS citadas no livro-texto recomendam considerar antes da colectomia ou da derivação, por reduzir a morbidade imediata e o tempo até o início da quimioterapia?"
+      }
+    },
+    {
+      "key": "segmento_derivacao_reto_obstrutivo",
+      "verdict": "approve",
+      "note": "Confere com p. 549: sigmoide médio/proximal é o preferido; transverso proximal, à direita da cólica média, é a alternativa; transverso distal e descendente restringem a mobilidade e põem em risco a artéria marginal. O termo 'o preferido' torna a resposta única (o transverso proximal é só aceitável e não está entre os distratores; a ileostomia em alça não é segmento do cólon). Rótulo 'Cólon sigmoide' igual ao de ch04."
+    },
+    {
+      "key": "arteria_risco_colostomia_transversa",
+      "verdict": "approve",
+      "note": "Confere com p. 549: lesão da artéria marginal na confecção ou no fechamento de colostomia de transverso/descendente desvasculariza o cólon distal depois da ligadura alta da mesentérica inferior. Resposta única. O distrator 'Artéria cólica média' é o mais próximo (é a origem do fluxo), mas não é o vaso em risco numa colostomia de transverso distal ou de descendente, e a explicação esclarece. Ressalvas: o enunciado segue de perto a frase do livro, embora traduzido e reordenado; a parte da explicação sobre o fluxo vindo da cólica média é inferência anatômica correta, não texto do capítulo. Rótulo: ch09 usa 'Artéria marginal' e content/base/entities.json tem 'Artéria marginal de Drummond' (coberto pelos aliases); convém unificar na consolidação do catálogo."
+    },
+    {
+      "key": "intervalo_bevacizumabe_cirurgia",
+      "verdict": "fix",
+      "note": "Valor confere com p. 550 (intervalo de 6 semanas entre a última dose de bevacizumabe e a cirurgia eletiva; reinício pelo menos 6 a 8 semanas depois; 4 semanas após FOLFOX/CAPOX), e o livro atribui o número à NCCN. Como o enunciado não citava a fonte, um especialista poderia responder outro intervalo usado na prática (por exemplo 4 semanas, que é justamente um distrator), e a tolerância é zero. Amarrei o enunciado à recomendação da NCCN citada no livro-texto. A NCCN vigente não foi aberta nesta revisão. Na explicação, 'má cicatrização' não está no capítulo (a Tabela 31.1 cita perfuração e sangramento); é correta e não altera a resposta.",
+      "patch": {
+        "stem": "Segundo a recomendação da NCCN citada no livro-texto da ASCRS, quantas semanas se deve aguardar entre a última dose de bevacizumabe e uma cirurgia eletiva?"
+      }
+    },
+    {
+      "key": "duracao_total_qt_perioperatoria",
+      "verdict": "approve",
+      "note": "Confere com p. 550 (ressecção do primário, das metástases e 6 meses de quimioterapia em sequências variáveis; neoadjuvância limitada a 2-3 meses na doença claramente ressecável; FOLFOX ou CAPOX preferidos) e com a Fig. 31.3, p. 551 (6 meses de adjuvância, ou 2-3 meses antes mais 3-4 depois). Valor exato; distratores fora de qualquer leitura do texto."
+    },
+    {
+      "key": "rt_apos_qt_reto_metastase_ressecavel",
+      "verdict": "approve",
+      "note": "Confere com p. 551-552, seção Rectal Cancer: se a radioterapia pélvica é planejada depois da quimioterapia, o curso curto seguido de cirurgia imediata é a opção preferida para encurtar o tempo até a ressecção, pela preocupação com a lesão hepática induzida pela quimioterapia. O enunciado fixa a sequência e o objetivo, o que afasta o curso longo (opção listada, mas não preferida nesse cenário). A última frase da explicação (curso longo alonga o tempo sem tratamento sistêmico pleno) é inferência a partir do parágrafo anterior do livro. Recomendação atribuída à NCCN de 2017; versão vigente não aberta."
+    },
+    {
+      "key": "remanescente_hepatico_minimo_pos_qt",
+      "verdict": "approve",
+      "note": "Confere com p. 553: remanescente acima de 30% do volume hepático total é o mínimo para quem recebeu quimioterapia por mais de 12 semanas; medida habitual por reconstrução 3D da tomografia. O enunciado especifica a quimioterapia por mais de 12 semanas, o que afasta o distrator 20 (válido só para fígado normal). Valor exato."
+    },
+    {
+      "key": "remanescente_insuficiente_conduta_padrao",
+      "verdict": "approve",
+      "note": "Confere com p. 553: a embolização da veia porta 'permanece o padrão' nos pacientes com metástases ressecáveis e remanescente abaixo de 30%; aumento de 39% do volume funcional em 4-8 semanas; riscos de progressão e hipertrofia insuficiente; ALPPS emergente e controverso. A palavra 'padrão' torna a resposta única frente à ligadura portal e ao ALPPS. Os distratores arteriais são corretamente descritos como terapias de resgate (p. 554-555)."
+    },
+    {
+      "key": "particao_hepatica_ligadura_portal",
+      "verdict": "approve",
+      "note": "Confere com p. 553: no ALPPS a porta é ocluída e o fígado é seccionado no plano da futura transecção no primeiro tempo; volumetria em 1-2 semanas; segundo tempo já em 7-10 dias; morbimortalidade das séries iniciais limitou a adoção; 25-38% progridem na hepatectomia em dois tempos convencional. O enunciado descreve o mecanismo sem entregar a sigla; resposta única. O alias 'ALLPS' reproduz a grafia errada da Tabela 31.1 do livro e pode ficar como alias."
+    },
+    {
+      "key": "radiofrequencia_diametro_maximo",
+      "verdict": "approve",
+      "note": "Confere com p. 554, seção Radiofrequency Ablation (mais eficaz em lesões periféricas menores que 3 cm) e com a Tabela 31.1 (lesões periféricas <3 cm; ineficaz perto de vasos ou em lesões >3 cm), lida na extração de texto. Mecanismos da explicação (impedância por dessecação, efeito dissipador de calor, vantagens das micro-ondas) conferem com p. 553-554. Valor exato."
+    },
+    {
+      "key": "radioisotopo_radioembolizacao",
+      "verdict": "approve",
+      "note": "Confere com p. 555 (o radioisótopo habitualmente usado é o emissor beta ítrio-90; TARE como resgate; análise de FOXFIRE, SIRFLOX e FOXFIRE-Global com mais toxicidade e sem ganho de sobrevida global) e com p. 553 e Tabela 31.1. Diretriz aberta em texto integral (PMC10506310, doi 10.1200/JCO.22.01690): título, ano e DOI conferem; a Recommendation 6.2 diz que a SIRT não é recomendada de rotina em metástases hepáticas uni ou bilobares (evidência baixa, recomendação fraca), como afirma a explicação. Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "krukenberg_origem_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 556, seção Ovarian Metastases: tumor de Krukenberg verdadeiro tem mais de 10% de células em anel de sinete com mucina e é mais comumente de origem gástrica; termo aplicado incorretamente a qualquer metástase ovariana; disseminação hematogênica e cápsula lisa no câncer colorretal. 'Mais comumente' torna a resposta única; 'Cólon' é origem possível, mas não a mais comum."
+    },
+    {
+      "key": "citoqueratina_primario_ovario",
+      "verdict": "approve",
+      "note": "Confere com p. 556: adenocarcinoma ovariano tipicamente CK7+ e CA 125+, com CK20, CEA e CDX2 negativos; perfil inverso na metástase colorretal. Na extração de texto os sinais de negativo se perderam ('CK20 , CEA '), mas a frase 'converse immunophenotype (CK20+, CEA+, CDX2+, CK7 , CA 125 )' não deixa dúvida sobre o sentido. Entre as citoqueratinas, só a CK7 cumpre o enunciado; CK20 é o inverso e CK5/6 e CK19 não são discriminantes."
+    },
+    {
+      "key": "adjuvancia_metastase_cerebral_ressecada",
+      "verdict": "approve",
+      "note": "Confere com p. 557, seção Brain Metastases: recidiva local de 50-60% em um ano após ressecção isolada; a radiocirurgia estereotáxica substituiu a irradiação de crânio total na adjuvância pelo melhor perfil de efeitos adversos; indicada também em lesões pequenas irressecáveis ou número limitado de metástases menores que 3 cm; crânio total para múltiplas metástases, com fadiga, alopecia, declínio neurocognitivo e sem ganho de sobrevida. Resposta única; o distrator 'Radioterapia de crânio total' é exatamente o que foi substituído."
+    }
+  ]
+}

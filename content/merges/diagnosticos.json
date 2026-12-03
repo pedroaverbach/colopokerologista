@@ -1,0 +1,51 @@
+[
+ {
+  "keep": "Deiscência de anastomose",
+  "merge": [
+   "Fístula anastomótica"
+  ],
+  "why": "Em pt-BR 'fístula anastomótica' é o nome corrente da deiscência/vazamento da anastomose (anastomotic leak); o próprio keep já lista 'fístula de anastomose' como alias."
+ },
+ {
+  "keep": "Infecção de ferida operatória",
+  "merge": [
+   "Infecção de sítio cirúrgico"
+  ],
+  "why": "Mesma complicação; 'infecção do sítio cirúrgico'/ISC já são aliases do keep."
+ },
+ {
+  "keep": "Obstrução de intestino delgado",
+  "merge": [
+   "Obstrução do intestino delgado"
+  ],
+  "why": "Variação de preposição (de/do)."
+ },
+ {
+  "keep": "Constipação de trânsito lento",
+  "merge": [
+   "Inércia colônica"
+  ],
+  "why": "Inércia colônica (colonic inertia) é o nome clássico da constipação de trânsito lento; já consta como alias do keep."
+ },
+ {
+  "keep": "Neoplasia mucinosa apendicular de alto grau",
+  "merge": [
+   "Neoplasia mucinosa de alto grau do apêndice (HAMN)"
+  ],
+  "why": "Mesma entidade (HAMN), ordem das palavras diferente."
+ },
+ {
+  "keep": "Bolsite",
+  "merge": [
+   "Bolsite do reservatório"
+  ],
+  "why": "Bolsite (pouchite) é por definição a inflamação do reservatório ileal; redundância."
+ },
+ {
+  "keep": "Perfuração",
+  "merge": [
+   "Perfuração do cólon"
+  ],
+  "why": "a resposta genérica já tem alias 'perfuração colônica'; decisão do integrador"
+ }
+]

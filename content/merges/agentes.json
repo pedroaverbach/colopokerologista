@@ -1,0 +1,16 @@
+[
+  {
+    "keep": "HPV 16 e 18",
+    "merge": [
+      "HPV tipos 16 e 18"
+    ],
+    "why": "Mesmo par de genótipos de HPV; só muda a redação ('tipos'). ch19 usa um como resposta, ch18 o outro como distrator; nunca aparecem juntos na mesma questão."
+  },
+  {
+    "keep": "HPV 31 e 33",
+    "merge": [
+      "HPV tipos 31 e 33"
+    ],
+    "why": "Mesmo par de genótipos de HPV; só muda a redação ('tipos'). Ambos são apenas distratores, em questões diferentes (ch19 e ch18)."
+  }
+]

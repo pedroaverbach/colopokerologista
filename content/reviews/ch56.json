@@ -1,0 +1,72 @@
+{
+  "chapter": 56,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch56.txt (texto lido das p. 963 a 975, que cobrem todas as citações). As p. 964 e 965 de .book/pdf/ch56.pdf (páginas 2 e 3 do arquivo) foram renderizadas para conferir as Figs. 56.2 e 56.3; a Tabela 56.2 e a legenda da Fig. 56.7 foram conferidas no texto extraído, que está íntegro. Diretriz da AGA de 2022 sobre o tratamento farmacológico da SII com diarreia aberta em https://gastro.org/clinical-guidance/pharmacological-management-of-irritable-bowel-syndrome-with-diarrhea-ibs-d/ (recomendações 1, 5 e 6 lidas na página); título, ano e DOI 10.1053/j.gastro.2022.04.017 conferidos no PubMed (PMID 35738725).",
+  "items": [
+    {
+      "key": "roma_iv_limiar_subtipo_sii",
+      "verdict": "approve",
+      "note": "Confere com p. 963 ('More than 25% of bowel movements with loose stools (Bristol types 6 or 7)') e com a Fig. 56.2b, vista no PDF ('25% of BM is the threshold for classification'). Resposta numérica única; distratores fora da tolerância. A explicação sobre o subtipo misto e sobre a forma das fezes como substituto do trânsito confere com a mesma página."
+    },
+    {
+      "key": "padrao_ouro_diarreia_acidos_biliares",
+      "verdict": "approve",
+      "note": "Confere com p. 965: C4 sérico em jejum, coleta de fezes de 48 horas 'or the gold standard—the SeCHAT nuclear medicine test—limited to certain countries and academic centers'. O texto corrido grafa 'SeCHAT' (erro tipográfico do livro); a Fig. 56.3 e sua legenda, vistas no PDF, trazem 'SeHCAT', grafia usada na resposta, e o alias cobre a outra. Os distratores C4 e ácidos biliares fecais são os que o próprio livro apresenta como alternativas ao padrão-ouro; o enunciado amarra a resposta ao livro, o que afasta a discussão sobre qual teste é a referência em outros países."
+    },
+    {
+      "key": "diarreia_aquosa_colonoscopia_normal",
+      "verdict": "approve",
+      "note": "Confere com p. 965 (diarreia aquosa em pacientes mais velhos, predomínio feminino, mucosa endoscopicamente normal, biópsias necessárias) e com a Fig. 56.3 (biópsias aleatórias se houver colonoscopia). O enunciado, ao exigir mucosa normal e diagnóstico pelas biópsias do cólon, exclui os três distratores. Os aliases 'colite linfocítica' e 'colite colagenosa' são subtipos, não sinônimos, mas não tornam correta uma resposta errada."
+    },
+    {
+      "key": "fibra_mais_evidencia_sii",
+      "verdict": "approve",
+      "note": "Confere com p. 967 ('psyllium is the most evidence-supported fiber supplement in IBS'). Resposta única. A policarbofila cálcica aparece no livro entre as fibras solúveis, mas a frase citada a exclui como 'a de maior respaldo'. A explicação omite, com acerto, o adjetivo 'insoluble' que o livro aplica à metilcelulose."
+    },
+    {
+      "key": "sii_d_farmaco_sem_vesicula",
+      "verdict": "approve",
+      "note": "Mecanismo confere com p. 968 (agonista mu e kappa, antagonista delta) e o risco com p. 969 (pancreatite grave e disfunção do esfíncter de Oddi, sobretudo em pacientes sem vesícula). O livro não diz 'evitar'; isso vem da diretriz da AGA, aberta e conferida: recomendação 1, com a observação de que a eluxadolina é contraindicada em pacientes sem vesícula ou que tomam mais de 3 doses de álcool por dia. O mecanismo no enunciado torna a resposta única; alosetrona e colite isquêmica conferem com p. 969."
+    },
+    {
+      "key": "neuromodulador_sii_diarreia",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 970 (tricíclicos preferidos na SII-D, os mais eficazes para dor; efeito anticolinérgico ajuda na diarreia e na urgência; preferência pelas aminas secundárias) e na diretriz da AGA aberta (recomendação 5 a favor dos tricíclicos, recomendação 6 contra os ISRS). Corrigi só a explicação: ela atribuía também aos gabapentinoides o motivo 'retardarem menos o trânsito', que o livro dá apenas para os inibidores de serotonina e noradrenalina; para gabapentina e pregabalina o livro só informa o uso na SII-C e na SII-M.",
+      "patch": {
+        "explanation": "Os tricíclicos são os agentes mais eficazes para a dor e, em doses baixas, seu efeito anticolinérgico ajuda na diarreia e na urgência; preferem-se as aminas secundárias (nortriptilina, desipramina), mais bem toleradas. Os inibidores de serotonina e noradrenalina, que retardam menos o trânsito, e os gabapentinoides ficam para os subtipos com constipação ou misto. Os inibidores seletivos de serotonina tratam pior a dor, e a diretriz da AGA sugere não usá-los para o intestino irritável."
+      }
+    },
+    {
+      "key": "dor_retal_cronica_puborretal_doloroso",
+      "verdict": "approve",
+      "note": "Confere com p. 971 (dor retal crônica ou recorrente de pelo menos 30 minutos, dor à tração do puborretal, exclusão de doença estrutural ou sistêmica) e p. 972 (dor maior à esquerda, pior ao sentar). O achado do puborretal exclui a dor anorretal funcional inespecífica; a duração exclui a proctalgia fugaz; a coccigodínia (p. 973) exige dor à pressão do cóccix."
+    },
+    {
+      "key": "proctalgia_fugaz_duracao_maxima",
+      "verdict": "approve",
+      "note": "Confere com p. 971 ('from seconds to up to 30 minutes'). Valor exato, distratores fora da tolerância. Os demais dados da explicação (sem relação com a evacuação, sem dor entre episódios, 3 meses com início há 6 meses) conferem com o mesmo parágrafo."
+    },
+    {
+      "key": "elevador_anus_melhor_tratamento",
+      "verdict": "approve",
+      "note": "Confere com p. 972: ensaio prospectivo randomizado com 157 pacientes comparando biofeedback, estimulação eletrogalvânica e massagem digital; biofeedback superior aos outros dois. O enunciado restringe ao ensaio de três braços, o que dá resposta única; a toxina botulínica não fazia parte do ensaio e o estudo cruzado com placebo citado na explicação confere com a mesma página."
+    },
+    {
+      "key": "coccigectomia_complicacao_mais_comum",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 973 ('most common reported complication of coccygectomy is wound infection ... up to a quarter of patients'); 90% de melhora sem operação e 85% de alívio também conferem. Retirei da explicação a justificativa 'em região próxima ao ânus', que o capítulo não traz. O domínio 'diagnosticos' para complicações segue o uso dos outros lotes.",
+      "patch": {
+        "explanation": "Cerca de 90% dos pacientes com coccigodínia melhoram sem operação (repouso, almofada, anti-inflamatórios, calor ou gelo), e manipulação do cóccix, bloqueio do gânglio ímpar e biofeedback são opções intermediárias. Para os refratários, a coccigectomia alivia a dor em até 85% dos casos, mas a infecção da ferida é a complicação mais relatada, em até um quarto dos operados."
+      }
+    },
+    {
+      "key": "nervo_pudendo_raizes",
+      "verdict": "approve",
+      "note": "Confere com p. 973 ('derives from sacral roots S2, S3, and S4'); trajeto e locais de encarceramento conferem com a mesma página e com a legenda da Fig. 56.7 (p. 974). Resposta única; nenhum distrator defensável."
+    },
+    {
+      "key": "pudendo_preditor_descompressao",
+      "verdict": "approve",
+      "note": "Confere com p. 975 ('The success of surgery is predicted by a positive response to nerve infiltration. Therefore, surgery is not recommended for patient with a negative response') e com o critério 5 de Nantes (p. 973). Resposta única; neuromodulação e ablação são tratamentos alternativos (p. 974-975) e o bloqueio do gânglio ímpar é da coccigodínia (p. 973)."
+    }
+  ]
+}

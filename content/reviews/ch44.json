@@ -1,0 +1,116 @@
+{
+  "chapter": 44,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch44.txt (capítulo lido por inteiro, p. 751-762, sem a lista de referências). Tabelas 44.2 (p. 753), 44.5 e 44.7 (p. 758), 44.9 (p. 760), 44.10 e 44.11 (p. 762) conferidas em imagem das páginas 3, 8, 10 e 12 de .book/pdf/ch44.pdf (renderizadas com Ghostscript, pois o leitor de PDF da ferramenta não estava disponível). Diretriz ECCO-ESGAR-ESP-IBUS 2025 aberta em https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjaf106/8219802 e lida por trechos (recomendações 1-8 e 16-36 e respectivos textos de apoio); a leitura foi feita por extração automática da página, não pelo PDF. Respostas e aliases cotejados com content/base/entities.json e com os demais lotes para detectar colisões de catálogo.",
+  "items": [
+    {
+      "key": "colite_indeterminada_pos_colectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 752, seção IBD-Unclassified (IBD-U) and Indeterminate Colitis: antes da colectomia o rótulo é IBD-U (cerca de 10% dos adultos); depois da colectomia e do exame da peça, colite indeterminada. O enunciado amarra 'depois da colectomia', o que torna 'DII não classificada' claramente errada. Aliases curtos 'CI' e 'IC' não colidem com outra entidade de diagnosticos nos lotes existentes."
+    },
+    {
+      "key": "ileite_de_refluxo_rcu",
+      "verdict": "approve",
+      "note": "Confere com p. 752 (seção Ulcerative Colitis: inflamação até o ceco com curto segmento de íleo terminal, 'backwash ileitis'; mancha cecal como inflamação cecal não contígua em doença distal) e com a Tabela 44.1 (acometimento ileal na RCU limitado à ileíte de refluxo). Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "mei_articular_independente",
+      "verdict": "fix",
+      "note": "Resposta sustentada: na Tabela 44.2 (conferida na imagem da p. 753) a espondilite anquilosante é a única manifestação na coluna 'No association with intestinal activity'; aftas orais, eritema nodoso e episclerite estão em 'Associated'; pioderma, artropatia periférica, uveíte e CEP em 'Unclear'. Dois problemas: (1) o enunciado pede uma 'doença articular' e os três distratores não são articulares (eritema nodoso, episclerite, aftas), o que entrega a resposta a quem compra as alternativas; troquei por doenças articulares. (2) A explicação afirmava que o controle da doença intestinal, 'inclusive com cirurgia', não resolve a espondilite: isso não está no capítulo (memória); reescrevi só com o que a tabela e o texto sustentam. Ressalva para o dono: fora do livro, a artropatia periférica tipo 2 também é independente da atividade; o enunciado já está amarrado a 'segundo o livro-texto da ASCRS', em que a artropatia periférica tem associação incerta.",
+      "patch": {
+        "distractors": [
+          "Artropatia periférica",
+          "Artrite reumatoide",
+          "Artrite psoriásica"
+        ],
+        "explanation": "O acometimento articular é a manifestação extraintestinal mais frequente (até 40% dos pacientes). Na tabela do livro, a espondilite anquilosante é a única manifestação comum classificada como sem associação com a atividade intestinal. A artropatia periférica aparece ali com associação incerta, e não como independente. Artrite reumatoide e artrite psoriásica não constam entre as manifestações extraintestinais listadas."
+      }
+    },
+    {
+      "key": "calprotectina_corte",
+      "verdict": "fix",
+      "note": "Valor confere com p. 753-754: sensibilidade agrupada de 93-95%, especificidade de 90-96% e, pelo alto valor preditivo negativo, possibilidade de evitar exame invasivo com calprotectina <50 mcg/g. Dois ajustes: (1) o próprio livro diz que os pontos de corte variam na literatura (e 100 mcg/g, um dos distratores, é corte usado em outros protocolos); sem amarrar à fonte, um especialista poderia responder outro valor, por isso acrescentei 'segundo o livro-texto da ASCRS'. (2) A diretriz ECCO 2025 foi aberta: o texto de apoio da recomendação 1 cita o corte de 50 mcg/g apenas com sensibilidade e especificidade para detectar DII; não fala em valor preditivo negativo nem em dispensar exame invasivo no diagnóstico (a recomendação 1 põe a ileocolonoscopia com biópsias como primeira linha na suspeita de DII; a frase sobre evitar endoscopia com calprotectina <50 está na monitorização da RCU em remissão). Como a diretriz não confirma o que a questão afirma, removi a citação; a questão fica só com o livro.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, na investigação inicial de suspeita de doença inflamatória intestinal, abaixo de qual valor de calprotectina fecal, em mcg/g, o alto valor preditivo negativo permite considerar dispensar a investigação invasiva?",
+        "guideline": null
+      }
+    },
+    {
+      "key": "rm_pelve_crohn_perianal",
+      "verdict": "fix",
+      "note": "Confere com p. 755-756 (seção Magnetic Resonance Imaging: RM da pelve é o padrão-ouro na avaliação de Crohn perianal; sensibilidade e especificidade de 80-100% para trajetos e abscessos; especificidade modesta, 69%, para o orifício interno) e p. 755 (Ultrasound: transperineal e transanal com sensibilidade >90%, papel no seguimento pelo custo menor). O rótulo coincide com a entidade já existente ex_rm_pelve. Correção no localizador da diretriz: a recomendação 17 da ECCO 2025 trata da reavaliação da doença perianal em tratamento (exame clínico, endoscopia do reto e RM; transperineal se não houver RM); a suspeita de doença perianal é a recomendação 22 (exame clínico e endoscópico mais RM pélvica ou ultrassom transretal; transperineal como alternativa). Atenção: a diretriz não usa a expressão 'padrão-ouro' e põe o ultrassom transretal ao lado da RM; ela reforça a RM como exame de escolha e o transperineal como alternativa, mas a qualificação 'padrão-ouro' vem só do livro. O distrator 'Ultrassom transperineal' continua não defensável.",
+      "patch": {
+        "guideline": {
+          "key": "ecco_diagnostico_monitorizacao_2025",
+          "locator": "recomendação 22 (suspeita de doença perianal); recomendação 17 (reavaliação)"
+        }
+      }
+    },
+    {
+      "key": "endoscopia_colite_aguda_grave",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 756 (seção Endoscopy: na colite aguda grave, pela extensão da inflamação e pelo risco de perfuração, a retossigmoidoscopia flexível com biópsias basta para diagnosticar e excluir outras causas; endoscopia alta só com sintomas altos; cápsula para suspeita de Crohn isolado de delgado). Enunciado com resposta única. Problema de catálogo: já existem em 'exames' a entidade-base 'Retossigmoidoscopia' (que detém o alias 'retossigmoidoscopia' e, pelo lote 42, 'retossigmoidoscopia flexível' e 'sigmoidoscopia') e a entidade 'Retossigmoidoscopia flexível' (distrator nos lotes 4, 24 e 28). Com a resposta 'Retossigmoidoscopia flexível com biópsias' como terceira entidade, o jogador que escolhesse 'Retossigmoidoscopia flexível' no combobox erraria uma resposta correta, e os aliases 'retossigmoidoscopia' e 'retossigmoidoscopia flexível' seriam ignorados na integração por já terem dono. Troquei a resposta pela forma canônica curta já existente e ajustei os aliases. Pendência para o dono: decidir se 'Retossigmoidoscopia' (genérica) e 'Retossigmoidoscopia flexível' devem ser entidades distintas no catálogo; enquanto forem, quem digitar só 'retossigmoidoscopia' cai na entidade genérica e erra esta carta.",
+      "patch": {
+        "answer": "Retossigmoidoscopia flexível",
+        "aliases": [
+          "retossigmoidoscopia flexível com biópsias",
+          "sigmoidoscopia flexível",
+          "sigmoidoscopia flexível com biópsias",
+          "flexible sigmoidoscopy"
+        ]
+      }
+    },
+    {
+      "key": "nudt15_tiopurina",
+      "verdict": "approve",
+      "note": "Confere com p. 757, seção Genetic Studies: mais de 240 loci; teste genético restrito a suspeita de doença monogênica (ex.: receptor de IL-10), início muito precoce (<5 anos), jovens com doença agressiva/refratária e mutações de TPMT e NUDT15 ao iniciar tiopurina. Resposta única, pois o enunciado já cita o TPMT. Observação menor: a frase sobre DPYD e fluoropirimidinas não está no capítulo (é conhecimento externo, correto, usado só para descartar o distrator)."
+    },
+    {
+      "key": "montreal_b3_penetrante",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 44.5 (imagem da p. 758): B1 não estenosante/não penetrante, B2 estenosante, B3 penetrante, 'p' modificador perianal que pode ser acrescentado a B1-B3; L3 ileocólon. Fístula ileossigmoidiana sem doença perianal é B3, sem ambiguidade."
+    },
+    {
+      "key": "mayo_endoscopico_2",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 44.7 (imagem da p. 758): 0 normal ou inativa; 1 eritema, padrão vascular diminuído, friabilidade leve; 2 eritema acentuado, padrão vascular ausente, friabilidade, erosões; 3 ulcerações, sangramento espontâneo. O texto da p. 758 confirma que o subescore mede só o segmento mais inflamado. O enunciado usa os descritores da tabela, o que é inevitável em questão de classificação."
+    },
+    {
+      "key": "rutgeerts_i2_recidiva",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 44.9 e sua nota de rodapé (imagem da p. 760): i2 ou mais é classificado como recidiva endoscópica; i1 = até 5 úlceras aftosas; i2 = mais de 5 úlceras aftosas com mucosa normal entre elas ou lesões maiores restritas à anastomose; i4 = inflamação difusa com úlceras grandes, nódulos e/ou estenose. Associação com recidiva sintomática no texto da p. 760. Diretriz ECCO 2025 aberta: no texto de apoio da recomendação 18 (seção 4.5, seguimento pós-operatório) a recidiva endoscópica é definida como Rutgeerts ≥i2."
+    },
+    {
+      "key": "cdai_remissao",
+      "verdict": "approve",
+      "note": "Confere com p. 760, seção Activity Scores: CDAI usado em ensaios clínicos, <150 compatível com remissão, fora da rotina pela complexidade do cálculo. Distratores (70, 220, 450) fora da tolerância e não defensáveis."
+    },
+    {
+      "key": "harvey_bradshaw_indice",
+      "verdict": "approve",
+      "note": "Confere com p. 760 (índice simplificado, altamente correlacionado com o CDAI, mais usado na clínica) e com a Tabela 44.10 (imagem da p. 762): bem-estar geral, dor abdominal, número de evacuações líquidas por dia, massa abdominal e 1 ponto por complicação (artralgia, uveíte, eritema nodoso, aftas, pioderma gangrenoso, fissura anal, fístula nova, abscesso). Resposta única. Observação menor: 'dispensa diário e exames' não está no capítulo, que diz apenas que o índice é mais fácil de aplicar."
+    },
+    {
+      "key": "vigilancia_inicio_8_anos",
+      "verdict": "approve",
+      "note": "Confere com p. 760-761, seção Surveillance Endoscopy in IBD: vigilância para toda RCU e Crohn colônico (exceto proctite isolada), início 8 anos após o começo dos sintomas, ou ao diagnóstico se houver CEP; de preferência em remissão. Diretriz ECCO 2025 aberta: a recomendação 28 indica colonoscopia de rastreamento 8 anos após o início dos primeiros sintomas."
+    },
+    {
+      "key": "vigilancia_cep_intervalo",
+      "verdict": "approve",
+      "note": "Confere com p. 761: alto risco (CEP, história familiar de câncer colorretal, estenose ou displasia) com colonoscopia anual; risco intermediário em 1-3 anos; baixo risco a cada 3-5 anos; e p. 760: com CEP a vigilância começa ao diagnóstico. Diretriz ECCO 2025 aberta: a recomendação 30 indica colonoscopia anual nos pacientes com CEP, independentemente de atividade, extensão e duração."
+    },
+    {
+      "key": "dalm_termo_abandonado",
+      "verdict": "fix",
+      "note": "Confere com p. 761 (o termo DALM deixou de ser empregado com o SCENIC; lesões descritas por visibilidade, morfologia, borda e ulceração) e com a Tabela 44.11 (imagem da p. 762: displasia visível/invisível; polipoide = protrusão >2,5 mm; não polipoide; borda nítida/indistinta; ulcerada). Diretriz ECCO 2025 aberta: o texto de apoio da seção 5.4 (rastreamento do câncer colorretal) registra que a terminologia DALM foi abandonada pelo SCENIC. Problema: o enunciado pede um termo 'expresso por uma sigla' e nenhum dos três distratores é sigla, de modo que as alternativas entregam a resposta. Tirar 'sigla' do enunciado não serve, porque o SCENIC também abandonou 'adenoma-like' (fora do livro) e a resposta deixaria de ser única; por isso troquei os distratores por siglas de outras lesões colorretais e ajustei a última frase da explicação. As siglas novas não vêm do capítulo; o dono pode preferir outras.",
+      "patch": {
+        "distractors": [
+          "LST",
+          "SSL",
+          "ACF"
+        ],
+        "explanation": "O SCENIC abandonou o termo DALM (lesão ou massa associada à displasia). A displasia passa a ser visível (em biópsia dirigida de lesão vista) ou invisível (em biópsia aleatória), e a lesão visível é polipoide (protrusão de mais de 2,5 mm) ou não polipoide, com borda nítida ou indistinta e com ou sem ulceração. LST (lesão de crescimento lateral), SSL (lesão serrilhada séssil) e ACF (focos de criptas aberrantes) são siglas de outras lesões colorretais, alheias a essa mudança de nomenclatura."
+      }
+    }
+  ]
+}

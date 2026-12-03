@@ -1,0 +1,77 @@
+{
+  "chapter": 15,
+  "method": "Capítulo lido por inteiro (p. 281-289, sem as referências) em .book/chapters/ch15.txt e cada questão conferida contra as páginas citadas. A Tabela 15.1 (p. 282, página 2 de .book/pdf/ch15.pdf) foi renderizada em imagem e conferida linha a linha. As demais respostas estão em texto corrido; as figuras citadas (15.3, 15.8) não foram abertas porque as questões dependem só do texto e das legendas. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "frv_simples_diametro",
+      "verdict": "approve",
+      "note": "Confere com p. 281: fístula simples é baixa, de pequeno diâmetro (<2,5 cm), por lesão obstétrica ou infecção. Valor exato, distratores fora da tolerância."
+    },
+    {
+      "key": "frv_actinica_complexa",
+      "verdict": "approve",
+      "note": "Confere com p. 281: radiação, câncer ou complicação de cirurgia pélvica tornam a fístula complexa mesmo sendo baixa e pequena. Resposta única; 'alta' e 'média' pertencem ao outro sistema e não cabem num trajeto baixo. Ressalva: o enunciado nomeia as duas categorias, de modo que sem alternativas a questão vira escolha binária; é fácil para 'medium'."
+    },
+    {
+      "key": "frv_teste_tampao",
+      "verdict": "approve",
+      "note": "Confere com p. 284: tampão ou gaze na vagina por várias horas e inspeção de resíduo fecal; variante com iodopovidona diluída instilada no reto. Enunciado descreve o teste sem nomeá-lo; distratores são exames de outra natureza."
+    },
+    {
+      "key": "frv_imagem_preferida",
+      "verdict": "approve",
+      "note": "Confere com p. 284: imagem de uso seletivo para definir trajeto, número de trajetos e coleções não drenadas, com a ressonância como modalidade preferida; a p. 283 repete a preferência no Crohn. As frases da explicação sobre tomografia, ultrassonografia e vaginografia também conferem."
+    },
+    {
+      "key": "frv_imagem_esfincter",
+      "verdict": "approve",
+      "note": "Confere com p. 284: ultrassonografia endoluminal tem papel sobretudo no exame do esfíncter, limitada pela leitura e pela visão restrita do entorno. O livro diz 'endoluminal'; a forma canônica 'endoanal' com 'endorretal' e 'endoluminal' nos aliases cobre a variação, e a legenda da Fig. 15.2 (p. 285) usa 'endoanal ultrasound'. Ressalva: o enunciado acompanha de perto a ordem da frase do livro, mas é texto próprio."
+    },
+    {
+      "key": "frv_infliximabe_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 282-283: subanálise do ACCENT II, 16 de 25 (64%) responderam à indução; na semana 52, 45% contra 43% de fechamento; duração média do fechamento 45 contra 25 semanas; 'infliximab alone may be sufficient'. A menção ao estudo torna a resposta única (sem ela, adalimumabe seria defensável). A página citada é 283; a frase sobre bastar sozinho está na 282, sem prejuízo."
+    },
+    {
+      "key": "frv_anastomotica_passo_inicial",
+      "verdict": "approve",
+      "note": "Confere com p. 284: derivação fecal é geralmente recomendada como passo inicial na fístula anastomótico-vaginal; 6 de 16 fecharam só com a derivação em 6 meses; as persistentes receberam nova anastomose, retalho endorretal ou interposição. A Tabela 15.1 (p. 282) lista derivação em primeiro lugar para a fístula iatrogênica distal. 'Nova anastomose' aparece na tabela como opção, mas o enunciado pede a conduta inicial, o que a afasta."
+    },
+    {
+      "key": "frv_episioproctotomia",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 285 (via perineal preferida com lesão esfincteriana, períneo deficiente ou introito alargado; episioproctotomia como abordagem preferida dos autores, criando defeito semelhante a laceração de quarto grau) e na p. 286 (reparo por planos com sobreposição do esfíncter). A Tabela 15.1 confirma episioproctotomia para lesão obstétrica com lesão do esfíncter; ela também lista o reparo perineal transverso, que não está entre os distratores e é afastado pela descrição do enunciado. Correção só de citação: o locator invoca a Tabela 15.1, que fica na p. 282, fora do intervalo citado; ampliei 'pages'.",
+      "patch": {
+        "pages": "282-286"
+      }
+    },
+    {
+      "key": "frv_manga_retal",
+      "verdict": "approve",
+      "note": "Confere com p. 286: indicado quando o reto distal está doente e o proximal é normal (Crohn, radiação, cirurgia prévia); mucosectomia a partir da linha pectínea, mobilização de 90-100% do reto, sutura do reto sadio à nova linha pectínea. Ressalva: o livro diz que a alternativa seria 'total proctocolectomy' ou derivação permanente; o lote escreveu 'proctectomia'. É a leitura clinicamente coerente (a Tabela 15.1 lista proctectomia no Crohn) e não altera a resposta, mas não é a palavra do livro."
+    },
+    {
+      "key": "martius_musculo",
+      "verdict": "approve",
+      "note": "Confere com p. 287: o retalho de Martius é colhido do lábio e inclui gordura e músculo bulbocavernoso; indicado em reparos complicados (falha prévia, Crohn, radiação). A p. 283 também o chama de retalho bulbocavernoso. 'Bulboesponjoso' nos aliases é o sinônimo anatômico atual."
+    },
+    {
+      "key": "martius_pediculo",
+      "verdict": "approve",
+      "note": "Confere com p. 287: pedículo posterolateral originado de ramo da artéria pudenda interna. A pudenda externa irriga o retalho pela face anterior, mas o enunciado especifica o pedículo posterolateral, o que a torna indefensável. Ressalva: quem pensar no ramo intermediário pode responder 'artéria perineal'; o livro só nomeia a pudenda interna, que é a resposta esperada."
+    },
+    {
+      "key": "frv_alta_omento",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 289: fístula alta com tecido sadio, dissecção anterior entre reto e vagina, excisão do trajeto e interposição de omento com resultados satisfatórios. O enunciado dizia 'na técnica descrita' sem dizer onde; como o retalho de reto abdominal (distrator) existe na prática da via abdominal, amarrei a pergunta ao livro-texto para garantir resposta única.",
+      "patch": {
+        "stem": "Em fístula retovaginal alta com tecidos locais saudáveis, tratada por via abdominal com dissecção entre reto e vagina e excisão do trajeto, sem ressecção do reto, qual tecido o livro-texto da ASCRS descreve como interposto entre os dois órgãos, com resultados satisfatórios?"
+      }
+    },
+    {
+      "key": "frv_turnbull_cutait",
+      "verdict": "approve",
+      "note": "Confere com p. 289: anastomose imediata quando o reto distal é normal; Turnbull-Cutait (anastomose coloanal retardada) reservada para outros trajetos fistulosos ou orifício interno próximo à linha de sutura; exteriorização envolta em gaze por 5-7 dias, amputação e fixação à nova linha pectínea. O livro escreve 'amputation of the prolapsed rectum' para o segmento exteriorizado; a explicação diz corretamente cólon. Distratores abandonam a reconstrução ou são a própria alternativa excluída pelo enunciado."
+    }
+  ]
+}

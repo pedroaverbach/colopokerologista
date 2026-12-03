@@ -1,0 +1,332 @@
+{
+  "chapter": 3,
+  "guidelines": [
+    {
+      "key": "ascrs_incontinencia_fecal_2023",
+      "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Fecal Incontinence",
+      "organization": "ASCRS",
+      "year": 2023,
+      "url": "https://docred-strapi-cms-prod.s3.sa-east-1.amazonaws.com/guia_medica_incontinencia_fecal_c8854612af.pdf",
+      "doi": "10.1097/DCR.0000000000002776"
+    }
+  ],
+  "questions": [
+    {
+      "key": "valvula_houston_reflexao",
+      "concept": "Válvulas de Houston e reflexão peritoneal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual das três pregas retais (válvulas de Houston) é a mais constante em presença e posição e serve de referência endoscópica para o nível da reflexão peritoneal anterior?",
+      "domain": "anatomia",
+      "answer": "Válvula de Houston média",
+      "aliases": [
+        "válvula média de Houston",
+        "válvula retal média",
+        "prega retal média",
+        "prega transversa média do reto",
+        "segunda válvula de Houston",
+        "válvula de Kohlrausch",
+        "prega de Kohlrausch",
+        "middle valve of Houston",
+        "middle rectal valve"
+      ],
+      "distractors": [
+        "Válvula de Houston superior",
+        "Válvula de Houston inferior",
+        "Anel anorretal"
+      ],
+      "explanation": "A válvula média corresponde à reflexão peritoneal anterior e é a mais constante das três, tanto na localização quanto na presença. As válvulas superior e inferior são mais variáveis; nenhuma delas contém todas as camadas da parede nem tem função específica reconhecida. O anel anorretal marca o limite superior do canal anal cirúrgico, bem abaixo da reflexão.",
+      "pages": "41-42",
+      "locator": "seção Anatomy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "nervos_erigentes_plexo_pelvico",
+      "concept": "Inervação autonômica do reto e do assoalho pélvico",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "As fibras simpáticas de L1 a L3 descem pelo plexo pré-aórtico e pelo plexo hipogástrico. Para formar o plexo pélvico, elas se unem a fibras parassimpáticas originadas de S2, S3 e S4. Como se chamam esses nervos parassimpáticos?",
+      "domain": "anatomia",
+      "answer": "Nervos esplâncnicos pélvicos",
+      "aliases": [
+        "nervos erigentes",
+        "nervi erigentes",
+        "nervos pélvicos parassimpáticos",
+        "esplâncnicos pélvicos",
+        "pelvic splanchnic nerves"
+      ],
+      "distractors": [
+        "Nervos hipogástricos",
+        "Nervos esplâncnicos sacrais",
+        "Nervo pudendo"
+      ],
+      "explanation": "Os nervos erigentes (esplâncnicos pélvicos) levam o parassimpático de S2 a S4 e se juntam às fibras simpáticas vindas do plexo hipogástrico para formar o plexo pélvico. Os nervos hipogástricos e os esplâncnicos sacrais são simpáticos; o pudendo é somático e inerva o esfíncter anal externo.",
+      "pages": "43",
+      "locator": "seção Innervation of the Anus and Pelvic Floor; Fig. 3.2",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tonus_repouso_principal",
+      "concept": "Componentes da pressão anal de repouso",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual estrutura responde isoladamente pela maior parcela (cerca de 50 a 70%) da pressão de repouso do canal anal?",
+      "domain": "anatomia",
+      "answer": "Esfíncter anal interno",
+      "aliases": [
+        "EAI",
+        "esfíncter interno do ânus",
+        "esfíncter interno",
+        "internal anal sphincter",
+        "IAS"
+      ],
+      "distractors": [
+        "Esfíncter anal externo",
+        "Músculo puborretal",
+        "Coxins hemorroidários"
+      ],
+      "explanation": "O esfíncter anal interno, músculo liso em contração tônica de origem predominantemente miogênica, gera 50 a 70% do tônus de repouso. Os coxins hemorroidários acrescentam cerca de 15%, vedando o canal. O esfíncter externo participa pouco do repouso: seu papel principal é a contração voluntária ou reflexa diante da ameaça de perda.",
+      "pages": "44",
+      "locator": "seção Internal and External Anal Sphincters",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "lesao_eae_tipo_incontinencia",
+      "concept": "Correlação entre esfíncter lesado e tipo de incontinência",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "A lesão do esfíncter anal interno costuma causar perda passiva de fezes, sem que o paciente perceba. Já a lesão isolada do esfíncter anal externo associa-se classicamente a qual padrão clínico de incontinência fecal?",
+      "domain": "achados",
+      "answer": "Incontinência de urgência",
+      "aliases": [
+        "incontinência fecal de urgência",
+        "urge-incontinência",
+        "urgeincontinência",
+        "urgência fecal",
+        "urge incontinence",
+        "urge fecal incontinence"
+      ],
+      "distractors": [
+        "Incontinência passiva",
+        "Incontinência por transbordamento",
+        "Escape pós-evacuatório"
+      ],
+      "explanation": "O esfíncter externo é o responsável pela contração voluntária que adia a evacuação quando a pressão retal sobe; se está lesado, o paciente sente o desejo mas não consegue segurar, isto é, incontinência de urgência. A perda passiva é a marca da lesão do esfíncter interno, que mantém o tônus de repouso.",
+      "pages": "44",
+      "locator": "seção Internal and External Anal Sphincters",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "reflexo_ausente_hirschsprung",
+      "concept": "Reflexos anorretais na manometria",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na manometria anorretal, a insuflação de um balão no reto distal normalmente provoca relaxamento transitório do esfíncter anal interno. Qual é o nome desse reflexo, caracteristicamente ausente na doença de Hirschsprung?",
+      "domain": "termos",
+      "answer": "Reflexo inibitório retoanal",
+      "aliases": [
+        "RIRA",
+        "reflexo inibitório reto-anal",
+        "reflexo retoanal inibitório",
+        "reflexo reto-esfincteriano",
+        "reflexo retoesfincteriano inibitório",
+        "rectoanal inhibitory reflex",
+        "RAIR"
+      ],
+      "distractors": [
+        "Reflexo bulbocavernoso",
+        "Reflexo cutâneo-anal",
+        "Reflexo anal da tosse"
+      ],
+      "explanation": "O reflexo inibitório retoanal é intramural: a distensão do reto relaxa a parte alta do esfíncter interno e permite a amostragem do conteúdo pelo canal anal superior. Falta na doença de Hirschsprung, por ausência dos gânglios mioentéricos, e pode estar ausente após proctectomia. Os outros três reflexos consistem em contração do esfíncter externo, não em relaxamento do interno.",
+      "pages": "43-45",
+      "locator": "seções Anorectal Reflexes e Anal Manometry",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "angulo_anorretal_repouso",
+      "concept": "Ângulo anorretal",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Em repouso, a tração do puborretal sobre a junção anorretal forma um ângulo entre o reto e o canal anal, medido na defecografia. Qual é o valor normal aproximado desse ângulo em repouso, em graus?",
+      "value": 95,
+      "tolerance": 5,
+      "unit": "graus",
+      "distractorValues": [
+        45,
+        125,
+        150
+      ],
+      "explanation": "Em repouso o puborretal mantém o ângulo anorretal entre 90 e 100 graus, o que é considerado decisivo para a continência (teoria da válvula em aba). Na evacuação o músculo relaxa e se alonga, e o ângulo se retifica, ficando mais obtuso.",
+      "pages": "45",
+      "locator": "seção Puborectalis and the Pelvic Floor",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "encurtamento_canal_defecacao",
+      "concept": "Mecânica da defecação normal",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Durante a defecação, o puborretal relaxa e retifica o ângulo anorretal, e o assoalho pélvico desce. A contração de qual músculo do complexo esfincteriano é responsável pelo encurtamento do canal anal nesse momento?",
+      "domain": "anatomia",
+      "answer": "Músculo longitudinal conjunto",
+      "aliases": [
+        "músculo longitudinal conjunto do ânus",
+        "músculo longitudinal do canal anal",
+        "músculo longitudinal anal",
+        "longitudinal conjunto",
+        "conjoined longitudinal muscle",
+        "CLM"
+      ],
+      "distractors": [
+        "Esfíncter anal externo",
+        "Músculo puborretal",
+        "Músculo pubococcígeo"
+      ],
+      "explanation": "O músculo longitudinal conjunto, situado entre os esfíncteres interno e externo, contrai-se na evacuação e encurta o canal anal; além disso, funciona como arcabouço de todo o complexo esfincteriano. O puborretal e o esfíncter externo relaxam nessa fase, em vez de contrair.",
+      "pages": "42-45",
+      "locator": "seções Anatomy e Normal Defecation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "latencia_pudendo_valor_normal",
+      "concept": "Latência motora terminal do nervo pudendo",
+      "difficulty": "hard",
+      "type": "number",
+      "stem": "O teste de latência motora terminal do nervo pudendo mede o tempo entre a estimulação do nervo e a contração do esfíncter anal externo. Qual é o valor normal aproximado dessa latência, em milissegundos?",
+      "value": 2,
+      "tolerance": 0.2,
+      "unit": "ms",
+      "distractorValues": [
+        0.5,
+        4,
+        8
+      ],
+      "explanation": "A latência normal é de cerca de 2 ± 0,2 ms. Valores prolongados indicam neuropatia do pudendo e aparecem na incontinência fecal idiopática, no prolapso retal e em lesões esfincterianas, mas o exame depende do operador e tem sensibilidade e especificidade baixas.",
+      "pages": "45",
+      "locator": "seção Pudendal Nerve Terminal Motor Latency",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "teste_nao_rotina_incontinencia",
+      "concept": "Testes fisiológicos na avaliação da incontinência fecal",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "Qual exame da investigação da incontinência fecal, tradicionalmente pedido para predizer o resultado da esfincteroplastia, deixou de ser recomendado de rotina pela diretriz da ASCRS de 2023, por não ter utilidade clínica demonstrada?",
+      "domain": "exames",
+      "answer": "Latência motora terminal do nervo pudendo",
+      "aliases": [
+        "PNTML",
+        "latência do nervo pudendo",
+        "latência motora do pudendo",
+        "tempo de latência do nervo pudendo",
+        "estudo de condução do nervo pudendo",
+        "pudendal nerve terminal motor latency"
+      ],
+      "distractors": [
+        "Manometria anorretal",
+        "Ultrassonografia endoanal",
+        "Defecografia"
+      ],
+      "explanation": "A diretriz da ASCRS de 2023 não recomenda de rotina a latência motora terminal do nervo pudendo: a presença ou ausência de neuropatia não prediz de modo confiável o resultado da esfincteroplastia nem da neuromodulação sacral. A manometria e os demais testes de fisiologia anorretal podem ser considerados para definir os elementos da disfunção, e a ultrassonografia endoanal é útil quando se planeja reparo esfincteriano. O próprio livro já reconhece que o exame é operador-dependente e pouco sensível e específico.",
+      "pages": "45-47",
+      "locator": "seções Pudendal Nerve Terminal Motor Latency e Fecal Incontinence",
+      "guideline": {
+        "key": "ascrs_incontinencia_fecal_2023",
+        "locator": "recomendação 6 (Tabela 1): Pudendal Nerve Terminal Motor Latency Testing Is Not Routinely Recommended (forte, evidência muito baixa)"
+      },
+      "divergence": "O livro (p. 47) apresenta os déficits motores e sensitivos da incontinência idiopática como justificativa para a manometria e para a latência motora terminal do nervo pudendo na avaliação da incontinência. A diretriz da ASCRS de 2023 afirma que a latência do pudendo não é mais recomendada de rotina (recomendação forte, evidência de certeza muito baixa), por falta de utilidade clínica."
+    },
+    {
+      "key": "balao_volumes_reduzidos",
+      "concept": "Teste de sensibilidade retal por insuflação de balão",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com proctite queixa-se de urgência e aumento da frequência evacuatória. Na insuflação de balão retal, a primeira sensação, o desejo de evacuar e o volume máximo tolerável ocorrem todos com volumes menores que os normais. Como se denomina esse achado?",
+      "domain": "achados",
+      "answer": "Hipersensibilidade retal",
+      "aliases": [
+        "hipersensibilidade do reto",
+        "reto hipersensível",
+        "hipersensibilidade visceral retal",
+        "limiar sensitivo retal reduzido",
+        "rectal hypersensitivity"
+      ],
+      "distractors": [
+        "Hipossensibilidade retal",
+        "Ausência do reflexo inibitório retoanal",
+        "Hipotonia esfincteriana de repouso"
+      ],
+      "explanation": "Limiares sensitivos reduzidos nos três parâmetros do teste (primeira sensação, desejo evacuatório e volume máximo tolerável), com urgência e frequência, definem a hipersensibilidade retal, comum na doença inflamatória intestinal, na proctite e nos distúrbios funcionais. Na hipossensibilidade ocorre o inverso: os três limiares aparecem em volumes maiores, como nas neuropatias e nos reservatórios retais alterados.",
+      "pages": "46",
+      "locator": "seção Balloon Insufflation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "puborretal_atividade_esforco",
+      "concept": "Fisiopatologia da evacuação obstruída",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente com evacuação obstruída, sem retocele, intussuscepção ou estenose, gera pressão retal adequada ao esforço. A eletromiografia mostra que, durante o esforço evacuatório e a manobra de Valsalva, a atividade do puborretal aumenta em vez de cessar. Qual é o diagnóstico?",
+      "domain": "diagnosticos",
+      "answer": "Dissinergia do assoalho pélvico",
+      "aliases": [
+        "anismo",
+        "anismus",
+        "contração paradoxal do puborretal",
+        "defecação dissinérgica",
+        "evacuação dissinérgica",
+        "dissinergia pélvica",
+        "síndrome do puborretal não relaxante",
+        "síndrome do assoalho pélvico espástico",
+        "dyssynergic defecation"
+      ],
+      "distractors": [
+        "Inércia colônica",
+        "Síndrome do elevador do ânus",
+        "Propulsão retal inadequada"
+      ],
+      "explanation": "O aumento paradoxal da contração do puborretal (e/ou do esfíncter externo) durante o esforço, com pressão retal adequada, caracteriza o anismo, ou evacuação dissinérgica. Na propulsão inadequada o problema é a pressão retal baixa ao esforço, o que o enunciado exclui. A síndrome do elevador é um quadro de dor, não de obstrução da saída.",
+      "pages": "47",
+      "locator": "seção Disorders of Defecation",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "dor_tracao_puborretal",
+      "concept": "Síndromes funcionais de dor anorretal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com dor retal crônica e recorrente, em episódios que duram horas, sem fissura, trombose hemorroidária, abscesso ou tumor. Ao toque retal, a tração posterior do puborretal reproduz a dor. Qual é o diagnóstico?",
+      "domain": "diagnosticos",
+      "answer": "Síndrome do elevador do ânus",
+      "aliases": [
+        "síndrome do elevador",
+        "síndrome do levantador do ânus",
+        "síndrome do músculo elevador do ânus",
+        "espasmo do elevador do ânus",
+        "levator ani syndrome",
+        "levator syndrome"
+      ],
+      "distractors": [
+        "Proctalgia fugaz",
+        "Coccigodínia",
+        "Neuralgia do pudendo"
+      ],
+      "explanation": "Entre as dores anorretais funcionais, a proctalgia crônica com dor reproduzida à tração posterior do puborretal no toque retal recebe o nome de síndrome do elevador do ânus. A proctalgia fugaz cursa com episódios breves, de minutos, e resolução completa entre eles. Esses quadros associam-se mais a distúrbios psicológicos, como ansiedade e estresse pós-traumático, do que a cirurgia anorretal prévia.",
+      "pages": "48",
+      "locator": "seção Anorectal Pain",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

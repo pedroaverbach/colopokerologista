@@ -1,0 +1,107 @@
+{
+  "chapter": 29,
+  "method": "Revisão independente, feita por quem não escreveu o lote: pp. 509-523 de .book/chapters/ch29.txt lidas por inteiro (sem a lista de referências) e cada questão conferida contra a página citada e as páginas vizinhas usadas na explicação. Nenhuma resposta depende de tabela; a Fig. 29.2 (p. 512) foi conferida em imagem da página 4 de .book/pdf/ch29.pdf (renderizada com Ghostscript, porque a leitura direta do PDF falhou). Respostas, aliases e distratores comparados com content/base/entities.json e com as respostas de outros lotes para detectar colisão de catálogo. Rótulos do domínio fechado tnm_t conferidos. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão: nada aqui foi validado contra diretriz vigente.",
+  "items": [
+    {
+      "key": "margem_circunferencial_positiva_mm",
+      "verdict": "approve",
+      "note": "Confere com p. 510: margem circunferencial <1 mm é considerada positiva (recidiva local >50% contra 17% com margem maior). A marcação com tinta da face radial não peritonizada, de preferência pelo cirurgião, está nos Key Concepts (p. 509) e na p. 515. O enunciado usa 'menor que', como o livro; valor exato, distratores 2, 5 e 10 fora. Outros capítulos têm carta sobre o mesmo limiar de 1 mm (margem prevista na ressonância), mas o contexto aqui é a patologia da peça."
+    },
+    {
+      "key": "fascia_anterior_reto_medio",
+      "verdict": "approve",
+      "note": "Confere com p. 511 (no terço médio, septo fino que separa o reto da próstata/vesículas seminais e do plexo autonômico; ficar posterior a ela protege os nervos periprostáticos ou perivaginais) e com a p. 514 (nervos adjacentes à fáscia de Denonvilliers). Fig. 29.2 vista em imagem: 'Fascia of Denonvilliers' entre o reto e a vesícula seminal. Resposta única; distratores posteriores ou retroperitoneais, não defensáveis. A resposta é a entidade já existente no catálogo. Cartas com a mesma resposta existem nos capítulos 1, 14 e 36."
+    },
+    {
+      "key": "fascia_posterior_s4",
+      "verdict": "approve",
+      "note": "Confere com p. 511 (em S4 a fáscia pré-sacral e a fáscia própria se unem e se espessam na fáscia de Waldeyer, que precisa ser dividida para mobilizar o reto até os elevadores) e com a p. 514 (o tecido areolar se condensa na fáscia de Waldeyer, dividida até os elevadores). O ligamento anococcígeo no tempo perineal está na p. 520. No catálogo a forma canônica é 'Fáscia retossacral', com 'fáscia de Waldeyer' como alias, e a resposta se resolve nessa entidade. O enunciado descreve a união das duas fáscias em S4, o que exclui 'fáscia pré-sacral' como resposta alternativa. Distratores não defensáveis."
+    },
+    {
+      "key": "nervos_parassimpaticos_erecao",
+      "verdict": "fix",
+      "note": "Resposta sustentada pela p. 511: o parassimpático vem dos nervos esplâncnicos pélvicos (nervi erigentes), que se juntam aos hipogástricos para formar o plexo hipogástrico inferior; lesão parassimpática = perda da ereção, lesão simpática = ejaculação retrógrada. Enunciado com resposta única e distratores errados. Correção só nos aliases: retirei 'nervos autonômicos pélvicos'. O livro usa a expressão como sinônimo, mas ela é genérica, abrange também os nervos hipogástricos e o plexo (um distrator e o plexo citado no enunciado) e aceitaria uma resposta que não distingue simpático de parassimpático. Cartas muito parecidas existem nos capítulos 3, 8 e 64.",
+      "patch": {
+        "aliases": ["nervos erigentes", "nervi erigentes", "pelvic splanchnic nerves", "esplâncnicos pélvicos"]
+      }
+    },
+    {
+      "key": "divisao_plexo_hipogastrico_superior",
+      "verdict": "fix",
+      "note": "Resposta sustentada pela p. 511 (no nível do promontório sacral o plexo se divide nos nervos hipogástricos direito e esquerdo) e pela p. 513 (entrada no plano areolar no promontório, nervos afastados para trás). Problema de unicidade: o enunciado diz que o plexo 'desce sobre a face anterior da aorta e se divide' e pede 'referência anatômica'; sem alternativas, 'bifurcação da aorta' é resposta que um especialista pode dar e que o próprio livro menciona na mesma frase como destino do trajeto. Restringi a 'referência óssea', como fazem as cartas equivalentes dos capítulos 63 e 64, e troquei o distrator não ósseo (origem da mesentérica inferior) por um ósseo, para que os distratores continuem do mesmo tipo da resposta. O jogo fica com três cartas quase idênticas (capítulos 29, 63 e 64): o dono pode querer manter só uma.",
+      "patch": {
+        "stem": "O plexo hipogástrico superior desce sobre a face anterior da aorta e se divide em dois nervos distintos, os nervos hipogástricos direito e esquerdo, que devem ser identificados logo no início da dissecção pélvica. No nível de qual referência óssea ocorre essa divisão?",
+        "distractors": ["Quarta vértebra lombar", "Quarta vértebra sacral", "Ponta do cóccix"],
+        "explanation": "O plexo hipogástrico superior segue caudalmente desde a altura da artéria mesentérica inferior e, no promontório sacral, separa-se nos nervos hipogástricos direito e esquerdo, que correm pela parede pélvica. É justamente no promontório que se entra no plano areolar entre a fáscia pré-sacral e a fáscia própria, afastando esses nervos para trás. S4 é o nível da fáscia de Waldeyer, não da divisão do plexo, e a ponta do cóccix é o limite posterior da dissecção."
+      }
+    },
+    {
+      "key": "margem_mesorretal_distal_reto_alto",
+      "verdict": "approve",
+      "note": "Confere com p. 514: no câncer do reto proximal não há benefício oncológico em retirar mesorreto além de 5 cm distal ao tumor (excisão mesorretal específica para o tumor); preservar o reto distal dá melhor função e menos fístula; secção perpendicular ao eixo, sem 'coning in'. Valor exato, resposta única, distratores 1, 2 e 10 fora."
+    },
+    {
+      "key": "irrigacao_conduto_ligadura_alta_ami",
+      "verdict": "fix",
+      "note": "Conteúdo sustentado pela p. 513: com a mesentérica inferior ligada na aorta, o conduto depende só do ramo esquerdo da cólica média, a preservar na mobilização do ângulo esplênico e na ligadura da veia mesentérica inferior; sem diferença oncológica entre as técnicas. Dois problemas. (1) Sem alternativas, 'Que vaso é esse?' admite 'artéria marginal de Drummond' (arcada marginal), que é entidade do catálogo e é por onde esse sangue chega ao conduto: resposta defensável para um especialista. (2) O alias 'artéria cólica média' é o rótulo de outra entidade já existente (an_colica_media); a montagem ignoraria o alias e quem escolhesse 'Artéria cólica média' erraria a carta. Correção: o enunciado passa a dizer que se trata do ramo esquerdo de uma artéria cólica e pergunta qual; a resposta passa a ser a entidade existente 'Artéria cólica média'; os distratores passam a ser outras artérias cólicas. Com isso a carta fica mais fácil: dificuldade de hard para medium.",
+      "patch": {
+        "difficulty": "medium",
+        "stem": "Quando a artéria mesentérica inferior é ligada junto à aorta em uma ressecção anterior baixa, o conduto de cólon esquerdo passa a depender exclusivamente do ramo esquerdo de uma artéria cólica, que precisa ser meticulosamente preservado durante a mobilização do ângulo esplênico e a ligadura da veia mesentérica inferior. De qual artéria cólica é esse ramo?",
+        "answer": "Artéria cólica média",
+        "aliases": ["cólica média", "ramo esquerdo da artéria cólica média", "ramo esquerdo da cólica média", "middle colic artery", "left branch of the middle colic artery"],
+        "distractors": ["Artéria cólica esquerda", "Artéria cólica direita", "Artéria ileocólica"],
+        "explanation": "A ligadura da mesentérica inferior na aorta dá mais mobilidade ao conduto, mas elimina a artéria cólica esquerda; a irrigação passa a vir só do ramo esquerdo da cólica média. A alternativa é ligar a artéria retal superior na origem e preservar a cólica esquerda, o que mantém duplo suprimento à custa de alguma mobilidade. Não há diferença oncológica demonstrada entre as duas técnicas. A cólica direita e a ileocólica não irrigam o conduto de cólon esquerdo."
+      }
+    },
+    {
+      "key": "neorreto_abandonado",
+      "verdict": "approve",
+      "note": "Confere com p. 517 (incisão longitudinal de 8-10 cm fechada no sentido transversal; uso em queda por mais fístula e função igual à de outras configurações) e p. 522 (coloplastia praticamente abandonada; bolsa em J e lateroterminal com função tardia semelhante). A descrição técnica do enunciado torna a resposta única e exclui o reservatório ileocecal, que a p. 522 também dá como abandonado. Distratores não defensáveis."
+    },
+    {
+      "key": "reto_remanescente_reservatorio",
+      "verdict": "approve",
+      "note": "Confere com p. 522: menos de 4 cm de reto nativo deixado in situ leva a perda da função de reservatório e alteração significativa da função intestinal. Valor exato; distratores 2, 6 e 8 fora. A última frase da explicação liga esse dado à preservação do reto distal da p. 514: é inferência do autor, coerente com o texto, não afirmação literal do livro."
+    },
+    {
+      "key": "escore_lars_maior",
+      "verdict": "approve",
+      "note": "Confere com p. 522: cinco itens, escore de 0 a 42; 0-20 sem LARS, 21-29 LARS menor, 30-42 LARS maior. 'A partir de quantos pontos' tem resposta única (30). O distrator 21 é o limiar de LARS menor, claramente errado para a pergunta."
+    },
+    {
+      "key": "plato_melhora_lars",
+      "verdict": "approve",
+      "note": "Confere com p. 522: os sintomas podem persistir indefinidamente e a melhora tende a atingir platô por volta de 2 anos após a ressecção. O livro diz 'cerca de 2 anos' e o enunciado também diz 'cerca de'; a tolerância 0 é aceitável porque o valor é inteiro e os distratores (0,5, 5 e 10) ficam longe. O aconselhamento sobre anastomose ultrabaixa e radioterapia está no parágrafo anterior da mesma seção (pp. 521-522)."
+    },
+    {
+      "key": "operacao_invasao_esfincter_externo",
+      "verdict": "fix",
+      "note": "Resposta sustentada pelas pp. 519-520: tumor que invade o esfíncter externo ou o assoalho pélvico é mais bem tratado por amputação abdominoperineal; incontinência isolada não é indicação (Hartmann ou proctectomia interesfincteriana). Problema de unicidade: diante de invasão dos elevadores, um especialista pode responder 'amputação abdominoperineal extraelevadora (ELAPE)', variante que o próprio capítulo descreve na p. 521 (sem benefício demonstrado) e que não é alias da resposta nem entidade do catálogo. Restringi o enunciado ao tipo de operação, sem a variante técnica. Os demais campos ficam como estão; a resposta é a entidade existente no catálogo.",
+      "patch": {
+        "stem": "A ressonância de um paciente com adenocarcinoma do reto distal mostra invasão do esfíncter anal externo e dos músculos do assoalho pélvico. Sem especificar a variante técnica, qual é o tipo de operação mais apropriado para esse tumor?"
+      }
+    },
+    {
+      "key": "retalho_perineal_hernia_area_doadora",
+      "verdict": "approve",
+      "note": "Confere com p. 521: opções de retalho (grácil, VRAM, anterolateral da coxa, fasciocutâneos glúteos); o VRAM muito frequentemente resulta em hérnia da parede abdominal, mas pode dar a maior massa de tecido à pelve; a ferida perineal é a principal fonte de morbidade; a escolha considera tamanho do defeito, radioterapia e morbidade da área doadora. Resposta única: os outros retalhos têm área doadora fora da parede abdominal. O capítulo 20 tem carta com a mesma resposta, em contexto diferente (resgate de câncer anal)."
+    },
+    {
+      "key": "categoria_t_invasao_orgao_adjacente",
+      "verdict": "approve",
+      "note": "Confere com p. 523: câncer de reto localmente avançado que invade outras estruturas é T4b e exige operação fora dos planos da excisão total do mesorreto, com neoadjuvância e discussão multidisciplinar. T4b, T4a, T3 e T2 são rótulos do domínio fechado tnm_t. A definição de T4a dada na explicação (peritônio visceral) não está neste capítulo; é a do estadiamento usado no restante do livro e não muda a resposta."
+    },
+    {
+      "key": "tatme_lesao_caracteristica",
+      "verdict": "fix",
+      "note": "Fato sustentado pela p. 519: o registro internacional de taTME mostrou mais eventos adversos intraoperatórios que o esperado, muitos graves, como sangramento ou transecção da uretra; técnica nova, curva de aprendizado íngreme, benefício não demonstrado. Três problemas. (1) Colisão de catálogo: o capítulo 69 já cria em 'diagnosticos' a entidade 'Lesão de uretra' (aliases 'lesão uretral', 'urethral injury'); aqui a resposta seria outra entidade, 'Transecção da uretra', com os mesmos aliases, que a montagem ignoraria, e quem escolhesse 'Lesão de uretra' erraria. Passei a resposta para 'Lesão de uretra', com 'transecção' nos aliases. (2) O enunciado perguntava qual lesão urológica 'aparece' no registro; o livro só cita a uretra como exemplo e não diz que bexiga ou ureter não foram lesados, o que deixava esses distratores discutíveis para quem conhece o registro. Ancorei no que o livro destaca. (3) A explicação descrevia o mecanismo (perda do plano anterior na dissecção de baixo para cima), que esta seção do capítulo não traz; retirei. Também alinhei os distratores ao tipo pedido (lesões urológicas) e ao rótulo já usado no capítulo 69 ('Lesão de bexiga').",
+      "patch": {
+        "stem": "No registro internacional da excisão total do mesorreto por via transanal (taTME), houve mais eventos adversos intraoperatórios do que o esperado. Além do sangramento, qual é a lesão urológica grave que o livro-texto da ASCRS destaca entre esses eventos?",
+        "answer": "Lesão de uretra",
+        "aliases": ["lesão uretral", "lesão da uretra", "transecção da uretra", "transecção uretral", "secção da uretra", "urethral transection", "urethral injury"],
+        "distractors": ["Lesão de ureter", "Lesão de bexiga", "Lesão do ducto deferente"],
+        "explanation": "O registro internacional de taTME mostrou mais eventos adversos intraoperatórios do que o esperado, muitos deles graves, e o livro-texto da ASCRS destaca o sangramento e a transecção da uretra. O livro considera a técnica nova, com curva de aprendizado íngreme e benefícios ainda não demonstrados com clareza. Lesões de ureter, de bexiga ou do ducto deferente não são as destacadas para essa via."
+      }
+    }
+  ]
+}

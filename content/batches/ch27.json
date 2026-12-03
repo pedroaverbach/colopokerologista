@@ -1,0 +1,343 @@
+{
+  "chapter": 27,
+  "guidelines": [
+    {
+      "key": "seom_reto_localizado_2021",
+      "title": "SEOM-GEMCAD-TTD clinical guidelines for localized rectal cancer (2021)",
+      "organization": "SEOM-GEMCAD-TTD",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986677/",
+      "doi": "10.1007/s12094-022-02816-9"
+    }
+  ],
+  "questions": [
+    {
+      "key": "espessura_excisao_cancer",
+      "concept": "Profundidade da excisão local no câncer de reto",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na excisão local transanal de uma lesão retal com adenocarcinoma já confirmado por biópsia, qual profundidade de ressecção da parede retal é a regra?",
+      "domain": "condutas",
+      "answer": "Excisão de espessura total",
+      "aliases": [
+        "espessura total",
+        "ressecção de espessura total",
+        "excisão de parede total",
+        "full-thickness excision",
+        "full thickness"
+      ],
+      "distractors": [
+        "Excisão de espessura parcial",
+        "Mucosectomia endoscópica",
+        "Dissecção endoscópica da submucosa"
+      ],
+      "explanation": "Câncer conhecido ou fortemente suspeito pede ressecção em bloco de toda a espessura da parede, para obter margem profunda e estadiamento histológico confiáveis. A ressecção de espessura parcial, cirúrgica ou por dissecção endoscópica da submucosa, é a melhor opção para lesões de aspecto benigno, porque poupa a parede e preserva todas as opções futuras caso apareça um carcinoma oculto.",
+      "pages": "483",
+      "locator": "seção Transanal Excision (também Key Concepts, p. 479)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "tamanho_maximo_excisao_local",
+      "concept": "Critérios de seleção para excisão local do câncer de reto",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Entre os critérios clássicos de seleção para excisão local curativa de um adenocarcinoma T1 do reto, o diâmetro do tumor deve ser menor que quantos centímetros?",
+      "value": 3,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        2,
+        4,
+        5
+      ],
+      "explanation": "Os critérios clássicos incluem tumor T1 bem ou moderadamente diferenciado, sem invasão linfovascular ou perineural e com menos de 3 cm de diâmetro. O mesmo limite de 3 cm aparece na descrição da lesão ideal para a excisão transanal convencional.",
+      "pages": "485",
+      "locator": "seção Oncologic Results, T1 Cancer (também Introduction, p. 479)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "distancia_borda_anal_transanal",
+      "concept": "Alcance da excisão transanal convencional",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Segundo o livro-texto da ASCRS, a excisão transanal convencional (sem plataforma endoscópica) é ideal para lesões situadas a até quantos centímetros da borda anal?",
+      "value": 8,
+      "tolerance": 0,
+      "unit": "cm",
+      "distractorValues": [
+        4,
+        12,
+        15
+      ],
+      "explanation": "A técnica convencional depende de afastadores e visão direta e fica limitada pela anatomia: o ideal são lesões a até 8 cm da borda anal. Lesões mais proximais ficam tecnicamente difíceis, e foi para vencer esse limite que surgiram a microcirurgia endoscópica transanal e, depois, a TAMIS.",
+      "pages": "479",
+      "locator": "Introduction",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "plataforma_portal_unico",
+      "concept": "Plataformas de cirurgia endoscópica transanal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual técnica de excisão local de tumores retais usa um portal único flexível e descartável colocado no canal anal, com insuflação, óptica e instrumentos de laparoscopia convencional?",
+      "domain": "condutas",
+      "answer": "Cirurgia transanal minimamente invasiva",
+      "aliases": [
+        "TAMIS",
+        "transanal minimally invasive surgery",
+        "cirurgia minimamente invasiva transanal"
+      ],
+      "distractors": [
+        "Microcirurgia endoscópica transanal",
+        "Excisão transanal convencional",
+        "Dissecção endoscópica da submucosa"
+      ],
+      "explanation": "A TAMIS adapta um portal único de laparoscopia ao canal anal e usa insuflador, câmera e pinças laparoscópicas comuns, com custo menor e menos restrição de posicionamento. A microcirurgia endoscópica transanal (TEM) usa um proctoscópio operatório rígido fixado à mesa e instrumental próprio, com custo alto e curva de aprendizado longa. A excisão convencional não usa insuflação, e a dissecção da submucosa é feita com endoscópio flexível.",
+      "pages": "484",
+      "locator": "seção Transanal Minimally Invasive Surgery (TAMIS) (também Introduction, p. 479)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "kikuchi_equivale_t2",
+      "concept": "Profundidade de invasão da submucosa e risco linfonodal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "No adenocarcinoma T1 do reto, qual nível de invasão da submucosa pela classificação de Kikuchi tem risco de metástase linfonodal e de recidiva local semelhante ao de um tumor T2, a ponto de a excisão local isolada não ser recomendada?",
+      "domain": "classificacoes",
+      "answer": "Kikuchi sm3",
+      "aliases": [
+        "sm3",
+        "SM3",
+        "Kikuchi 3",
+        "terço profundo da submucosa",
+        "terço inferior da submucosa"
+      ],
+      "distractors": [
+        "Kikuchi sm1",
+        "Kikuchi sm2",
+        "Haggitt nível 1"
+      ],
+      "explanation": "Kikuchi divide a submucosa em terços. O risco linfonodal é de cerca de 3% no terço superficial (sm1) e chega a 23% no terço profundo (sm3), que se comporta como um T2. Por isso a excisão local com intenção curativa fica reservada às lesões sm1 e sm2. O nível só é medido com segurança na peça de excisão, e serve para decidir sobre proctectomia de complemento ou quimiorradioterapia adjuvante.",
+      "pages": "481",
+      "locator": "seção Depth of Invasion",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "preditor_histologico_mais_forte",
+      "concept": "Preditores histológicos de metástase linfonodal",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na peça de excisão local de um adenocarcinoma pT1 do reto, qual achado histológico é o mais consistente e mais fortemente associado a metástase linfonodal, segundo o livro-texto da ASCRS?",
+      "domain": "achados",
+      "answer": "Invasão linfovascular",
+      "aliases": [
+        "invasão angiolinfática",
+        "invasão linfática e vascular",
+        "invasão vascular linfática",
+        "lymphovascular invasion",
+        "LVI"
+      ],
+      "distractors": [
+        "Brotamento tumoral",
+        "Baixa diferenciação histológica",
+        "Invasão perineural"
+      ],
+      "explanation": "A invasão linfovascular é o fator histológico mais consistente: em uma série de 943 tumores pT1 e pT2 teve razão de chances de 11,5 para linfonodo positivo, e nos pT1 elevou o risco de 7,5% para 60%. Baixa diferenciação e brotamento tumoral também predizem metástase linfonodal e somam risco, mas com associação menos forte. A invasão linfovascular associa-se ainda a recorrência sistêmica no câncer de reto.",
+      "pages": "481-482",
+      "locator": "seção Lymphovascular Invasion and Poor Differentiation; Tabela 27.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "budding_numero_celulas",
+      "concept": "Definição de brotamento tumoral",
+      "difficulty": "expert",
+      "type": "number",
+      "stem": "Pela definição do consenso internacional de 2016 (ITBCC), um brotamento tumoral (tumor bud) é uma célula tumoral isolada ou um agrupamento de até quantas células?",
+      "value": 4,
+      "tolerance": 0,
+      "unit": "células",
+      "distractorValues": [
+        2,
+        10,
+        20
+      ],
+      "explanation": "O consenso define o brotamento como célula isolada ou grupo de até quatro células tumorais no front invasivo, contado em hematoxilina-eosina em um único campo de maior densidade (hotspot) e graduado em três níveis. É preditor independente de metástase linfonodal no pT1 colorretal, não se confunde com o grau de diferenciação e deve constar do laudo.",
+      "pages": "482",
+      "locator": "seção Tumor Budding; Tabela 27.3",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "conduta_padrao_t2",
+      "concept": "Tratamento do câncer de reto T2",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Paciente de 58 anos, sem comorbidades, com adenocarcinoma do reto distal estadiado como cT2N0M0, pede preservação do órgão, mas aceita a cirurgia que lhe for recomendada. Qual é a conduta padrão?",
+      "domain": "condutas",
+      "answer": "Proctectomia com excisão total do mesorreto",
+      "aliases": [
+        "excisão total do mesorreto",
+        "ETM",
+        "TME",
+        "total mesorectal excision",
+        "ressecção radical",
+        "proctectomia radical",
+        "proctectomia"
+      ],
+      "distractors": [
+        "Excisão local transanal isolada",
+        "Excisão local com quimiorradioterapia adjuvante",
+        "Quimiorradioterapia neoadjuvante e excisão local"
+      ],
+      "explanation": "No T2 a metástase linfonodal oculta chega a 30 a 40%, e a excisão local isolada tem recidiva locorregional inaceitável. A ressecção radical continua sendo o padrão, salvo comorbidade proibitiva ou recusa do paciente. Excisão local com tratamento adjuvante é inferior à cirurgia radical, e a sequência neoadjuvância mais excisão local, embora promissora, fica para pacientes selecionados, intenção paliativa ou ensaio clínico.",
+      "pages": "483",
+      "locator": "seção T2 (também Conclusion, p. 487)",
+      "guideline": {
+        "key": "seom_reto_localizado_2021",
+        "locator": "texto sobre tumores cT2N0M0 (TME inicial como padrão)"
+      },
+      "divergence": null
+    },
+    {
+      "key": "posicao_tumor_anterior",
+      "concept": "Posicionamento na excisão transanal convencional",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na excisão transanal convencional, muitos cirurgiões posicionam o paciente de modo que o tumor fique na parte dependente (inferior) do campo operatório. Seguindo esse princípio, em que posição fica o paciente com um tumor da parede anterior do reto?",
+      "domain": "termos",
+      "answer": "Decúbito ventral",
+      "aliases": [
+        "posição prona",
+        "prona",
+        "pronação",
+        "decúbito ventral em canivete",
+        "posição de canivete",
+        "canivete",
+        "jackknife",
+        "prone jackknife",
+        "prone"
+      ],
+      "distractors": [
+        "Litotomia",
+        "Decúbito lateral esquerdo",
+        "Decúbito lateral direito"
+      ],
+      "explanation": "Com o paciente em decúbito ventral, a parede anterior do reto fica embaixo, diante do cirurgião. A litotomia serviria a um tumor posterior, e os decúbitos laterais, a tumores das paredes laterais. Na microcirurgia endoscópica transanal alguns cirurgiões preferem o contrário, o tumor voltado para cima, para que ele se afaste da parede durante a dissecção; a TAMIS impõe menos restrições de posição.",
+      "pages": "483",
+      "locator": "seção Transanal Excision",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "orientacao_fechamento_defeito",
+      "concept": "Fechamento do defeito após excisão local",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Após a excisão transanal de espessura total de um tumor retal, em que orientação deve ser feita a sutura do defeito da parede para evitar estenose?",
+      "domain": "condutas",
+      "answer": "Fechamento transversal",
+      "aliases": [
+        "sutura transversal",
+        "sutura transversa",
+        "fechamento transverso",
+        "transversal",
+        "transversa",
+        "transverse closure"
+      ],
+      "distractors": [
+        "Fechamento longitudinal",
+        "Fechamento oblíquo",
+        "Fechamento em bolsa"
+      ],
+      "explanation": "A sutura no sentido transversal preserva o calibre da luz; o fechamento longitudinal estreita o reto e favorece a estenose. Quando o fechamento não é possível e a cavidade peritoneal não foi aberta, o defeito extraperitoneal pode cicatrizar por segunda intenção; fechar ou deixar aberto, nesse caso, fica a critério do cirurgião, pois os estudos não mostram diferença de morbidade.",
+      "pages": "483",
+      "locator": "seção Transanal Excision (defeito aberto ou fechado: seção Complications, p. 484-485)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "entrada_peritoneal_acesso",
+      "concept": "Entrada na cavidade peritoneal durante excisão endoscópica transanal",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Durante uma TAMIS para tumor do reto superior, suspeita-se de entrada na cavidade peritoneal. Que acesso abdominal auxiliar o livro-texto da ASCRS indica quando é preciso ajuda para fechar o defeito e fazer o teste pneumático de vazamento?",
+      "domain": "condutas",
+      "answer": "Laparoscopia",
+      "aliases": [
+        "videolaparoscopia",
+        "assistência laparoscópica",
+        "laparoscopia diagnóstica",
+        "acesso laparoscópico",
+        "laparoscopy"
+      ],
+      "distractors": [
+        "Laparotomia mediana",
+        "Incisão de Pfannenstiel",
+        "Acesso transacral de Kraske"
+      ],
+      "explanation": "Defeito que viola o peritônio tem de ser fechado. Se houver entrada peritoneal confirmada ou suspeita durante TEM ou TAMIS, a assistência laparoscópica pode ser necessária para fechar o defeito e testar a sutura com insuflação, como se faz em uma anastomose colorretal. O livro não indica laparotomia para esse fim, e o acesso transacral não permite avaliar a cavidade.",
+      "pages": "483-484",
+      "locator": "seções Transanal Endoscopic Microsurgery e Transanal Minimally Invasive Surgery (TAMIS)",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "complicacao_mais_comum",
+      "concept": "Complicações da excisão local",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Qual é a complicação pós-operatória mais comum da excisão local transanal de tumores retais, segundo o livro-texto da ASCRS?",
+      "domain": "diagnosticos",
+      "answer": "Retenção urinária",
+      "aliases": [
+        "retenção urinária aguda",
+        "retenção urinária pós-operatória",
+        "retenção vesical",
+        "urinary retention"
+      ],
+      "distractors": [
+        "Estenose retal",
+        "Fístula retovaginal",
+        "Abscesso pélvico"
+      ],
+      "explanation": "A retenção urinária ocorre em até 5% dos casos, por compressão da uretra, dilatação anal, edema e dor; em geral é autolimitada e se resolve com cateterismo intermitente ou sonda de demora. O sangramento também chega a 5%, mas costuma surgir dias depois. Estenose e fístula retovaginal são complicações incomuns, e o abscesso pélvico é ocasional.",
+      "pages": "484",
+      "locator": "seção Complications",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "problema_excisao_pos_radioterapia",
+      "concept": "Excisão local após quimiorradioterapia neoadjuvante",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Qual complicação local é apontada como uma das principais desvantagens da excisão local de espessura total feita depois de quimiorradioterapia neoadjuvante para câncer de reto?",
+      "domain": "diagnosticos",
+      "answer": "Deiscência da sutura retal",
+      "aliases": [
+        "deiscência da ferida retal",
+        "deiscência da sutura",
+        "deiscência do fechamento retal",
+        "deiscência de ferida",
+        "falha de cicatrização da ferida retal",
+        "wound dehiscence"
+      ],
+      "distractors": [
+        "Estenose retal",
+        "Fístula retovaginal",
+        "Retenção urinária"
+      ],
+      "explanation": "No reto irradiado a cicatrização é ruim, e não é raro o fechamento da parede se desfazer. Soma-se a isso a dúvida sobre a utilidade do procedimento em quem teve resposta clínica completa: a excisão só ajudaria se restasse tumor viável na parede e não nos linfonodos do mesorreto. Estenose e fístula são incomuns, e a retenção urinária não tem relação específica com a irradiação.",
+      "pages": "486",
+      "locator": "seção Neoadjuvant Therapy and Local Excision",
+      "guideline": null,
+      "divergence": null
+    }
+  ]
+}

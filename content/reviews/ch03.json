@@ -1,0 +1,75 @@
+{
+  "chapter": 3,
+  "method": "Capítulo lido por inteiro em .book/chapters/ch03.txt (p. 41-48, sem a lista de referências) e cada questão conferida contra as páginas citadas. Nenhuma resposta depende de tabela; a Fig. 3.2 (p. 44, página 4 de .book/pdf/ch03.pdf) foi conferida pelo texto extraído do PDF (rótulos 'Pelvic parasympathetic nerves' e 'Sacral splanchnic nerves (sympathetic)'), pois a renderização de imagem do PDF não estava disponível nesta máquina. Diretriz ASCRS de incontinência fecal 2023 aberta na URL do lote (https://docred-strapi-cms-prod.s3.sa-east-1.amazonaws.com/guia_medica_incontinencia_fecal_c8854612af.pdf) e lida da p. 647 à seção de avaliação (Tabela 1 e textos das recomendações 4, 5 e 6); título, ano, periódico (Dis Colon Rectum 2023;66:647-661) e DOI 10.1097/DCR.0000000000002776 conferidos também no PubMed (PMID 40324433).",
+  "items": [
+    {
+      "key": "valvula_houston_reflexao",
+      "verdict": "approve",
+      "note": "Confere com p. 41-42: a válvula média corresponde à reflexão peritoneal anterior e é a mais constante em localização e presença. Resposta única; 'Anel anorretal' não é prega retal e as válvulas superior e inferior são excluídas pelo próprio texto. Ressalvas menores: 'referência endoscópica' é extrapolação leve (o livro diz apenas 'corresponds to'), e o alias 'válvula de Kohlrausch' não vem do capítulo, embora seja epônimo correto da prega média."
+    },
+    {
+      "key": "nervos_erigentes_plexo_pelvico",
+      "verdict": "approve",
+      "note": "Confere com p. 43 (simpático L1-L3, plexo pré-aórtico, plexo hipogástrico; união às fibras parassimpáticas 'nervi erigentes' S2-S4 para formar o plexo pélvico) e com os rótulos da Fig. 3.2. Rótulo canônico igual ao do catálogo, com 'nervos erigentes' como alias. Distratores simpáticos ou somáticos, não defensáveis."
+    },
+    {
+      "key": "tonus_repouso_principal",
+      "verdict": "approve",
+      "note": "Confere com p. 44: esfíncter interno responde por cerca de 50-70% do tônus de repouso, coxins hemorroidários por mais 15%, tônus predominantemente miogênico, esfíncter externo com papel menor no repouso. Resposta única sem alternativas."
+    },
+    {
+      "key": "lesao_eae_tipo_incontinencia",
+      "verdict": "approve",
+      "note": "Confere com p. 44: lesão do interno leva a incontinência passiva; lesão do externo associa-se a incontinência de urgência. O enunciado já descarta a perda passiva; transbordamento e escape pós-evacuatório não são defensáveis para lesão isolada do esfíncter externo."
+    },
+    {
+      "key": "reflexo_ausente_hirschsprung",
+      "verdict": "approve",
+      "note": "Confere com p. 43 (reflexo intramural, relaxamento do esfíncter interno alto, amostragem, ausência no Hirschsprung por falta de gânglios mioentéricos) e p. 45 (balão no reto distal; ausente também após proctectomia). Os três distratores são reflexos de contração do esfíncter externo descritos na p. 43."
+    },
+    {
+      "key": "angulo_anorretal_repouso",
+      "verdict": "fix",
+      "note": "Valor sustentado na p. 45 (ângulo de 90 a 100 graus em repouso); 95 com tolerância 5 cobre exatamente a faixa do livro. Porém a faixa normal de repouso varia entre fontes (é comum citar 90-110 graus, e séries de defecografia dão valores maiores), de modo que um especialista poderia responder 105 ou 110 e ser considerado errado. O livro também não associa o número à defecografia. Amarrei o enunciado à fonte e retirei 'medido na defecografia'.",
+      "patch": {
+        "stem": "Em repouso, a tração do puborretal sobre a junção anorretal forma um ângulo entre o reto e o canal anal, tido como decisivo para a continência. Segundo o livro-texto da ASCRS, qual é o valor aproximado desse ângulo em repouso, em graus?"
+      }
+    },
+    {
+      "key": "encurtamento_canal_defecacao",
+      "verdict": "approve",
+      "note": "Confere com p. 45 (na defecação o músculo longitudinal conjunto contrai e encurta o canal anal) e p. 42 (situado entre os esfíncteres; arcabouço do complexo esfincteriano). Resposta única: os distratores relaxam nessa fase ou não pertencem ao complexo esfincteriano. Observação: a p. 42 diz que as funções do músculo são 'unclear' e de contribuição mínima, mas isso não contradiz a afirmação da p. 45."
+    },
+    {
+      "key": "latencia_pudendo_valor_normal",
+      "verdict": "approve",
+      "note": "Confere com p. 45: valores normais de aproximadamente 2 ± 0,2 ms; valor 2 e tolerância 0,2 reproduzem o livro, e os distratores ficam fora da faixa. A explicação (neuropatia na incontinência idiopática, prolapso e lesão esfincteriana; exame operador-dependente, pouco sensível e específico) confere. Observação para o dono: o enunciado nomeia o exame que é a resposta de 'teste_nao_rotina_incontinencia'; se as duas cartas saírem na mesma mão, uma dá pista da outra. Além disso, a diretriz de 2023 não recomenda mais o exame de rotina, o que reduz a relevância prática do número."
+    },
+    {
+      "key": "teste_nao_rotina_incontinencia",
+      "verdict": "approve",
+      "note": "Diretriz aberta e lida: recomendação 6 da Tabela 1, 'Pudendal nerve terminal motor latency testing is not routinely recommended' (forte, evidência muito baixa); o texto diz que a neuropatia do pudendo não prediz de modo confiável o resultado da esfincteroplastia nem da neuromodulação sacral. As recomendações 4 (fisiologia anorretal pode ser considerada) e 5 (ultrassom endoanal útil no planejamento do reparo) tornam os distratores indefensáveis. A divergência descrita confere com a p. 47 do livro. Resposta única: é o único exame 'não recomendado de rotina' na diretriz. Observação para o dono: a URL registrada é uma cópia do PDF hospedada por terceiros (bucket S3 'docred'), não a página da ASCRS nem do periódico; o conteúdo e o DOI conferem, mas o link pode sair do ar."
+    },
+    {
+      "key": "balao_volumes_reduzidos",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 46 (hipersensibilidade: limiar reduzido, volumes menores nos três parâmetros, urgência e frequência; comum em doença inflamatória, proctite e distúrbios funcionais). Porém, sem alternativas, um especialista pode responder 'complacência retal reduzida' ou 'capacidade retal reduzida' diante de proctite com volume máximo tolerável baixo, e isso é defensável. Restringi a pergunta ao padrão de sensibilidade.",
+      "patch": {
+        "stem": "Paciente com proctite queixa-se de urgência e aumento da frequência evacuatória. No teste de sensibilidade retal por insuflação de balão, a primeira sensação, o desejo de evacuar e o volume máximo tolerável ocorrem todos com volumes menores que os normais. Como se denomina esse padrão de sensibilidade retal?"
+      }
+    },
+    {
+      "key": "puborretal_atividade_esforco",
+      "verdict": "approve",
+      "note": "Confere com p. 47: contração dissinérgica do esfíncter externo e/ou puborretal ao esforço, com aumento paradoxal da atividade do puborretal na eletromiografia durante esforço e Valsalva, e pressão retal adequada ('anismus'). Rótulo canônico igual ao do catálogo, com anismo como alias. O enunciado exclui causas anatômicas e propulsão inadequada; os distratores não são defensáveis."
+    },
+    {
+      "key": "dor_tracao_puborretal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 48 (proctalgia crônica com dor reproduzida à tração posterior do puborretal no toque = síndrome do elevador do ânus; associação mais comum com distúrbios psicológicos do que com cirurgia anorretal). Problema: pelo próprio livro, a síndrome do elevador é um subtipo da proctalgia crônica, de modo que 'proctalgia crônica' é resposta correta, embora menos específica, para quem responde sem alternativas. Restringi o enunciado ao diagnóstico específico. 'Duram horas' é compatível com o critério do livro (mais de 20 minutos).",
+      "patch": {
+        "stem": "Paciente com proctalgia crônica funcional: dor retal recorrente, em episódios que duram horas, sem fissura, trombose hemorroidária, abscesso ou tumor. Ao toque retal, a tração posterior do puborretal reproduz a dor. Que síndrome específica esse achado caracteriza?"
+      }
+    }
+  ]
+}

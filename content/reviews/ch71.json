@@ -1,0 +1,44 @@
+{
+  "chapter": 71,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch71.txt (pp. 1161-1169, lidas por inteiro, exceto referências). Tabela 71.1 (PSI-90) conferida na página 5 de .book/pdf/ch71.pdf por extração de texto (a renderização de imagem do PDF não estava disponível): dez indicadores, como no texto. Diretriz SEOM-GEMCAD-TTD 2023 aberta em texto integral pelo conector PubMed (PMC11467085, DOI 10.1007/s12094-024-03559-5), seção 'Adjuvant treatment in stage III'. Nenhuma diretriz da ASCRS foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "donabedian_volume_enfermagem",
+      "verdict": "approve",
+      "note": "Confere com p. 1162 (definição de estrutura: instalações, força de trabalho, pagamento) e p. 1163, seção Structure (tomógrafo, certificação/licenciamento, proporção de enfermagem e volume como os dois campos mais estudados). Resposta única sem alternativas; distratores são os outros domínios e um tipo de desfecho, nenhum defensável."
+    },
+    {
+      "key": "adjuvancia_colon_prazo_inicio",
+      "verdict": "owner_review",
+      "note": "Abri a diretriz (PMC11467085): a recomendação existe e confere ('initiation of ACT before 8 weeks after surgery is strongly recommended (II, A)'), e DOI, título e URL estão corretos. Problemas: (1) o distrator 12 semanas é exatamente o valor do livro-texto (p. 1163: até 3 meses), portanto defensável para quem estudou pelo livro; (2) o enunciado diz 'segundo as diretrizes atuais', no plural, mas só uma diretriz espanhola de oncologia clínica foi aberta, e não a da ASCRS, que o guia manda preferir; (3) a própria diretriz escreve que há 'conflicting data on the timing' e que o ideal é 'no later than 8 weeks', de modo que a frase da explicação 'atrasos além disso se associam a pior sobrevida' não está sustentada no texto aberto; (4) livro e diretriz não se contradizem estritamente (o livro fala em associação com sobrevida dentro de 3 meses; a diretriz fixa meta de 8 semanas), o que enfraquece a 'divergence'. Tema de conduta oncológica com limiar discutível: decisão do dono. Se mantida, sugiro conferir a diretriz ASCRS de câncer de cólon, trocar o distrator 12 e amarrar o enunciado à fonte."
+    },
+    {
+      "key": "dado_avaliativo_iss",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 1164, seção Evaluative Versus Transactional Data (ISS como exemplo de dado avaliativo; reoperação, readmissão e tempo de internação como transacionais). Porém a pergunta final 'pertence a qual tipo de dado?' admitia outra resposta correta: a ISS aferida por abstraidor com critérios definidos é também, legitimamente, dado de registro clínico (p. 1163-1164), que é um dos distratores. Restringi o enunciado à dicotomia avaliativo/transacional, sem citar o termo da resposta.",
+      "patch": {
+        "stem": "Em monitoramento de qualidade, reoperação, readmissão e tempo de internação são dados transacionais: sua documentação ocorre automaticamente, sem julgamento de ninguém. Na mesma classificação, qual é o tipo de dado oposto ao transacional, exemplificado pela infecção de sítio cirúrgico, que só entra no banco quando alguém aplica critérios diagnósticos ao caso, com risco de falso-positivo e falso-negativo?"
+      }
+    },
+    {
+      "key": "desfecho_composto_eventos_raros",
+      "verdict": "approve",
+      "note": "Confere com pp. 1164-1165, seção Composite Versus Single Outcomes: exemplo de 0,1% para 0,3%, agregação por período mais longo, 'death or serious morbidity' e PSI-90 como qualquer um de dez eventos (Tabela 71.1 conferida no PDF: dez indicadores). A explicação sobre maior sensibilidade global e perda de especificidade está no texto. Distratores não defensáveis: ajuste de risco e desfecho substituto não agregam eventos."
+    },
+    {
+      "key": "registro_acs_nsqip",
+      "verdict": "approve",
+      "note": "Confere com p. 1164 (registro mais relevante para a cirurgia colorretal, desfechos ajustados por risco) e pp. 1167-1168 (origem no Veterans Affairs na década de 1990, abstraidor treinado, auditoria periódica, oferta pelo ACS a hospitais fora da rede a partir de 2001, variáveis de colectomia e proctectomia). SCIP aposentado em dezembro de 2014 confere com p. 1162. Resposta única; os distratores são acreditações ou conjunto de medidas de processo."
+    },
+    {
+      "key": "nsqip_janela_desfechos",
+      "verdict": "approve",
+      "note": "Confere com p. 1168: programa criado no Veterans Affairs para benchmarking de desfechos de 30 dias. A menção da explicação aos episódios de 90 dias do pagamento agrupado confere com p. 1166 e Fig. 71.2. Valor exato, tolerância 0 adequada, distratores fora do valor."
+    },
+    {
+      "key": "acreditacao_cancer_reto",
+      "verdict": "approve",
+      "note": "Confere com pp. 1166-1167: NAPRC desenvolvido em 2018 pela ACS-CoC em colaboração com o OSTRiCh; exigência de cirurgiões, patologistas, oncologistas clínicos e radio-oncologistas dedicados, reunião multidisciplinar estruturada e monitoramento contínuo; verificação por avaliadores em visita; impacto ainda a demonstrar. Resposta única. Ressalva menor, sem impedir a aprovação: é detalhe do sistema de saúde dos EUA, mas é conceito-chave do capítulo, e o enunciado descreve o programa de modo que quase traduz a sigla."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+ {
+  "id": "ascrs_textbook_4ed",
+  "title": "The ASCRS Textbook of Colon and Rectal Surgery",
+  "organization": "Steele SR, Hull TL, Hyman N, Maykel JA, Read TE, Whitlow CB (eds.). Springer",
+  "edition": "4ª edição",
+  "year": 2022,
+  "url": "https://doi.org/10.1007/978-3-030-66049-9",
+  "doi": "10.1007/978-3-030-66049-9"
+ },
+ {
+  "id": "g_aga_acg_constipacao_2023",
+  "title": "American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation",
+  "organization": "AGA/ACG",
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10542656/",
+  "doi": "10.1053/j.gastro.2023.03.214"
+ },
+ {
+  "id": "g_ascrs_incontinencia_fecal_2023",
+  "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Fecal Incontinence",
+  "organization": "ASCRS",
+  "year": 2023,
+  "url": "https://docred-strapi-cms-prod.s3.sa-east-1.amazonaws.com/guia_medica_incontinencia_fecal_c8854612af.pdf",
+  "doi": "10.1097/DCR.0000000000002776"
+ },
+ {
+  "id": "g_acg_asge_qualidade_colonoscopia_2024",
+  "title": "Quality indicators for colonoscopy",
+  "organization": "ACG/ASGE",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192241/",
+  "doi": "10.1016/j.gie.2024.04.2905"
+ },
+ {
+  "id": "g_esge_polipectomia_2024",
+  "title": "Colorectal polypectomy and endoscopic mucosal resection: European Society of Gastrointestinal Endoscopy (ESGE) Guideline – Update 2024",
+  "organization": "ESGE",
+  "year": 2024,
+  "url": "https://riucv.ucv.es/bitstream/20.500.12466/4432/1/a-2304-3219.pdf",
+  "doi": "10.1055/a-2304-3219"
+ },
+ {
+  "id": "g_esge_stent_colonico_2020",
+  "title": "Self-expandable metal stents for obstructing colonic and extracolonic cancer: European Society of Gastrointestinal Endoscopy (ESGE) Guideline – Update 2020",
+  "organization": "ESGE",
+  "year": 2020,
+  "url": "https://pure.eur.nl/en/publications/self-expandable-metal-stents-for-obstructing-colonic-and-extracol/",
+  "doi": "10.1055/a-1140-3017"
+ },
+ {
+  "id": "g_ascrs_sages_eras_2023",
+  "title": "Clinical Practice Guidelines for Enhanced Recovery After Colon and Rectal Surgery From the American Society of Colon and Rectal Surgeons and the Society of American Gastrointestinal and Endoscopic Surgeons",
+  "organization": "ASCRS/SAGES",
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/",
+  "doi": "10.1097/DCR.0000000000002650"
+ },
+ {
+  "id": "g_australasia_hs_2025",
+  "title": "Australasian hidradenitis suppurativa management guidelines",
+  "organization": "Consenso australasiano de especialistas (Australasian Journal of Dermatology)",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11898165/",
+  "doi": "10.1111/ajd.14388"
+ },
+ {
+  "id": "g_cdc_ist_2021_gonococo",
+  "title": "Sexually Transmitted Infections Treatment Guidelines, 2021 – Gonococcal Infections Among Adolescents and Adults",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_gonorreia",
+  "title": "Gonococcal Infections Among Adolescents and Adults - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_clamidia",
+  "title": "Chlamydial Infections - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_lgv",
+  "title": "Lymphogranuloma Venereum (LGV) - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/lgv.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_proctite",
+  "title": "Proctitis, Proctocolitis, and Enteritis - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/proctitis.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_sifilis",
+  "title": "Primary and Secondary Syphilis - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm"
+ },
+ {
+  "id": "g_cdc_ist_2021_verrugas",
+  "title": "Human Papillomavirus (HPV) Infection: Anogenital Warts - Sexually Transmitted Infections Treatment Guidelines, 2021",
+  "organization": "CDC",
+  "year": 2021,
+  "url": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm"
+ },
+ {
+  "id": "g_consenso_chines_cistos_presacrais_2023",
+  "title": "Chinese expert consensus on standardized treatment for presacral cysts",
+  "organization": "Cross-Straits Medicine Exchange Association / Chinese Medical Doctor Association",
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468046",
+  "doi": "10.1093/gastro/goac079"
+ },
+ {
+  "id": "g_ehtg_escp_lynch_2021",
+  "title": "European guidelines from the EHTG and ESCP for Lynch syndrome: an updated third edition of the Mallorca guidelines based on gene and gender",
+  "organization": "EHTG/ESCP",
+  "year": 2021,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10364896/",
+  "doi": "10.1002/bjs.11902"
+ },
+ {
+  "id": "g_asco_reto_localmente_avancado_2024",
+  "title": "Management of Locally Advanced Rectal Cancer: ASCO Guideline",
+  "organization": "ASCO",
+  "year": 2024,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39116386/",
+  "doi": "10.1200/JCO.24.01160"
+ },
+ {
+  "id": "g_seom_reto_localizado_2021",
+  "title": "SEOM-GEMCAD-TTD clinical guidelines for localized rectal cancer (2021)",
+  "organization": "SEOM-GEMCAD-TTD",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986677/",
+  "doi": "10.1007/s12094-022-02816-9"
+ },
+ {
+  "id": "g_pebc_vigilancia_ccr_2022",
+  "title": "An Evidence-Based Guideline for Surveillance of Patients after Curative Treatment for Colon and Rectal Cancer",
+  "organization": "Program in Evidence-Based Care, Ontario Health (Cancer Care Ontario)",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870404/",
+  "doi": "10.3390/curroncol29020062"
+ },
+ {
+  "id": "g_asco_ccr_metastatico_2023",
+  "title": "Treatment of Metastatic Colorectal Cancer: ASCO Guideline",
+  "organization": "ASCO",
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10506310/",
+  "doi": "10.1200/JCO.22.01690"
+ },
+ {
+  "id": "g_jsccr_colorretal_2024",
+  "title": "Japanese Society for Cancer of the Colon and Rectum (JSCCR) guidelines 2024 for the treatment of colorectal cancer",
+  "organization": "JSCCR",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12644182/",
+  "doi": "10.1007/s10147-025-02899-8"
+ },
+ {
+  "id": "g_wses_diverticulite_2020",
+  "title": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+  "organization": "WSES",
+  "year": 2020,
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7206757/",
+  "doi": "10.1186/s13017-020-00313-4"
+ },
+ {
+  "id": "g_esge_hdb_2021",
+  "title": "Diagnosis and management of acute lower gastrointestinal bleeding: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+  "organization": "ESGE",
+  "year": 2021,
+  "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1496_8969.pdf",
+  "doi": "10.1055/a-1496-8969"
+ },
+ {
+  "id": "g_eshre_endometriose_2022",
+  "title": "ESHRE guideline: endometriosis",
+  "organization": "ESHRE",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
+  "doi": "10.1093/hropen/hoac009"
+ },
+ {
+  "id": "g_east_colon_penetrante_2019",
+  "title": "Management of penetrating intraperitoneal colon injuries: A meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma",
+  "organization": "EAST",
+  "year": 2019,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30789470/",
+  "doi": "10.1097/TA.0000000000002146"
+ },
+ {
+  "id": "g_east_reto_extraperitoneal_2016",
+  "title": "Management of penetrating extraperitoneal rectal injuries: An Eastern Association for the Surgery of Trauma practice management guideline",
+  "organization": "EAST",
+  "year": 2016,
+  "url": "https://experts.arizona.edu/en/publications/management-of-penetrating-extraperitoneal-rectal-injuries-an-east/",
+  "doi": "10.1097/TA.0000000000000953"
+ },
+ {
+  "id": "g_ecco_diagnostico_monitorizacao_2025",
+  "title": "ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1: initial diagnosis, monitoring of known inflammatory bowel disease, detection of complications",
+  "organization": "ECCO/ESGAR/ESP/IBUS",
+  "year": 2025,
+  "url": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjaf106/8219802",
+  "doi": "10.1093/ecco-jcc/jjaf106"
+ },
+ {
+  "id": "g_aga_rcu_moderada_grave_2024",
+  "title": "AGA Living Clinical Practice Guideline on Pharmacological Management of Moderate-to-Severe Ulcerative Colitis",
+  "organization": "AGA",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162142/",
+  "doi": "10.1053/j.gastro.2024.10.001"
+ },
+ {
+  "id": "g_acg_rcu_destaques_2025",
+  "title": "ACG Guideline: Management of Ulcerative Colitis in Adults (folha oficial de destaques da ACG Clinical Guideline Update: Ulcerative Colitis in Adults)",
+  "organization": "ACG",
+  "year": 2025,
+  "url": "https://webfiles.gi.org/GuidelineHighlights/UC-highlights-final.pdf"
+ },
+ {
+  "id": "g_ecco_crohn_clinico_2024",
+  "title": "ECCO Guidelines on Therapeutics in Crohn's Disease: Medical Treatment",
+  "organization": "ECCO",
+  "year": 2024,
+  "url": "https://academic.oup.com/ecco-jcc/article/18/10/1531/7693895",
+  "doi": "10.1093/ecco-jcc/jjae091"
+ },
+ {
+  "id": "g_ecco_crohn_cirurgia_2024",
+  "title": "ECCO Guidelines on Therapeutics in Crohn's Disease: Surgical Treatment",
+  "organization": "ECCO",
+  "year": 2024,
+  "url": "https://academic.oup.com/ecco-jcc/article/18/10/1556/7693896",
+  "doi": "10.1093/ecco-jcc/jjae089"
+ },
+ {
+  "id": "g_ascrs_crohn_cirurgia_2020",
+  "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Surgical Management of Crohn's Disease",
+  "organization": "ASCRS",
+  "year": 2020,
+  "url": "https://escholarship.org/content/qt94k245g8/qt94k245g8.pdf",
+  "doi": "10.1097/DCR.0000000000001716"
+ },
+ {
+  "id": "g_ecco_rcu_cirurgia_2022",
+  "title": "ECCO Guidelines on Therapeutics in Ulcerative Colitis: Surgical Treatment",
+  "organization": "ECCO",
+  "year": 2022,
+  "url": "https://um.edu.mt/library/oar/bitstream/123456789/119954/1/ECCO_guidelines_on_therapeutics_in_ulcerative_colitis_surgical_treatment_2022.pdf",
+  "doi": "10.1093/ecco-jcc/jjab177"
+ },
+ {
+  "id": "g_aga_bolsite_2024",
+  "title": "AGA Clinical Practice Guideline on the Management of Pouchitis and Inflammatory Pouch Disorders",
+  "organization": "AGA",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11163976/",
+  "doi": "10.1053/j.gastro.2023.10.015"
+ },
+ {
+  "id": "g_idsa_diarreia_infecciosa_2017",
+  "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+  "organization": "IDSA",
+  "year": 2017,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/",
+  "doi": "10.1093/cid/cix669"
+ },
+ {
+  "id": "g_idsa_shea_cdi_2021",
+  "title": "Clinical Practice Guideline by the Infectious Diseases Society of America (IDSA) and Society for Healthcare Epidemiology of America (SHEA): 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults",
+  "organization": "IDSA/SHEA",
+  "year": 2021,
+  "url": "https://academic.oup.com/cid/article/73/5/e1029/6310163",
+  "doi": "10.1093/cid/ciab549"
+ },
+ {
+  "id": "g_ueg_emcg_colite_microscopica_2021",
+  "title": "European guidelines on microscopic colitis: United European Gastroenterology and European Microscopic Colitis Group statements and recommendations",
+  "organization": "UEG / European Microscopic Colitis Group",
+  "year": 2021,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8259259/",
+  "doi": "10.1177/2050640620951905"
+ },
+ {
+  "id": "g_acg_isquemia_colonica_2015",
+  "title": "ACG Clinical Guideline: Epidemiology, Risk Factors, Patterns of Presentation, Diagnosis, and Management of Colon Ischemia (CI)",
+  "organization": "ACG",
+  "year": 2015,
+  "url": "https://www.darmzentrum-bern.ch/fileadmin/darmzentrum/Education/Bible_Class/2018/Colon_Ischemia/BC_2018-09-12_ACG_Guideline_Colon-Ischemia_January_2015.pdf",
+  "doi": "10.1038/ajg.2014.395"
+ },
+ {
+  "id": "g_aga_sii_diarreia_2022",
+  "title": "AGA Clinical Practice Guideline on the Pharmacological Management of Irritable Bowel Syndrome With Diarrhea",
+  "organization": "AGA",
+  "year": 2022,
+  "url": "https://gastro.org/clinical-guidance/pharmacological-management-of-irritable-bowel-syndrome-with-diarrhea-ibs-d/",
+  "doi": "10.1053/j.gastro.2022.04.017"
+ },
+ {
+  "id": "g_iapwg_londres_2020",
+  "title": "The international anorectal physiology working group (IAPWG) recommendations: Standardized testing protocol and the London classification for disorders of anorectal function",
+  "organization": "IAPWG",
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923590/",
+  "doi": "10.1111/nmo.13679"
+ },
+ {
+  "id": "g_aga_acg_cic_2023",
+  "title": "American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation",
+  "organization": "AGA/ACG",
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10542656/",
+  "doi": "10.1053/j.gastro.2023.03.214"
+ },
+ {
+  "id": "g_ueg_escp_incontinencia_2022",
+  "title": "Guideline for the diagnosis and treatment of Faecal Incontinence—A UEG/ESCP/ESNM/ESPCG collaboration",
+  "organization": "UEG/ESCP/ESNM/ESPCG",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9004250/",
+  "doi": "10.1002/ueg2.12213"
+ },
+ {
+  "id": "g_manuel_lars_2021",
+  "title": "Management guidelines for low anterior resection syndrome – the MANUEL project",
+  "organization": "LARS Expert Advisory Panel (MANUEL Project Working Group)",
+  "year": 2021,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7986060/",
+  "doi": "10.1111/codi.15517"
+ },
+ {
+  "id": "g_pfdc_impact_2020",
+  "title": "Measuring Pelvic Floor Disorder Symptoms Using Patient-Reported Instruments: Proceedings of the Consensus Meeting of the Pelvic Floor Consortium of the American Society of Colon and Rectal Surgeons, the International Continence Society, the American Urogynecologic Society, and the Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction",
+  "organization": "Pelvic Floor Disorders Consortium (ASCRS, ICS, AUGS, SUFU)",
+  "year": 2020,
+  "url": "https://escholarship.org/content/qt5r2017tb/qt5r2017tb.pdf?t=sigywp",
+  "doi": "10.1097/DCR.0000000000001529"
+ },
+ {
+  "id": "g_acog_augs_pop_2019",
+  "title": "Pelvic Organ Prolapse. ACOG Practice Bulletin Number 214 (Interim Update)",
+  "organization": "ACOG/AUGS",
+  "year": 2019,
+  "url": "https://storage.googleapis.com/renatohosoume-wordpress/2022/03/e2ba7ceb-pelvic-organ-prolapso-acog.pdf"
+ },
+ {
+  "id": "g_ernica_hirschsprung_2020",
+  "title": "ERNICA guidelines for the management of rectosigmoid Hirschsprung's disease",
+  "organization": "ERNICA (European Reference Network for rare Inherited and Congenital Anomalies)",
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7318734/",
+  "doi": "10.1186/s13023-020-01362-3"
+ },
+ {
+  "id": "g_apsa_haec_2017",
+  "title": "Guidelines for the diagnosis and management of Hirschsprung-associated enterocolitis",
+  "organization": "American Pediatric Surgical Association (Hirschsprung Disease Interest Group)",
+  "year": 2017,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5395325/",
+  "doi": "10.1007/s00383-017-4065-8"
+ },
+ {
+  "id": "g_seom_adjuvancia_colon_2023",
+  "title": "SEOM-GEMCAD-TTD clinical guidelines for the adjuvant treatment of colon cancer (2023)",
+  "organization": "SEOM/GEMCAD/TTD",
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467085/",
+  "doi": "10.1007/s12094-024-03559-5"
+ }
+]

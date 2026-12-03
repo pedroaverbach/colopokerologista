@@ -1,0 +1,79 @@
+{
+  "chapter": 23,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch23.txt (pp. 413-424, lidas por inteiro). Fig. 23.3 (Kudo, p. 417), Fig. 23.5 e 23.6 (Haggitt e sm, p. 419) e Tabela 23.1 (ACPGBI, p. 424) conferidas em imagem das páginas 422, 424 e 429 do PDF .book/ascrs-textbook-4ed.pdf. Rótulos dos domínios fechados (haggitt, tnm_t) conferidos em content/base/entities.json. O lote não cita diretriz; fiz uma busca na web sobre pólipo maligno ressecado em fragmentos, mas não abri o texto integral de nenhuma diretriz (ASCRS ou NCCN), de modo que nenhuma afirmação foi validada contra diretriz.",
+  "items": [
+    {
+      "key": "gene_inicio_adenoma_carcinoma",
+      "verdict": "approve",
+      "note": "Confere com p. 414, seção Adenoma-Carcinoma Pathway: alteração precoce do supressor APC, hiperativação de Wnt/beta-catenina, início do adenoma; KRAS e TP53 como eventos posteriores. O enunciado pede gene supressor, o que exclui KRAS e BRAF; TP53 é descrito como tardio. Resposta única."
+    },
+    {
+      "key": "oncogene_via_serrilhada_cimp",
+      "verdict": "approve",
+      "note": "Confere com p. 414, seção Serrated Pathway: a mutação ativadora do BRAF induz proliferação via MAPK e metilação de ilhas CpG (CIMP). O livro cita KRAS como possível primeiro evento da via, mas liga o CIMP só ao BRAF, e o enunciado pede exatamente esse vínculo. MLH1 não aparece no capítulo, mas a explicação o trata apenas como distrator, sem atribuir a afirmação ao livro de forma indevida."
+    },
+    {
+      "key": "polipo_serrilhado_pinha",
+      "verdict": "fix",
+      "note": "Enunciado e resposta conferem com p. 414, seção Serrated Polyps (pólipo viloso raro, eosinofilia citoplasmática, núcleos alongados, criptas ectópicas, aspecto eritematoso em pinha, cólon distal). A explicação dizia que é 'o menos frequente dos serrilhados'; o livro diz apenas que é raro e que o hiperplásico é o mais comum. Ajustei a explicação para não afirmar além do texto.",
+      "patch": {
+        "explanation": "O adenoma serrilhado tradicional é um pólipo serrilhado raro, distal, eritematoso e com aspecto de pinha. A lesão serrilhada séssil predomina no cólon direito, com capa de muco e bordas mal definidas; o pólipo hiperplásico, o mais comum dos serrilhados, é pequeno, retossigmoideano e da cor da mucosa. O adenoma viloso não é um pólipo serrilhado."
+      }
+    },
+    {
+      "key": "categoria_t_intramucoso",
+      "verdict": "approve",
+      "note": "Confere com p. 414 (final da seção Definition of Terms): invasão da lâmina própria no cólon tem risco desprezível de metástase, é pTis, considerada benigna e tratada com ressecção endoscópica completa; p. 415 define o pólipo maligno como pT1. Rótulo 'Tis' existe no domínio fechado tnm_t. Distratores T1 a T3 indefensáveis para invasão que não ultrapassa a muscular da mucosa."
+    },
+    {
+      "key": "paris_superficial_deprimida",
+      "verdict": "approve",
+      "note": "Confere com p. 415 e Fig. 23.1: 0-IIa superficialmente elevada, 0-IIb plana, 0-IIc deprimida, 0-III escavada. O enunciado exclui a escavada e a plana; resposta única. A frase da explicação sobre risco proporcional ao tamanho e à depressão também está na p. 415."
+    },
+    {
+      "key": "lst_maior_risco_invasao",
+      "verdict": "approve",
+      "note": "Confere com p. 416: LST-NG com pseudodepressão, 12,5% (<20 mm) a 83% (>30 mm); LST-G homogênea <2%; LST-G de nódulos mistos até 30% (>30 mm). O mesmo parágrafo cita Burgess (LST-NG ou LST-G mista no retossigmoide com maior risco de malignidade), mas isso é localização, e o enunciado restringe a pergunta ao subtipo morfológico e ao dado de >80% em >30 mm, que só vale para a pseudodeprimida."
+    },
+    {
+      "key": "kudo_amorfo",
+      "verdict": "approve",
+      "note": "Confere com p. 416 e Fig. 23.3 (p. 417, vista no PDF): Vn = perda ou redução das criptas com estrutura amorfa, invasão submucosa profunda; Vi = criptas irregulares, invasão superficial. Distratores Vi, IV e IIIs são claramente distintos pela descrição."
+    },
+    {
+      "key": "haggitt_abaixo_pediculo",
+      "verdict": "approve",
+      "note": "Confere com p. 419 e Fig. 23.5 (vista no PDF): nível 4 = invasão da submucosa da parede intestinal abaixo do pedículo; níveis 1 a 3 = cabeça, colo e pedículo. Rótulo 'Nível 4' existe no domínio fechado haggitt."
+    },
+    {
+      "key": "kikuchi_terco_inferior",
+      "verdict": "approve",
+      "note": "Confere com p. 419 e Fig. 23.6: Sm1 terço superior, Sm2 médio, Sm3 inferior, maior risco linfático em Sm3; p. 419-420 traz a limitação de exigir a muscular própria na peça. O enunciado nomeia o sistema e já informa que a peça inclui toda a submucosa; resposta única. O distrator 'Haggitt nível 3' é de outro sistema, mas não é defensável."
+    },
+    {
+      "key": "profundidade_sm_curativa",
+      "verdict": "approve",
+      "note": "Confere com p. 420 (Kitajima: não pediculadas, 0% se <1000 μm, 3,9% se <2000 μm, 17,1% se >=2000 μm; pediculadas Haggitt 2-3 com 0% se <3000 μm; ressecção endoscópica adequada se <1000 μm) e p. 423 (critérios de ressecção curativa: margens negativas, <1000 μm, grau bem a moderado, sem invasão linfovascular/brotamento). Unidade explícita no enunciado. Observação para o dono: a p. 423 tem um erro tipográfico do livro ('submucosal invasion less than 1 mm' listado como fator de risco); a questão não depende dessa frase."
+    },
+    {
+      "key": "sinal_nao_elevacao",
+      "verdict": "approve",
+      "note": "Confere com p. 420, seção EMR Technique: non-lifting sign (Uno, 1994), por invasão da submucosa ou por cicatriz de tatuagem, biópsia ou tentativa de ressecção. O enunciado descreve o fenômeno sem usar a palavra 'elevação'. Os distratores são sinais endoscópicos reais de outras situações (o sinal do alvo, por exemplo, é de lesão da muscular na mucosectomia), nenhum defensável para a descrição."
+    },
+    {
+      "key": "tecnica_bloco_maior_2cm",
+      "verdict": "approve",
+      "note": "Confere com p. 421 (alça consegue ressecção em bloco até 20 mm; ESD permite em bloco qualquer tamanho; fragmentada de pólipo maligno é não curativa) e p. 423 (em bloco obrigatório; >2 cm em geral exige ESD). Localização no cólon ascendente afasta a cirurgia endoscópica transanal, e o enunciado pede técnica endoscópica. Resposta única."
+    },
+    {
+      "key": "conduta_fragmentada_maligno",
+      "verdict": "owner_review",
+      "note": "A resposta reproduz fielmente a p. 421 (seção Outcomes of EMR): pólipo maligno retirado em fragmentos é ressecção não curativa e, segundo o livro, pela NCCN o paciente ainda precisa de cirurgia mesmo com histologia favorável. Não encontrei erro de leitura, ambiguidade nem distrator defensável. Fica para o dono porque é questão de conduta de alto impacto (indicar colectomia), o enunciado invoca a NCCN e o livro cita a versão 3.2018; nem o autor nem eu abrimos a NCCN ou a diretriz vigente da ASCRS para confirmar que a recomendação segue igual. Uma busca na web apontou no mesmo sentido (margem não avaliável por fragmentação tratada como alto risco), mas sem acesso ao texto da diretriz. Se o dono confirmar a diretriz, pode aprovar sem alteração."
+    },
+    {
+      "key": "acpgbi_escore_cirurgia",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 23.1 (p. 424, vista no PDF): total >=4 = risco muito alto, >20%, recomendar cirurgia salvo paciente sem condições; 3 = alto, 8-15%, tender à cirurgia; 2 = médio, 5-10%. Pesos 4 para margem <1 mm, Haggitt 4 e Kikuchi 3 também conferem. Distratores 2, 3 e 6 fora do limiar."
+    }
+  ]
+}

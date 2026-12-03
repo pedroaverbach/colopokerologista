@@ -1,0 +1,344 @@
+[
+  {
+    "id": "fx_goligher_3", "topicId": "orificiais", "subtopicId": "ori_hemorroidas", "conceptIds": ["c_goligher"],
+    "difficulty": "easy", "cardLabel": "Doença hemorroidária",
+    "stem": "Paciente com hemorroidas internas que prolapsam à evacuação e só retornam ao canal anal com redução digital. Qual é o grau na classificação de Goligher?",
+    "answerType": "entity", "answerDomain": "goligher", "acceptedAnswerSets": [["gol_3"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gol_1"] }, { "id": "b", "answerEntityIds": ["gol_2"] }, { "id": "c", "answerEntityIds": ["gol_3"] }, { "id": "d", "answerEntityIds": ["gol_4"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "Grau III: prolapso que exige redução manual. No grau II a redução é espontânea; no grau IV o prolapso é irredutível; no grau I há sangramento sem prolapso."
+  },
+  {
+    "id": "fx_parks_trans", "topicId": "orificiais", "subtopicId": "ori_fistula", "conceptIds": ["c_parks"],
+    "difficulty": "easy", "cardLabel": "Fístula anal",
+    "stem": "Fístula cujo trajeto atravessa o esfíncter interno e o esfíncter externo e segue pela fossa isquioanal até a pele. Como ela é denominada na classificação de Parks?",
+    "answerType": "entity", "answerDomain": "tipos_fistula", "acceptedAnswerSets": [["fis_trans"]],
+    "options": [{ "id": "a", "answerEntityIds": ["fis_inter"] }, { "id": "b", "answerEntityIds": ["fis_trans"] }, { "id": "c", "answerEntityIds": ["fis_supra"] }, { "id": "d", "answerEntityIds": ["fis_extra"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "A transesfinctérica cruza os dois esfíncteres. A interesfinctérica fica restrita ao plano entre eles; a supraesfinctérica sobe por esse plano, passa acima do puborretal e desce pela fossa isquioanal; a extraesfinctérica vai do reto à pele por fora do aparelho esfincteriano."
+  },
+  {
+    "id": "fx_hinchey_3", "topicId": "diverticular_colites", "subtopicId": "div_diverticulite", "conceptIds": ["c_hinchey"],
+    "difficulty": "easy", "cardLabel": "Diverticulite aguda",
+    "stem": "Diverticulite aguda perfurada com peritonite purulenta generalizada, sem contaminação fecal da cavidade. Qual é o estágio de Hinchey?",
+    "answerType": "entity", "answerDomain": "hinchey", "acceptedAnswerSets": [["hin_3"]],
+    "options": [{ "id": "a", "answerEntityIds": ["hin_1"] }, { "id": "b", "answerEntityIds": ["hin_2"] }, { "id": "c", "answerEntityIds": ["hin_3"] }, { "id": "d", "answerEntityIds": ["hin_4"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "Hinchey III é a peritonite purulenta generalizada. I: abscesso pericólico; II: abscesso pélvico ou à distância; IV: peritonite fecal."
+  },
+  {
+    "id": "fx_paf_apc", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_paf_gene"],
+    "difficulty": "easy", "cardLabel": "Síndromes hereditárias",
+    "stem": "A polipose adenomatosa familiar clássica, de herança autossômica dominante, decorre de mutação germinativa em qual gene?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_apc"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_mutyh"] }, { "id": "b", "answerEntityIds": ["gene_apc"] }, { "id": "c", "answerEntityIds": ["gene_mlh1"] }, { "id": "d", "answerEntityIds": ["gene_stk11"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "O gene APC (5q21) é o responsável pela PAF clássica e pela forma atenuada. MUTYH causa polipose recessiva; MLH1 é gene de reparo ligado à síndrome de Lynch; STK11, à síndrome de Peutz-Jeghers."
+  },
+  {
+    "id": "fx_fissura_eli", "topicId": "orificiais", "subtopicId": "ori_fissura", "conceptIds": ["c_fissura_cirurgia"],
+    "difficulty": "easy", "cardLabel": "Fissura anal",
+    "stem": "Homem de 35 anos, fissura anal posterior crônica com hipertonia esfincteriana, sem resposta a oito semanas de tratamento tópico e sem fatores de risco para incontinência. Qual é o procedimento cirúrgico de referência?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_eli"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_eli"] }, { "id": "b", "answerEntityIds": ["cd_dilatacao"] }, { "id": "c", "answerEntityIds": ["cd_hemorroidectomia"] }, { "id": "d", "answerEntityIds": ["cd_fistulotomia"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "A esfincterotomia lateral interna tem as maiores taxas de cicatrização na fissura crônica hipertônica. A dilatação anal manual foi abandonada pelo risco de lesão esfincteriana não controlada. Em pacientes com risco de incontinência preferem-se toxina botulínica ou retalhos."
+  },
+  {
+    "id": "fx_cec_anal_qrt", "topicId": "oncologia", "subtopicId": "onc_canal_anal", "conceptIds": ["c_cec_anal_tratamento"],
+    "difficulty": "easy", "cardLabel": "Câncer do canal anal",
+    "stem": "Mulher de 58 anos, carcinoma espinocelular do canal anal de 3 cm, sem linfonodos suspeitos e sem metástases, continência preservada. Qual é o tratamento inicial padrão?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_qrt_definitiva"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_aap"] }, { "id": "b", "answerEntityIds": ["cd_excisao_local"] }, { "id": "c", "answerEntityIds": ["cd_qrt_definitiva"] }, { "id": "d", "answerEntityIds": ["cd_etm"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "O carcinoma espinocelular do canal anal localizado é tratado com quimiorradioterapia definitiva (fluoropirimidina e mitomicina C). A amputação abdominoperineal fica reservada a persistência ou recidiva local. A excisão local isolada só é considerada em lesões muito pequenas e superficiais da margem anal."
+  },
+  {
+    "id": "fx_ami_terminal", "topicId": "anatomia_cirurgia", "subtopicId": "ana_vascular", "conceptIds": ["c_ami_ramos"],
+    "difficulty": "easy", "cardLabel": "Vascularização colorretal",
+    "stem": "Qual artéria é a continuação terminal da artéria mesentérica inferior depois de cruzar os vasos ilíacos comuns esquerdos?",
+    "answerType": "entity", "answerDomain": "anatomia", "acceptedAnswerSets": [["an_retal_sup"]],
+    "options": [{ "id": "a", "answerEntityIds": ["an_retal_media"] }, { "id": "b", "answerEntityIds": ["an_colica_esq"] }, { "id": "c", "answerEntityIds": ["an_retal_sup"] }, { "id": "d", "answerEntityIds": ["an_retal_inf"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "A artéria retal superior é o ramo terminal da mesentérica inferior. A retal média nasce da ilíaca interna e a retal inferior, da pudenda interna. A cólica esquerda é o primeiro ramo da mesentérica inferior."
+  },
+  {
+    "id": "fx_peutz", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_peutz_jeghers"],
+    "difficulty": "easy", "cardLabel": "Síndromes hereditárias",
+    "stem": "Adolescente com máculas hiperpigmentadas nos lábios e na mucosa oral e episódios de intussuscepção por pólipos hamartomatosos do intestino delgado. Qual é a síndrome?",
+    "answerType": "entity", "answerDomain": "sindromes", "acceptedAnswerSets": [["sd_peutz"]],
+    "options": [{ "id": "a", "answerEntityIds": ["sd_juvenil"] }, { "id": "b", "answerEntityIds": ["sd_peutz"] }, { "id": "c", "answerEntityIds": ["sd_cowden"] }, { "id": "d", "answerEntityIds": ["sd_gardner"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "A pigmentação mucocutânea associada a pólipos hamartomatosos, sobretudo no delgado, define a síndrome de Peutz-Jeghers (gene STK11). A polipose juvenil não tem a pigmentação; Cowden cursa com triquilemomas e macrocefalia; Gardner é variante da PAF com osteomas e tumores desmoides."
+  },
+  {
+    "id": "fx_volvo_sigmoide", "topicId": "especiais", "subtopicId": "esp_urgencias", "conceptIds": ["c_volvo_sigmoide"],
+    "difficulty": "easy", "cardLabel": "Urgências colorretais",
+    "stem": "Idoso institucionalizado com volvo de sigmoide confirmado por tomografia, estável, sem sinais de peritonite ou de isquemia. Qual é a conduta inicial?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_descompressao_endoscopica"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_hartmann"] }, { "id": "b", "answerEntityIds": ["cd_descompressao_endoscopica"] }, { "id": "c", "answerEntityIds": ["cd_neostigmina"] }, { "id": "d", "answerEntityIds": ["cd_observacao"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "Sem sinais de sofrimento de alça, a primeira medida é a descompressão endoscópica com distorção, seguida de sigmoidectomia na mesma internação pelo alto risco de recorrência. Cirurgia de urgência fica para isquemia, perfuração ou falha da descompressão. A neostigmina é usada na pseudo-obstrução colônica aguda, não no volvo."
+  },
+  {
+    "id": "fx_usg_endoanal", "topicId": "funcionais", "subtopicId": "fun_incontinencia", "conceptIds": ["c_usg_endoanal"],
+    "difficulty": "easy", "cardLabel": "Incontinência anal",
+    "stem": "Mulher com incontinência fecal após parto vaginal com laceração perineal. Qual exame é o mais usado para identificar e medir o defeito anatômico dos esfíncteres anais?",
+    "answerType": "entity", "answerDomain": "exames", "acceptedAnswerSets": [["ex_usg_endoanal"]],
+    "options": [{ "id": "a", "answerEntityIds": ["ex_manometria"] }, { "id": "b", "answerEntityIds": ["ex_usg_endoanal"] }, { "id": "c", "answerEntityIds": ["ex_defecografia"] }, { "id": "d", "answerEntityIds": ["ex_pudendo"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "A ultrassonografia endoanal mostra diretamente o esfíncter interno e o externo e a extensão do defeito. A manometria avalia função (pressões), não anatomia; a defecografia estuda a dinâmica da evacuação; a latência do pudendo avalia neuropatia."
+  },
+  {
+    "id": "fx_tnm_t2", "topicId": "oncologia", "subtopicId": "onc_estadiamento", "conceptIds": ["c_tnm_t"],
+    "difficulty": "easy", "cardLabel": "Estadiamento colorretal",
+    "stem": "Adenocarcinoma de cólon que invade a muscular própria sem ultrapassá-la. Qual é a categoria T?",
+    "answerType": "entity", "answerDomain": "tnm_t", "acceptedAnswerSets": [["t_2"]],
+    "options": [{ "id": "a", "answerEntityIds": ["t_1"] }, { "id": "b", "answerEntityIds": ["t_2"] }, { "id": "c", "answerEntityIds": ["t_3"] }, { "id": "d", "answerEntityIds": ["t_4a"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "T2: invasão da muscular própria. T1: submucosa. T3: ultrapassa a muscular própria e atinge a subserosa ou os tecidos pericólicos. T4a: perfura o peritônio visceral."
+  },
+  {
+    "id": "fx_amsterdam_idade", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_amsterdam"],
+    "difficulty": "easy", "cardLabel": "Síndromes hereditárias",
+    "stem": "Nos critérios de Amsterdam II, pelo menos um dos casos de câncer associado à síndrome deve ter sido diagnosticado antes de qual idade, em anos?",
+    "answerType": "number", "numeric": { "value": 50, "tolerance": 0, "unit": "anos" },
+    "options": [{ "id": "a", "value": 40 }, { "id": "b", "value": 45 }, { "id": "c", "value": 50 }, { "id": "d", "value": 60 }],
+    "correctOptionIds": ["c"],
+    "explanation": "Regra 3-2-1: três familiares com câncer associado, um deles parente de primeiro grau dos outros dois; duas gerações sucessivas; um caso antes dos 50 anos; PAF excluída."
+  },
+  {
+    "id": "fx_haggitt_2", "topicId": "oncologia", "subtopicId": "onc_polipos_malignos", "conceptIds": ["c_haggitt"],
+    "difficulty": "medium", "cardLabel": "Pólipos malignos",
+    "stem": "Pólipo pediculado ressecado por alça: adenocarcinoma que invade a submucosa até o colo do pólipo, na junção entre a cabeça e o pedículo, sem atingir o pedículo. Qual é o nível de Haggitt?",
+    "answerType": "entity", "answerDomain": "haggitt", "acceptedAnswerSets": [["hag_2"]],
+    "options": [{ "id": "a", "answerEntityIds": ["hag_1"] }, { "id": "b", "answerEntityIds": ["hag_2"] }, { "id": "c", "answerEntityIds": ["hag_3"] }, { "id": "d", "answerEntityIds": ["hag_4"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "Nível 1: submucosa da cabeça. Nível 2: colo. Nível 3: pedículo. Nível 4: submucosa da parede abaixo do pedículo, que é também a classificação de todo pólipo séssil com invasão. O nível 0 corresponde a carcinoma que não ultrapassa a muscular da mucosa."
+  },
+  {
+    "id": "fx_n1c", "topicId": "oncologia", "subtopicId": "onc_estadiamento", "conceptIds": ["c_tnm_n1c"],
+    "difficulty": "medium", "cardLabel": "Estadiamento colorretal",
+    "stem": "Peça de colectomia com 22 linfonodos examinados, todos negativos, e dois depósitos tumorais na gordura pericólica, sem tecido linfonodal identificável. Qual é a categoria N (AJCC, 8ª edição)?",
+    "answerType": "entity", "answerDomain": "tnm_n", "acceptedAnswerSets": [["n_1c"]],
+    "options": [{ "id": "a", "answerEntityIds": ["n_0"] }, { "id": "b", "answerEntityIds": ["n_1a"] }, { "id": "c", "answerEntityIds": ["n_1b"] }, { "id": "d", "answerEntityIds": ["n_1c"] }],
+    "correctOptionIds": ["d"],
+    "explanation": "N1c: depósitos tumorais na subserosa, no mesentério ou nos tecidos pericólicos ou perirretais não peritonizados, sem metástase linfonodal. N1a é um linfonodo positivo; N1b, dois ou três."
+  },
+  {
+    "id": "fx_map_mutyh", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_map_gene"],
+    "difficulty": "medium", "cardLabel": "Síndromes hereditárias",
+    "stem": "Homem de 48 anos com cerca de 40 adenomas colônicos, pais sem pólipos e uma irmã com quadro semelhante. O padrão sugere herança autossômica recessiva. Qual gene deve estar mutado nos dois alelos?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_mutyh"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_apc"] }, { "id": "b", "answerEntityIds": ["gene_mutyh"] }, { "id": "c", "answerEntityIds": ["gene_smad4"] }, { "id": "d", "answerEntityIds": ["gene_msh2"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "A polipose associada ao MUTYH é recessiva: mutações bialélicas no gene de reparo por excisão de bases. O fenótipo costuma ser de polipose atenuada, com pais não afetados e irmãos acometidos. APC tem herança dominante."
+  },
+  {
+    "id": "fx_stk11", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_peutz_jeghers"],
+    "difficulty": "medium", "cardLabel": "Síndromes hereditárias",
+    "stem": "Qual gene supressor tumoral, localizado em 19p13, está mutado na síndrome de Peutz-Jeghers?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_stk11"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_stk11"] }, { "id": "b", "answerEntityIds": ["gene_bmpr1a"] }, { "id": "c", "answerEntityIds": ["gene_pten"] }, { "id": "d", "answerEntityIds": ["gene_smad4"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "STK11 (LKB1) codifica uma serina-treonina quinase. BMPR1A e SMAD4 estão ligados à polipose juvenil; PTEN, à síndrome de Cowden."
+  },
+  {
+    "id": "fx_plexo_hipogastrico", "topicId": "anatomia_cirurgia", "subtopicId": "ana_inervacao", "conceptIds": ["c_plexo_hipogastrico"],
+    "difficulty": "medium", "cardLabel": "Inervação pélvica",
+    "stem": "Após retossigmoidectomia com ligadura da artéria mesentérica inferior junto à aorta, o paciente mantém ereção, mas passa a ter ejaculação retrógrada. Qual estrutura nervosa, situada à frente da aorta distal e do promontório, foi lesada?",
+    "answerType": "entity", "answerDomain": "anatomia", "acceptedAnswerSets": [["an_phs"], ["an_n_hipogastricos"]],
+    "options": [{ "id": "a", "answerEntityIds": ["an_phs"] }, { "id": "b", "answerEntityIds": ["an_erigentes"] }, { "id": "c", "answerEntityIds": ["an_pudendo"] }, { "id": "d", "answerEntityIds": ["an_obturador"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "A via simpática (plexo hipogástrico superior e nervos hipogástricos) controla a emissão e o fechamento do colo vesical; sua lesão causa ejaculação retrógrada com ereção preservada. A lesão dos nervos esplâncnicos pélvicos (parassimpáticos) causa disfunção erétil e vesical."
+  },
+  {
+    "id": "fx_griffiths", "topicId": "anatomia_cirurgia", "subtopicId": "ana_vascular", "conceptIds": ["c_griffiths"],
+    "difficulty": "medium", "cardLabel": "Vascularização colorretal",
+    "stem": "Como se chama o ponto crítico da arcada marginal na flexura esplênica, zona de transição entre os territórios das artérias mesentéricas superior e inferior?",
+    "answerType": "entity", "answerDomain": "anatomia", "acceptedAnswerSets": [["an_griffiths"]],
+    "options": [{ "id": "a", "answerEntityIds": ["an_sudeck"] }, { "id": "b", "answerEntityIds": ["an_griffiths"] }, { "id": "c", "answerEntityIds": ["an_riolan"] }, { "id": "d", "answerEntityIds": ["an_henle"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "O ponto de Griffiths fica na flexura esplênica, onde a arcada marginal pode ser tênue ou descontínua. O ponto de Sudeck fica na junção retossigmoide, entre a última artéria sigmoidea e a retal superior. A arcada de Riolan é uma comunicação inconstante entre as cólicas média e esquerda."
+  },
+  {
+    "id": "fx_abscesso_diverticular", "topicId": "diverticular_colites", "subtopicId": "div_diverticulite", "conceptIds": ["c_abscesso_diverticular"],
+    "difficulty": "medium", "cardLabel": "Diverticulite aguda",
+    "stem": "Mulher de 62 anos, diverticulite aguda com abscesso pélvico de 6 cm, hemodinamicamente estável, sem peritonite difusa, já em antibioticoterapia intravenosa. Qual medida deve ser acrescentada como primeira opção?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_drenagem_percutanea"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_hartmann"] }, { "id": "b", "answerEntityIds": ["cd_lavagem_laparoscopica"] }, { "id": "c", "answerEntityIds": ["cd_drenagem_percutanea"] }, { "id": "d", "answerEntityIds": ["cd_anastomose_primaria"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "Abscessos diverticulares grandes e acessíveis, em paciente estável, são tratados com drenagem percutânea guiada por imagem associada a antibióticos. Abscessos pequenos costumam responder só ao antibiótico. Cirurgia de urgência fica para falha do tratamento ou peritonite difusa."
+  },
+  {
+    "id": "fx_delorme", "topicId": "funcionais", "subtopicId": "fun_prolapso", "conceptIds": ["c_delorme"],
+    "difficulty": "medium", "cardLabel": "Prolapso retal",
+    "stem": "Qual procedimento perineal para prolapso retal completo consiste em mucosectomia circunferencial do segmento prolapsado com plicatura longitudinal da camada muscular, sem ressecção de espessura total?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_delorme"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_altemeier"] }, { "id": "b", "answerEntityIds": ["cd_delorme"] }, { "id": "c", "answerEntityIds": ["cd_thiersch"] }, { "id": "d", "answerEntityIds": ["cd_retopexia_ventral"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "Delorme: mucosectomia e plicatura muscular, indicada sobretudo em prolapsos curtos. A retossigmoidectomia perineal (Altemeier) resseca toda a espessura da parede. A cerclagem de Thiersch apenas estreita o ânus. A retopexia ventral é abdominal."
+  },
+  {
+    "id": "fx_lift", "topicId": "orificiais", "subtopicId": "ori_fistula", "conceptIds": ["c_lift"],
+    "difficulty": "medium", "cardLabel": "Fístula anal",
+    "stem": "Qual técnica poupadora de esfíncter para fístula transesfinctérica consiste em acessar o plano entre os esfíncteres, ligar o trajeto junto ao esfíncter interno e seccioná-lo?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_lift"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_retalho"] }, { "id": "b", "answerEntityIds": ["cd_lift"] }, { "id": "c", "answerEntityIds": ["cd_vaaft"] }, { "id": "d", "answerEntityIds": ["cd_plug"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "LIFT: ligadura interesfinctérica do trajeto fistuloso. O retalho de avanço fecha o orifício interno com mucosa e submucosa do reto; a VAAFT trata o trajeto por fistuloscopia; o plug oblitera o trajeto com material biológico."
+  },
+  {
+    "id": "fx_rcu_resgate", "topicId": "dii", "subtopicId": "dii_rcu", "conceptIds": ["c_rcu_resgate"],
+    "difficulty": "medium", "cardLabel": "Retocolite ulcerativa",
+    "stem": "Colite ulcerativa aguda grave, sem megacólon tóxico nem perfuração, sem resposta após três dias de corticoide intravenoso; infecção por Clostridioides difficile e por citomegalovírus foi excluída. Cite um medicamento aceito como terapia de resgate antes de indicar colectomia.",
+    "answerType": "entity", "answerDomain": "medicamentos", "acceptedAnswerSets": [["md_infliximabe"], ["md_ciclosporina"]],
+    "options": [{ "id": "a", "answerEntityIds": ["md_infliximabe"] }, { "id": "b", "answerEntityIds": ["md_mesalazina"] }, { "id": "c", "answerEntityIds": ["md_azatioprina"] }, { "id": "d", "answerEntityIds": ["md_budesonida"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "Infliximabe e ciclosporina intravenosa são as terapias de resgate clássicas, com eficácia de curto prazo semelhante; a resposta aberta aceita qualquer das duas. Mesalazina e budesonida não têm papel na colite aguda grave refratária; a azatioprina tem início de ação lento e serve para manutenção."
+  },
+  {
+    "id": "fx_net_apendice_pequeno", "topicId": "oncologia", "subtopicId": "onc_apendice", "conceptIds": ["c_net_apendice_conduta"],
+    "difficulty": "medium", "cardLabel": "Neoplasias do apêndice",
+    "stem": "Achado incidental após apendicectomia: tumor neuroendócrino bem diferenciado de 0,6 cm na ponta do apêndice, grau 1, margens livres, sem invasão do mesoapêndice nem invasão linfovascular. Qual é a conduta cirúrgica?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_apendicectomia"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_apendicectomia"] }, { "id": "b", "answerEntityIds": ["cd_hemicolectomia_d"] }, { "id": "c", "answerEntityIds": ["cd_hipec"] }, { "id": "d", "answerEntityIds": ["cd_ileorreto"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "Tumores neuroendócrinos do apêndice menores que 1 cm, ressecados com margens livres e sem fatores de risco, são considerados tratados pela apendicectomia. A hemicolectomia direita é indicada nos maiores que 2 cm e discutida entre 1 e 2 cm conforme fatores de risco."
+  },
+  {
+    "id": "fx_muir_torre", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_muir_torre"],
+    "difficulty": "medium", "cardLabel": "Síndromes hereditárias",
+    "stem": "Homem de 52 anos com adenocarcinoma de cólon com perda de expressão de MSH2 e história de adenomas e carcinoma sebáceos da pele. Como se chama essa variante fenotípica da síndrome de Lynch?",
+    "answerType": "entity", "answerDomain": "sindromes", "acceptedAnswerSets": [["sd_muir_torre"]],
+    "options": [{ "id": "a", "answerEntityIds": ["sd_turcot"] }, { "id": "b", "answerEntityIds": ["sd_gardner"] }, { "id": "c", "answerEntityIds": ["sd_muir_torre"] }, { "id": "d", "answerEntityIds": ["sd_cowden"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "Muir-Torre: neoplasias de glândulas sebáceas ou ceratoacantomas associados a neoplasias viscerais do espectro de Lynch, mais frequentemente por mutação de MSH2. Turcot associa tumores do sistema nervoso central; Gardner é variante da PAF."
+  },
+  {
+    "id": "fx_linfonodos_12", "topicId": "oncologia", "subtopicId": "onc_estadiamento", "conceptIds": ["c_linfonodos_minimo"],
+    "difficulty": "medium", "cardLabel": "Estadiamento colorretal",
+    "stem": "Qual é o número mínimo de linfonodos que devem ser examinados na peça de colectomia para que o estadiamento linfonodal do câncer de cólon seja considerado adequado?",
+    "answerType": "number", "numeric": { "value": 12, "tolerance": 0, "unit": "linfonodos" },
+    "options": [{ "id": "a", "value": 8 }, { "id": "b", "value": 10 }, { "id": "c", "value": 12 }, { "id": "d", "value": 15 }],
+    "correctOptionIds": ["c"],
+    "explanation": "O exame de pelo menos 12 linfonodos é o padrão de qualidade adotado pela AJCC e pelas principais diretrizes; números menores aumentam o risco de subestadiamento e são considerados fator de risco no estádio II."
+  },
+  {
+    "id": "fx_lamn_t3", "topicId": "oncologia", "subtopicId": "onc_apendice", "conceptIds": ["c_lamn_estadiamento"],
+    "difficulty": "hard", "cardLabel": "Neoplasias do apêndice",
+    "stem": "Neoplasia mucinosa apendicular de baixo grau (LAMN) com mucina acelular que ultrapassa a muscular própria e alcança a subserosa, sem atingir a superfície serosa. Qual é a categoria pT (AJCC, 8ª edição)?",
+    "answerType": "entity", "answerDomain": "tnm_t", "acceptedAnswerSets": [["t_3"]],
+    "options": [{ "id": "a", "answerEntityIds": ["t_is"] }, { "id": "b", "answerEntityIds": ["t_2"] }, { "id": "c", "answerEntityIds": ["t_3"] }, { "id": "d", "answerEntityIds": ["t_4a"] }],
+    "correctOptionIds": ["c"],
+    "explanation": "Na LAMN não se usam pT1 e pT2. pTis(LAMN): lesão ou mucina acelular confinada à muscular própria. pT3: extensão à subserosa ou ao mesoapêndice. pT4a: envolvimento da superfície serosa, inclusive por mucina acelular."
+  },
+  {
+    "id": "fx_lamn_tis", "topicId": "oncologia", "subtopicId": "onc_apendice", "conceptIds": ["c_lamn_estadiamento"],
+    "difficulty": "expert", "cardLabel": "Neoplasias do apêndice",
+    "stem": "Neoplasia mucinosa apendicular de baixo grau (LAMN) com mucina acelular que disseca a muscular própria sem ultrapassá-la. Qual é a categoria pT (AJCC, 8ª edição)?",
+    "answerType": "entity", "answerDomain": "tnm_t", "acceptedAnswerSets": [["t_is"]],
+    "options": [{ "id": "a", "answerEntityIds": ["t_is"] }, { "id": "b", "answerEntityIds": ["t_1"] }, { "id": "c", "answerEntityIds": ["t_2"] }, { "id": "d", "answerEntityIds": ["t_3"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "pTis(LAMN) abrange a LAMN confinada à muscular própria, inclusive quando há mucina acelular ou epitélio mucinoso dentro dela. As categorias pT1 e pT2 não se aplicam à LAMN; a partir da subserosa a categoria é pT3."
+  },
+  {
+    "id": "fx_cordoma", "topicId": "oncologia", "subtopicId": "onc_retrorretais", "conceptIds": ["c_retrorretal_cordoma"],
+    "difficulty": "hard", "cardLabel": "Tumores retrorretais",
+    "stem": "Homem de 60 anos, dor sacral de longa data. A ressonância mostra massa lobulada da linha média que destrói o sacro distal e se estende ao espaço pré-sacral, com alto sinal em T2. Qual é a neoplasia maligna mais frequente nessa localização?",
+    "answerType": "entity", "answerDomain": "diagnosticos", "acceptedAnswerSets": [["dx_cordoma"]],
+    "options": [{ "id": "a", "answerEntityIds": ["dx_cordoma"] }, { "id": "b", "answerEntityIds": ["dx_tcg"] }, { "id": "c", "answerEntityIds": ["dx_condrossarcoma"] }, { "id": "d", "answerEntityIds": ["dx_schwannoma"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "O cordoma, derivado de remanescentes da notocorda, é o tumor maligno mais comum do espaço retrorretal e do sacro. É de crescimento lento, da linha média, com destruição óssea; o tratamento é a ressecção em bloco com margens livres."
+  },
+  {
+    "id": "fx_meningocele", "topicId": "oncologia", "subtopicId": "onc_retrorretais", "conceptIds": ["c_retrorretal_meningocele"],
+    "difficulty": "hard", "cardLabel": "Tumores retrorretais",
+    "stem": "Mulher jovem com constipação e cefaleia desencadeada pela evacuação. Lesão cística pré-sacral e, na radiografia, defeito sacral unilateral de bordas lisas em forma de cimitarra. Qual é o diagnóstico mais provável?",
+    "answerType": "entity", "answerDomain": "diagnosticos", "acceptedAnswerSets": [["dx_meningocele"]],
+    "options": [{ "id": "a", "answerEntityIds": ["dx_tailgut"] }, { "id": "b", "answerEntityIds": ["dx_meningocele"] }, { "id": "c", "answerEntityIds": ["dx_teratoma"] }, { "id": "d", "answerEntityIds": ["dx_epidermoide"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "O sacro em cimitarra e a cefaleia postural ou à evacuação, por comunicação com o espaço subaracnoide, apontam para meningocele sacral anterior. A punção ou biópsia é contraindicada pelo risco de meningite; o tratamento é a ligadura do colo do saco dural."
+  },
+  {
+    "id": "fx_polipose_juvenil_hht", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_polipose_juvenil"],
+    "difficulty": "hard", "cardLabel": "Síndromes hereditárias",
+    "stem": "Paciente com epistaxes recorrentes, telangiectasias mucocutâneas e malformações arteriovenosas pulmonares apresenta múltiplos pólipos hamartomatosos no cólon e no estômago. Mutação germinativa em SMAD4. Qual síndrome de polipose se sobrepõe à telangiectasia hemorrágica hereditária?",
+    "answerType": "entity", "answerDomain": "sindromes", "acceptedAnswerSets": [["sd_juvenil"]],
+    "options": [{ "id": "a", "answerEntityIds": ["sd_peutz"] }, { "id": "b", "answerEntityIds": ["sd_juvenil"] }, { "id": "c", "answerEntityIds": ["sd_cowden"] }, { "id": "d", "answerEntityIds": ["sd_serrilhada"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "Mutações de SMAD4 causam a síndrome combinada de polipose juvenil e telangiectasia hemorrágica hereditária; portadores devem ser rastreados para malformações arteriovenosas. BMPR1A causa polipose juvenil sem esse componente vascular."
+  },
+  {
+    "id": "fx_epcam", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_lynch_epcam"],
+    "difficulty": "hard", "cardLabel": "Síndromes hereditárias",
+    "stem": "Tumor colorretal com perda de expressão de MSH2 e MSH6 à imuno-histoquímica, sem mutação germinativa detectável em MSH2. A deleção da extremidade 3' de qual gene vizinho causa metilação e silenciamento do promotor de MSH2?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_epcam"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_epcam"] }, { "id": "b", "answerEntityIds": ["gene_pms2"] }, { "id": "c", "answerEntityIds": ["gene_braf"] }, { "id": "d", "answerEntityIds": ["gene_mlh1"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "EPCAM fica imediatamente a montante de MSH2. Deleções da sua porção 3' fazem a transcrição avançar sobre o promotor de MSH2, que é metilado e silenciado nos tecidos que expressam EPCAM: uma causa de síndrome de Lynch sem mutação em gene de reparo."
+  },
+  {
+    "id": "fx_waldeyer", "topicId": "anatomia_cirurgia", "subtopicId": "ana_fascias", "conceptIds": ["c_waldeyer"],
+    "difficulty": "hard", "cardLabel": "Fáscias e planos pélvicos",
+    "stem": "Na mobilização posterior do reto, qual condensação fascial se estende da fáscia pré-sacral, na altura de S3-S4, até a fáscia própria do reto, e precisa ser seccionada com precisão para alcançar o assoalho pélvico sem lacerar as veias pré-sacrais?",
+    "answerType": "entity", "answerDomain": "anatomia", "acceptedAnswerSets": [["an_waldeyer"]],
+    "options": [{ "id": "a", "answerEntityIds": ["an_denonvilliers"] }, { "id": "b", "answerEntityIds": ["an_waldeyer"] }, { "id": "c", "answerEntityIds": ["an_toldt"] }, { "id": "d", "answerEntityIds": ["an_ligamentos_laterais"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "A fáscia retossacral (de Waldeyer) une a fáscia pré-sacral à fáscia própria do reto na altura de S3-S4. A dissecção romba nesse ponto pode avulsionar a fáscia pré-sacral e as veias pré-sacrais. A fáscia de Denonvilliers é anterior, entre o reto e a próstata ou a vagina."
+  },
+  {
+    "id": "fx_net_apendice_grande", "topicId": "oncologia", "subtopicId": "onc_apendice", "conceptIds": ["c_net_apendice_conduta"],
+    "difficulty": "hard", "cardLabel": "Neoplasias do apêndice",
+    "stem": "Homem de 34 anos, apendicectomia por apendicite. Anatomopatológico: tumor neuroendócrino bem diferenciado de 2,6 cm na base do apêndice, com invasão do mesoapêndice. Estadiamento sem doença à distância. Qual é a conduta cirúrgica complementar?",
+    "answerType": "entity", "answerDomain": "condutas", "acceptedAnswerSets": [["cd_hemicolectomia_d"]],
+    "options": [{ "id": "a", "answerEntityIds": ["cd_observacao"] }, { "id": "b", "answerEntityIds": ["cd_hemicolectomia_d"] }, { "id": "c", "answerEntityIds": ["cd_hipec"] }, { "id": "d", "answerEntityIds": ["cd_excisao_completa"], "label": "Ressecção do coto apendicular e do fundo do ceco" }],
+    "correctOptionIds": ["b"],
+    "explanation": "Tumores neuroendócrinos do apêndice maiores que 2 cm têm risco relevante de metástase linfonodal e indicam hemicolectomia direita com linfadenectomia. Localização na base e invasão do mesoapêndice reforçam a indicação."
+  },
+  {
+    "id": "fx_cowden_pten", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_cowden"],
+    "difficulty": "hard", "cardLabel": "Síndromes hereditárias",
+    "stem": "Mulher com macrocefalia, triquilemomas faciais, papilomatose oral, câncer de mama aos 38 anos e pólipos hamartomatosos e ganglioneuromas no cólon. Qual gene está mutado nessa síndrome?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_pten"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_pten"] }, { "id": "b", "answerEntityIds": ["gene_stk11"] }, { "id": "c", "answerEntityIds": ["gene_tp53"] }, { "id": "d", "answerEntityIds": ["gene_cdh1"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "O quadro é de síndrome de Cowden (síndrome do tumor hamartoma PTEN), com risco aumentado de câncer de mama, tireoide, endométrio, rim e cólon."
+  },
+  {
+    "id": "fx_ppap", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_ppap"],
+    "difficulty": "expert", "cardLabel": "Síndromes hereditárias",
+    "stem": "Família com polipose adenomatosa atenuada e câncer colorretal precoce de herança dominante, sem mutação em APC ou MUTYH; os tumores são ultramutados e têm microssatélites estáveis. Mutações germinativas no domínio exonuclease de qual gene explicam o quadro? Cite um.",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_pole"], ["gene_pold1"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_pole"] }, { "id": "b", "answerEntityIds": ["gene_nthl1"] }, { "id": "c", "answerEntityIds": ["gene_axin2"] }, { "id": "d", "answerEntityIds": ["gene_msh3"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "A polipose associada à revisão de leitura da polimerase decorre de mutações germinativas no domínio exonuclease de POLE ou POLD1 (a resposta aberta aceita qualquer um). Os tumores são ultramutados e, em geral, de microssatélites estáveis. NTHL1 e MSH3 causam poliposes recessivas."
+  },
+  {
+    "id": "fx_grem1", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_grem1"],
+    "difficulty": "expert", "cardLabel": "Síndromes hereditárias",
+    "stem": "Na síndrome da polipose mista hereditária, descrita em famílias de ascendência judaica asquenaze, uma duplicação a montante leva à expressão ectópica de qual gene, antagonista da via das proteínas morfogenéticas ósseas?",
+    "answerType": "entity", "answerDomain": "genes", "acceptedAnswerSets": [["gene_grem1"]],
+    "options": [{ "id": "a", "answerEntityIds": ["gene_grem1"] }, { "id": "b", "answerEntityIds": ["gene_bmpr1a"] }, { "id": "c", "answerEntityIds": ["gene_smad4"] }, { "id": "d", "answerEntityIds": ["gene_rnf43"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "Uma duplicação de cerca de 40 kb a montante de GREM1 aumenta e desloca sua expressão no epitélio colônico. O fenótipo combina pólipos de histologias variadas (adenomas, serrilhados, juvenis e mistos). BMPR1A e SMAD4 pertencem à mesma via, mas causam polipose juvenil; RNF43 se associa à polipose serrilhada."
+  },
+  {
+    "id": "fx_tipo_x", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_tipo_x"],
+    "difficulty": "expert", "cardLabel": "Síndromes hereditárias",
+    "stem": "Família que preenche os critérios de Amsterdam I, mas cujos tumores colorretais têm microssatélites estáveis e expressão preservada das proteínas de reparo, sem mutação germinativa identificada. Que denominação recebe esse grupo?",
+    "answerType": "entity", "answerDomain": "sindromes", "acceptedAnswerSets": [["sd_tipo_x"]],
+    "options": [{ "id": "a", "answerEntityIds": ["sd_lynch_like"] }, { "id": "b", "answerEntityIds": ["sd_tipo_x"] }, { "id": "c", "answerEntityIds": ["sd_cmmrd"] }, { "id": "d", "answerEntityIds": ["sd_paf_atenuada"] }],
+    "correctOptionIds": ["b"],
+    "explanation": "Câncer colorretal familiar tipo X: critérios clínicos de Amsterdam com tumores proficientes em reparo. O risco se concentra no cólon e reto, é menor que na síndrome de Lynch, e não há excesso de tumores extracolônicos. Na síndrome Lynch-like o tumor é deficiente em reparo, sem mutação germinativa nem metilação de MLH1."
+  },
+  {
+    "id": "fx_cronkhite", "topicId": "oncologia", "subtopicId": "onc_hereditarias", "conceptIds": ["c_cronkhite"],
+    "difficulty": "expert", "cardLabel": "Síndromes hereditárias",
+    "stem": "Homem de 63 anos, sem história familiar, com diarreia, perda de peso, hipoalbuminemia, alopecia, distrofia ungueal e hiperpigmentação cutânea. Endoscopia: polipose difusa de estômago, delgado e cólon, com pólipos hamartomatosos e edema da mucosa entre eles. Qual é a síndrome?",
+    "answerType": "entity", "answerDomain": "sindromes", "acceptedAnswerSets": [["sd_cronkhite"]],
+    "options": [{ "id": "a", "answerEntityIds": ["sd_cronkhite"] }, { "id": "b", "answerEntityIds": ["sd_juvenil"] }, { "id": "c", "answerEntityIds": ["sd_peutz"] }, { "id": "d", "answerEntityIds": ["sd_cowden"] }],
+    "correctOptionIds": ["a"],
+    "explanation": "A síndrome de Cronkhite-Canada é adquirida, não hereditária, de início tardio: polipose gastrointestinal difusa que poupa o esôfago, enteropatia perdedora de proteínas e a tríade ectodérmica (alopecia, onicodistrofia, hiperpigmentação). A mucosa entre os pólipos é anormal, o que a distingue da polipose juvenil."
+  }
+]

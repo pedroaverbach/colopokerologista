@@ -1,0 +1,60 @@
+{
+  "chapter": 65,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch65.txt (p. 1079–1085), incluindo o texto extraído das Tabelas 65.3 e 65.4 e as legendas das Figuras 65.1–65.3. O PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente), de modo que as figuras não foram vistas como imagem; nenhuma resposta depende só de figura. A diretriz ACOG/AUGS Practice Bulletin 214 (Pelvic Organ Prolapse, Interim Update, 2019) foi aberta em https://storage.googleapis.com/renatohosoume-wordpress/2022/03/e2ba7ceb-pelvic-organ-prolapso-acog.pdf (cópia em servidor de terceiros, não o site da ACOG) e lida no texto extraído: Box 1, legenda da Figura 1, trecho sobre erosão por pessário, sacrocolpopexia, procedimentos obliterativos e a lista de recomendações nível B. A numeração de página 'e129/e131' dos locators não pôde ser conferida no texto extraído.",
+  "items": [
+    {
+      "key": "popq_estagio_borda_mais_05",
+      "verdict": "approve",
+      "note": "Confere com p. 1079: estágio 2 = borda mais distal entre -1 e +1 (os sinais de menos saíram truncados na extração do texto, mas a sequência dos estágios e o Box 1 da diretriz ACOG/AUGS confirmam: 'between 1 cm above and 1 cm below the hymen'). +0,5 cm só cabe no estágio II; resposta única em domínio de classificação; distratores indefensáveis. A frase sobre cirurgia reservada a estágio II–IV sintomático confere com p. 1081."
+    },
+    {
+      "key": "popq_medida_sem_valsalva",
+      "verdict": "approve",
+      "note": "Confere com p. 1079 ('all measurements are taken during Valsalva, except for the total vaginal length'). A legenda da Figura 1 da diretriz ACOG/AUGS confirma e sustenta o detalhe da explicação (profundidade máxima com o prolapso reduzido), que não está no livro. Resposta única; os três distratores são medidas tomadas no esforço."
+    },
+    {
+      "key": "pessario_ulcera_tratamento",
+      "verdict": "approve",
+      "note": "Confere com p. 1081 (ulceração leve em até 9%; resolução com estrogênio local). Diretriz ACOG/AUGS conferida: erosão em 2–9%, tratamento com retirada do pessário por 2–4 semanas e estrogênio local. O enunciado pede 'medicamento de uso local', o que mantém a resposta única apesar de a diretriz incluir a retirada do pessário. Ressalva menor: a diretriz diz que a resolução pode ocorrer sem estrogênio, o que não invalida a questão."
+    },
+    {
+      "key": "obliterativa_com_utero",
+      "verdict": "approve",
+      "note": "Confere com p. 1081 e Tabela 65.4 (Le Fort na presença de útero; drenagem das secreções cervicais; colpocitologia normal antes; colpectomia na ausência de útero). Diretriz ACOG/AUGS conferida: recomendação nível B para procedimentos obliterativos e descrição dos 'lateral canals', que sustenta o detalhe 'canais laterais' da explicação. Distrator 'Colpectomia total' é excluído pela preservação do útero dita no enunciado."
+    },
+    {
+      "key": "suspensao_apical_extraperitoneal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 1082 (peritônio não é aberto na fixação sacroespinhal; preferida se há suspeita de aderências; USLS é intraperitoneal). Porém o enunciado falava em 'técnicas transvaginais com tecido nativo' de forma aberta, e existem outras suspensões apicais vaginais extraperitoneais fora do livro (ex.: suspensão à fáscia do iliococcígeo), que um especialista poderia responder sem ver alternativas. Restringi o enunciado a 'ligamento', o que exclui a iliococcígea sem entregar a resposta. A afirmação de resultados equivalentes apoia-se só na Tabela 65.4 (recorrência de 35% vs. 36% em 2 anos); ajustei a explicação para dizer isso.",
+      "patch": {
+        "stem": "Entre as técnicas transvaginais que suspendem o ápice vaginal a um ligamento pélvico usando tecido nativo, qual é realizada sem abrir o peritônio e, por isso, pode ser preferida na paciente com suspeita de aderências pélvicas?",
+        "explanation": "Na fixação ao ligamento sacroespinhal, o ápice vaginal é ancorado ao ligamento por via extraperitoneal, o que a torna atraente quando se esperam aderências pélvicas. A suspensão aos ligamentos uterossacros é feita por dentro da cavidade peritoneal. A colporrafia anterior não suspende o ápice, e a sacrocolpopexia é abdominal e usa tela. As duas suspensões com tecido nativo têm taxas de recorrência semelhantes em 2 anos (cerca de 35%)."
+      }
+    },
+    {
+      "key": "histerectomia_na_sacrocolpopexia",
+      "verdict": "approve",
+      "note": "Confere com p. 1083 (histerectomia supracervical é geralmente realizada: fixação mais durável da tela ao colo e ausência de incisão vaginal, que aumenta o risco de exposição da tela) e p. 1085. A Tabela 65.4 cita 'supracervical or total hysterectomy', mas o enunciado pede a que é 'geralmente' feita e dá a justificativa, o que mantém a resposta única. O enunciado quase entrega a resposta ao citar 'evitar uma incisão vaginal', aceitável para dificuldade declarada."
+    },
+    {
+      "key": "sacrocolpopexia_fixacao_sacral",
+      "verdict": "approve",
+      "note": "P. 1083 diz 'longitudinal ligament of the sacrum just below the sacral promontory'; o adjetivo 'anterior' vem da p. 1085 (artéria sacral mediana sobre o 'anterior longitudinal ligament') e da diretriz ACOG/AUGS, conferida ('to the anterior longitudinal ligament of the sacrum'). Resposta única; distratores são ligamentos de outras técnicas. Observação: a p. 1085 também fala em tela suturada 'ao promontório sacral', sem contradizer o ligamento. O campo pages cita só 1083, mas o locator já remete à p. 1085."
+    },
+    {
+      "key": "iue_cirurgia_mais_eficaz",
+      "verdict": "approve",
+      "note": "Confere com p. 1083 ('The most effective surgical approach to stress urinary incontinence is midurethral slings'; sucesso de longo prazo próximo de 80%; manejo inicial conservador com fisioterapia ou pessário de incontinência). Enunciado amarrado ao livro-texto, resposta única; distratores não defensáveis. Sem diretriz citada; afirmação ancorada no livro de 2022."
+    },
+    {
+      "key": "retocele_sdo_manejo_inicial",
+      "verdict": "approve",
+      "note": "Confere com p. 1084 (biofeedback antes da cirurgia, resposta de 71%; retocele pode ser resultado e não causa; tamanho e retenção de bário não são critério cirúrgico; corrigir o abaulamento pouco alivia a constipação). Ressalva: quem responder com o termo genérico 'fisioterapia do assoalho pélvico' não será aceito; 'terapia de reabilitação' com resposta de ~70% aponta para biofeedback, termo consagrado, e os aliases cobrem as variantes. A frase 'a cirurgia fica para as que não respondem' é inferência razoável do texto e do título da referência 41."
+    },
+    {
+      "key": "retopexia_ventral_preservacao",
+      "verdict": "approve",
+      "note": "Confere com p. 1085 ('The lateral stalks to the rectum are preserved to minimize postoperative constipation symptoms') e p. 1084 (ligamentos laterais contêm nervos e a artéria retal média e sustentam o reto inferior acima dos elevadores). Resposta única; aliases cobrem 'lateral stalks' e variantes em português; distratores não são estruturas citadas com esse papel."
+    }
+  ]
+}

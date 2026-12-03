@@ -1,0 +1,384 @@
+{
+  "chapter": 44,
+  "guidelines": [
+    {
+      "key": "ecco_diagnostico_monitorizacao_2025",
+      "title": "ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1: initial diagnosis, monitoring of known inflammatory bowel disease, detection of complications",
+      "organization": "ECCO/ESGAR/ESP/IBUS",
+      "year": 2025,
+      "url": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjaf106/8219802",
+      "doi": "10.1093/ecco-jcc/jjaf106"
+    }
+  ],
+  "questions": [
+    {
+      "key": "colite_indeterminada_pos_colectomia",
+      "concept": "Nomenclatura da DII colônica sem fenótipo definido",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente com doença inflamatória intestinal colônica é submetido a colectomia. Mesmo após o exame anatomopatológico da peça cirúrgica, não é possível definir se se trata de retocolite ulcerativa ou de doença de Crohn. Qual é o termo diagnóstico reservado para essa situação, depois da colectomia?",
+      "domain": "diagnosticos",
+      "answer": "Colite indeterminada",
+      "aliases": [
+        "indeterminate colitis",
+        "CI",
+        "IC"
+      ],
+      "distractors": [
+        "DII não classificada",
+        "Colite microscópica",
+        "Colite de Crohn"
+      ],
+      "explanation": "Antes da colectomia, o paciente em que avaliação clínica, endoscópica, radiológica e histológica não separam retocolite de Crohn é rotulado como DII não classificada (IBD-U), o que ocorre em cerca de 10% dos adultos. O termo colite indeterminada fica reservado para quando a dúvida persiste depois do exame da peça de colectomia. Colite microscópica é outra doença, e colite de Crohn pressupõe fenótipo definido.",
+      "pages": "752",
+      "locator": "seção IBD-Unclassified (IBD-U) and Indeterminate Colitis",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "ileite_de_refluxo_rcu",
+      "concept": "Exceções à distribuição clássica da retocolite ulcerativa",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Na retocolite ulcerativa com inflamação contínua até o ceco, pode haver inflamação de um curto segmento do íleo terminal, sem que isso signifique doença de Crohn. Como se chama esse achado?",
+      "domain": "achados",
+      "answer": "Ileíte de refluxo",
+      "aliases": [
+        "backwash ileitis",
+        "ileíte por refluxo",
+        "ileíte de backwash",
+        "ileíte retrógrada"
+      ],
+      "distractors": [
+        "Mancha cecal",
+        "Gordura rastejante",
+        "Lesões salteadas"
+      ],
+      "explanation": "A ileíte de refluxo é a extensão curta da inflamação ao íleo terminal em quem tem pancolite ulcerativa, e é o único acometimento ileal aceito na retocolite. A mancha cecal é uma área de inflamação cecal não contígua em doença mais distal; gordura rastejante e lesões salteadas são marcas da doença de Crohn.",
+      "pages": "752",
+      "locator": "seção Ulcerative Colitis; Tabela 44.1",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "mei_articular_independente",
+      "concept": "Manifestações extraintestinais e atividade intestinal",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Entre as manifestações extraintestinais comuns da doença inflamatória intestinal, qual doença articular evolui sem relação com a atividade inflamatória do intestino, segundo o livro-texto da ASCRS?",
+      "domain": "diagnosticos",
+      "answer": "Espondilite anquilosante",
+      "aliases": [
+        "ankylosing spondylitis",
+        "espondiloartrite axial",
+        "EA"
+      ],
+      "distractors": [
+        "Eritema nodoso",
+        "Episclerite",
+        "Úlceras aftosas orais"
+      ],
+      "explanation": "O acometimento articular é a manifestação extraintestinal mais frequente (até 40% dos pacientes). A espondilite anquilosante segue curso independente da inflamação intestinal, de modo que controlar a doença do intestino, inclusive com cirurgia, não a resolve. Eritema nodoso, episclerite e úlceras aftosas orais acompanham a atividade intestinal.",
+      "pages": "753",
+      "locator": "Tabela 44.2",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "calprotectina_corte",
+      "concept": "Calprotectina fecal na suspeita de DII",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Na investigação inicial de suspeita de doença inflamatória intestinal, abaixo de qual valor de calprotectina fecal, em mcg/g, o alto valor preditivo negativo permite considerar dispensar a investigação invasiva?",
+      "value": 50,
+      "tolerance": 0,
+      "unit": "mcg/g",
+      "distractorValues": [
+        100,
+        150,
+        250
+      ],
+      "explanation": "A calprotectina é uma proteína do citosol dos neutrófilos liberada na inflamação intestinal, com sensibilidade agrupada de 93–95% para DII. Valor abaixo de 50 mcg/g tem alto valor preditivo negativo e pode poupar o paciente de exames invasivos. O teste não é específico: sobe também em colite infecciosa, câncer, diverticulite e com uso de anti-inflamatórios ou inibidores de bomba de prótons.",
+      "pages": "753-754",
+      "locator": "seção Laboratory Investigations and Stool Tests",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "texto de apoio da recomendação 1"
+      },
+      "divergence": null
+    },
+    {
+      "key": "rm_pelve_crohn_perianal",
+      "concept": "Imagem na doença de Crohn perianal",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual é o exame de imagem padrão-ouro para avaliar um paciente com suspeita de doença de Crohn perianal?",
+      "domain": "exames",
+      "answer": "Ressonância magnética da pelve",
+      "aliases": [
+        "RM da pelve",
+        "RM pélvica",
+        "ressonância pélvica",
+        "MRI pelvis",
+        "RNM de pelve"
+      ],
+      "distractors": [
+        "Ultrassom transperineal",
+        "Tomografia computadorizada da pelve",
+        "Enterografia por ressonância magnética"
+      ],
+      "explanation": "A ressonância da pelve detecta trajetos fistulosos e abscessos com sensibilidade e especificidade de 80–100%, embora seja apenas modesta para localizar o orifício interno. O ultrassom transperineal ou transanal tem boa sensibilidade e custo menor, servindo ao seguimento, mas não é o padrão. A enterografia avalia o intestino delgado, não o períneo.",
+      "pages": "755-756",
+      "locator": "seção Magnetic Resonance Imaging",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "recomendação 17"
+      },
+      "divergence": null
+    },
+    {
+      "key": "endoscopia_colite_aguda_grave",
+      "concept": "Endoscopia na colite aguda grave",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Paciente internado com colite aguda grave, sem diagnóstico prévio. Pela extensão da inflamação e pelo risco de perfuração, qual exame endoscópico é suficiente para estabelecer o diagnóstico e excluir outras causas de colite?",
+      "domain": "exames",
+      "answer": "Retossigmoidoscopia flexível com biópsias",
+      "aliases": [
+        "retossigmoidoscopia flexível",
+        "sigmoidoscopia flexível",
+        "flexible sigmoidoscopy",
+        "retossigmoidoscopia"
+      ],
+      "distractors": [
+        "Colonoscopia com intubação do íleo terminal",
+        "Cápsula endoscópica",
+        "Endoscopia digestiva alta"
+      ],
+      "explanation": "A colonoscopia com intubação do íleo terminal e biópsias seriadas é o padrão diagnóstico na suspeita de DII, mas na colite aguda grave o exame completo aumenta o risco de perfuração. Nesse cenário, a retossigmoidoscopia flexível com biópsias basta para confirmar o diagnóstico e afastar outras causas, como o citomegalovírus. Endoscopia alta só se indica no adulto com sintomas altos, e a cápsula serve à suspeita de Crohn isolado de delgado.",
+      "pages": "756",
+      "locator": "seção Endoscopy",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "nudt15_tiopurina",
+      "concept": "Teste genético antes de tiopurinas",
+      "difficulty": "expert",
+      "type": "entity",
+      "stem": "Antes de iniciar uma tiopurina em paciente com doença inflamatória intestinal, recomenda-se pesquisar variantes em dois genes ligados ao metabolismo do fármaco. Um deles é o TPMT. Qual é o outro?",
+      "domain": "genes",
+      "answer": "NUDT15",
+      "aliases": [
+        "nudix hidrolase 15",
+        "nudix hydrolase 15"
+      ],
+      "distractors": [
+        "NOD2",
+        "IL10RA",
+        "DPYD"
+      ],
+      "explanation": "Apesar dos mais de 240 loci associados à DII, o teste genético não serve ao diagnóstico. Ele se restringe à suspeita de doença monogênica (como mutações do receptor de IL-10), ao início muito precoce, à doença agressiva em jovens e à pesquisa de variantes de TPMT e NUDT15 antes de tiopurinas. NOD2 é gene de suscetibilidade ao Crohn, sem papel nessa decisão; DPYD diz respeito às fluoropirimidinas.",
+      "pages": "757",
+      "locator": "seção Genetic Studies",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "montreal_b3_penetrante",
+      "concept": "Classificação de Montreal da doença de Crohn",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Enterografia de um paciente com doença de Crohn mostra fístula ileossigmoidiana, sem doença perianal. Na classificação de Montreal, qual é a categoria de comportamento da doença?",
+      "domain": "classificacoes",
+      "answer": "Montreal B3: penetrante",
+      "aliases": [
+        "Montreal B3",
+        "B3",
+        "B3 penetrante",
+        "comportamento penetrante",
+        "fistulizante"
+      ],
+      "distractors": [
+        "Montreal B1: não estenosante, não penetrante",
+        "Montreal B2: estenosante",
+        "Montreal L3: ileocolônica"
+      ],
+      "explanation": "Montreal classifica o Crohn por idade ao diagnóstico (A), localização (L) e comportamento (B): B1 não estenosante e não penetrante, B2 estenosante, B3 penetrante. A fístula entre alças define B3. A doença perianal não entra em B3: é um modificador \"p\" acrescentado a qualquer comportamento. L3 descreve localização, não comportamento.",
+      "pages": "758",
+      "locator": "Tabela 44.5",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "mayo_endoscopico_2",
+      "concept": "Subescore endoscópico de Mayo",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Colonoscopia de paciente com retocolite ulcerativa: no segmento mais inflamado há eritema acentuado, ausência do padrão vascular, friabilidade e erosões, sem ulcerações nem sangramento espontâneo. Qual é o subescore endoscópico de Mayo?",
+      "domain": "classificacoes",
+      "answer": "Mayo endoscópico 2",
+      "aliases": [
+        "Mayo 2",
+        "subescore endoscópico de Mayo 2",
+        "MES 2",
+        "Mayo endoscopic subscore 2"
+      ],
+      "distractors": [
+        "Mayo endoscópico 0",
+        "Mayo endoscópico 1",
+        "Mayo endoscópico 3"
+      ],
+      "explanation": "O subescore vai de 0 a 3 e considera apenas o segmento mais inflamado: 0 é mucosa normal ou doença inativa; 1 tem eritema, padrão vascular diminuído e friabilidade leve; 2 tem eritema acentuado, padrão vascular ausente, friabilidade e erosões; 3 exige ulcerações ou sangramento espontâneo. Sem úlcera e sem sangramento espontâneo, o caso não passa de 2.",
+      "pages": "758",
+      "locator": "Tabela 44.7",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "rutgeerts_i2_recidiva",
+      "concept": "Escore de Rutgeerts",
+      "difficulty": "medium",
+      "type": "entity",
+      "stem": "Na colonoscopia após ressecção ileocólica por doença de Crohn, a partir de qual grau do escore de Rutgeerts o achado no íleo neoterminal já é classificado como recidiva endoscópica?",
+      "domain": "classificacoes",
+      "answer": "Rutgeerts i2",
+      "aliases": [
+        "i2",
+        "Rutgeerts 2",
+        "escore de Rutgeerts i2"
+      ],
+      "distractors": [
+        "Rutgeerts i1",
+        "Rutgeerts i3",
+        "Rutgeerts i4"
+      ],
+      "explanation": "O escore gradua o íleo neoterminal de i0 (sem lesões) a i4 (inflamação difusa com úlceras grandes, nódulos ou estenose). Até cinco úlceras aftosas (i1) ainda não configuram recidiva; a partir de i2 (mais de cinco úlceras aftosas com mucosa normal entre elas, ou lesões restritas à anastomose) já se fala em recidiva endoscópica. O escore se associa fortemente ao risco de recidiva sintomática.",
+      "pages": "760",
+      "locator": "Tabela 44.9",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "texto de apoio da recomendação 18"
+      },
+      "divergence": null
+    },
+    {
+      "key": "cdai_remissao",
+      "concept": "Índices de atividade da doença de Crohn",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Nos ensaios clínicos de doença de Crohn, abaixo de qual pontuação do CDAI (Crohn's Disease Activity Index) o paciente é considerado em remissão?",
+      "value": 150,
+      "tolerance": 0,
+      "unit": "pontos",
+      "distractorValues": [
+        70,
+        220,
+        450
+      ],
+      "explanation": "CDAI abaixo de 150 corresponde a remissão. O índice é o padrão dos ensaios clínicos, mas o cálculo trabalhoso o afasta da rotina, em que se prefere um índice simplificado e bem correlacionado com ele.",
+      "pages": "760",
+      "locator": "seção Activity Scores",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "harvey_bradshaw_indice",
+      "concept": "Índices de atividade da doença de Crohn",
+      "difficulty": "easy",
+      "type": "entity",
+      "stem": "Qual índice clínico simplificado de atividade da doença de Crohn, bem correlacionado com o CDAI e mais usado na prática, soma cinco itens: bem-estar geral, dor abdominal, número de evacuações líquidas por dia, massa abdominal e complicações?",
+      "domain": "classificacoes",
+      "answer": "Índice de Harvey-Bradshaw",
+      "aliases": [
+        "Harvey-Bradshaw",
+        "HBI",
+        "Harvey-Bradshaw index",
+        "IHB"
+      ],
+      "distractors": [
+        "Escore de Mayo",
+        "SES-CD",
+        "Escore de Rutgeerts"
+      ],
+      "explanation": "O índice de Harvey-Bradshaw dispensa diário e exames: pontua bem-estar, dor, evacuações líquidas, massa palpável e um ponto para cada complicação (artralgia, uveíte, eritema nodoso, aftas, pioderma gangrenoso, fissura anal, fístula nova, abscesso). O escore de Mayo é da retocolite ulcerativa; SES-CD e Rutgeerts são escores endoscópicos, não clínicos.",
+      "pages": "760-762",
+      "locator": "seção Activity Scores; Tabela 44.10",
+      "guideline": null,
+      "divergence": null
+    },
+    {
+      "key": "vigilancia_inicio_8_anos",
+      "concept": "Vigilância endoscópica do câncer colorretal na DII",
+      "difficulty": "easy",
+      "type": "number",
+      "stem": "Em paciente com colite ulcerativa extensa, sem colangite esclerosante primária, a vigilância colonoscópica de displasia deve começar quantos anos após o início dos sintomas?",
+      "value": 8,
+      "tolerance": 0,
+      "unit": "anos",
+      "distractorValues": [
+        3,
+        5,
+        15
+      ],
+      "explanation": "A vigilância vale para toda retocolite ulcerativa e para o Crohn com acometimento colônico, exceto proctite isolada, e começa 8 anos após o início dos sintomas. A exceção é a colangite esclerosante primária, em que a vigilância começa já ao diagnóstico. O exame deve ser feito de preferência em remissão, para que a histologia da displasia seja confiável.",
+      "pages": "760-761",
+      "locator": "seção Surveillance Endoscopy in IBD",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "recomendação 28"
+      },
+      "divergence": null
+    },
+    {
+      "key": "vigilancia_cep_intervalo",
+      "concept": "Vigilância endoscópica do câncer colorretal na DII",
+      "difficulty": "medium",
+      "type": "number",
+      "stem": "Paciente com retocolite ulcerativa e colangite esclerosante primária. De quantos em quantos anos deve repetir a colonoscopia de vigilância de displasia?",
+      "value": 1,
+      "tolerance": 0,
+      "unit": "ano",
+      "distractorValues": [
+        2,
+        3,
+        5
+      ],
+      "explanation": "A colangite esclerosante primária coloca o paciente no grupo de alto risco, ao lado de história familiar de câncer colorretal, estenose e displasia prévia: a vigilância é anual e começa no diagnóstico da colangite, sem esperar 8 anos. Intervalos mais longos cabem apenas aos grupos de risco intermediário e baixo.",
+      "pages": "760-761",
+      "locator": "seção Surveillance Endoscopy in IBD",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "recomendação 30"
+      },
+      "divergence": null
+    },
+    {
+      "key": "dalm_termo_abandonado",
+      "concept": "Terminologia SCENIC da displasia na DII",
+      "difficulty": "hard",
+      "type": "entity",
+      "stem": "Com o consenso SCENIC, as lesões displásicas detectadas na colonoscopia de vigilância da doença inflamatória intestinal passaram a ser descritas por visibilidade, morfologia, borda e ulceração. Qual termo tradicional, expresso por uma sigla, deixou de ser empregado?",
+      "domain": "termos",
+      "answer": "DALM",
+      "aliases": [
+        "dysplasia-associated lesion or mass",
+        "lesão ou massa associada à displasia",
+        "lesão ou massa associada a displasia"
+      ],
+      "distractors": [
+        "Displasia invisível",
+        "Lesão não polipoide",
+        "Pseudopólipo"
+      ],
+      "explanation": "O SCENIC abandonou o termo DALM (lesão ou massa associada à displasia). A displasia passa a ser visível (em biópsia dirigida de lesão vista) ou invisível (em biópsia aleatória), e a lesão visível é polipoide (protrusão de mais de 2,5 mm) ou não polipoide, com borda nítida ou indistinta e com ou sem ulceração. Displasia invisível e lesão não polipoide são justamente termos do vocabulário novo.",
+      "pages": "761-762",
+      "locator": "seção Surveillance Endoscopy in IBD; Tabela 44.11",
+      "guideline": {
+        "key": "ecco_diagnostico_monitorizacao_2025",
+        "locator": "texto de apoio da seção de vigilância do câncer colorretal"
+      },
+      "divergence": null
+    }
+  ]
+}

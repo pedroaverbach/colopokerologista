@@ -1,0 +1,82 @@
+{
+  "chapter": 40,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch40.txt (capítulo lido por inteiro, p. 699-709, sem a lista de referências). Tabelas 40.1 (p. 700), 40.2 (p. 702), 40.3 (p. 703) e 40.4 (p. 704) conferidas no texto extraído e, as de p. 700, 702 e 704, também em imagens das páginas de .book/pdf/ch40.pdf renderizadas com Ghostscript (pdftoppm ausente). Diretriz ESGE 2021 (Endoscopy 2021;53:850-868, DOI 10.1055/a-1496-8969) aberta em https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1496_8969.pdf e lida em texto extraído do PDF: seção 3, recomendações principais 2, 3 e 4, seções 5.6.1 e 5.6.2 e a recomendação sobre cintilografia da seção 6.1.",
+  "items": [
+    {
+      "key": "causa_mais_comum_hdb",
+      "verdict": "approve",
+      "note": "Confere com p. 700 (seção Etiology e Tabela 40.1: diverticulose 30-65%, anorretal 5-20%, colite isquêmica 5-20%, angiectasias 5-10%) e p. 701 (causa mais comum e etiologia mais provável da hemorragia aguda grave; anorretal em segundo lugar). Resposta única; nenhum distrator defensável. Diretriz ESGE 2021 aberta: a seção 3 afirma que o sangramento diverticular é a causa mais comum de HDB, o que reforça o livro (os percentuais do enunciado são do livro, não da diretriz)."
+    },
+    {
+      "key": "hematoquezia_fonte_alta_pct",
+      "verdict": "approve",
+      "note": "Confere com p. 700 (cerca de 15% dos pacientes com quadro de HDB têm fonte alta) e p. 701 (cerca de 15% dos pacientes com hematoquezia; hematoquezia com instabilidade pede lavagem nasogástrica e/ou endoscopia). Tolerância de 5 adequada a valor aproximado; distratores 2, 30 e 50 ficam fora da faixa."
+    },
+    {
+      "key": "indice_de_choque_nome",
+      "verdict": "approve",
+      "note": "Confere com p. 701 (FC dividida pela PAS; maior que 1 = instável, preditivo de sangramento ativo e de extravasamento na imagem), reforçado em p. 706 (prediz extravasamento na angiotomografia). Resposta única. Observações menores, sem necessidade de correção: o que a explicação diz dos distratores vem de p. 702 (Oakland) e da Tabela 40.3, p. 703 (BLEED, Charlson), fora da página citada; o alias 'índice de Allgöwer' não consta do livro, mas é epônimo correto do mesmo índice."
+    },
+    {
+      "key": "oakland_corte_alta",
+      "verdict": "approve",
+      "note": "Confere com p. 702 (texto: escore menor ou igual a 8 permite manejo ambulatorial; rodapé da Tabela 40.2, conferido na imagem da página: 8 ou menos prediz 95% de probabilidade de alta segura; sete variáveis; único escore desenhado e validado externamente para HDB). Diretriz ESGE 2021 aberta: a recomendação principal 2 usa Oakland menor ou igual a 8 para orientar a alta com investigação ambulatorial no sangramento autolimitado sem sinais de gravidade. Valor exato, tolerância 0 correta."
+    },
+    {
+      "key": "gatilho_transfusao_sem_comorbidade",
+      "verdict": "approve",
+      "note": "Confere com p. 702, seção Management (9 g/dL com doença coexistente significativa, como a cardiovascular; 7 g/dL para os demais; dados extrapolados da hemorragia alta). Diretriz ESGE 2021 aberta: recomendação 3 (estável, sem doença cardiovascular: limiar menor ou igual a 7 g/dL, alvo 7-9) e recomendação 4 (com doença cardiovascular: limiar menor ou igual a 8 g/dL, alvo 10 ou mais), exatamente como a explicação descreve. O enunciado exclui a comorbidade, de modo que o distrator 9 não é defensável."
+    },
+    {
+      "key": "diverticulo_sangrante_clipe",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 705 (clipes preferidos ao cautério pelo risco de perfuração tardia da parede fina; no sangramento ativo, adrenalina seguida de clipagem; clipe no vaso e/ou fechando o divertículo) e com a legenda da Fig. 40.6. Diretriz ESGE 2021 aberta: a seção 5.6.1 sugere terapia mecânica (clipe ou ligadura elástica) como preferida e diz que a adrenalina isolada não é hemostasia definitiva. Problema: o enunciado dizia que a resposta é 'preferida à coagulação térmica' e os três distratores são métodos térmicos, o que entrega a resposta por eliminação a quem compra as alternativas. Retirei essa oração do enunciado; a resposta continua única (sequência adrenalina e depois clipe, segundo o livro) e os distratores passam a ser plausíveis e errados.",
+      "patch": {
+        "stem": "Colonoscopia mostra divertículo com sangramento ativo. Segundo o livro-texto da ASCRS, depois da injeção de adrenalina para reduzir o fluxo, qual método de hemostasia deve completar o tratamento, aplicado diretamente sobre o vaso ou fechando o óstio do divertículo?"
+      }
+    },
+    {
+      "key": "angiectasia_tratamento_escolha",
+      "verdict": "approve",
+      "note": "Confere com p. 706 (angiectasias mais comuns acima de 70 anos e no cólon direito; terapia térmica indicada no sangramento ativo; plasma de argônio é o tratamento de escolha por facilidade de uso, segurança e redução de transfusões). Diretriz ESGE 2021 aberta: a seção 5.6.2 recomenda o plasma de argônio para a angiectasia sangrante. Resposta única; distratores não defensáveis. A frase da explicação sobre a pouca aplicação de clipe e ligadura é inferência do autor, não do livro, mas não altera a resposta."
+    },
+    {
+      "key": "heyde_sindrome",
+      "verdict": "approve",
+      "note": "Confere com p. 706 (síndrome de Heyde: angiectasias sangrantes e estenose aórtica; considerar troca valvar aórtica). Epônimo único; distratores são outras síndromes vasculares, claramente erradas."
+    },
+    {
+      "key": "tatuagem_sitio_hemostasia",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 40.4, p. 704 (localização: tatuar para o caso de ressangramento; conferida na imagem da página) e com p. 705 (tatuagem com nanquim no local da intervenção para ajudar a localizar se houver ressangramento). A Fig. 40.9 (p. 709) também traz a tatuagem após o tratamento endoscópico. Resposta única para quem responde sem alternativas; distratores não defensáveis."
+    },
+    {
+      "key": "arteriografia_fluxo_minimo",
+      "verdict": "approve",
+      "note": "Confere com p. 706-707 (a arteriografia exige sangramento maior que 0,5 mL/min e contínuo; maior rendimento com mais de 5 unidades em 24 h e PAS menor que 90 mmHg; única modalidade radiológica que localiza e trata). O valor 0,04-0,05 mL/min da cintilografia confere com p. 707. Os 0,3-0,5 mL/min da Tabela 40.4 referem-se à angiotomografia e não conflitam. Valor exato, tolerância 0 correta."
+    },
+    {
+      "key": "exame_sangramento_mais_lento",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 707, seção Nuclear Medicine (hemácias marcadas com 99mTc detectam 0,04-0,05 mL/min; detecção por até 24 h e possibilidade de reexaminar; enxofre coloidal de uso imediato, meia-vida mais curta, sem imagem tardia; localização incorreta em 10-25%; angiotomografia preferida para localizar). Resposta única: o reexame em 24 h exclui o enxofre coloidal. Problema: a explicação cita a diretriz europeia e o campo 'guideline' estava nulo. Abri a ESGE 2021 e a afirmação procede (seção 6.1: a ESGE não recomenda a cintilografia com hemácias na HDB aguda, por acurácia limitada na localização e restrições logísticas); preenchi o campo.",
+      "patch": {
+        "guideline": { "key": "esge_hdb_2021", "locator": "seção 6.1, recomendação sobre cintilografia com hemácias marcadas" }
+      }
+    },
+    {
+      "key": "sangramento_obscuro_capsula",
+      "verdict": "approve",
+      "note": "Confere com p. 699 (conceitos-chave: cápsula indicada no sangramento obscuro), p. 707 (delgado só é considerado depois de endoscopia de second look; quadro geralmente estável) e p. 708 (cápsula avalia todo o delgado em 70-90%; VPP 94-97% e VPN 83-100%; não trata e localiza mal; seu uso antes da enteroscopia com duplo balão é encorajado; pode ser falso-negativa com suspeita alta). O enunciado restringe a exame não invasivo anterior à enteroscopia com balão, o que torna a resposta única; a enterotomografia não é citada pelo livro nesse papel."
+    },
+    {
+      "key": "cirurgia_fonte_colonica_nao_localizada",
+      "verdict": "approve",
+      "note": "Confere com p. 708, seção Non-localized LGIB (delgado excluído por sangue só no cólon, anuscopia negativa e íleo terminal sem sangue: colectomia subtotal; ressangramento de cerca de 4%; segmentar só com fonte identificada com segurança; estoma conforme a hemodinâmica). O conceito-chave da p. 699 chama a mesma operação de 'colectomia total com ileostomia'; a diferença de nomenclatura está coberta pelos aliases. Proctocolectomia e ressecções segmentares não são defensáveis no cenário descrito."
+    },
+    {
+      "key": "ileostomia_alca_distinguir_fonte",
+      "verdict": "approve",
+      "note": "Confere com p. 708 (sem fonte após colonoscopia e/ou enteroscopia intraoperatórias, pode-se considerar, no paciente relativamente estável, ileostomia em alça temporária, que dá a oportunidade de distinguir melhor entre fonte em delgado e em cólon). O enunciado preserva o caráter opcional ('pode ser feito') e a resposta é única. Ressalva: é conduta apresentada pelo livro apenas como consideração, sem respaldo de diretriz; a frase da explicação sobre evitar a colectomia às cegas é inferência do autor, coerente com o texto."
+    }
+  ]
+}

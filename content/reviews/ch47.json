@@ -1,0 +1,94 @@
+{
+  "chapter": 47,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch47.txt (p. 799-808; o restante são referências). O capítulo não tem tabelas; a Fig. 47.4 não pôde ser renderizada do PDF (pdftoppm ausente), mas a legenda e o texto da p. 806 bastam para a questão dos plicomas. Diretriz ECCO 2024 (Surgical Treatment, doi 10.1093/ecco-jcc/jjae089) aberta em https://academic.oup.com/ecco-jcc/article/18/10/1556/7693896 via WebFetch (leitura por extração automática dos primeiros 100 mil caracteres): conferidas as declarações 3.3 (infliximabe), 3.10 (fistulotomia) e 3.16 (sedenho de corte). Aliases e distratores também conferidos quanto a colisões dentro do lote e com content/base/entities.json.",
+  "items": [
+    {
+      "key": "corticoide_sem_papel_perianal",
+      "verdict": "fix",
+      "note": "Confere com p. 799 (Key Concepts e princípios gerais: evitar corticoide; não tem papel habitual na doença perianal). Resposta única e distratores indefensáveis. O enunciado pede uma classe, mas o alias 'prednisona' é um fármaco específico e pode colidir com uma entidade própria do catálogo de medicamentos; removi.",
+      "patch": {
+        "aliases": ["corticoides", "corticoide", "corticosteroide", "glicocorticoides", "esteroides", "steroids"]
+      }
+    },
+    {
+      "key": "abscesso_crohn_local_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 800, seção Abscess: isquiorretais são os mais comuns, 40% dos abscessos perirretais do Crohn. O enunciado está amarrado ao livro-texto e ao Crohn (na população geral o perianal é o mais comum, o que torna o distrator plausível mas errado aqui). Explicação sustentada (incisão próxima ao esfíncter, p. 800)."
+    },
+    {
+      "key": "orificio_interno_na_drenagem",
+      "verdict": "approve",
+      "note": "Confere com p. 801: orifício interno identificado na drenagem do abscesso pede sedenho de drenagem e não fistulotomia, mesmo em fístula baixa. Resposta única; a entidade já existe no catálogo base (cd_seton) com os aliases 'seton' e 'sedenho'. Fistulotomia é o distrator tentador e é expressamente afastado pelo texto."
+    },
+    {
+      "key": "aga_fistula_com_estenose",
+      "verdict": "approve",
+      "note": "Confere com p. 801: a fístula simples não se associa a estenose anorretal; a complexa pode associar-se. O caso preenche todos os demais critérios de simples, de modo que a estenose é o único fator de reclassificação. A classificação é binária; os distratores 'intermediária' e 'indeterminada' não existem e são claramente errados."
+    },
+    {
+      "key": "imagem_padrao_ouro_perianal",
+      "verdict": "approve",
+      "note": "Confere com p. 801, Diagnosis: RM tida como padrão-ouro (Shanghai Group e ECCO), razão de verossimilhança superior ao exame clínico e ao ultrassom endorretal, mapeamento por RM de pelve antes do exame sob anestesia nas fístulas complexas; TC e fistulografia substituídas. Nenhum distrator defensável."
+    },
+    {
+      "key": "primeiro_biologico_fistula",
+      "verdict": "approve",
+      "note": "Confere com p. 802, Biologics: infliximabe foi o primeiro anti-TNF com eficácia em dois ensaios randomizados; ACCENT II com manutenção a cada 8 semanas; adalimumabe (CHARM), certolizumabe sem significância (p = 0,069) e vedolizumabe em subpopulação do GEMINI 2 (p. 802-803). Diretriz ECCO 2024 aberta: declaração 3.3 recomenda infliximabe para indução e manutenção da remissão nas fístulas perianais complexas, como afirma a explicação."
+    },
+    {
+      "key": "calcineurina_ecr_drenagem",
+      "verdict": "approve",
+      "note": "Confere com p. 802, Calcineurin Inhibitors: tacrolimo 0,2 mg/kg/dia melhorou a drenagem (43% vs. 8%) e não o fechamento, em ensaio pequeno e curto; ciclosporina só com estudos não controlados e recaída após suspensão; papel restrito a casos refratários. O enunciado restringe a inibidor de calcineurina com ensaio randomizado, o que exclui a ciclosporina."
+    },
+    {
+      "key": "fistula_simples_sem_proctite",
+      "verdict": "approve",
+      "note": "Confere com p. 803, Fistulotomy: fistulotomia convencional é segura na ausência de proctite, com envolvimento esfincteriano mínimo ou nulo confirmado à palpação sobre o estilete. O cenário (subcutânea, sem proctite nem abscesso, em remissão) não admite outra resposta. Diretriz ECCO 2024 aberta: declaração 3.10 (fistulotomia em pacientes selecionados com fístula simples sem proctite) e 3.16 (contra o sedenho de corte, pelo risco de incontinência) confirmam a explicação."
+    },
+    {
+      "key": "cdai_contraindica_fistulotomia",
+      "verdict": "fix",
+      "note": "O valor 150 confere com p. 803 e a menção ao CDAI < 150 na cirurgia de hemorroidas confere com p. 807. Porém o livro diz apenas que o valor 'foi sugerido' como contraindicação (uma referência isolada); 'tem sido considerada contraindicada' exagera a força do dado. Ajustei o enunciado para refletir o texto.",
+      "patch": {
+        "stem": "Na fístula perianal da doença de Crohn, acima de qual valor do Crohn's Disease Activity Index (CDAI, em pontos) foi sugerido contraindicar a fistulotomia?"
+      }
+    },
+    {
+      "key": "fistula_retovaginal_estenose_anal",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 804 (na estenose anal, o retalho vaginal de tecido sadio pode ser mais apropriado) e com p. 805 (começar por retalho de avanço). Mas 'técnica de reparo local que utiliza tecido sadio' também descreve o retalho de Martius e o de grácil, que o livro apresenta justamente como interposição de tecido sadio; um especialista poderia responder Martius sem errar. Restringi o enunciado a retalho de avanço.",
+      "patch": {
+        "stem": "Mulher com doença de Crohn controlada, sem sepse perianal, tem fístula retovaginal sintomática ainda não operada e estenose anal. Segundo o livro-texto da ASCRS, qual retalho de avanço, confeccionado com tecido sadio não acometido pela doença, é mais apropriado nessa situação?"
+      }
+    },
+    {
+      "key": "martius_musculo",
+      "verdict": "approve",
+      "note": "Confere com p. 804: incisão sobre o grande lábio, mobilização do músculo bulbocavernoso, túnel subcutâneo até o septo retovaginal. O enunciado pede 'qual músculo', o que afasta a resposta alternativa 'coxim adiposo labial' usada em outras descrições da técnica. Grácil é descrito como colhido na coxa, logo o distrator é claramente errado."
+    },
+    {
+      "key": "fissura_tipica_crohn_cirurgia",
+      "verdict": "owner_review",
+      "note": "O texto da p. 806 sustenta a resposta, mas como conclusão dos autores de uma série pequena (Fleshner), e logo em seguida relata quase 60% de complicações em pacientes com Crohn operados por fissura em outras séries. Esfincterotomia em paciente com Crohn é conduta controversa e de alto risco se errada (continência); além disso, 'refratária ao tratamento clínico' é acréscimo do autor e o livro agrupa toxina botulínica e fissurectomia entre os tratamentos 'cirúrgicos', o que abre resposta alternativa. O dono deve decidir se a questão entra."
+    },
+    {
+      "key": "plicoma_tipo_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 806, Skin Tags: tipo 1 edemaciado, duro, eventualmente cianótico e doloroso, sequela de fissuras, úlceras ou hemorroidas por linfedema; tipo 2 são as 'orelhas de elefante', indolores e múltiplas. Só há dois tipos, de modo que os distratores tipo 3 e tipo 4 não são defensáveis. A figura 47.4 não foi visualizada, mas a questão depende só do texto."
+    },
+    {
+      "key": "fistula_cronica_muda_sintomas",
+      "verdict": "approve",
+      "note": "Confere com p. 807, Anal Cancer: fístula antiga e assintomática que passa a dar sintomas é suspeita de degeneração maligna e o diagnóstico é feito por biópsia; tratamento igual ao do câncer esporádico. Resposta única; imagem e CEA não estabelecem o diagnóstico."
+    },
+    {
+      "key": "plano_proctectomia_crohn",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 808 (dissecção interesfincteriana poupando o esfíncter externo para reduzir risco e tamanho da ferida perineal; abordagem estadiada; má cicatrização em até um terço). Dois problemas: (1) o alias 'espaço interesfincteriano' é idêntico ao distrator 'Espaço interesfincteriano' da questão abscesso_crohn_local_mais_comum, no mesmo domínio anatomia, o que criaria duas entidades indistinguíveis no catálogo; removi. (2) A última frase da explicação, sobre a dissecção extraelevadora, não está no capítulo; retirei.",
+      "patch": {
+        "aliases": ["interesfincteriano", "dissecção interesfincteriana", "proctectomia interesfincteriana", "intersphincteric"],
+        "explanation": "A dissecção interesfincteriana preserva o esfíncter externo e deixa uma ferida perineal menor, o que importa porque até um terço dos fechamentos primários cicatriza mal no Crohn. Com inflamação ativa, pode-se estadiar a operação: primeiro seccionar o reto na altura dos elevadores com estoma definitivo e, depois da melhora perianal, completar com anoproctectomia perineal limitada."
+      }
+    }
+  ]
+}

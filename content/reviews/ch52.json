@@ -1,0 +1,95 @@
+{
+  "chapter": 52,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch52.txt (capítulo lido por inteiro, pp. 879-887, exceto referências). O capítulo não tem tabelas e nenhuma questão depende de figura; o PDF não pôde ser renderizado neste ambiente (pdftoppm ausente), de modo que a conferência foi só pelo texto extraído. Diretriz IDSA/SHEA 2021 (atualização focada) aberta em https://academic.oup.com/cid/article/73/5/e1029/6310163: conferidas a recomendação I (fidaxomicina preferencial, condicional, certeza moderada) e a Tabela 1 (episódio inicial, recorrências, forma fulminante e definição de episódio não grave).",
+  "items": [
+    {
+      "key": "ribotipo_027_formas_graves",
+      "verdict": "approve",
+      "note": "Confere com p. 879 (mais de 15 vezes a produção de toxinas A e B, toxina binária, mais colite tóxica e mortalidade) e p. 882 (ribotipo mais associado às formas graves e o mais encontrado em admitidos de instituições de longa permanência). Resposta única; o 078 é citado só como potencialmente virulento com elo zoonótico, e o 176 aparece apenas na lista de referências."
+    },
+    {
+      "key": "higiene_maos_agua_sabao",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 880 (lavagem das mãos com sabão em vez de desinfetantes à base de álcool). Correção apenas de forma: a resposta tinha sete palavras e o guia limita a seis; encurtei e mantive a forma longa como sinônimo.",
+      "patch": {
+        "answer": "Lavagem com água e sabão",
+        "aliases": ["lavagem das mãos com água e sabão", "água e sabão", "lavar as mãos com sabão", "lavagem com sabão", "higienização com água e sabão", "higienização das mãos com água e sabão", "soap and water", "hand washing with soap"]
+      }
+    },
+    {
+      "key": "vancomicina_cdi_na_dii",
+      "verdict": "approve",
+      "note": "Confere com p. 881 (testar na colite grave; administração precoce de vancomicina; risco seis vezes maior de colectomia) e com os conceitos-chave da p. 879. O enunciado está amarrado ao livro-texto e nenhum distrator é defensável. Observação: a fidaxomicina, preferencial na IDSA/SHEA 2021 para o episódio inicial em geral, não está entre os distratores, o que evita conflito."
+    },
+    {
+      "key": "gdh_teste_triagem",
+      "verdict": "fix",
+      "note": "Confere com p. 883 (GDH: enzima metabólica conservada, presente em cepas toxigênicas e não toxigênicas, sensibilidade de 80 a 100%, excelente valor preditivo negativo, baixo custo). Problema de forma: o enunciado perguntava por uma enzima, mas os distratores (toxina B por imunoensaio, calprotectina, lactoferrina) não são enzimas, o que os elimina sem conhecimento do tema. Reescrevi o enunciado para perguntar pelo marcador pesquisado, mantendo resposta e distratores.",
+      "patch": {
+        "stem": "No algoritmo em etapas adotado por muitos hospitais para o diagnóstico de infecção por C. difficile, as fezes diarreicas são testadas primeiro por um imunoensaio muito sensível, barato e de alto valor preditivo negativo, cujo alvo existe tanto em cepas toxigênicas quanto em não toxigênicas e que, por isso, exige teste confirmatório quando positivo. Qual marcador esse imunoensaio de triagem pesquisa?"
+      }
+    },
+    {
+      "key": "gdh_positivo_toxina_negativa",
+      "verdict": "fix",
+      "note": "Confere com p. 883 (GDH positiva com imunoensaio de toxina negativo vai para NAAT; cultura toxigênica e ensaio de citotoxicidade descritos como superados; custo duas a três vezes maior). Correção apenas de forma: a resposta excedia seis palavras; encurtei e mantive a forma longa como sinônimo.",
+      "patch": {
+        "answer": "Amplificação de ácidos nucleicos (NAAT)",
+        "aliases": ["NAAT", "teste de amplificação de ácidos nucleicos", "PCR", "PCR para C. difficile", "PCR nas fezes", "PCR para toxina", "PCR tcdB", "teste molecular", "nucleic acid amplification test"]
+      }
+    },
+    {
+      "key": "dna_persistente_dias",
+      "verdict": "approve",
+      "note": "Confere com pp. 883-884: repetir NAAT para confirmar resolução não é recomendado porque o DNA bacteriano pode persistir por até 30 dias. Valor exato do livro; distratores fora de qualquer leitura razoável."
+    },
+    {
+      "key": "leucocitos_corte_grave_idsa",
+      "verdict": "approve",
+      "note": "Valor 15.000 confere com p. 884 e com a Tabela 1 da IDSA/SHEA 2021 (episódio não grave: leucócitos de 15.000 células/µL ou menos e creatinina abaixo de 1,5 mg/dL), aberta nesta revisão. Ressalvas que não invalidam a questão: o livro grafa a unidade como 'cells/mL' (erro de unidade; a questão usa mm³, que equivale ao µL da diretriz) e define o episódio grave com 'e' entre leucócitos e creatinina, quando a IDSA 2017 usa 'ou'; a explicação não reproduz essa imprecisão."
+    },
+    {
+      "key": "creatinina_corte_grave_idsa",
+      "verdict": "approve",
+      "note": "Confere com p. 884 (creatinina abaixo de 1,5 mg/dL no episódio não grave, acima no grave) e com a Tabela 1 da IDSA/SHEA 2021, aberta nesta revisão. Resposta numérica única; distratores afastados do valor."
+    },
+    {
+      "key": "metronidazol_uso_restrito",
+      "verdict": "approve",
+      "note": "Confere com p. 884 (citação da IDSA: restrito ao episódio inicial não grave quando as outras terapias são contraindicadas ou indisponíveis, curso único por neurotoxicidade; ensaio de Zar com 97% contra 76% na doença grave; vantagem de custo na revisão Cochrane). A Tabela 1 da IDSA/SHEA 2021, aberta nesta revisão, mantém o metronidazol só como alternativa na doença não grave se fidaxomicina e vancomicina não estiverem disponíveis. Resposta única."
+    },
+    {
+      "key": "fidaxomicina_preferencial_idsa_2021",
+      "verdict": "approve",
+      "note": "Diretriz aberta nesta revisão: a recomendação I sugere fidaxomicina em vez do curso padrão de vancomicina no episódio inicial (condicional, certeza moderada) e a Tabela 1 traz fidaxomicina 200 mg duas vezes ao dia por 10 dias como preferencial e vancomicina 125 mg quatro vezes ao dia como alternativa. O texto de divergência descreve corretamente o livro (p. 884: as duas como opções para o primeiro episódio não grave). Enunciado amarrado à diretriz, resposta única. A dose no enunciado facilita, mas não entrega o nome."
+    },
+    {
+      "key": "vancomicina_dose_fulminante",
+      "verdict": "approve",
+      "note": "Confere com p. 884 (vancomicina oral 500 mg a cada 6 horas na forma fulminante; metronidazol intravenoso 500 mg a cada 8 horas associado) e com a Tabela 1 da IDSA/SHEA 2021, aberta nesta revisão (500 mg quatro vezes ao dia por via oral ou sonda nasogástrica)."
+    },
+    {
+      "key": "vancomicina_enema_ileo",
+      "verdict": "approve",
+      "note": "Confere com p. 884 (enema de retenção com 500 mg em 100 mL de soro fisiológico a cada 6 horas, evidência fraca) e com a Tabela 1 da IDSA/SHEA 2021, que manda considerar a instilação retal de vancomicina se houver íleo. Resposta única. O distrator 'Fidaxomicina por sonda nasogástrica' é fraco, porque o enunciado pergunta por uma via da vancomicina, mas não é defensável."
+    },
+    {
+      "key": "colectomia_total_fulminante",
+      "verdict": "fix",
+      "note": "Confere com pp. 885-886 (colectomia total como procedimento tradicional de escolha; maior corpo de evidências para colectomia abdominal total com ileostomia terminal; utilidade muito limitada das colectomias parciais). Correção só na explicação: os 16% de reoperação do livro referem-se aos submetidos a colectomia parcial, e a redação original ('16% dos operados') permitia ler como se fosse de todos os operados.",
+      "patch": {
+        "explanation": "Revisões sistemáticas mostram benefício de sobrevida da colectomia total sobre a manutenção do tratamento clínico na doença fulminante refratária. As ressecções parciais têm utilidade muito limitada: cerca de 16% dos pacientes submetidos a colectomia parcial precisaram de reoperação para ressecar mais cólon. A proctocolectomia com reconstrução não tem lugar em paciente séptico."
+      }
+    },
+    {
+      "key": "ileostomia_alca_lavagem",
+      "verdict": "approve",
+      "note": "Confere com pp. 885-886 (descrição de 2011: ileostomia em alça derivativa, lavagem intraoperatória com 8 litros de polietilenoglicol, vancomicina pelo estoma; mortalidade de 19% contra 50%; 83% por laparoscopia; aceita como alternativa, com ressalvas do estudo multicêntrico). Resposta única; distratores não defensáveis. Os sinônimos 'procedimento de Neal' e 'protocolo de Pittsburgh' não constam do livro com esses nomes, mas são apenas sinônimos de busca."
+    },
+    {
+      "key": "tmf_recorrente",
+      "verdict": "approve",
+      "note": "Confere com pp. 886-887 (cura acima de 80% na recorrência, superior aos antibióticos convencionais, não é primeira linha no caso primário, dados insuficientes na forma fulminante, associação com vancomicina nos casos fulminantes). A Tabela 1 da IDSA/SHEA 2021, aberta nesta revisão, lista o transplante de microbiota fecal entre as opções da segunda recorrência ou subsequentes, depois de tentados antibióticos em pelo menos duas recorrências. Resposta única."
+    }
+  ]
+}

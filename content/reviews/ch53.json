@@ -1,0 +1,102 @@
+{
+  "chapter": 53,
+  "method": "Revisão independente: guia de autoria lido por inteiro; cada questão conferida contra as páginas citadas em .book/chapters/ch53.txt (pp. 893-903 lidas por inteiro, sem a lista de referências). A ferramenta Read não renderiza .book/pdf/ch53.pdf nesta máquina (pdftoppm ausente); as páginas 2 e 9 do PDF (Tabela 53.1, Tabela 53.2 e legenda da Fig. 53.5) foram conferidas pela extração de texto e tabelas do conector Mexerica, que coincide com o arquivo de texto; as imagens das páginas não foram vistas. Diretriz UEG/EMCG 2021 de colite microscópica aberta em texto integral pelo conector PubMed (PMC8259259, https://doi.org/10.1177/2050640620951905) e conferidos os itens 4.2, 4.3, 4.5, 4.7, 5.1.1, 5.4, 5.11 e 5.13. Diretriz do ACG 2015 de isquemia colônica (https://doi.org/10.1038/ajg.2014.395) aberta pela URL registrada no lote (PDF em darmzentrum-bern.ch, lido por extração de texto) e conferidos a Tabela 1 e os trechos sobre isquemia isolada do cólon direito, células fantasmas e cirurgia. Rótulos de resposta e aliases comparados com content/base/entities.json e com os demais lotes. Nenhuma diretriz da ASCRS foi aberta.",
+  "items": [
+    {
+      "key": "actinica_limite_aguda_cronica",
+      "verdict": "approve",
+      "note": "Confere com p. 893, seção Definition and Manifestation: aguda durante a radioterapia ou até 6 meses do término; crônica é a que persiste além de 6 meses ou surge após latência (pico entre 8 e 12 meses). Resposta única; distratores 1, 3 e 12 sem apoio no texto."
+    },
+    {
+      "key": "actinica_dose_limiar",
+      "verdict": "approve",
+      "note": "Confere com p. 894, seção Etiology and Risk Factors: doses abaixo de 45 Gy raramente causam colite actínica crônica e acima de 70 Gy causam lesão importante; 45-54 Gy no reto e reforço focal até 90 Gy no colo uterino também conferem. O distrator 70 é o outro limiar do mesmo parágrafo, com sentido oposto, e não é defensável. Ressalva menor: 20 Gy também satisfaz literalmente 'abaixo do qual é rara', mas o limiar pedido é inequívoco."
+    },
+    {
+      "key": "actinica_biopsia_risco",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 895 (primeiro parágrafo): se o diagnóstico não está em dúvida a biópsia é desnecessária e comprovadamente aumenta o risco de fístula. Enunciado com resposta única e distratores não defensáveis. Correção só nos aliases: 'fístula retovaginal' coincide com o rótulo de outro item do mesmo catálogo (diagnosticos, lote do cap. 11) e, como 'fístula retouretral', é mais específico do que o livro afirma; retirei os dois. O mecanismo descrito na explicação (má cicatrização do tecido isquêmico) é inferência razoável, não está escrito na página.",
+      "patch": {
+        "aliases": [
+          "fístula retal",
+          "formação de fístula",
+          "fistulização",
+          "fistula"
+        ]
+      }
+    },
+    {
+      "key": "actinica_rtog_tardio_fistula",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 53.1, p. 894 (conferida no texto do capítulo e na extração da página 2 do PDF): coluna Late, grau 4 = necrose, perfuração ou fístula; graus 1 a 3 descritos na explicação também conferem. O enunciado especifica 'morbidade tardia', o que afasta a coluna aguda (em que fístula e perfuração também são grau 4, portanto sem conflito)."
+    },
+    {
+      "key": "actinica_hemorragica_formalina",
+      "verdict": "approve",
+      "note": "Confere com pp. 895-896, seção Formalin: a formalina é a escolha dos autores; técnica deles com enema de limpeza, em consultório, sem sedação, formalina a 4% pelo retossigmoidoscópio flexível, 3 minutos, aspiração e lavagem; uma a três sessões; proteção da pele perianal. Argônio descrito como alternativa aceitável e de eficácia semelhante, limitada por treinamento e equipamento (p. 896); hiperbárica com 36-40 sessões e sucralfato em enema (p. 895). O enunciado amarra a resposta à preferência dos autores do livro, o que torna o argônio não defensável. Nenhuma diretriz citada; a diretriz da ASCRS sobre proctite actínica crônica não foi aberta nesta revisão."
+    },
+    {
+      "key": "microscopica_exame_diagnostico",
+      "verdict": "fix",
+      "note": "Conteúdo confere com pp. 898-899: colonoscopia com biópsias é exigida para confirmar ou afastar; colonoscopia completa, e não retossigmoidoscopia, é obrigatória, com biópsias de todos os segmentos; calprotectina inespecífica; imagem normal. Diretriz UEG/EMCG 2021 aberta (PMC8259259): Recommendation 4.5 (ileocolonoscopia com biópsias pelo menos do cólon direito e esquerdo) e Statement 4.7 (calprotectina não serve para excluir nem monitorar) confirmam. Correção só nos aliases: 'colonoscopia' sozinho coincide com o rótulo de outro item do catálogo de exames (ex_colonoscopia, resposta em outros lotes) e apaga o ponto da questão, que é a biópsia de mucosa normal; retirei.",
+      "patch": {
+        "aliases": [
+          "colonoscopia com biópsias",
+          "colonoscopia completa com biópsias",
+          "colonoscopia total com biópsias",
+          "ileocolonoscopia com biópsias",
+          "colonoscopia com biópsias escalonadas",
+          "colonoscopy with biopsies"
+        ]
+      }
+    },
+    {
+      "key": "microscopica_banda_colagena",
+      "verdict": "approve",
+      "note": "Confere com p. 899, seção Histology: banda colágena subepitelial de 10 micrômetros ou mais define a colite colagenosa; na linfocítica fica abaixo de 10; sintomas acompanham a inflamação da lâmina própria. Diretriz UEG/EMCG 2021 aberta (PMC8259259), Statement 4.2: banda colágena espessada de 10 ou mais, com infiltrado na lâmina própria (o texto do PMC grafa a unidade como 'mm', erro tipográfico evidente para micrômetro). Valor exato, distratores fora do critério."
+    },
+    {
+      "key": "microscopica_linfocitica_criterio",
+      "verdict": "approve",
+      "note": "Confere com p. 899, seção Histology: a colite linfocítica se caracteriza por proporção aumentada de linfócitos intraepiteliais de superfície, com banda colágena ausente ou menor que 10 micrômetros; HE basta e CD3 ajuda nos casos duvidosos. Diretriz UEG/EMCG 2021 aberta, Statement 4.3: 20 ou mais linfócitos intraepiteliais por 100 células epiteliais de superfície e banda abaixo de 10. O enunciado pede o achado do epitélio de superfície e dá banda de 4 micrômetros, o que exclui o distrator da banda espessada; resposta única."
+    },
+    {
+      "key": "microscopica_budesonida",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 900, seção Medical, e com os Key Concepts da p. 893: budesonida é a base do tratamento, 9 mg/dia na indução, recaída frequente, pode ser reiniciada ou mantida; mesalazina não superou placebo; prednisolona não é superior e tem mais efeitos adversos; imunomoduladores para casos raros. Diretriz UEG/EMCG 2021 aberta: Recommendations 5.1.1 (budesonida para induzir remissão na colagenosa), 5.4 (contra mesalazina) e 5.11 (contra prednisolona) confirmam. Correção na explicação: dizia que a budesonida é o único tratamento sustentado por ensaios randomizados, mas a mesma página descreve um pequeno ensaio randomizado duplo-cego com subsalicilato de bismuto; reescrevi nos termos do livro (único tratamento baseado em evidência).",
+      "patch": {
+        "explanation": "Segundo o livro, a budesonida é o único tratamento baseado em evidência e a base da terapia: vários ensaios randomizados mostraram superioridade sobre o placebo, com poucos efeitos adversos, porque o metabolismo de primeira passagem limita a ação sistêmica. A indução é feita com 9 mg ao dia; a recaída após a suspensão é comum, e o fármaco pode ser reiniciado ou mantido. A mesalazina não superou o placebo em ensaio randomizado. A prednisolona não é superior e traz mais efeitos adversos, e os imunomoduladores ficam para os raros casos refratários."
+      }
+    },
+    {
+      "key": "microscopica_cirurgia_refrataria",
+      "verdict": "approve",
+      "note": "Confere com p. 900 (parágrafo sobre tratamento cirúrgico e resumo): a derivação é a base do tratamento cirúrgico, com ou sem ressecção do cólon; sintomas voltam se o estoma é fechado; inflamação e banda colágena diminuem no segmento derivado; bolsa ileal só em dois relatos de caso. Diretriz UEG/EMCG 2021 aberta, Recommendation 5.13: cirurgia como última opção em pacientes selecionados; a série citada na diretriz usou ileostomia em 8 de 9 pacientes, o que sustenta o alias 'ileostomia'. O enunciado ('acompanhado ou não de ressecção do cólon') afasta os distratores de ressecção."
+    },
+    {
+      "key": "isquemica_griffiths",
+      "verdict": "approve",
+      "note": "Confere com p. 901, seção Anatomy, Epidemiology, and Risk Factors, e com a legenda da Fig. 53.5 (extração da página 9 do PDF): área de Griffith na flexura esplênica e ponto de Sudeck na junção retossigmoide são as duas grandes zonas divisoras de águas; a marginal de Drummond corre junto à parede e origina os vasos retos. O rótulo 'Ponto de Griffiths' é o que já existe no catálogo de anatomia; o livro escreve 'Griffith's area', coberto pelos aliases. O arco de Riolan não é citado no capítulo, mas é via colateral e não zona de risco; distrator não defensável."
+    },
+    {
+      "key": "isquemica_colon_direito",
+      "verdict": "approve",
+      "note": "Confere com p. 902, seção Clinical Presentation: a colite do lado direito tem menor probabilidade de sangramento retal e deve ser lembrada na dor isolada à direita. Diretriz do ACG 2015 aberta (PDF da URL citada, lido por extração de texto): isquemia isolada do cólon direito se apresenta mais com dor aguda sem sangramento (59%), tem maior mortalidade (summary statement) e pede angiotomografia multifásica (Imaging, recomendação 3); hematoquezia sugere doença não isolada do cólon direito (Clinical Presentation, recomendação 2). Resposta única; distratores são segmentos esquerdos."
+    },
+    {
+      "key": "isquemica_enema_contraste",
+      "verdict": "approve",
+      "note": "Confere com p. 902, seção Diagnosis: enemas contrastados têm pouca ou nenhuma utilidade na fase aguda porque a distensão pode piorar a isquemia, mas servem para avaliar estenose após a recuperação; tomografia é o exame inicial habitual; impressões digitiformes e pneumatose em 20-30% das radiografias simples. 'Enema opaco' é o rótulo já existente no catálogo de exames. Resposta única; nenhum distrator defensável."
+    },
+    {
+      "key": "isquemica_celulas_fantasmas",
+      "verdict": "approve",
+      "note": "Confere com p. 902, parágrafo sobre biópsia: o achado patognomônico é a presença de células fantasmas; demais achados da explicação (necrose da porção superficial das criptas com preservação da profunda, arquitetura mantida, depleção de mucina, pseudomembrana) estão no mesmo parágrafo. Diretriz do ACG 2015 aberta: achados patognomônicos são infarto e células fantasmas (contornos celulares preservados sem conteúdo), vistos com pouca frequência, o que sustenta a definição e o 'pouco frequente' da explicação. Como o enunciado pede o achado celular, 'infarto da mucosa' não concorre com a resposta."
+    },
+    {
+      "key": "isquemica_cirurgia_urgencia",
+      "verdict": "approve",
+      "note": "Confere com p. 903, seção Management: deterioração clínica indica operação; ressecção de intestino normal a intestino normal; anastomose primária deve ser evitada em geral; estoma reversível depois; mortalidade operatória de até 40%. Seção Prognosis: anastomose primária prevista na ressecção eletiva de estenose. O enunciado amarra a resposta ao livro ('de regra', paciente hipotenso), de modo que a anastomose com ileostomia de proteção, usada na prática em casos selecionados, não é defensável aqui; a diretriz do ACG 2015 (aberta, não citada pela questão) apenas descreve séries com anastomose ou estoma, sem contradizer. O alias 'operação de Hartmann' é adequado ao segmento descrito (descendente e sigmoide)."
+    }
+  ]
+}

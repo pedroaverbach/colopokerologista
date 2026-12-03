@@ -1,0 +1,87 @@
+{
+  "chapter": 7,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch07.txt (pp. 127-134 relidas por inteiro). O PDF do capítulo não pôde ser renderizado pela ferramenta Read (pdftoppm ausente); as Figs. 7.8 e 7.9 foram extraídas de .book/pdf/ch07.pdf (páginas 7 e 8) com o conector Mexerica e vistas como imagem. Diretriz ASCRS/SAGES 2023 aberta em texto integral pelo conector PubMed (PMC9746347, DOI 10.1097/DCR.0000000000002650) e conferidas as recomendações 2, 3, 4, 6, 10, 11, 13, 19 e 21 com os respectivos textos de apoio.",
+  "items": [
+    {
+      "key": "liquidos_claros_ate_inducao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 128 (líquidos claros até 2 horas antes da indução, segundo a sociedade de anestesiologia) e com a recomendação 3 da diretriz (1A). Resposta única, distratores indefensáveis. Correção só na explicação: os intervalos de 6 e 8 horas para refeição leve e completa não constam do capítulo nem do trecho lido da diretriz (vieram de memória); troquei pelo que as fontes sustentam (p. 128; p. 131, primeiro princípio da hidratação; e texto de apoio da recomendação 3). O campo 'pages' ficou em 128 porque o formato só aceita página única ou intervalo.",
+      "patch": {
+        "explanation": "As diretrizes de anestesiologia permitem líquidos claros até 2 horas antes da indução, e os programas de recuperação otimizada estimulam essa ingestão, inclusive durante o preparo intestinal. A diretriz ASCRS/SAGES de 2023 faz a mesma recomendação e registra que beber entre 2 e 4 horas antes da operação se associa a menor volume gástrico do que o jejum mais longo. Os intervalos maiores são o jejum tradicional, que só leva o paciente desidratado à indução."
+      }
+    },
+    {
+      "key": "carboidrato_maltodextrina",
+      "verdict": "approve",
+      "note": "Confere com p. 128 (carga de maltodextrina reduziu a resistência insulínica; carboidratos sem a fonte estudada não mostraram o mesmo efeito). O texto de apoio da recomendação 4 da diretriz confirma: bebidas dos estudos continham carboidratos complexos (maltodextrina), em oposição a frutose e sacarose de sucos e isotônicos. O enunciado pede 'carboidrato complexo', o que exclui glicose, frutose e sacarose. Ressalva: a recomendação 4 é fraca (2B) e vale para não diabéticos; a questão não afirma o contrário."
+    },
+    {
+      "key": "preparo_intestinal_eras",
+      "verdict": "approve",
+      "note": "Confere com p. 128, seção Bowel Preparation (preparo anterógrado com laxativo mais antibióticos orais; primeiras diretrizes ERAS não endossavam preparo mecânico de rotina) e com a recomendação 6 da diretriz (1B), cujo texto de apoio traz a ausência de benefício do preparo mecânico isolado. Resposta única; nenhum distrator defensável segundo as duas fontes."
+    },
+    {
+      "key": "pons_albumina",
+      "verdict": "approve",
+      "note": "Fig. 7.8 vista como imagem (p. 127): 'Albumin < 3.0', ligada por AND/OR a 'Any Yes Answers', levando a intervenção nutricional. A figura não traz a unidade; g/dL é a unidade do escore original e a única coerente com o valor. Ressalva menor: a frase da explicação sobre 3,5 g/dL como limite inferior da normalidade não está no capítulo, mas não altera a resposta."
+    },
+    {
+      "key": "pons_imc",
+      "verdict": "approve",
+      "note": "Fig. 7.8 vista como imagem (p. 127): 'BMI < 18.5 (<20 if age >65)'. Valor exato; o enunciado fixa a idade abaixo de 65 anos, o que torna 20 indefensável. Resposta única."
+    },
+    {
+      "key": "anemia_ferro_intravenoso",
+      "verdict": "owner_review",
+      "note": "O ramo usado pela questão confere com a Fig. 7.9, vista como imagem (p. 128): ferritina < 100 µg/L = ferropriva; operação em menos de 6 semanas = ferro IV; B12 e folato só no ramo > 100 µg/L com função renal normal. Porém a figura tem erro de impressão no primeiro nó: as setas SIM/NÃO estão trocadas (Hb < 12/13 g/dL, 'YES', leva a 'nenhuma intervenção'; 'NO' leva à ferritina). A intenção é evidente e a resposta não depende do rótulo, mas o guia manda não fazer questão sobre dado com erro no livro e relatar. O texto corrido da p. 127 não traz os cortes; a questão depende só da figura. Além disso, ferritina < 100 µg/L como critério isolado e a reposição pré-operatória são tema de conduta em que nenhuma diretriz foi conferida. Decisão do responsável."
+    },
+    {
+      "key": "nvpo_dois_fatores",
+      "verdict": "approve",
+      "note": "Confere com p. 129: quatro fatores binários (sexo feminino, não tabagista, história de NVPO, opioides no pós-operatório); risco basal 10%, um fator 20%, dois 40%, três 60%, quatro 80%. A paciente descrita tem exatamente dois fatores (feminino e opioides; é tabagista e não tem história). O livro dá os valores arredondados e o enunciado amarra à 'escala simplificada', portanto 40 com tolerância 0 é o número do livro."
+    },
+    {
+      "key": "peridural_cirurgia_aberta",
+      "verdict": "approve",
+      "note": "Confere com p. 130 (peridural mantida na cirurgia aberta se houver suporte local; sem experiência e supervisão, atrasa mobilização, retirada da sonda vesical e alta; bloqueios sem cateter mais apropriados na via minimamente invasiva) e com a recomendação 11 da diretriz (1B). O texto corrido diz apenas 'epidural'; 'torácica' vem da Fig. 7.11 e da diretriz, e os aliases aceitam 'peridural' sem qualificador. 'Com cateter' no enunciado exclui o TAP em dose única e a PCA venosa."
+    },
+    {
+      "key": "gabapentinoides_sedacao",
+      "verdict": "approve",
+      "note": "Confere com p. 130 (gabapentina possivelmente relacionada a sonolência e depressão respiratória). A diretriz, no texto de apoio da recomendação 10, confirma o que a explicação lhe atribui: dois grandes estudos de base de dados com mais complicações pulmonares e sem redução do consumo de opioides. O livro fala do fármaco e o enunciado pede a classe; os aliases aceitam gabapentina e pregabalina. Nenhum distrator defensável."
+    },
+    {
+      "key": "balanco_hidrico_alvo",
+      "verdict": "owner_review",
+      "note": "Conteúdo conferido: o texto de apoio da recomendação 13 da diretriz ASCRS/SAGES 2023 traz a meta de balanço positivo de ~1 L ao fim da cirurgia e os números 8,6% contra 5,0% em ensaio de 3000 pacientes; o livro (p. 131) lista balanço zero intraoperatório baseado no peso e relativiza esse ensaio. O enunciado está amarrado à diretriz, a tolerância de 0,25 L é compatível com '~1 L' e a divergência está bem descrita. Fica para o responsável porque: (a) a resposta contradiz o livro em tema que o próprio capítulo declara em evolução; (b) a meta de 1 L está no texto de apoio, não no enunciado graduado da recomendação 13, que só pede evitar sobrecarga e restrição; (c) o distrator 0 é exatamente a posição do livro."
+    },
+    {
+      "key": "sonda_nasogastrica_excecao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 131, seção Minimal Use for Drains, Tubes, and Lines (dano com a sonda nasogástrica, exceto na obstrução). Sem alternativas, porém, um especialista poderia responder 'íleo pós-operatório', 'vômitos persistentes' ou 'distensão gástrica', todos usos terapêuticos correntes da sonda; o livro cita uma única exceção. Restringi o enunciado à fonte. A diretriz (recomendação 19) condena o uso de rotina sem listar exceções, portanto não contradiz.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, a sonda nasogástrica causa dano na cirurgia colorretal e deve ser evitada, com uma única exceção. Qual é o diagnóstico em que ela continua indicada?"
+      }
+    },
+    {
+      "key": "dieta_inicial_pos_operatoria",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 131 (dieta pobre em resíduos melhor que líquidos claros para retorno da função intestinal, alta mais precoce e menos complicações). Dois problemas: (1) a recomendação 21 da diretriz, citada como reforço, fala em 'dieta regular' nas primeiras 24 horas e seu texto de apoio não menciona resíduos; sem alternativas, 'dieta regular/geral/sólida' seria resposta defensável e concordante com a diretriz, mas contada como erro; (2) a explicação dava a entender que a diretriz confirma o tipo de dieta. Restringi o enunciado ao tipo específico de dieta sólida e ajustei explicação e locator. Se o responsável preferir, a alternativa é aceitar 'dieta regular' como resposta, o que mudaria o conceito da questão.",
+      "patch": {
+        "stem": "A realimentação imediata após ressecção colorretal é segura. Segundo o livro-texto da ASCRS, que dieta sólida de composição restrita, comparada à dieta líquida clara como dieta inicial, trouxe retorno mais precoce da função intestinal, alta mais cedo e menos complicações?",
+        "explanation": "A alimentação e a mobilização imediatas são seguras e benéficas, e começar com dieta pobre em resíduos foi melhor do que com líquidos claros para o retorno da função intestinal, a alta e as complicações. A diretriz ASCRS/SAGES de 2023 recomenda oferecer dieta regular nas primeiras 24 horas, sem especificar o teor de resíduos. Aguardar flatos em jejum é a conduta tradicional que os programas de recuperação otimizada abandonaram.",
+        "guideline": { "key": "ascrs_sages_eras_2023", "locator": "recomendação 21 (dieta regular em até 24 horas; não especifica teor de resíduos)" }
+      }
+    },
+    {
+      "key": "ileostomia_readmissao_causa",
+      "verdict": "approve",
+      "note": "O livro (p. 132) diz que a ileostomia de derivação é fonte frequente de readmissão e que alto débito e desidratação respondem por readmissão em até 15%; a afirmação 'causa mais comum' vem do texto de apoio da recomendação 2 da diretriz, que conferi e que a questão cita. As duas fontes juntas sustentam a resposta. Resposta única; distratores indefensáveis. O alias 'ileostomia de alto débito' é mecanismo, não sinônimo estrito, mas aceitá-lo é razoável."
+    },
+    {
+      "key": "idoso_prontidao_alta",
+      "verdict": "approve",
+      "note": "Confere com p. 133 (octogenários: critérios de alta em mediana de 5 dias, antes da saída efetiva de 6 +/- 4,2; tempo de internação pode enganar, prontidão para alta seria medida mais fiel; isolamento social e geográfico, falta de assistência e de cuidadores como explicação) e com p. 134 (inelegibilidade não é não adesão). Resposta única dada a contraposição explícita ao tempo de internação. Sugestão sem efeito no veredito: citar 'pages' como 133-134, já que a última frase da explicação vem da p. 134."
+    }
+  ]
+}

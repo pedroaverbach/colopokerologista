@@ -1,0 +1,122 @@
+{
+  "chapter": 48,
+  "method": "Revisão independente: guia de autoria lido por inteiro; cada questão conferida contra as páginas citadas em .book/chapters/ch48.txt (pp. 813-830 lidas por inteiro, exceto a lista de referências). A ferramenta Read não renderiza PDF nesta máquina (pdftoppm ausente); as páginas 9, 10 e 17 de .book/pdf/ch48.pdf (texto da Kono-S, Fig. 48.5 e Tabela 48.3) foram conferidas pela extração de texto do conector Mexerica, que coincide com o arquivo de texto (rótulos da Fig. 48.5: '1 cm' e '7-8 cm'); as imagens das figuras não foram vistas. Diretriz ASCRS 2020 (Lightner et al., Dis Colon Rectum 63(8), DOI 10.1097/DCR.0000000000001716) aberta em texto integral em https://escholarship.org/content/qt94k245g8/qt94k245g8.pdf e lida da introdução até Postoperative Considerations; cada recomendação citada foi localizada e conferida. Rótulos de resposta e distratores comparados com content/base/entities.json e com os demais lotes.",
+  "items": [
+    {
+      "key": "corticodependencia_dose_limiar",
+      "verdict": "approve",
+      "note": "Confere com p. 814, seção Failed Medical Therapy: corticodependente é quem não reduz abaixo do equivalente a 10 mg/dia de prednisolona sem reativação ou recai em até 3 meses da suspensão; corticorrefratário, doença ativa com até 1 mg/kg/dia por 4 semanas. Resposta única e exata; os distratores 20 e 40 mg são outros limiares do capítulo (p. 820) e não se confundem com a definição."
+    },
+    {
+      "key": "estenose_anastomotica_curta_endoscopia",
+      "verdict": "approve",
+      "note": "Confere com p. 815: dilatação endoscópica com balão adia ou evita a operação; candidato ideal tem estenose fibrótica única e curta (<4 cm) ou estenose de anastomose, sem angulação, fístula ou abscesso; sucesso técnico de 89%, três quartos redilatados e metade operada em 2 anos. Diretriz conferida: Stricture, recomendação 1 (1C), e texto de apoio com o limite de <5 cm. O enunciado pede 'tratamento endoscópico', logo a resposta é única; dois distratores (ressecção e bypass) não são endoscópicos e ficam fracos, mas nenhum é defensável. Observação de catálogo, anterior a este lote: existem duas entidades quase iguais em condutas ('Dilatação endoscópica com balão', cap. 10, e 'Dilatação endoscópica', cap. 41); o alias 'dilatação endoscópica' será ignorado na montagem."
+    },
+    {
+      "key": "abscesso_abdominal_maior_3cm",
+      "verdict": "approve",
+      "note": "Confere com p. 816: abscesso acessível com mais de 3 cm de diâmetro médio costuma receber drenagem percutânea e antibiótico; sucesso técnico >90%; p. 817: drenagem prévia reduz complicações sépticas (25% vs 69%); até 30% evitam a operação. Diretriz conferida: Penetrating Disease, recomendação 2 (2B), cujo texto de apoio diz que abscessos <3 cm podem ser tratados só com antibiótico e os maiores com antibiótico e drenagem percutânea. Caso de 5 cm, estável e sem peritonite: resposta única, distratores não defensáveis. Rótulo igual ao da base."
+    },
+    {
+      "key": "cancer_colite_gene_precoce",
+      "verdict": "approve",
+      "note": "Confere com p. 817, seção Cancer and Dysplasia: perda de função do APC é precoce no câncer esporádico e tardia no associado à colite; a perda de função do p53 é precoce neste. Diagnóstico cerca de 20 anos mais cedo (51,5 anos) também confere. O enunciado já exclui o APC; KRAS e MLH1 não são citados. Rótulo TP53 igual ao da base."
+    },
+    {
+      "key": "colite_toxica_crohn_operacao",
+      "verdict": "approve",
+      "note": "Confere com p. 817 (falha da terapia de resgate ou piora clínica: colectomia total abdominal com ileostomia terminal, com ou sem fístula mucosa) e p. 828 (independentemente do acometimento retal; ileorretoanastomose ou proctectomia decididas depois). Diretriz conferida: Site-Specific Operations, recomendação 3 (1C); o texto de apoio confirma que a operação evita dissecção pélvica e anastomose. O dado do reto inflamado torna a proctocolectomia o distrator tentador, e o livro o descarta expressamente. Observação de catálogo, anterior a este lote: a base tem a entidade 'Colectomia subtotal com ileostomia terminal' (alias 'colectomia total com ileostomia'), que nomeia a mesma operação que esta resposta (rótulo usado também nos caps. 49 e 52); quem escolher a entidade da base será dado como errado. Convém unificar as duas entidades na montagem."
+    },
+    {
+      "key": "hemorragia_crohn_corante_segmento",
+      "verdict": "approve",
+      "note": "Confere com p. 818, seção Bleeding: quando a arteriografia mesentérica localiza o sangramento, a injeção de azul de metileno identifica o segmento, corando tipicamente 10 a 40 cm; p. 817: no Crohn o sangramento vem de erosão focal em um vaso, e localizar a fonte evita ressecção desnecessária. Resposta única. O que a explicação diz dos distratores (nanquim, indocianina, fluoresceína) é correto, mas não está no capítulo. Rótulo igual ao já usado no cap. 17."
+    },
+    {
+      "key": "margem_macroscopica_resseccao",
+      "verdict": "approve",
+      "note": "Confere com p. 818, seção Surgical Considerations: ensaio randomizado com linha de secção proximal a 2 cm ou a 12 cm da área macroscopicamente doente, sem diferença de recorrência, inclusive com doença microscópica na margem. Diretriz conferida: texto de apoio de Stricture, recomendação 2, e de Site-Specific Operations, recomendação 2 ('about 2 cm' de intestino macroscopicamente normal). O distrator 12 é o braço de ressecção ampliada do ensaio, que o enunciado descarta ('margens mais amplas não reduzem a recorrência')."
+    },
+    {
+      "key": "desnutricao_grave_imc_corte",
+      "verdict": "approve",
+      "note": "Confere com p. 818: perda de peso >10% em 3 a 6 meses, IMC <18,5 kg/m² (o livro imprime 'kg/m', erro tipográfico evidente) ou albumina <30 g/L; suporte intensivo reduz infecção de sítio cirúrgico e complicações sépticas; desnutrição é fator de risco independente. Diretriz conferida: Preoperative Considerations, recomendação 3 (2C), com o mesmo corte de IMC <18,5. Diferenças menores que não afetam a resposta: a diretriz fala em perda >10% em 3 meses e imprime a albumina como '<3.0 mg/dL'; o livro diz 'ou' entre os três critérios, e o enunciado ('ao lado de') não contradiz isso."
+    },
+    {
+      "key": "corticoide_alvo_pre_operatorio",
+      "verdict": "approve",
+      "note": "Confere com p. 820, seção Perioperative Medical Management: risco infeccioso dose-dependente, máximo acima de 40 mg de prednisolona; meta de 1 semana sem corticoide antes da operação; se impossível, menor dose possível, com alvo abaixo de 20 mg; doses de estresse altas são desnecessárias. Diretriz conferida: Preoperative Considerations, recomendação 1 (1C), com texto de apoio que manda reduzir ao menos para <20 mg/dia. O distrator 10 mg é o limiar da corticodependência (p. 814), não a meta pré-operatória."
+    },
+    {
+      "key": "kono_s_luz_transversal_delgado",
+      "verdict": "approve",
+      "note": "Confere com p. 821, seção Anastomotic Type: enterotomia (ou colotomia) longitudinal antimesentérica em cada coto, iniciada a não mais de 1 cm da linha de grampos, para luz transversal de 7 cm no delgado ou perto de 8 cm no cólon; fechamento transversal em dois planos. A Fig. 48.5 (p. 822) traz os rótulos '1 cm' e '7-8 cm'. O enunciado fixa o delgado, então 7 é exato e 8 não seria aceito, coerente com o texto. Detalhe técnico de nível 'expert', como classificado."
+    },
+    {
+      "key": "recorrencia_endoscopica_um_ano",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 823 (recorrência endoscópica na anastomose em 70 a 90% em 1 ano; 20 a 30% reoperados em 5 anos) e com a diretriz, Postoperative Considerations, recomendação 1 (1B), texto de apoio (70 a 90% em 1 ano). Problema: o distrator 40 coincide com outro dado do próprio capítulo, o ensaio CAST da p. 821, em que a recorrência endoscópica aos 11,9 meses foi de 37,9% e 42,5%; quem se lembrar desse ensaio defende 40. Troquei os distratores por valores que não correspondem a nenhuma taxa de recorrência endoscópica em 1 ano citada no capítulo (30 é o teto da reoperação em 5 anos).",
+      "patch": {
+        "distractorValues": [10, 30, 50]
+      }
+    },
+    {
+      "key": "bypass_duodenal_procedimento_dispensavel",
+      "verdict": "approve",
+      "note": "Confere com p. 824, seção Gastroduodenal Disease: as derivações (gastroduodenostomia, gastrojejunostomia, duodenojejunostomia) são seguras; um quarto a um terço é reoperado por úlcera marginal ou recorrência; a vagotomia não reduz a úlcera marginal nessa população e não precisa ser feita. O enunciado ('classicamente associado à derivação para prevenir úlcera marginal') leva a uma única resposta. Sem diretriz citada; a diretriz ASCRS 2020 não trata de vagotomia."
+    },
+    {
+      "key": "estricturoplastia_estenose_curta",
+      "verdict": "approve",
+      "note": "Confere com p. 825: Heineke-Mikulicz é a estricturoplastia mais feita, própria para estenoses crônicas curtas (<10 cm), com incisão longitudinal antimesentérica que passa 2 cm de cada lado e fechamento transversal; Finney e Jaboulay para >10 e <25 cm, com risco de estase e supercrescimento bacteriano; isoperistáltica para segmentos longos. Diretriz conferida: texto de apoio de Stricture, recomendação 2 (Heineke-Mikulicz <10 cm, Finney 10 a 25 cm, isoperistáltica acima de cerca de 25 cm). Estenose de 6 cm: resposta única; o enunciado pede a técnica de estricturoplastia, o que afasta a ressecção."
+    },
+    {
+      "key": "estricturoplastia_segmento_longo",
+      "verdict": "approve",
+      "note": "Confere com p. 825 e Fig. 48.10: Michelassi propôs a estricturoplastia isoperistáltica laterolateral para estenoses longas (>20 cm) ou para um trecho longo com várias estenoses curtas em sequência, em que múltiplas Heineke-Mikulicz seriam inseguras; a descrição técnica da explicação (secção no ponto médio, alças aproximadas, enterotomia longa, extremidades afiladas) confere. Diretriz conferida: mesmo texto de apoio (indicada acima de cerca de 25 cm); os 45 cm do caso atendem ao livro e à diretriz. A menção a Michelassi torna a resposta única sem entregá-la."
+    },
+    {
+      "key": "coto_retal_menor_morbidade",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 828: entre as opções para o coto retal inflamado, a revisão sistemática citada, feita em retocolite ulcerativa, aponta o posicionamento subcutâneo como o de menor morbidade; fixado acima da fáscia, o vazamento vira abscesso de parede e não pélvico. A diretriz (Site-Specific Operations, recomendação 3, texto de apoio) confirma com mais cautela: o posicionamento extrafascial 'pode' associar-se a menos complicações sépticas pélvicas. O enunciado amarra a resposta à revisão citada no livro, o que a torna única. Problema na explicação: afirma que o coto intraperitoneal com sonda retal 'mantém o risco de sepse pélvica', o que o livro não diz (ele só lista a sonda como opção de descompressão) e a diretriz contraria em parte (a drenagem transanal pode reduzir ainda mais a sepse pélvica). Reescrevi a explicação sem essa afirmação e com a ressalva da evidência.",
+      "patch": {
+        "explanation": "Quando o coto é fixado acima da fáscia, no subcutâneo da linha média inferior, uma deiscência da linha de grampos se manifesta como abscesso de parede, e não como abscesso pélvico. A revisão sistemática citada, feita em retocolite ulcerativa, apontou essa opção como a de menor morbidade. Deixar o coto fechado dentro do peritônio, com ou sem sonda retal de descompressão, e exteriorizá-lo como fístula mucosa são alternativas descritas, mas não foram as de melhor resultado nessa revisão."
+      }
+    },
+    {
+      "key": "colite_crohn_reto_acometido",
+      "verdict": "fix",
+      "note": "Confere com p. 829: com reto acometido não há alvo distal para anastomose e a operação tipicamente indicada é a proctocolectomia total com ileostomia terminal, a única que minimiza a recorrência; ainda assim até 39% recorrem no delgado (texto e Tabela 48.3). 'Bem nutrido, sem corticoide' afasta a alternativa de proctocolectomia quase total com coto ultracurto, descrita para desnutridos ou em corticoide em dose alta. Diretriz conferida: Site-Specific Operations, recomendação 5 (1C), e recomendação 6 (2C) para a bolsa ileal em casos selecionados sem doença perianal nem de delgado. Conteúdo correto; a única correção é de catálogo: o distrator 'Proctocolectomia restauradora com bolsa ileal' duplica a entidade da base 'Proctocolectomia total com bolsa ileal'. Troquei pelo rótulo da base.",
+      "patch": {
+        "distractors": [
+          "Colectomia total com ileorretoanastomose",
+          "Colectomia segmentar",
+          "Proctocolectomia total com bolsa ileal"
+        ]
+      }
+    },
+    {
+      "key": "fistula_ileossigmoide_sigmoide_sadio",
+      "verdict": "fix",
+      "note": "Confere com p. 830, seção Ileosigmoid Fistula: desfeita a aderência e ressecado o íleo, o orifício do sigmoide é desbridado e fechado de forma simples em 75% dos casos; a sigmoidectomia fica para sigmoide doente, orifício grande, fibrose extensa ou trajeto junto ao mesentério; mais da metade não é reconhecida antes da operação. O enunciado afasta as quatro exceções, logo a resposta é única. Diretriz conferida: Penetrating Disease, recomendação 3 (1C), texto de apoio (intestino doente é ressecado; o intestino não inflamado secundariamente envolvido pode ser reparado primariamente). Problema de catálogo com efeito no jogo: já existe em condutas a entidade 'Reparo primário' (caps. 42 e 55, com os aliases 'sutura primária' e 'fechamento primário'). Com a resposta 'Desbridamento e sutura primária' como entidade nova, o alias 'reparo primário' seria ignorado na montagem e o jogador que escolhesse 'Reparo primário', resposta correta, seria dado como errado. Passei a resposta para a entidade existente e deixei o rótulo original como alias. Troquei também 'Operação de Hartmann' pelo rótulo da base, 'Cirurgia de Hartmann'.",
+      "patch": {
+        "answer": "Reparo primário",
+        "aliases": [
+          "desbridamento e sutura primária",
+          "desbridamento e fechamento simples",
+          "fechamento primário do sigmoide",
+          "sutura primária do sigmoide",
+          "rafia primária",
+          "fechamento simples",
+          "sutura simples do orifício",
+          "simple closure"
+        ],
+        "distractors": [
+          "Sigmoidectomia com anastomose primária",
+          "Cirurgia de Hartmann",
+          "Colectomia total abdominal"
+        ]
+      }
+    }
+  ]
+}

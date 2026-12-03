@@ -1,0 +1,86 @@
+[
+  {
+    "keep": "Arcada de Riolan",
+    "merge": [
+      "Arco de Riolan"
+    ],
+    "why": "Mesmo epônimo; arco/arcada são variações de grafia."
+  },
+  {
+    "keep": "Artéria marginal",
+    "merge": [
+      "Artéria marginal de Drummond"
+    ],
+    "why": "Mesma artéria, com e sem epônimo (alias 'arcada de Drummond' já está no rótulo mantido)."
+  },
+  {
+    "keep": "Apêndice cecal",
+    "merge": [
+      "Apêndice"
+    ],
+    "why": "Mesmo órgão; 'apêndice' é a forma curta de apêndice cecal/vermiforme."
+  },
+  {
+    "keep": "Artérias sigmoideas",
+    "merge": [
+      "Artéria sigmoidea"
+    ],
+    "why": "Singular e plural do mesmo conjunto de ramos da mesentérica inferior."
+  },
+  {
+    "keep": "Espaço interesfincteriano",
+    "merge": [
+      "Espaço interesfinctérico"
+    ],
+    "why": "Variação de grafia do mesmo espaço anorretal."
+  },
+  {
+    "keep": "Músculo levantador do ânus",
+    "merge": [
+      "Músculo elevador do ânus"
+    ],
+    "why": "Mesmo músculo; levantador (Terminologia Anatômica) e elevador são variantes."
+  },
+  {
+    "keep": "Músculo reto do abdome",
+    "merge": [
+      "Músculo reto abdominal"
+    ],
+    "why": "Mesmo músculo; variação de redação."
+  },
+  {
+    "keep": "Nervo obturatório",
+    "merge": [
+      "Nervo obturador"
+    ],
+    "why": "Mesmo nervo; obturatório (Terminologia Anatômica) e obturador são variantes."
+  },
+  {
+    "keep": "Ligamento uterossacro",
+    "merge": [
+      "Ligamentos uterossacros"
+    ],
+    "why": "Singular e plural da mesma estrutura."
+  },
+  {
+    "keep": "Reto proximal",
+    "merge": [
+      "Reto superior"
+    ],
+    "why": "Mesmo segmento (terço superior do reto); 'reto superior' já era alias pretendido de Reto proximal."
+  },
+  {
+    "keep": "Válvula retal inferior",
+    "merge": [
+      "Válvula de Houston inferior"
+    ],
+    "why": "Válvulas retais = válvulas de Houston; mesma prega."
+  },
+  {
+    "keep": "Válvula retal superior",
+    "merge": [
+      "Válvula de Houston superior"
+    ],
+    "why": "Válvulas retais = válvulas de Houston; mesma prega."
+  }
+]

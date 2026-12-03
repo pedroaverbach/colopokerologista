@@ -1,0 +1,90 @@
+{
+  "chapter": 60,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch60.txt (capítulo lido por inteiro, p. 1019-1031, sem a lista de referências). A Tabela 60.1 (Oxford) veio completa no texto extraído e foi conferida por ele; as figuras citadas (60.2 a 60.5, 60.16) foram conferidas pelas legendas, porque o PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente). O lote não cita diretriz, portanto o critério 5 não se aplicou a nenhuma questão.",
+  "items": [
+    {
+      "key": "oxford_grau_canal_anal_proximal",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 60.1 (p. 1020): grau III (alto grau) desce ao canal anal proximal; II fica no nível da retocele sem entrar no canal; IV chega ao canal distal; V exterioriza. O enunciado exclui explicitamente II, IV e V. A tabela está íntegra no texto extraído; não foi possível abrir o PDF."
+    },
+    {
+      "key": "cistos_mucosos_profundos_biopsia",
+      "verdict": "approve",
+      "note": "Confere com p. 1020: colite cística profunda tem cistos mucosos revestidos por epitélio colunar em situação profunda; na úlcera solitária o achado é obliteração fibrótica da lâmina própria com muscular da mucosa espessada. O distrator 'Síndrome da úlcera retal solitária' é o mais próximo (o quadro clínico é o mesmo), mas o enunciado pede o diagnóstico pela histologia descrita, que o livro usa justamente para separar as duas. 'Sem atipia' não está no livro; é detalhe de cenário que só afasta o adenocarcinoma e não distorce a fonte."
+    },
+    {
+      "key": "ulcera_solitaria_dissinergia_tratamento",
+      "verdict": "fix",
+      "note": "Conduta sustentada nas p. 1020-1021: dieta e retreinamento com 'pelvic floor physical therapy'; cirurgia não recomendada na dissinergia com esforço; plasma de argônio apenas descrito, sobretudo para sangramento. Porém o livro nunca usa a palavra 'biofeedback': o termo da fonte é fisioterapia do assoalho pélvico. A resposta canônica 'Biofeedback' é o item já existente no catálogo (cd_biofeedback) e os aliases cobrem o termo do livro, então mantive a resposta, mas a explicação não mencionava biofeedback e ficava desencontrada do gabarito exibido. Ajustei a explicação para dizer qual é o termo do livro e ligar os dois.",
+      "patch": {
+        "explanation": "O tratamento da úlcera retal solitária visa normalizar a evacuação: dieta e retreinamento evacuatório. O livro-texto da ASCRS fala em fisioterapia do assoalho pélvico, cuja modalidade de retreinamento é o biofeedback. A retopexia cabe a quem tem intussuscepção profunda (Oxford III e IV) por fraqueza do assoalho pélvico e prolapso multicompartimental; na dissinergia com esforço, a correção cirúrgica não é recomendada. O plasma de argônio foi descrito como adjuvante, sobretudo para controlar sangramento, e não trata a causa."
+      }
+    },
+    {
+      "key": "emg_paradoxal_no_prolapso",
+      "verdict": "approve",
+      "note": "Confere com p. 1021, seção Anorectal Physiology Testing: aumento paradoxal da atividade eletromiográfica com Valsalva pela pressão do tecido que prolapsa, imitando a dissinergia do assoalho pélvico, com exigência de correlação clínica. Resposta única; nenhum distrator produz esse traçado. A frase da explicação sobre o desvio de conduta é inferência do autor, coerente com as p. 1021-1022."
+    },
+    {
+      "key": "prolapso_encarcerado_irredutivel",
+      "verdict": "approve",
+      "note": "Confere com p. 1024 (prolapso irredutível ou de aspecto gangrenoso: Altemeier para ressecar o reto encarcerado; anastomose coloanal sem tensão se o intestino proximal estiver sadio) e p. 1022 (encarcerado exige via perineal). 'Altemeier' está nos aliases. Os motivos dados para descartar Delorme e cerclagem são raciocínio do autor, não texto do livro, mas não contradizem a fonte."
+    },
+    {
+      "key": "edema_prolapso_reducao_manual",
+      "verdict": "approve",
+      "note": "Confere com p. 1024: cobrir o prolapso com açúcar granulado para reduzir o edema e facilitar a redução manual, desde que o reto esteja róseo e bem perfundido. O enunciado ('aplicada em cobertura', 'diminuir o edema') leva a uma só resposta; nenhum distrator tem efeito osmótico."
+    },
+    {
+      "key": "altemeier_resseccao_previa",
+      "verdict": "approve",
+      "note": "Confere com p. 1023-1024 ('an Altemeier procedure cannot be performed if there is a prior history of sigmoid resection due to the risk of vascular disruption to the coloanal anastomosis') e com p. 1031. Ressalvas: (a) a p. 1031 é menos absoluta que 'impede' (admite o Altemeier se a anastomose prévia puder sair na peça), mas o enunciado reproduz a p. 1024 e a explicação não afirma o contrário; (b) o alias 'colectomia esquerda com ressecção do sigmoide' vai além do que o livro diz e pode ser retirado. 'Ressecção colônica' no enunciado afasta respostas como ressecção anterior do reto."
+    },
+    {
+      "key": "mucosectomia_com_plicatura",
+      "verdict": "approve",
+      "note": "Confere com p. 1023 e legendas das Figs. 60.2 a 60.5: ressecção em manga da mucosa, plicatura da muscular em sanfona, reaproximação da mucosa; indicado em maus candidatos à via abdominal com prolapso curto; morbimortalidade muito baixa e recidiva de 16 a 30%. Descrição inconfundível com Altemeier (espessura total) e cerclagem."
+    },
+    {
+      "key": "ponto_de_fixacao_da_retopexia",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 1024, 1026 e 1028 (reto, mesorreto ou tela ancorados ao ligamento longitudinal anterior junto ao promontório); 'ligamento sacral anterior' é o termo da legenda da Fig. 60.16 e está nos aliases. 'Estrutura ligamentar' no enunciado afasta 'promontório' e 'fáscia pré-sacral'. Correção: a explicação afirmava que o ligamento sacroespinhal é ponto de fixação de reparos vaginais do compartimento apical, dado que não consta do capítulo (o guia veda escrever de memória). Retirei essa frase e deixei só o que o capítulo sustenta.",
+      "patch": {
+        "explanation": "Na retopexia, o mesorreto ou a tela é fixado com fio inabsorvível (ou grampos de fixação) ao ligamento longitudinal anterior junto ao promontório sacral, o que desfaz o telescopamento do reto. Isso vale para a retopexia por sutura, para a retopexia posterior com tela, para o sling de Ripstein e para a retopexia ventral. Como toda fixação sacral, a técnica traz o risco raro de discite."
+      }
+    },
+    {
+      "key": "constipacao_pos_retopexia_denervacao",
+      "verdict": "approve",
+      "note": "Confere com p. 1026-1027: constipação nova em até 50%, atribuída à denervação por eferências que correm nos ligamentos laterais; preservação unilateral de um ligamento como atenuação; e p. 1029 (a retopexia ventral evita a lesão autonômica da mobilização posterior e da secção dos ligamentos laterais). 'Seccionada durante a mobilização' fixa a resposta e afasta os nervos hipogástricos, que o livro manda preservar. Rótulo idêntico ao do catálogo (an_ligamentos_laterais)."
+    },
+    {
+      "key": "retopexia_no_constipado",
+      "verdict": "approve",
+      "note": "Confere com p. 1027: Frykman e Goldberg (1969); a sigmoidectomia associada reduz a constipação pós-operatória, sobretudo em quem já era constipado; complicações de anastomose de 0 a 2,3%; recidiva de 10 a 13%, menor que a da retopexia isolada. Wells e Ripstein conferem com a p. 1028. O epônimo no enunciado identifica a operação sem entregar o nome canônico; aliases cobrem 'ressecção-retopexia' e 'Frykman-Goldberg'."
+    },
+    {
+      "key": "retopexia_disseccao_so_anterior",
+      "verdict": "approve",
+      "note": "Confere com p. 1028-1029: descrita por D'Hoore, dissecção só anterior no septo retovaginal até o assoalho pélvico, tela suturada ao reto distal e médio e ao promontório, peritônio fechado por cima; evita a lesão autonômica da mobilização posterior e da secção dos ligamentos laterais; maior vantagem é corrigir os compartimentos médio e anterior. Ripstein exige mobilização completa (p. 1028), o que o exclui."
+    },
+    {
+      "key": "prolapso_cupula_associado",
+      "verdict": "approve",
+      "note": "Confere com p. 1029-1030: sem útero ou com histerectomia supracervical concomitante, a sacrocolpopexia (tela suturada à vagina anterior e posteriormente) acompanha a retopexia ventral; dissecção em grande parte idêntica, mesmos portais, tela e fios; melhora o suporte do compartimento médio e leva a bexiga para a frente. Colpocleise associada a Delorme ou Altemeier confere com p. 1023. Os distratores são reparos vaginais sem fixação sacral com tela, indefensáveis para o enunciado."
+    },
+    {
+      "key": "dor_lombar_apos_fixacao_sacral",
+      "verdict": "approve",
+      "note": "Confere com p. 1030: discite descrita em qualquer procedimento com fixação sacral, 0,1 a 2% na retopexia ventral, a suspeitar diante de dor lombar irradiada para os membros inferiores, com avaliação imediata e tratamento agressivo. O livro diz 'discitis'; a resposta canônica 'Espondilodiscite' tem 'discite' nos aliases. Ressalvas menores: o prazo 'semanas depois' e a frase sobre como a erosão da tela se manifesta não constam do capítulo; são cenário e raciocínio do autor, sem contradizer a fonte."
+    },
+    {
+      "key": "recidiva_precoce_apos_retopexia_ventral",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 1031 (recidiva precoce após retopexia ventral: suspeitar de desprendimento da tela do promontório e considerar refixação; dissecção mais ampla, até posterior, em alguns casos; re-recidiva após via perineal de até 50%). Dois problemas: (1) o enunciado chamava o evento de 'falha técnica', atribuição de erro do cirurgião que o livro não faz; reescrevi sem esse juízo e amarrei à fonte, o que também deixa indefensável o distrator 'Tela curta no reto distal', causa de recidiva plausível na prática mas que o capítulo não menciona; (2) a resposta é uma frase descritiva, não um termo de catálogo consagrado: quem digitar 'soltura da tela' ou 'desinserção da tela' depende dos aliases e da busca. Aceitável, mas o dono deve conferir se a caixa de busca encontra o item.",
+      "patch": {
+        "stem": "O prolapso retal recidiva pouco tempo depois de uma retopexia ventral com tela. Segundo o livro-texto da ASCRS, o que deve ser suspeitado como causa, passível de correção por refixação na reoperação?"
+      }
+    }
+  ]
+}

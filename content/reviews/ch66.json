@@ -1,0 +1,94 @@
+{
+  "chapter": 66,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch66.txt (pp. 1089-1100 lidas por inteiro; lista de referências não lida). A ferramenta Read não renderiza .book/pdf/ch66.pdf nesta máquina (pdftoppm ausente), de modo que a imagem da Fig. 66.1 não foi vista; nenhuma resposta depende de tabela ou figura, todas estão no texto corrido. Diretrizes abertas nesta sessão por WebFetch (leitura por perguntas dirigidas, não integral): ERNICA 2020 em https://pmc.ncbi.nlm.nih.gov/articles/PMC7318734/ (só os primeiros 100 mil caracteres da página, que incluem as Tabelas 1 a 3) e APSA HAEC 2017 em https://pmc.ncbi.nlm.nih.gov/articles/PMC5395325/ (texto; a imagem da Figura 2 não é legível na página). Rótulos de resposta e aliases comparados com content/base/entities.json e com os demais lotes, por domínio.",
+  "items": [
+    {
+      "key": "hd_principio_distancia_linha_pectinea",
+      "verdict": "approve",
+      "note": "Confere com p. 1089 (Key Concepts) e p. 1090 (princípio: intestino ganglionar a até 1 cm da linha pectínea). Valor exato do livro; a modificação de Boley (0,5 cm posterior) não contradiz o 'no máximo'. Distratores 3, 5 e 7 cm não são defensáveis."
+    },
+    {
+      "key": "hd_calretinina",
+      "verdict": "fix",
+      "note": "A resposta confere com p. 1089 (calretinina cora células ganglionares; segunda opinião em HE e acetilcolinesterase deixam de ser necessárias) e é única. Dois problemas: (1) a recomendação da ERNICA sobre calretinina e/ou periferina está na Tabela 1 (diagnóstico), não na Tabela 2 (que trata de quem deve operar); (2) a ERNICA confirma o uso da calretinina, mas não que a acetilcolinesterase seja dispensável: descreve HE e AChE como amplamente usadas e a calretinina como coloração adicional. A dispensa da AChE é afirmação do livro; amarrei o enunciado ao livro e corrigi o locator.",
+      "patch": {
+        "stem": "Na biópsia retal de um lactente com suspeita de doença de Hirschsprung, qual marcador imuno-histoquímico, que cora as células ganglionares, tornou dispensável, segundo o livro-texto da ASCRS, a pesquisa de acetilcolinesterase para confirmar a aganglionose?",
+        "guideline": { "key": "ernica_hirschsprung_2020", "locator": "recomendações de diagnóstico (Tabela 1): calretinina e/ou periferina para procurar células ganglionares; a diretriz não declara dispensável a acetilcolinesterase" }
+      }
+    },
+    {
+      "key": "hd_duhamel_tecnica",
+      "verdict": "approve",
+      "note": "Confere com p. 1090 (Duhamel preserva segmento de reto aganglionar, anastomose 'end-to-back' logo acima da linha pectínea, esfincterotomia posterior embutida, esporão retal) e p. 1091 (estase e esporão). Descrições de Swenson e Soave na explicação conferem. Resposta única; Altemeier não é abaixamento para Hirschsprung. A imagem da Fig. 66.1 não pôde ser vista, mas o texto basta."
+    },
+    {
+      "key": "hd_estoma_sem_patologista",
+      "verdict": "fix",
+      "note": "Conteúdo confere com pp. 1089-1090 (colostomia de nível exige patologista experiente porque a calretinina não se faz em congelação; sem ele e sem transporte, a ileostomia derivativa basta na maioria, mesmo na aganglionose total) e com a ERNICA, Tabela 3 ('the safest empiric level is an ileostomy'), aberta e confirmada. Problema de catálogo: em 'condutas' já existe a entidade 'Ileostomia em alça' (caps. 39, 40, 42, 54), dona dos aliases 'ileostomia de derivação' e 'ileostomia derivativa em alça'. 'Ileostomia derivativa' criaria uma entidade quase duplicada e o jogador que escolhesse 'Ileostomia em alça' erraria uma resposta correta; dois aliases do lote seriam ignorados na montagem. Unifiquei com a entidade existente. Ressalva para o dono: o livro diz apenas 'diverting ileostomy', sem especificar 'em alça'.",
+      "patch": {
+        "answer": "Ileostomia em alça",
+        "aliases": ["ileostomia derivativa", "ileostomia", "ileostomia de derivação", "diverting ileostomy", "ileostomia desfuncionalizante", "ileostomia derivativa em alça"]
+      }
+    },
+    {
+      "key": "haec_irrigacao_retal",
+      "verdict": "fix",
+      "note": "Confere com p. 1100 (tratamento inicial da HAEC, qualquer que seja a etiologia ou a idade: irrigações retais retrógradas com salina e antibióticos; toxina botulínica, esfincterotomia, estoma ou ACE para casos graves ou refratários) e p. 1090. Diretriz APSA 2017 aberta: confirma as irrigações retais no manejo (grau I 'considerar', grau II 'muito eficazes', grau III obrigatórias), mas o texto não cita a solução usada e a Figura 2 não é legível na página; a universalidade ('independentemente da idade e da técnica') é do livro. Problema de catálogo: em 'condutas' a entidade 'Irrigação transanal' (cap. 62) já é dona do alias 'irrigação retal'; o jogador que digitasse 'irrigação retal' cairia nela e erraria. Unifiquei a resposta com a entidade existente e ajustei o locator da diretriz. Ressalva para o dono: se preferir manter entidades separadas (irrigação pediátrica com sonda versus sistema de irrigação transanal do adulto), o alias 'irrigação retal' do cap. 62 precisa ser revisto.",
+      "patch": {
+        "answer": "Irrigação transanal",
+        "aliases": ["irrigação retal com solução salina", "irrigação retal", "irrigações retais", "lavagem retal com soro fisiológico", "lavagem retal", "rectal irrigation", "irrigação retal retrógrada", "washout retal"],
+        "guideline": { "key": "apsa_haec_2017", "locator": "seção Management (irrigações retais por grau de HAEC); o texto não especifica a solução" }
+      }
+    },
+    {
+      "key": "triade_currarino",
+      "verdict": "approve",
+      "note": "Confere com p. 1092: duplicação retal, em geral pré-sacral, como parte da tríade de Currarino (estenose anorretal, massa pré-sacral, anomalias sacrais). Rótulo igual ao de content/base/entities.json e ao do cap. 21. Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "duplicacao_local_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 1091: 80% no abdome, maioria ileal; cólon e reto 17%. Manejo das duodenais confere com p. 1092. Resposta única. Ressalva menor: os aliases 'íleo terminal' e 'intestino delgado distal' são mais específicos ou mais vagos que o livro ('ileal'), mas não geram erro."
+    },
+    {
+      "key": "perfuracao_dilatacao_local",
+      "verdict": "approve",
+      "note": "Confere com p. 1094: na dilatação progressiva o local mais comum de perfuração é o ceco, pela posição proximal e parede fina, com apoio da lei de Laplace. O 'maior raio' da explicação é inferência coerente com Laplace, não frase do livro. Rótulo 'Ceco' já usado nos caps. 34 e 39."
+    },
+    {
+      "key": "rair_idade_confiavel",
+      "verdict": "approve",
+      "note": "Confere com p. 1093: a manometria em busca do RAIR é pouco confiável nos primeiros 12 meses, sensibilidade de 75% a 90%; sem mecônio em 48 h, enema e biópsia. Uso como triagem na criança maior confere com p. 1089. O enunciado está amarrado ao livro, o que é necessário, pois parte da literatura restringe a limitação ao período neonatal (distrator 1 mês); a ERNICA, aberta, só diz que a manometria é inferior à biópsia, sobretudo em lactentes jovens, sem ponto de corte."
+    },
+    {
+      "key": "prolapso_rastreio_fibrose_cistica",
+      "verdict": "approve",
+      "note": "Confere com p. 1094: antes da intervenção cirúrgica, rastrear fibrose cística, prevalência de 11,1% nas crianças com prolapso retal. Resposta única; distratores não defensáveis com o dado de 11%."
+    },
+    {
+      "key": "fissura_atipica_crianca_biopsia",
+      "verdict": "approve",
+      "note": "Confere com p. 1097: lesões fora da linha média ou múltiplas pedem considerar biópsia para excluir Crohn, neoplasia, tuberculose, IST ou imunodeficiência; localização típica posterior, anterior mais comum nas meninas. Resposta única ('procedimento diagnóstico'). Ressalva menor: o alias 'biópsia com exame histopatológico' é rótulo de outra entidade, mas no domínio 'exames', sem conflito em 'condutas'."
+    },
+    {
+      "key": "mace_conduto_original",
+      "verdict": "approve",
+      "note": "Confere com p. 1098 (Malone usou o apêndice; mecanismo antirrefluxo; sem apêndice, retalho cecal ou delgado espiralado; orifício em geral no umbigo; tubo percutâneo permanece) e p. 1099. Rótulo 'Apêndice cecal' já existe (cap. 35). Ressalva menor: o alias 'apendicostomia' é um procedimento, não a estrutura pedida; convém retirá-lo, mas não gera erro de correção."
+    },
+    {
+      "key": "mar_laxativo_escolha",
+      "verdict": "approve",
+      "note": "Confere com p. 1099: 30% a 50% dos pacientes com fístulas mais proximais são constipados; laxativos estimulantes são a intervenção de escolha porque os osmóticos aumentam o escape fecal com esfíncter comprometido. Resposta única por pedir a classe. Ressalva menor: 'sene', 'senna' e 'bisacodil' são fármacos, não sinônimos da classe; hoje não colidem com outra entidade de 'medicamentos'."
+    },
+    {
+      "key": "mar_operacao_padrao",
+      "verdict": "approve",
+      "note": "Confere com p. 1099: anorretoplastia sagital posterior no lactente, acesso tipo Kraske, separação das estruturas genitais (meninas) ou urológicas (meninos), reto colocado no assoalho pélvico e esfíncter externo. O epônimo Peña nos aliases não está no capítulo, mas é sinônimo corrente. Distratores não correspondem ao acesso descrito."
+    },
+    {
+      "key": "mar_neuromodulacao_raiz",
+      "verdict": "approve",
+      "note": "Confere com p. 1099: neuromodulação sacral razoável se ao menos uma raiz S3 estiver íntegra, dadas as anomalias sacrais; depois, acesso para enema anterógrado. Resposta única. Ressalva menor: o alias 'S3' já pertence a 'Forame sacral S3' (cap. 61) no domínio 'anatomia' e será ignorado na montagem; quem digitar 'S3' verá as duas entidades."
+    }
+  ]
+}

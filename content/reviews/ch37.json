@@ -1,0 +1,72 @@
+{
+  "chapter": 37,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch37.txt (capítulo lido por inteiro, p. 643-660, sem a lista de referências). A Tabela 37.1 (p. 645) e as legendas das figuras 37.1, 37.2, 37.6 e 37.7 foram conferidas pelo texto extraído, que está íntegro; o PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente). Diretriz JSCCR 2024 (Int J Clin Oncol 2025, doi 10.1007/s10147-025-02899-8) aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC12644182/ e pelo texto integral do PMC via conector PubMed; conferidos os itens de 'Principles of surgery' e o comentário 'Optimal length of the bowel resection'.",
+  "items": [
+    {
+      "key": "d3_direita_face_anterior_vms",
+      "verdict": "approve",
+      "note": "Confere com p. 644 (a definição JSCCR de D3 exige apenas dissecção anterior da VMS; a manobra de Kocher da descrição original deu lugar à abordagem modificada) e p. 646 (face anterior da VMS exposta, dissecção da AMS não exigida, tecido nodal ao longo da VMS e lateral à AMS). D4 ao longo de aorta e cava confere com a Tabela 37.1 (p. 645). Resposta única; o distrator mais tentador (AMS) é expressamente afastado pelo livro."
+    },
+    {
+      "key": "pt1_endoscopico_d2",
+      "verdict": "approve",
+      "note": "Confere com p. 646: pT1 ressecado por endoscopia, D2 recomendada (cerca de 10% de metástase linfonodal, 1,9% em D2); D1 para pTis se houver ressecção; D3 para cT3/T4 e considerada no cT2. Diretriz aberta: 'Principles of surgery', item 2, 'D2 dissection is necessary for pT1 cancer' (aprox. 10% e aprox. 2% em linfonodos intermediários); a mesma seção manda D3 quando há linfonodo suspeito, o que o enunciado exclui com 'sem linfonodos suspeitos'. Localizador da diretriz correto."
+    },
+    {
+      "key": "ct3_t4_d3_jsccr",
+      "verdict": "approve",
+      "note": "Confere com p. 646 ('For cT3/T4 tumors, D3 dissection is the standard of care') e com os percentuais do registro JSCCR (2,3% pT3; 5,7% pT4a; 6,7% pT4b), que a explicação arredonda de forma aceitável. D4 como metástase a distância confere com a Tabela 37.1; D2 como padrão e D3 seletiva nos EUA confere com p. 660 (o livro fala dos EUA, não de todo o mundo fora do Japão; generalização leve na explicação). A questão não cita a diretriz: no texto da JSCCR 2024 aberto, os itens escritos só vão até cT2 e a regra do cT3/T4 está na Fig. 2, que não pude ver; a resposta se apoia no livro, que é explícito."
+    },
+    {
+      "key": "margem_longitudinal_10cm",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 647 (disseminação longitudinal além de 10 cm é rara: 0% à esquerda, 1 a 4% à direita; margens raramente passam de 10 cm nas peças japonesas de D3) e com a diretriz aberta, comentário 'Optimal length of the bowel resection', item 2 ('metastasis of the pericolic lymph nodes more than 10 cm away from the tumor edge is rare'). Corrigi só a explicação: ela dizia que a diretriz limita a ressecção a '10 cm do tumor (ou 5 cm além do vaso nutridor)', mas o livro descreve as duas medidas juntas (5 cm além do vaso no sentido do fluxo linfático e 10 cm do tumor no sentido oposto), e a regra dos 5 cm não consta do texto da diretriz de 2024, que é a citada; passei a atribuí-la ao livro.",
+      "patch": {
+        "explanation": "Estudos japoneses mostram que a disseminação longitudinal além de 10 cm do tumor é rara (0% à esquerda e 1 a 4% à direita), e por isso as margens intestinais das peças japonesas de D3 raramente passam de 10 cm; a diretriz japonesa de 2024 reafirma que metástase em linfonodo pericólico a mais de 10 cm da borda do tumor é rara. O valor de 5 cm aparece na regra japonesa descrita pelo livro-texto da ASCRS como a extensão da ressecção além do vaso nutridor, no sentido do fluxo linfático, e não como distância a partir do tumor. A CME europeia, em contraste, inclui o próximo vaso nutridor além dos 10 cm, gerando peças mais longas."
+      }
+    },
+    {
+      "key": "minimo_12_linfonodos",
+      "verdict": "approve",
+      "note": "Confere com p. 660: ASCO, ACS CoC e NCCN endossam o mínimo de 12 linfonodos como indicador de qualidade, ao lado de ligadura alta e margens negativas; sem exigência de distribuição nodal ou de área de mesentério; equivale a CME com D2 como padrão. A ressalva sobre a contagem de linfonodos confere com p. 647. Valor exato, distratores fora da tolerância. (O livro grafa 'National Collaborative Cancer Network'; o enunciado usa só a sigla, sem problema.)"
+    },
+    {
+      "key": "plano_mesocolico_melhor",
+      "verdict": "approve",
+      "note": "Confere com p. 648: muscular própria (ruim), intramesocólico (intermediário), mesocólico (bom); vantagem de sobrevida em 5 anos de 27% no estádio III em relação ao plano da muscular própria; plano mesocólico mais frequente à esquerda. Resposta única. O distrator 'Plano submucoso' é fraco (não faz parte da graduação), mas não é defensável; os outros dois são os planos reais de pior qualidade."
+    },
+    {
+      "key": "metastase_saltatoria",
+      "verdict": "approve",
+      "note": "Confere com p. 649: metástase em linfonodos centrais sem acometimento pericólico ou intermediário, descrita em 0 a 19,8% dos cânceres de cólon em estádio III. Resposta única e nomeável; distratores são conceitos de outra natureza (tamanho do foco, depósito sem estrutura nodal). A definição está na p. 649; a p. 648 traz só o título da seção."
+    },
+    {
+      "key": "henle_tributaria_colica",
+      "verdict": "fix",
+      "note": "Resposta sustentada: p. 650 (tronco de Henle como confluência de gastroepiploica direita, cólica direita superior ou acessória e pancreaticoduodenal superior anterior), p. 652 e p. 656 passos 6 e 8 (veia cólica do sulco é 'usually the SRCV'; divide-se a tributária cólica e preservam-se as outras duas; ponto de sangramento por tração). Percentuais da ileocólica (92,8 a 100%) e da cólica média (86 a 89%) conferem. Problema: sem alternativas, um especialista pode responder 'veia cólica direita', termo corrente na literatura para essa tributária, e o próprio livro oscila (p. 650 diz que a cólica direita sempre drena direto na VMS, mas a mesma página e a p. 656 a listam entre as tributárias do tronco, 'SRCV/RCV'). Restringi o enunciado para excluir a cólica direita propriamente dita, com base na p. 650. O dono pode querer conferir a nomenclatura, dada a inconsistência do livro.",
+      "patch": {
+        "stem": "O tronco gastrocólico de Henle é formado classicamente pela confluência da veia gastroepiploica direita, da veia pancreaticoduodenal superior anterior e de uma veia cólica, que é seccionada na CME direita enquanto as outras duas são preservadas. Qual é essa tributária cólica habitual, distinta da veia cólica direita propriamente dita (que, quando existe, costuma drenar direto na veia mesentérica superior)?"
+      }
+    },
+    {
+      "key": "ceco_ramo_direito_colica_media",
+      "verdict": "approve",
+      "note": "Confere com p. 652: em tumores do ceco e do ascendente poupam-se o tronco e o ramo esquerdo e seccionam-se apenas a artéria e a veia do ramo direito da cólica média; flexura hepática ou transverso, ligadura na base; transverso distal, colectomia esquerda poupando o ramo direito (também Fig. 37.6, p. 653). Enunciado restringe ao território da cólica média e a 'poupando-se o restante', o que deixa resposta única."
+    },
+    {
+      "key": "vmi_reparo_treitz",
+      "verdict": "approve",
+      "note": "Confere com p. 658: VMI seccionada logo abaixo da borda do pâncreas; 'The ligament of Treitz serves as the landmark to identify the IMV'; alerta sobre ramo arterial adjacente (fluxo dominante do ramo esquerdo da cólica média). Promontório como início da incisão medial confere com p. 657. O enunciado já menciona o pâncreas, o que afasta a outra resposta possível; 'flexura duodenojejunal' está nos aliases."
+    },
+    {
+      "key": "plexo_hipogastrico_superior_ami",
+      "verdict": "approve",
+      "note": "Confere com p. 657 (evitar lesão do plexo hipogástrico superior ao nível da bifurcação aórtica durante a esqueletização da base da AMI) e p. 658 (disfunção geniturinária por lesão do plexo mesentérico inferior e do hipogástrico superior; diarreia grave por lesão do plexo mesentérico superior). 'Ao nível da bifurcação da aorta' exclui o plexo mesentérico inferior e os nervos hipogástricos como respostas alternativas."
+    },
+    {
+      "key": "diarreia_plexo_mesenterico_superior",
+      "verdict": "approve",
+      "note": "Confere com p. 658: 'severe diarrhea from injury of the superior mesenteric plexus', ao lado de lesão de órgãos e fístula quilosa; a disfunção geniturinária é atribuída aos plexos mesentérico inferior e hipogástrico superior. Resposta única; distratores claramente errados para colectomia direita com diarreia."
+    }
+  ]
+}

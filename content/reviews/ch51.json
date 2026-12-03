@@ -1,0 +1,114 @@
+{
+  "chapter": 51,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch51.txt (capítulo lido por inteiro, p. 865-874, sem a lista de referências). Nenhuma resposta depende de tabela; a única figura citada (Fig. 51.3) foi conferida pela legenda no texto, porque a renderização do PDF não estava disponível neste ambiente (pdftoppm ausente). Diretriz IDSA 2017 de diarreia infecciosa aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/ (lida em duas partes, até cerca de 200 mil caracteres): conferidas as recomendações 35 e 47, a Tabela 6 (Campylobacter e Cryptosporidium) e o trecho do resumo de evidências sobre antidiarreicos em STEC.",
+  "items": [
+    {
+      "key": "colite_bacteriana_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 865: Key Concepts ('most common cause of bacterial colitis worldwide') e seção Campylobacter (água e alimentos contaminados, aves como fonte comum). Resposta única; a fonte dos distratores (porco para Yersinia, p. 867) confere."
+    },
+    {
+      "key": "campylobacter_antibiotico_escolha",
+      "verdict": "approve",
+      "note": "Livro (p. 865) confere: antibiótico só na doença grave, resistência a fluoroquinolonas >25% nos EUA e até 80% em algumas regiões, azitromicina quase tão eficaz e com menos resistência. Diretriz aberta: Tabela 6 da IDSA 2017 traz azitromicina como primeira escolha e ciprofloxacino como alternativa para Campylobacter. O enunciado já afasta o ciprofloxacino ao citar a resistência. O campo divergence descreve um refinamento, não uma contradição, e está redigido com fidelidade."
+    },
+    {
+      "key": "stec_complicacao_antimotilidade",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 866 (antimotilidade e vários antibióticos aumentam o risco de SHU em STEC). Dois problemas: (1) o distrator 'Megacólon tóxico' é defensável para a metade do enunciado que trata dos antimotilidade, pois a própria recomendação 47 da IDSA, citada pelo autor, justifica evitar loperamida pelo risco de megacólon tóxico, e não de SHU; troquei o distrator. (2) O locator da diretriz atribuía à recomendação 47 o vínculo antimotilidade-SHU, que ela não traz; quem sustenta a afirmação é o resumo de evidências ('antidiarrheal medications administered to people with diarrhea caused by STEC infections may increase the risk of HUS'). Recomendação 35 confere. Corrigi o locator e ajustei a explicação.",
+      "patch": {
+        "distractors": ["Síndrome de Guillain-Barré", "Síndrome de Reiter", "Síndrome do choque tóxico"],
+        "explanation": "Na infecção por STEC, o tratamento é de suporte, com hidratação precoce. Os antimotilidade aumentam a produção e a exposição à toxina, e vários antibióticos também elevam o risco de síndrome hemolítico-urêmica. Guillain-Barré e Reiter são complicações descritas na infecção por Campylobacter, não o motivo dessa restrição.",
+        "guideline": {
+          "key": "idsa_diarreia_infecciosa_2017",
+          "locator": "recomendação 35 (evitar antimicrobianos em STEC O157 e outras produtoras de toxina Shiga 2) e resumo de evidências do tratamento adjuvante (antidiarreicos em STEC podem aumentar o risco de SHU)"
+        }
+      }
+    },
+    {
+      "key": "yersinia_simula_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 867: porco malcozido ou laticínios, diarreia de até 21 dias, adenite mesentérica e ileíte que simulam Crohn, artrite migratória, eritema nodoso, erosões no cólon direito, cultura que pode não isolar o agente. A comparação com Campylobacter (resolução em 7 dias, aves, região ileocecal) confere com p. 865. O conjunto do caso não deixa outro gênero defensável."
+    },
+    {
+      "key": "ameba_ulcera_frasco",
+      "verdict": "fix",
+      "note": "Resposta sustentada: Key Concepts (p. 865), texto e Fig. 51.3 (p. 868). O trecho sobre trofozoítos na periferia e imuno-histoquímica, usado no enunciado e na explicação, termina na p. 869; ampliei pages. Aliases em português (botão de camisa, casa de botão, cantil) são formas correntes do mesmo achado e não constam do livro, o que é aceitável em alias.",
+      "patch": {
+        "pages": "868-869",
+        "locator": "Key Concepts (p. 865); seção Amebic Colitis (p. 868-869); Fig. 51.3"
+      }
+    },
+    {
+      "key": "ameba_colite_ativa_primeira_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 869: amebicida seguido de agente luminal; metronidazol por 10 dias como primeira linha; paromomicina entre os agentes luminais, usados no assintomático. O tinidazol é citado só como 'outra opção', e o enunciado fixa primeira linha e 10 dias, de modo que a resposta é única."
+    },
+    {
+      "key": "ameboma_massa_granulomatosa",
+      "verdict": "approve",
+      "note": "Confere com p. 869: apresentação incomum, massa granulomatosa na parede do cólon, sintomas obstrutivos, confusão com neoplasia. Enunciado define o termo sem ambiguidade; distratores claramente errados."
+    },
+    {
+      "key": "estrongiloides_primeira_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 870: ivermectina por 2 dias é primeira linha; albendazol e mebendazol são alternativas; pancolite que simula retocolite e larvas nas fezes conferem. Praziquantel para esquistossomose e tênias confere com p. 871."
+    },
+    {
+      "key": "trichuris_prolapso_retal",
+      "verdict": "fix",
+      "note": "Caso e resposta conferem com p. 870 (diarreia, sangramento, tenesmo, prolapso com vermes visíveis, anemia, atraso de crescimento, ovos em barril, mebendazol ou albendazol). A explicação dizia que a correção cirúrgica do prolapso 'raramente é necessária'; o livro diz que ela pode ser necessária, mas não faz parte do tratamento habitual da infecção. Reescrevi a última frase para não distorcer.",
+      "patch": {
+        "explanation": "A infecção maciça por Trichuris trichiura causa diarreia, sangramento, tenesmo e prolapso retal sintomático com os vermes visíveis na mucosa; os ovos em barril confirmam o diagnóstico. O Enterobius causa prurido perianal, o Ascaris causa obstrução por bolo de vermes e o Strongyloides se diagnostica por larvas, não por ovos, nas fezes. O tratamento é com mebendazol ou albendazol; a correção cirúrgica do prolapso pode ser necessária, mas não faz parte do tratamento habitual da infecção."
+      }
+    },
+    {
+      "key": "criptosporidio_imunocompetente",
+      "verdict": "approve",
+      "note": "Confere com p. 871: nitazoxanida encurta a doença no imunocompetente, cura de 60-75%; no HIV, a terapia antirretroviral encurta o curso. O parágrafo do livro abre com 'no medication has been found effective to control infection', o que cria tensão interna, mas a frase seguinte e a diretriz resolvem: Tabela 6 da IDSA 2017, aberta, traz nitazoxanida como primeira escolha para Cryptosporidium, sem alternativa. A frase sobre metronidazol na explicação não vem do capítulo, mas não altera a resposta."
+    },
+    {
+      "key": "balantidium_protozoario_ciliado",
+      "verdict": "approve",
+      "note": "Confere com p. 871: porco como principal fonte, único protozoário ciliado que infecta humanos, cistos no cólon com ulceração e diarreia com ou sem sangue, tetraciclina eficaz (metronidazol e doxiciclina como alternativas). Resposta única."
+    },
+    {
+      "key": "cmv_inclusao_olho_coruja",
+      "verdict": "fix",
+      "note": "Confere com p. 872: inclusões com halo claro ('owl's eye') cercadas por células inflamadas indicam colite ativa; entre células normais podem ser colonização; sorologia não define infecção ativa; baixa sensibilidade da HE, com PCR ou imuno-histoquímica em seguida. Sem alternativas, o especialista pode digitar formas equivalentes ausentes da lista; acrescentei aliases.",
+      "patch": {
+        "aliases": [
+          "corpúsculos de inclusão em olho de coruja",
+          "olho de coruja",
+          "corpos de inclusão viral",
+          "corpúsculos de inclusão viral",
+          "inclusões virais",
+          "inclusões virais com halo claro",
+          "inclusões intranucleares",
+          "inclusões do citomegalovírus",
+          "células citomegálicas",
+          "owl's eye",
+          "inclusões citomegálicas"
+        ]
+      }
+    },
+    {
+      "key": "cmv_perfuracao_conduta",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 873 ('Resection without primary anastomosis and fecal diversion is advisable'), assim como a localização das perfurações, a multiplicidade em imunocomprometidos e a mortalidade. A última frase da explicação dava uma justificativa (falha de anastomose ou sutura em tecido infectado) que o capítulo não traz; substituí por conteúdo da própria página. Conduta cirúrgica sem diretriz conferida, mas o livro é explícito e o enunciado amarra a resposta ao livro-texto.",
+      "patch": {
+        "explanation": "Na perfuração por citomegalovírus, o livro aconselha ressecar o segmento sem anastomose primária e derivar o trânsito. As perfurações costumam ocorrer entre o íleo e a flexura esplênica e podem ser múltiplas, sobretudo em imunocomprometidos, com morbidade e mortalidade elevadas. A cirurgia também é indicada na falha do tratamento clínico e no sangramento persistente; ganciclovir e foscarnet são os antivirais de escolha, mas não substituem a operação na perfuração."
+      }
+    },
+    {
+      "key": "hiv_cd4_oportunistas",
+      "verdict": "approve",
+      "note": "Confere com p. 874: CD4+ abaixo de 200/mm3 implica risco significativo de infecções oportunistas; investigação com exames de fezes e endoscopia com biópsias; terapia antirretroviral eleva o CD4+. Valor exato, tolerância 0 adequada."
+    },
+    {
+      "key": "hiv_colite_oportunista_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 874 (CMV é a colite oportunista mais comum no HIV) e p. 873 (CMV mais comum na retocolite ulcerativa do que no Crohn; HSV-2 ligado a proctite sexualmente transmissível). Cryptosporidium no intestino delgado confere com p. 870. Resposta única."
+    }
+  ]
+}

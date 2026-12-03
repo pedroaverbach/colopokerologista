@@ -1,0 +1,84 @@
+{
+  "chapter": 21,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch21.txt (pp. 375-394, sem a lista de referências) e cada questão conferida contra as páginas citadas. Fig. 21.3 (p. 378), Fig. 21.9a/b (p. 383) e Fig. 21.11 (p. 385) conferidas em imagem das páginas 4, 9 e 11 de .book/pdf/ch21.pdf (renderizadas com Ghostscript, pois a leitura direta do PDF não estava disponível). Diretriz do lote (Chinese expert consensus on standardized treatment for presacral cysts, Gastroenterol Rep 2023;11:goac079, doi 10.1093/gastro/goac079) aberta em texto integral pelo conector PubMed (PMC10468046): título, ano, DOI e a recomendação de RM como primeira escolha conferem. Nenhuma diretriz da ASCRS sobre o tema foi localizada ou aberta.",
+  "items": [
+    {
+      "key": "imagem_padrao_ouro_presacral",
+      "verdict": "approve",
+      "note": "Confere com p. 377, seção Imaging Studies: a RM é o padrão-ouro pela resolução de partes moles, mais sensível que a TC para raízes sacrais, forames e saco dural; com gadolínio detecta meningocele sem mielografia; ultrassom endorretal para parede retal e esfíncter; radiografia de utilidade limitada. Resposta única; a TC é o distrator mais forte, mas o enunciado pede o padrão-ouro e cita exatamente os pontos em que a RM é superior. Diretriz aberta (PMC10468046, seção Imaging manifestations): recomenda RM como primeira escolha no diagnóstico pré-operatório. Ressalva: o consenso trata só de cistos pré-sacrais e não tem recomendações numeradas; serve como reforço, não como fonte principal."
+    },
+    {
+      "key": "maligno_mais_comum_presacral",
+      "verdict": "approve",
+      "note": "Confere com p. 380, seção Chordomas: tumor maligno mais comum do espaço pré-sacral, mais frequente em homens, raro abaixo dos 30 anos; origem na notocorda e ressecção com margens negativas na p. 381; má resposta a quimio e radioterapia na p. 384. Tabela 21.3 confirma o predomínio do cordoma sobre condrossarcoma, Ewing e teratocarcinoma. Resposta única, distratores indefensáveis."
+    },
+    {
+      "key": "sinal_cimitarra_diagnostico",
+      "verdict": "approve",
+      "note": "Confere com p. 381, seção Meningoceles: herniação do saco tecal por defeito sacral, líquor, sinal da cimitarra (defeito lateral unilateral, bem delimitado, em crescente), cefaleia postural e à manobra de Valsalva, constipação. O sacro em foice também ocorre na síndrome de Currarino (p. 382), mas o enunciado pede o diagnóstico da lesão cística e dá a cefaleia ao tossir, o que fixa a meningocele. Observação menor: a explicação diz que o cordoma destrói o osso 'de forma irregular'; o livro diz apenas que invade ou destrói osso (p. 381). Não altera a resposta."
+    },
+    {
+      "key": "complicacao_biopsia_meningocele",
+      "verdict": "approve",
+      "note": "Confere com p. 381 (não biopsiar pelo risco de contaminação bacteriana do líquor e meningite iatrogênica) e p. 378 (biópsia inadvertida de meningocele pode levar a meningite e morte). A orientação de RM com gadolínio antes de puncionar lesão puramente cística está na Fig. 21.9a (conferida no PDF). Os demais riscos citados na explicação (infecção secundária, fístula, perfuração) estão na p. 378. Resposta única; a questão é mais fácil do que 'medium', mas correta."
+    },
+    {
+      "key": "via_biopsia_sacrectomia",
+      "verdict": "fix",
+      "note": "Confere com p. 378, seção Preoperative Biopsy: vias transperineal ou parassacral conforme o campo de ressecção previsto, 'parasacral for planned sacral resection'; trajeto dentro do campo para sair em bloco; evitar vias transperitoneal, transretal e transvaginal. Fig. 21.3 conferida no PDF (zona de biópsia posterior, parassacral/perineal). O enunciado fixa a ressecção sacral, o que torna a resposta única. Correção: retirei o alias 'via paracoccígea', que não é sinônimo de parassacral e não aparece no livro como via de biópsia (o termo 'paracoccygeal' só aparece como tipo de incisão cirúrgica, p. 385).",
+      "patch": {
+        "aliases": ["parassacral", "biópsia parassacral", "acesso parassacral", "parasacral", "parasacral approach"]
+      }
+    },
+    {
+      "key": "triade_sacro_anorretal_presacral",
+      "verdict": "approve",
+      "note": "Confere com p. 382, seção Currarino Syndrome: malformação sacral (agenesia ou forma de foice), anomalia do intestino posterior e tumor pré-sacral; autossômica dominante; massa mais associada é o cisto dermoide, teratoma em 25-40%; sacro anormal como pista. A regressão caudal é o distrator mais próximo, mas não é autossômica dominante nem inclui massa pré-sacral. A frase sobre a síndrome de Gardner vem de conhecimento geral, não do capítulo, e está correta."
+    },
+    {
+      "key": "gene_currarino",
+      "verdict": "approve",
+      "note": "Confere com p. 382: doença autossômica dominante ligada a mutações do gene HLXB9, com 43 mutações heterozigóticas descritas e casos esporádicos. O enunciado amarra a resposta ao livro-texto. Os aliases MNX1 e HB9 (nomenclatura atual do mesmo gene) e as associações dos distratores (APC, RET, NF1) não constam do capítulo; são conhecimento geral correto e não afetam a resposta."
+    },
+    {
+      "key": "cisto_com_anexos_cutaneos",
+      "verdict": "approve",
+      "note": "Confere com pp. 378-379, seção Epidermoid and Dermoid Cysts: ambos bem delimitados, de parede fina, por defeito no fechamento do ectoderma, com epitélio escamoso estratificado queratinizado e eventual depressão pós-anal; só o dermoide tem anexos cutâneos (glândulas sudoríparas, folículos pilosos). A cláusula 'sem tecidos de outros folhetos' afasta o teratoma. Diferenciação do tailgut (p. 379) e da duplicação (p. 380) corretas."
+    },
+    {
+      "key": "cisto_multiloculado_epitelio_colunar",
+      "verdict": "approve",
+      "note": "Confere com p. 379, seção Tailgut Cysts (restos do intestino posterior pós-anal, mais comum em mulheres, epitélio colunar, sem comunicação com a luz retal, multiloculado, epitélio glandular ou transicional o separa de epidermoide e dermoide, relatos de malignização) e com p. 380 (a parede muscular com plexo mioentérico é da duplicação, não do tailgut). O enunciado nega a camada muscular e a comunicação com o reto, o que afasta a duplicação. Aliases 'hamartoma cístico' e 'cisto mucossecretor' constam do livro."
+    },
+    {
+      "key": "cisto_parede_muscular_plexo",
+      "verdict": "approve",
+      "note": "Confere com pp. 379-380, seção Enterogenous Cysts: parede muscular bem definida com plexo mioentérico, lesão multilobulada com cisto dominante e satélites, e os três critérios (aderido ao tubo digestivo, mucosa semelhante à do segmento, camada de músculo liso); em geral benigno, com relatos de malignização. O livro trata 'cisto enterógeno' e 'duplicação retal' como sinônimos, o que sustenta os aliases. Resposta única."
+    },
+    {
+      "key": "acesso_lesao_abaixo_s4",
+      "verdict": "approve",
+      "note": "Confere com p. 384 (lesões inteiramente abaixo dos corpos de S3-4: incisão sacral posterior; acima: via abdominal; acima e abaixo: combinada) e p. 385 (posição em canivete, entrada pelo ligamento anococcígeo, coccigectomia opcional). Fig. 21.9a (cisto de desenvolvimento baixo: via posterior com excisão do cisto com ou sem cóccix) e Fig. 21.11 (tumor baixo: via posterior isolada) conferidas no PDF. O livro oscila no nível de corte (S3-4 no texto, S3 na Fig. 21.9a e no segundo parágrafo da p. 385); o enunciado põe a lesão abaixo de S4 e não é afetado. O caso é sintomático, o que afasta a observação. Observações: os aliases 'via de Kraske' e 'acesso transsacral' não vêm do livro, mas são denominações usuais da via posterior; a p. 389 mostra excisão robótica de cisto abaixo de S3 como alternativa em casos selecionados, sem mudar a regra do texto. A frase da explicação sobre drenar o cisto extrapola o livro, que fala de biópsia (p. 378); o consenso chinês aberto na revisão também desaconselha a drenagem."
+    },
+    {
+      "key": "sacrificio_bilateral_s3",
+      "verdict": "fix",
+      "note": "A conduta confere com p. 385 (invasão de ambas as raízes de S2 ou S3: reto em bloco e colostomia definitiva, porque o paciente ficará incontinente; reconstrução do trânsito quando o reto sai só por motivo técnico) e p. 388 (sacrifício das duas raízes de S3: colostomia definitiva 'frequentemente' necessária). Porém o enunciado e a explicação afirmavam a incontinência como certa, e o próprio capítulo traz dado que relativiza isso: na série das pp. 375-376, a ressecção bilateral de S3 a S5 deixou 40% dos pacientes com função intestinal normal. Amarrei a premissa ao livro-texto, troquei 'deixa incontinente' por 'compromete a continência' e incluí o dado de S3-S5 na explicação. A resposta não muda. O livro escreve apenas 'permanent colostomy'; 'terminal' é inferência razoável, já que o reto é ressecado.",
+      "patch": {
+        "stem": "Sarcoma pré-sacral que invade as duas raízes de S3 será tratado com ressecção em bloco do tumor, do sacro e do reto. Segundo o livro-texto da ASCRS, como o sacrifício bilateral dessas raízes compromete a continência, qual é a conduta apropriada quanto ao trânsito intestinal?",
+        "explanation": "Quando o tumor invade ambas as raízes de S2 ou de S3, o livro-texto indica retirar o reto em bloco com a massa e fazer colostomia definitiva, porque a continência fica comprometida. Restabelecer o trânsito só faz sentido quando o reto é ressecado por motivo técnico (tumor volumoso inseparável) com as raízes preservadas. Na série citada no livro, a ressecção bilateral de S2 a S5 levou à perda completa das funções intestinal e vesical, e a de S3 a S5 deixou função intestinal normal em apenas 40% dos pacientes.",
+        "pages": "385-388"
+      }
+    },
+    {
+      "key": "deficit_resseccao_s1_ciatico",
+      "verdict": "approve",
+      "note": "Confere com p. 376, seção Anatomic Considerations: a ressecção da raiz de S1 ou do nervo ciático pode causar pé caído, com grave prejuízo da deambulação. O enunciado pede déficit motor, o que afasta a anestesia em sela. A afirmação sobre quadríceps e nervo femoral é conhecimento geral correto, fora do capítulo."
+    },
+    {
+      "key": "limite_resseccao_corpo_s1",
+      "verdict": "approve",
+      "note": "Confere com p. 376: a estabilidade pélvica pode ser comprometida se mais da metade do corpo vertebral de S1 for ressecada; radioterapia pré-operatória aumenta o risco de fraturas de estresse; reconstrução sacropélvica com fixação metálica, enxerto ósseo ou prótese de titânio impressa em 3D. 'Mais da metade' corresponde a 50% com tolerância zero; distratores fora do valor."
+    }
+  ]
+}

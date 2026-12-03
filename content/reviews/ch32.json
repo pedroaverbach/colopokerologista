@@ -1,0 +1,118 @@
+{
+  "chapter": 32,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch32.txt (pp. 561-574 lidas por inteiro, exceto a lista de referências). A ferramenta Read não conseguiu renderizar .book/pdf/ch32.pdf (pdftoppm ausente); as Figs. 32.11 e 32.14 foram conferidas apenas pelas legendas, que constam integralmente no arquivo de texto; as imagens não foram vistas. O capítulo não tem tabelas. O lote não cita diretriz e nenhuma foi aberta nesta revisão. Rótulos de resposta e distratores comparados com content/base/entities.json e com os outros lotes, para evitar duas entidades de catálogo para o mesmo conceito.",
+  "items": [
+    {
+      "key": "tratamento_curativo_recidiva_local",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 561 (Introduction: cirurgia exenterativa é o tratamento de escolha e a única chance de cura; 40-50% de sobrevida em 5 anos com margens livres). Correções: (1) a explicação usa conteúdo da p. 562 (recidiva nasce nos planos extramesorretais; a abordagem do 'cirurgião de TME' leva a baixas taxas de R0), então pages passa a 561-562; (2) sem alternativas, um especialista poderia responder 'amputação abdominoperineal' ou 'nova ressecção anterior' para uma recidiva anastomótica isolada; amarrei o enunciado ao livro e ao princípio de ressecção em bloco fora do plano mesorretal; (3) distrator 'Colostomia derivativa isolada' trocado pelo rótulo já existente no catálogo, 'Colostomia derivativa' (lote 31).",
+      "patch": {
+        "stem": "Paciente com recidiva pélvica isolada de adenocarcinoma de reto, confirmada e sem metástases à distância, que exige ressecção em bloco das estruturas vizinhas, fora do plano mesorretal já dissecado. Segundo o livro-texto da ASCRS, qual é a operação considerada tratamento de escolha e única chance de cura nessa situação?",
+        "distractors": [
+          "Excisão total do mesorreto",
+          "Excisão local transanal",
+          "Colostomia derivativa"
+        ],
+        "pages": "561-562",
+        "locator": "seção Introduction (p. 561); planos extramesorretais e baixas taxas de R0 com a abordagem de TME: seção General Considerations (p. 562)"
+      }
+    },
+    {
+      "key": "neoadjuvancia_recidiva_sem_rt_previa",
+      "verdict": "fix",
+      "note": "Confere com p. 565, seção Neoadjuvant and Intraoperative Treatment: quimiorradioterapia neoadjuvante de curso longo para todo paciente com recidiva local que não recebeu neoadjuvância no tumor primário; reirradiação, braquiterapia intraoperatória e quimioterapia adjuvante seguem controversas. Resposta única; distratores não defensáveis. Correção de catálogo: o rótulo 'Quimiorradioterapia de curso longo' já existe em 'condutas' (distrator do lote 31); com a resposta 'Quimiorradioterapia neoadjuvante de curso longo' haveria duas entidades para a mesma conduta e o jogador que escolhesse a outra erraria. Resposta trocada pelo rótulo existente e o texto original passou a alias. Ressalva: conduta apoiada só no livro, sem diretriz conferida; a explicação diz 'não foi irradiado', enquanto o livro diz 'não recebeu terapia neoadjuvante' (diferença sem efeito na resposta).",
+      "patch": {
+        "answer": "Quimiorradioterapia de curso longo",
+        "aliases": [
+          "quimiorradioterapia neoadjuvante de curso longo",
+          "quimiorradiação neoadjuvante",
+          "QRT neoadjuvante",
+          "radioquimioterapia de curso longo",
+          "long-course chemoradiotherapy",
+          "quimiorradioterapia pré-operatória"
+        ]
+      }
+    },
+    {
+      "key": "exame_fibrose_actinica_versus_recidiva",
+      "verdict": "fix",
+      "note": "Confere com p. 563 (biópsia difícil ou perigosa pelo trajeto; alteração radiológica com captação de FDG pode bastar para iniciar tratamento) e p. 564, seção Imaging (PET detecta lesões pequenas não vistas na TC e é útil quando a RM não separa alteração pós-radiação de tumor; PET-CT com RM é a base da avaliação). Rótulo 'PET-CT' já existe no catálogo; distratores não defensáveis. Correção: o enunciado afirmava de forma absoluta que a ressonância 'não consegue distinguir' as alterações actínicas de tumor; o livro diz apenas 'quando não puderem ser diferenciadas'. Reescrito como situação do caso.",
+      "patch": {
+        "stem": "Na investigação de uma suspeita de recidiva local de câncer de reto, a ressonância magnética não permitiu distinguir alterações pós-radioterapia de tumor viável, e a biópsia é arriscada pelo trajeto. Qual exame de imagem é útil para essa diferenciação e também para detectar pequenas metástases não vistas na tomografia?"
+      }
+    },
+    {
+      "key": "centro_compartimento_lateral",
+      "verdict": "approve",
+      "note": "Confere com p. 561, Key Concepts: a espinha isquiática é o centro dos compartimentos laterais e o orifício uretral, o do anterior; o ligamento sacroespinhal vai até a espinha isquiática. Saída do nervo ciático posterolateral à espinha e ressecção em bloco da espinha: p. 570. Três pistas convergentes tornam a resposta única; tuberosidade isquiática (inserção do sacrotuberal), promontório e ramo púbico não são defensáveis. O campo pages traz só 561, mas o locator indica a p. 570 para o restante."
+    },
+    {
+      "key": "musculo_leito_plexo_sacral",
+      "verdict": "approve",
+      "note": "Confere com p. 570, seção Lateral Neurovascular Resection: ligar os vasos ilíacos internos na origem e seus ramos laterais expõe o piriforme, o tronco lombossacral e as raízes sacrais, que repousam sobre o músculo e ficam sob sua fáscia, a ser incisada; reforço na p. 565 (plano lateral aos vasos, sobre a fáscia do piriforme). Resposta única; obturador interno (fossa obturatória, p. 567), psoas (lateral aos vasos ilíacos comuns e externos, p. 570) e levantador do ânus não são defensáveis."
+    },
+    {
+      "key": "nervo_entre_cabecas_psoas",
+      "verdict": "approve",
+      "note": "Confere com p. 570: o nervo femoral é identificado com mais facilidade logo acima do ligamento inguinal, lateral ao ponto em que a ilíaca externa vira femoral comum, e, em L4-L5 ou acima, entre a cabeça anterior maior e a posterior menor do psoas; legenda da Fig. 32.11 (p. 571) coerente (imagem não vista). Resposta única. O genitofemoral corre sobre a face anterior do psoas e não entre as cabeças; obturatório e ciático estão descritos em outros trajetos no próprio capítulo."
+    },
+    {
+      "key": "conduta_veia_iliaca_ressecada",
+      "verdict": "owner_review",
+      "note": "A resposta está na p. 565 (seção Resectability) e nos Key Concepts (p. 561): considerar ligadura da veia ilíaca comum ou externa sem enxerto de interposição, pela alta taxa de oclusão e risco de trombose e embolia. Porém: (1) o próprio texto apresenta isso como 'nossa política atual', isto é, conduta de um único centro, sem diretriz conferida; (2) o capítulo é inconsistente: a p. 570 diz que a invasão dos vasos ilíacos comuns ou externos exige ressecção 'com reconstrução' e a p. 572 fala em enxerto de interposição quando se resseca artéria 'ou veia'. Com isso o distrator de enxerto venoso autólogo é defensável pelo próprio capítulo e pela prática de outros centros. O enunciado está amarrado ao livro e à oclusão dos enxertos, o que atenua, mas a decisão fica com o responsável. Se for mantida, aplicar o patch: os distratores 'Enxerto de interposição com veia autóloga' e 'Enxerto de interposição com prótese de PTFE' duplicavam, com outro rótulo, a resposta e um distrator da questão material_preferido_reconstrucao_iliaca (mesmo domínio 'condutas'), criando duas entidades de catálogo para o mesmo conceito.",
+      "patch": {
+        "distractors": [
+          "Enxerto venoso autólogo",
+          "Prótese de PTFE",
+          "Derivação venosa femorofemoral cruzada"
+        ]
+      }
+    },
+    {
+      "key": "material_preferido_reconstrucao_iliaca",
+      "verdict": "fix",
+      "note": "Confere com p. 570: prefere-se enxerto venoso autólogo pelo receio de infecção com material sintético; pericárdio bovino como alternativa; preparo dos membros até os joelhos na p. 566; reconstrução logo após a secção do vaso na p. 572. Correção: o distrator 'Aloenxerto arterial criopreservado' é defensável, pois não é sintético e é usado justamente em campo contaminado pela resistência à infecção, e o enunciado só dá como critério o receio de infecção; o livro não o descarta. Trocado por um material sintético. Observação: o livro fala em 'reconstrução do vaso' sem restringir à artéria; como a mesma fonte propõe ligar a veia, a restrição do enunciado à artéria é coerente.",
+      "patch": {
+        "distractors": [
+          "Prótese de PTFE",
+          "Prótese de Dacron",
+          "Endoprótese revestida (stent-graft)"
+        ]
+      }
+    },
+    {
+      "key": "posicao_sacrectomia_alta",
+      "verdict": "fix",
+      "note": "Confere com pp. 570-571: sacrectomia abdominolitotômica é viável com amputação abaixo de S3; na sacrectomia alta (secção na junção S2/S3 ou proximal) o paciente é virado em decúbito ventral, em canivete, com cirurgião de coluna, incisão longitudinal, fluoroscopia, laminectomia e osteotomias transversas; Lloyd-Davies modificada é a posição inicial (p. 566). Distratores não defensáveis. Correção de catálogo: o domínio 'termos' já tem a entidade 'Decúbito ventral' (resposta do lote 27), com os aliases 'decúbito ventral em canivete', 'posição de canivete', 'canivete' e 'jackknife'. Manter 'Decúbito ventral em canivete' como resposta criaria uma segunda entidade com aliases em conflito, e quem escolhesse 'Decúbito ventral' erraria. Resposta trocada pelo rótulo existente.",
+      "patch": {
+        "answer": "Decúbito ventral",
+        "aliases": [
+          "decúbito ventral em canivete",
+          "posição de canivete",
+          "canivete",
+          "posição prona em canivete",
+          "posição prona",
+          "prona",
+          "jackknife",
+          "prone jackknife",
+          "Kraske"
+        ]
+      }
+    },
+    {
+      "key": "sacrectomia_cortical_anterior",
+      "verdict": "approve",
+      "note": "Confere com pp. 571-572: recidiva central alta, entre os forames (L5, S1, S2), sem infiltração profunda do corpo vertebral na ressonância, permite sacrectomia cortical anterior com osteotomias de espessura parcial e preservação das raízes; a ressecção pode seguir em sentido caudal com espessura total abaixo da articulação sacroilíaca (S3), em posição abdominolitotômica. Maior sangramento, complicações e déficit neurológico da sacrectomia alta: p. 565. O enunciado ('osteotomias de espessura parcial', 'preservando as raízes') torna a resposta única; os aliases 'sacrectomia anterior parcial' e 'sacrectomia subcortical alta' correspondem aos títulos das referências 60 e 61 citadas no trecho. Distratores não defensáveis."
+    },
+    {
+      "key": "deteccao_precoce_fistula_urinaria",
+      "verdict": "approve",
+      "note": "Confere com p. 572, seção Postoperative Management: em pacientes com conduto urinário, a creatinina do líquido do dreno abdominal é dosada nos dias 1 e 5 para detectar cedo vazamento de urina; cateteres ureterais retirados nos dias 10-14, com ou sem exame contrastado prévio. Resposta única (o alias 'creatinina' cobre a resposta curta); amilase, bilirrubina e triglicerídeos não identificam urina. Ressalva menor: os dias 1 e 5 são rotina do centro do autor, e o enunciado não os apresenta como regra universal."
+    },
+    {
+      "key": "derivacao_urina_fezes_em_continuidade",
+      "verdict": "approve",
+      "note": "Confere com p. 572, seção Reconstruction: quatro opções após cistectomia total, entre elas a colostomia e conduto em continuidade ('wet colostomy'); legenda da Fig. 32.14d (p. 573): colostomia urinária e fecal em continuidade (imagem não vista). Vantagem dos condutos colônicos e critérios de escolha conferem. 'Em continuidade' e 'pelo mesmo estoma' afastam a ureterossigmoidostomia (saída pelo ânus) e a opção de colostomia e conduto separados com saída comum; conduto ileal e colônico isolados têm estoma urinário próprio. Resposta única."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "chapter": 9,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch09.txt (p. 158-166, 169, 171-172, 177-178, 181-184 relidas por inteiro). A Fig. 9.43 (tabela de cargas, p. 182) foi conferida na página 26 de .book/pdf/ch09.pdf, renderizada como imagem; as demais respostas estão em texto corrido ou em legendas de figura legíveis no arquivo de texto. O lote não cita diretriz, portanto o critério 5 não se aplicou a nenhuma questão e nenhuma diretriz foi aberta.",
+  "items": [
+    {
+      "key": "camada_resistencia_sutura",
+      "verdict": "approve",
+      "note": "Confere com p. 159 (Halsted: submucosa com mais colágeno e maior resistência tênsil; sustenta o fio na fase inflamatória). A frase sobre a mucosa sem resistência própria está na p. 177, não na 159, mas é do mesmo capítulo e não altera a resposta. Resposta única; distratores claramente errados."
+    },
+    {
+      "key": "camada_ausente_reto_baixo",
+      "verdict": "approve",
+      "note": "Confere com p. 158: esôfago e reto inferior não têm serosa; anastomoses mais difíceis e com mais fístulas. Resposta única."
+    },
+    {
+      "key": "forca_colon_uma_semana",
+      "verdict": "approve",
+      "note": "Confere com p. 159 ('about 50% of their ultimate anastomotic strength' em uma semana; delgado perto de 100%). Tolerância de 5 coerente com valor aproximado; distratores fora da faixa."
+    },
+    {
+      "key": "ganho_ligadura_alta_ami",
+      "verdict": "fix",
+      "note": "O livro (p. 162) diz 'upwards of 10 cm', expressão que em rigor significa 10 cm ou mais; o enunciado traduziu como 'até cerca de', que inverte o sentido (teto em vez de piso). O número 10 está correto; troquei a formulação por uma neutra no enunciado e na explicação. O restante da explicação (secção da VMI na borda inferior do pâncreas, passo essencial para anastomose pélvica baixa) confere.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, a ligadura alta da artéria mesentérica inferior, comparada à ligadura baixa, acrescenta da ordem de quantos centímetros de comprimento ao conduto colônico?",
+        "explanation": "A ligadura na origem da artéria mesentérica inferior libera da ordem de 10 cm a mais do que a ligadura baixa. Somada à secção da veia mesentérica inferior na borda inferior do pâncreas, é passo essencial para uma anastomose pélvica baixa sem tensão."
+      }
+    },
+    {
+      "key": "janela_retroileal_limite",
+      "verdict": "approve",
+      "note": "Confere com p. 163 (janela na área nua entre a mesentérica superior e a ileocólica; defeito de 4-5 cm; descida à direita da aorta) e com a legenda da Fig. 9.15 (p. 167). O enunciado nomeia um dos limites, o que torna a resposta única."
+    },
+    {
+      "key": "desrotacao_colon_direito",
+      "verdict": "approve",
+      "note": "Confere com p. 164: conduto baseado na ileocólica dissecada até a origem, rotação do ceco e íleo terminal sobre o eixo do pedículo, ceco para cima e ascendente para baixo, preservação da válvula ileocecal. O livro grafa 'Deloyer's'; as duas grafias estão nos aliases. Distratores são outras operações, claramente erradas."
+    },
+    {
+      "key": "deloyers_procedimento_associado",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 164 e na legenda da Fig. 9.18. Porém o livro justifica a apendicectomia apenas pela nova localização do ceco; a explicação afirmava como se fosse do livro que o motivo é a confusão diagnóstica de apendicite futura, que é inferência do autor. Reescrevi a explicação separando o que o livro diz da interpretação. O distrator 'Ileostomia em alça' é usual em anastomose coloanal, mas o enunciado amarra o procedimento à posição do ceco, o que o exclui.",
+      "patch": {
+        "explanation": "Depois da desrotação o ceco passa a ficar na porção média e superior do lado direito do abdome, e o livro-texto da ASCRS recomenda retirar o apêndice justamente por essa nova localização (uma apendicite futura teria apresentação atípica). O texto não inclui fixação do ceco nem colecistectomia como parte da manobra, e a derivação, quando feita, depende da altura da anastomose, não da posição do ceco."
+      }
+    },
+    {
+      "key": "vaso_teste_perfusao",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 164-165 e na Fig. 9.21. O enunciado dizia apenas 'um vaso junto ao intestino', o que admite 'vasos retos' como resposta de quem responde sem alternativas. Restringi a descrição ao vaso que corre paralelo ao cólon, sem nomeá-lo.",
+      "patch": {
+        "stem": "Na colectomia esquerda ou na ressecção anterior baixa, uma forma clínica de confirmar a perfusão do cólon descendente antes da secção proximal é esqueletizar e seccionar, no mesocólon, a artéria que corre paralela à borda mesentérica do intestino, para observar sangramento arterial pulsátil. Que artéria é essa?"
+      }
+    },
+    {
+      "key": "discrepancia_calibre_terminoterminal",
+      "verdict": "approve",
+      "note": "Confere com p. 166 e Fig. 9.23 (Cheatle slit na borda antimesentérica do segmento menor para anastomose terminoterminal após colectomia direita). A menção a Heineke-Mikulicz na Kono-S confere com p. 169. Resposta única."
+    },
+    {
+      "key": "anastomose_coluna_suporte_crohn",
+      "verdict": "approve",
+      "note": "Confere com p. 169: mesentério seccionado rente ao intestino, cotos grampeados suturados formando a 'coluna' que exclui a anastomose do mesentério, aberturas longitudinais antimesentéricas fechadas à Heineke-Mikulicz; segurança aceitável e menor recorrência em coortes. A descrição é patognomônica; distratores não se sustentam."
+    },
+    {
+      "key": "coto_eferente_lateroterminal",
+      "verdict": "approve",
+      "note": "Confere com p. 172 ('efferent limb ... should be 5-6 cm long') e p. 171 ('5 cm efferent colonic end'); 5,5 ± 0,5 cobre exatamente a faixa do livro. Bolsa em J de 5-6 cm confere com a legenda da Fig. 9.36 (p. 177). Função equivalente à bolsa em J e superior à anastomose reta confere com p. 172."
+    },
+    {
+      "key": "ponto_seromuscular_invertente",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 177-178 (Lembert: aposição serosa a serosa com inversão; fileiras externas da técnica de Czerny em pontos de Lembert separados). Porém o distrator 'Ponto de Halsted' é defensável: também é ponto separado seromuscular invertente (em U), e o próprio capítulo cita o ponto de Halsted na p. 159. Especifiquei 'pontos simples' no enunciado e troquei esse distrator por um ponto contínuo, que a descrição exclui.",
+      "patch": {
+        "stem": "Na anastomose manual em dois planos, o plano externo é feito com pontos separados simples, seromusculares, que apõem serosa a serosa e invertem a mucosa. Qual é o epônimo desse ponto?",
+        "distractors": ["Ponto de Connell", "Ponto de Cushing", "Ponto de Gambee"]
+      }
+    },
+    {
+      "key": "manual_versus_grampeada_colorretal",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 184 (Cochrane 2012, 9 ensaios, 1.233 pacientes; estenose mais frequente com grampeador, P < 0,05; anastomose manual mais demorada). Problema de construção: o enunciado listava deiscência, hemorragia e infecção de ferida como desfechos sem diferença, e esses eram exatamente os três distratores, que ficavam eliminados pelo próprio texto. Encurtei o enunciado; a resposta continua única.",
+      "patch": {
+        "stem": "Na revisão Cochrane de ensaios randomizados que comparou anastomose colorretal grampeada e manual, os desfechos de segurança foram em geral equivalentes. Qual foi a única complicação significativamente mais frequente com o grampeador?",
+        "explanation": "Na revisão de 2012 (nove ensaios, 1.233 pacientes), a estenose foi mais frequente com o grampeamento e a anastomose manual levou mais tempo; mortalidade, deiscência, hemorragia, reoperação e infecção de ferida foram equivalentes."
+      }
+    },
+    {
+      "key": "altura_grampo_cartucho_azul",
+      "verdict": "approve",
+      "note": "Confere com a Fig. 9.43 vista no PDF (p. 182): azul, tecido padrão, 3,5 mm aberto e 1,5 mm fechado; cinza 0,75, branca 1,0, dourada 1,8, verde 2,0. Distratores são alturas de outras cargas, fora da tolerância. Ressalva: os códigos de cor dependem do fabricante; a explicação já amarra o dado à tabela do livro."
+    },
+    {
+      "key": "teste_integridade_anastomose_pelvica",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 183 ('Air leak testing is a necessary adjunct for pelvic anastomosis'; a videoendoscopia permite inspeção e o teste). Sem alternativas, 'teste com azul de metileno' ou 'endoscopia intraoperatória' seriam respostas plausíveis de um especialista, pois também avaliam a anastomose; amarrei o enunciado ao livro-texto e ao caráter de teste de vedação para deixar a resposta única e o distrator do azul de metileno claramente fora do que o livro afirma.",
+      "patch": {
+        "stem": "Depois de uma anastomose colorretal pélvica com grampeador circular, além de conferir se os anéis de tecido excisado estão íntegros e contêm todas as camadas, qual teste intraoperatório de vedação o livro-texto da ASCRS considera complemento necessário?"
+      }
+    },
+    {
+      "key": "anel_compressao_complicacao",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 183 (metanálise de 10 ensaios, quase 2.000 pacientes; sem diferença em fístula, estenose ou mortalidade; mais obstrução intestinal com o anel, OR 1,87; retorno mais rápido da função intestinal sem reduzir internação). Problema de construção: dois dos três distratores (estenose e fístula) já eram descartados pelo próprio enunciado. Troquei-os por complicações não citadas no enunciado. Observação ao dono: técnica pouco usada e de baixa relevância prática; manter só se quiser cobertura da seção.",
+      "patch": {
+        "distractors": ["Sangramento da anastomose", "Infecção de ferida operatória", "Abscesso pélvico"]
+      }
+    }
+  ]
+}

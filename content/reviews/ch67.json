@@ -1,0 +1,67 @@
+{
+  "chapter": 67,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch67.txt (p. 1105-1114, sem as referências) e cada questão conferida contra as páginas citadas. Tabela 67.1 (p. 1106), Fig. 67.1 (p. 1107) e Tabela 67.2 (p. 1112) conferidas na imagem das páginas 2, 3 e 8 de .book/pdf/ch67.pdf, porque o texto extraído perdeu os sinais de maior-ou-igual dos limiares. O lote não cita diretriz; nenhuma foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "minicog_tres_palavras_relogio",
+      "verdict": "approve",
+      "note": "Confere com p. 1106, seção Cognitive Function: 2 a 3 minutos, recordação de três palavras (3 pontos) e desenho do relógio (2 pontos), total de 5; Miniexame do estado mental com mais de 20 minutos; déficit cognitivo prévio aumenta o risco de delirium. Faixa 0-5 confirmada na Tabela 67.1 (PDF). Resposta única: a avaliação de Montreal também tem relógio, mas não vai de 0 a 5 nem cabe em 2 a 3 minutos; Katz mede atividades de vida diária. Domínio 'exames' coerente com o uso de Mini-Cog no lote do capítulo 6."
+    },
+    {
+      "key": "tug_corte_segundos",
+      "verdict": "fix",
+      "note": "O valor confere: texto da p. 1106 ('greater than 20 seconds') e Fig. 67.1 (TUG > 20 s); 50% contra 13,6% e ASA 3-4 com 24,8% também conferem. Dois reparos. (1) Fora do livro circulam outros cortes para o TUG (10, 12, 14 e 15 segundos, este último em séries cirúrgicas), de modo que um especialista sem alternativas poderia responder outro número; amarrei o enunciado ao livro-texto. (2) A explicação dizia que texto e tabela trazem o mesmo corte, mas a Tabela 67.1 (conferida no PDF) traz '≥20 s' e o texto e a figura trazem '>20 s'; a divergência é só no valor-limite e não muda a resposta, mas corrigi a frase.",
+      "patch": {
+        "stem": "No teste Timed Up and Go, o paciente levanta da cadeira sem usar os braços, caminha 3 metros, volta e senta. Segundo o livro-texto da ASCRS, acima de quantos segundos o tempo é considerado prolongado e preditor de complicações cirúrgicas?",
+        "explanation": "O corte adotado é de 20 segundos, no texto, na tabela de testes de rastreio (que marca fragilidade a partir de 20 segundos) e no algoritmo de consultório. No estudo citado, o tempo prolongado se associou a 50% de complicações maiores, contra 13,6% com teste normal; o risco absoluto com classe ASA 3 ou 4 foi de 24,8%. O teste leva menos de um minuto e dispensa equipamento."
+      }
+    },
+    {
+      "key": "g8_rastreio_oncogeriatrico",
+      "verdict": "fix",
+      "note": "Conteúdo confere com a Tabela 67.1 no PDF (G8: 0-17, limiar ≤14, detecção do paciente oncogeriátrico que se beneficia de avaliação geriátrica ampla; fTRST 0-6; Katz 0-6; Charlson ajustado por idade 0-42) e com a Fig. 67.1 (G8 < 15). Resposta única com a faixa 0-17. Corrigi só o catálogo: o lote põe o Mini-Cog em 'exames' (como o capítulo 6 faz com a avaliação geriátrica ampla e o Mini-Cog) e o G8 em 'classificacoes', e chama o mesmo instrumento de 'Escala de Katz' numa questão e 'Índice de Katz' na outra, o que duplicaria a entidade e esconderia o G8 de quem busca entre os testes. Passei para 'exames' e uniformizei o rótulo de Katz.",
+      "patch": {
+        "domain": "exames",
+        "distractors": ["fTRST", "Índice de comorbidade de Charlson ajustado por idade", "Escala de Katz"],
+        "explanation": "O G8 vai de 0 a 17 e aponta fragilidade com 14 pontos ou menos (no algoritmo de consultório, menos de 15), indicando quem deve seguir para avaliação geriátrica ampla. O fTRST vai de 0 a 6 e foi pensado para o idoso hospitalizado. O índice de Charlson ajustado por idade vai de 0 a 42 e mede carga de comorbidades. A escala de Katz vai de 0 a 6 e mede independência funcional."
+      }
+    },
+    {
+      "key": "ftrst_corte_urgencia",
+      "verdict": "approve",
+      "note": "Confere com p. 1109, seção Surgical Considerations: cinco perguntas, declínio cognitivo 2 pontos e as demais 1 ponto, escore de 2 ou mais prediz morbidade, mortalidade e tempo de internação. A Tabela 67.1 no PDF traz fTRST 0-6 com limiar ≥2, sem conflito com o texto. Enunciado amarrado ao instrumento e à faixa de pontos; 'a partir de qual pontuação' só admite 2. A frase final da explicação (declínio cognitivo sozinho positiva o rastreio) é dedução aritmética direta, não distorce a fonte."
+    },
+    {
+      "key": "cpet_padrao_ouro_aptidao",
+      "verdict": "approve",
+      "note": "Confere com p. 1108, seção Prehabilitation: o teste de exercício cardiopulmonar determina o limiar anaeróbio ventilatório, é considerado o padrão-ouro, nem sempre está disponível, e caminhada de 6 minutos ou TUG são as alternativas simples. O enunciado (padrão-ouro, limiar anaeróbio ventilatório) exclui os três distratores. Aliases cobrem ergoespirometria, TECP e CPET."
+    },
+    {
+      "key": "meta_proteica_prehabilitacao",
+      "verdict": "fix",
+      "note": "A faixa 1,2 a 1,5 g/kg/dia confere com p. 1108, e o restante da explicação também (sarcopenia em qualquer faixa de peso, encaminhamento precoce ao nutricionista, metanálise de Gillis). Problema: a meta proteica perioperatória varia entre fontes, e consensos de nutrição perioperatória chegam a 2,0 g/kg/dia, de modo que o distrator 2 é defensável para um especialista e o enunciado, sem amarra, admite outra resposta. Amarrei ao livro-texto e troquei o distrator 2 por 0,6. A tolerância de 0,15 em torno de 1,35 aceita exatamente a faixa do livro; mantive.",
+      "patch": {
+        "stem": "Na pré-habilitação nutricional do idoso que vai ser submetido a cirurgia colorretal, qual é a meta de ingestão proteica diária, em g/kg/dia, segundo o livro-texto da ASCRS?",
+        "distractorValues": [0.6, 0.8, 2.5]
+      }
+    },
+    {
+      "key": "colostomia_definitiva_esfincter_ruim",
+      "verdict": "fix",
+      "note": "Confere com p. 1110-1111: idosa com tônus esfincteriano ruim tende a ter melhor função com colostomia permanente do que com anastomose coloanal após cirurgia de câncer de reto distal; incontinência como causa de institucionalização; ileostomia em alça fechada com menos frequência e reinternação por desidratação e insuficiência renal; qualidade de vida igual com e sem estoma. Os distratores são todos restaurações do trânsito, erradas para o caso. Reparo: 'qual opção ao fim da ressecção' deixa o especialista sem alternativas em dúvida entre nomear a operação (amputação abdominoperineal, Hartmann baixo) ou o estoma; a resposta do catálogo é o estoma. Restringi o enunciado para pedir a forma de reconstrução ou de estoma, sem entregar a resposta.",
+      "patch": {
+        "stem": "Mulher de 84 anos, com tônus esfincteriano ruim, tem adenocarcinoma de reto distal ressecável e vai ser operada com intenção curativa. Segundo o livro-texto da ASCRS, qual forma de reconstrução do trânsito ou de estoma, ao fim da ressecção, tende a dar o melhor resultado funcional?"
+      }
+    },
+    {
+      "key": "capecitabina_insuficiencia_renal",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 67.2 no PDF (p. 1112), bloco Treatment of locally advanced disease: 'Capecitabine is contraindicated in renal failure'; a quimiorradioterapia neoadjuvante pode ser considerada para controle local, com a ressalva de que a toxicidade pode impedir cirurgia potencialmente curativa. 'Quimioterápico oral radiossensibilizante' só admite capecitabina; os três distratores são venosos. Observação para o dono, sem impedir a aprovação: o livro diz apenas 'renal failure', sem grau; na prática a contraindicação formal é para a insuficiência renal grave, e a questão reproduz o texto do livro sem ir além dele."
+    },
+    {
+      "key": "braquiterapia_contato_tamanho",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 67.2 no PDF (p. 1112): braquiterapia de contato como complemento para tumor residual pequeno (<3 cm) após radioterapia externa ou como monoterapia no câncer de reto inicial (cT1) menor que 3 cm, para aumentar a resposta clínica completa, disponível só em centros selecionados; radioterapia externa com ou sem contato para quem não é candidato a cirurgia. O enunciado fixa as duas indicações e pede o limite comum, o que afasta o distrator 5 cm. Tema de nicho (técnica pouco disponível), adequado ao nível 'expert'."
+    }
+  ]
+}

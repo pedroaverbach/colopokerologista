@@ -1,0 +1,102 @@
+{
+  "chapter": 55,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch55.txt (p. 947-957, sem a lista de referências). Tabelas 55.1, 55.3 e 55.4 e a Fig. 55.5 conferidas em imagem no PDF .book/pdf/ch55.pdf (páginas 1, 3, 4 e 10 = impressas 947, 949, 950 e 956). O lote não cita diretriz; nenhuma foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "estoma_maior_incidencia_hernia",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 55.1 (colostomia terminal 4-48%, ileostomia terminal 2-28%, colostomia em alça 0-31%, ileostomia em alça 0-6%) e com o texto das p. 947-948. O enunciado restringe aos quatro tipos e deixa de fora o conduto ileal (17%), o que mantém a resposta única."
+    },
+    {
+      "key": "fator_risco_registro_sueco",
+      "verdict": "approve",
+      "note": "Confere com a p. 948: obesidade e circunferência abdominal têm a associação mais forte, e IMC > 30 kg/m² foi o único fator no registro sueco de mais de 6.300 colostomias definitivas. A âncora no registro afasta a circunferência abdominal como resposta alternativa; os distratores são fatores citados pelo livro como apenas implicados."
+    },
+    {
+      "key": "ehs_tipo_grande_sem_incisional",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 55.3 no PDF (p. 949): tipo III = hérnia paraestomal > 5 cm sem hérnia incisional concomitante. Defeito de 7 cm fica longe do corte, sem ambiguidade."
+    },
+    {
+      "key": "tabagismo_semanas_antes_reparo",
+      "verdict": "approve",
+      "note": "Confere com as p. 949-950 (cessação por pelo menos 4 semanas), com a Tabela 55.4 (>= 4 semanas) e com a Fig. 55.5 (sem fumar há mais de 4 semanas)."
+    },
+    {
+      "key": "imc_proibitivo_reparo",
+      "verdict": "approve",
+      "note": "Confere com a p. 949: consenso nos extremos, operar com IMC < 30 e considerar proibitivo IMC > 50 kg/m². Os distratores 35 e 40 são as metas dos autores, não o limite proibitivo, e a explicação deixa isso claro."
+    },
+    {
+      "key": "reparo_paciente_in_extremis",
+      "verdict": "approve",
+      "note": "Confere com a p. 950 (seção Primary Repair e parágrafo final da seção de otimização: 'non-definitive primary repair') e com a Fig. 55.5 no PDF (paciente in extremis ou não otimizado que precisa operar: 'primary closure'). O texto também reserva a esse cenário a relocação do estoma sem tela, mas o enunciado amarra a resposta ao algoritmo, que só traz o fechamento primário."
+    },
+    {
+      "key": "sobreposicao_minima_tela",
+      "verdict": "approve",
+      "note": "Confere com a p. 951: pelo menos 5 cm de sobreposição no reparo intraperitoneal aberto e 5 cm de sobreposição fascial em todas as direções no laparoscópico. O enunciado restringe à tela intraperitoneal, evitando a faixa de 5 a 10 cm descrita para o onlay."
+    },
+    {
+      "key": "tecnica_laparoscopica_mais_duravel",
+      "verdict": "approve",
+      "note": "Confere com a p. 951 (descrição de Sugarbaker e metanálise de DeAsis) e com a Tabela 55.7 (Sugarbaker 10%, keyhole 28%). Observação: o texto corrido traz '17-10%' para o Sugarbaker, erro tipográfico do livro; a tabela dá 10%, e a resposta não depende desse número, pois a técnica é identificada pela descrição."
+    },
+    {
+      "key": "reparo_ehs_iv_otimizado",
+      "verdict": "fix",
+      "note": "Resposta confere com a Fig. 55.5 no PDF (EHS II, III > 10 cm ou IV, com cirurgião à vontade com a técnica: reparo retromuscular aberto) e com as p. 951-953. Para um defeito de 12 cm com hérnia mediana volumosa, um especialista pode responder com a separação posterior de componentes/TAR com tela retromuscular, que o livro descreve como extensão do mesmo reparo retromuscular; acrescentei esses termos aos sinônimos.",
+      "patch": {
+        "aliases": [
+          "reparo retromuscular aberto com tela",
+          "reparo retromuscular",
+          "reparo sublay retromuscular",
+          "tela retromuscular",
+          "reparo retrorretal com tela",
+          "reparo retromuscular com TAR",
+          "reconstrução da parede abdominal com tela retromuscular",
+          "reconstrução da parede abdominal com TAR",
+          "separação posterior de componentes com tela retromuscular",
+          "open retromuscular repair",
+          "Rives-Stoppa"
+        ]
+      }
+    },
+    {
+      "key": "limite_lateral_retrorretal",
+      "verdict": "approve",
+      "note": "Confere com as p. 951-952: a dissecção retrorretal separa a bainha posterior do músculo reto até a linha semilunar de cada lado, limite que não basta nos defeitos laterais grandes. Os distratores não são o limite lateral da bainha do reto."
+    },
+    {
+      "key": "musculo_seccionado_sep_posterior",
+      "verdict": "fix",
+      "note": "Resposta confere com a p. 952 (secção do transverso do abdome logo medial aos feixes neurovasculares; plano levado aos psoas, centro tendíneo e espaço de Retzius). A última frase da explicação, sobre a separação anterior de componentes e o oblíquo externo, não está no capítulo (o guia veda conteúdo de memória); troquei por afirmação sustentada pelo texto.",
+      "patch": {
+        "explanation": "A liberação do transverso do abdome (TAR) secciona esse músculo no limite lateral da dissecção retrorretal, medialmente aos feixes neurovasculares, que assim são preservados. O plano pré-peritoneal aberto pode ser levado até os músculos psoas, o centro tendíneo do diafragma e o espaço de Retzius, criando um bolso retromuscular amplo para a tela. O reto do abdome não é seccionado: na etapa retrorretal ele é apenas descolado da bainha posterior."
+      }
+    },
+    {
+      "key": "tela_campo_contaminado",
+      "verdict": "fix",
+      "note": "Resposta confere com a p. 955 (polipropileno macroporoso, monofilamentar e sem revestimento é o mais resistente à carga bacteriana em estudos animais e foi a tela dos estudos de reforço profilático). Dois ajustes: retirei o sinônimo 'polipropileno de baixa gramatura', porque o livro fala em poro e revestimento, não em gramatura; e tirei da explicação a menção ao ePTFE, pois o livro só recomenda minimizar a contaminação com tela de barreira intraperitoneal.",
+      "patch": {
+        "aliases": [
+          "polipropileno monofilamentar macroporoso",
+          "polipropileno macroporoso monofilamentar não revestido",
+          "polipropileno não revestido",
+          "polipropileno sem revestimento",
+          "tela de polipropileno",
+          "polipropileno",
+          "polipropileno macroporoso",
+          "uncoated polypropylene"
+        ],
+        "explanation": "Estudos em animais mostram que o polipropileno macroporoso, monofilamentar e sem revestimento é o que melhor tolera contaminação bacteriana; telas multifilamentares ou com barreira antiaderente devem ser evitadas nesse cenário. Por isso, quem usa tela com barreira em posição intraperitoneal precisa minimizar a contaminação, e o plano retromuscular, bem vascularizado e isolado das vísceras, é o que acomoda o polipropileno simples."
+      }
+    },
+    {
+      "key": "incisao_onlay_distancia_estoma",
+      "verdict": "approve",
+      "note": "Confere com a p. 950, seção Onlay Mesh Repair: incisão a pelo menos 10 cm do estoma para não interferir com o equipamento coletor; sobreposição de 5 a 10 cm e polipropileno sem revestimento também conferem."
+    }
+  ]
+}

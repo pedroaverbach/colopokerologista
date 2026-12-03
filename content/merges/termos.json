@@ -1,0 +1,51 @@
+[
+ {
+  "keep": "Estádio T clínico inicial",
+  "merge": [
+   "Estádio clínico T inicial"
+  ],
+  "why": "Mesma expressão com ordem das palavras trocada (cT na avaliação inicial)."
+ },
+ {
+  "keep": "Reflexo anocutâneo",
+  "merge": [
+   "Reflexo cutâneo-anal"
+  ],
+  "why": "Mesmo reflexo (contração anal ao estímulo da pele perianal); só muda a ordem dos termos."
+ },
+ {
+  "keep": "Reflexo da tosse",
+  "merge": [
+   "Reflexo anal da tosse"
+  ],
+  "why": "Mesmo reflexo (contração do esfíncter externo à tosse); 'reflexo anal da tosse' já era alias do primeiro."
+ },
+ {
+  "keep": "Posição de litotomia",
+  "merge": [
+   "Litotomia"
+  ],
+  "why": "Forma abreviada do mesmo posicionamento do paciente."
+ },
+ {
+  "keep": "IIEF-5",
+  "merge": [
+   "SHIM (IIEF-5)"
+  ],
+  "why": "SHIM é o outro nome do IIEF-5; mesmo questionário."
+ },
+ {
+  "keep": "Decúbito ventral",
+  "merge": [
+   "Posição de canivete"
+  ],
+  "why": "O rótulo que fica já tem como aliases 'canivete', 'jackknife', 'Kraske' e 'decúbito ventral em canivete' e é resposta de questão cujo gabarito original era 'Decúbito ventral em canivete'."
+ },
+ {
+  "keep": "Recidiva local",
+  "merge": [
+   "Recidiva local pélvica"
+  ],
+  "why": "No câncer de reto, recidiva local e recidiva (local) pélvica designam o mesmo evento; 'recidiva pélvica' já é alias do primeiro."
+ }
+]

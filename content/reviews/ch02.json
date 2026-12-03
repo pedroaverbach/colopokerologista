@@ -1,0 +1,59 @@
+{
+  "chapter": 2,
+  "method": "Revisão independente: cada questão conferida contra as páginas citadas em .book/chapters/ch02.txt (pp. 29-37 lidas por inteiro, incluindo Key Concepts e a legenda da Fig. 2.1, que está íntegra no texto). O PDF do capítulo não pôde ser renderizado neste ambiente (pdftoppm ausente); nenhuma questão depende de tabela, e o único dado de figura usado (270 graus, Fig. 2.1) consta da legenda extraída e do texto corrido (90 + 180). Diretriz AGA/ACG 2023 aberta em texto integral pelo conector PubMed (PMC10542656, DOI 10.1053/j.gastro.2023.03.214) e conferidas as Recomendações 7 e 10 e as respectivas discussões.",
+  "items": [
+    {
+      "key": "rotacao_total_intestino_medio",
+      "verdict": "approve",
+      "note": "Confere com p. 29 (90 graus anti-horários até a sexta semana, mais 180 graus no retorno, na décima) e com a legenda da Fig. 2.1, p. 30 (270 graus no total). Valor exato, tolerância 0 adequada; os distratores 90 e 180 são as etapas isoladas e o enunciado pede explicitamente a soma. Resposta única."
+    },
+    {
+      "key": "celula_origem_gist",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 32 (célula mesenquimal c-kit positiva, marca-passo, origem dos GIST) e nos Key Concepts da p. 29; enunciado com resposta única e distratores (os três tipos epiteliais da p. 32) indefensáveis. Correção pequena na explicação: o livro diz que as células ligam a submucosa ao plexo mioentérico 'eletroquimicamente', não 'eletricamente'.",
+      "patch": {
+        "explanation": "As células intersticiais de Cajal são mesenquimais, expressam c-kit e funcionam como marca-passo, ligando eletroquimicamente a submucosa ao plexo mioentérico. Delas nascem os GIST, que por isso surgem da parede e não da mucosa. Enterócitos, células caliciformes e neuroendócrinas são os três tipos de célula do epitélio, sem papel de marca-passo."
+      }
+    },
+    {
+      "key": "substrato_energetico_colonocito",
+      "verdict": "approve",
+      "note": "Confere com p. 34 (acetato, propionato e butirato; butirato como principal substrato energético do epitélio e o mais eficaz em estimular absorção de sódio e água) e com os Key Concepts da p. 29. Resposta única. Ressalva menor, que não impede a aprovação: o distrator 'Glutamina' não é ácido graxo de cadeia curta, então o próprio enunciado o elimina para quem compra as alternativas; é fraco, mas não defensável."
+    },
+    {
+      "key": "hormonio_absorcao_sodio",
+      "verdict": "approve",
+      "note": "Confere com p. 34, seção Aldosterone (sódio fecal de 30 para 2 mEq/L, potássio de 75 para 150 mEq/L; Na-K-ATPase no cólon distal, troca Na-H no proximal, novos canais de sódio na borda em escova) e com os Key Concepts da p. 29. O livro atribui os números a 'mineralocorticoides', mas o enunciado pede 'o hormônio', o que leva só à aldosterona. Nenhum distrator defensável."
+    },
+    {
+      "key": "disturbio_diarreia_prolongada",
+      "verdict": "approve",
+      "note": "Confere literalmente com p. 34, seção Potassium (secreção de potássio e troca de cloreto por bicarbonato levam a acidose metabólica hipocalêmica na diarreia prolongada; contribui para o pH alcalino da água fecal). O enunciado pede o distúrbio combinado ácido-base e de potássio e amarra o mecanismo, o que afasta respostas como 'acidose hiperclorêmica' e as diarreias com alcalose. Ressalvas menores: o enunciado conduz bastante ao raciocínio (dificuldade mais para easy que medium) e o distrator 'Alcalose metabólica hipoclorêmica' não informa o potássio, destoando dos outros; nenhum é defensável."
+    },
+    {
+      "key": "parassimpatico_colon_direito",
+      "verdict": "approve",
+      "note": "Confere com p. 35 (vago inerva ceco, ascendente e transverso; nervos pélvicos sacrais inervam descendente, sigmoide e reto, entrando perto da junção retossigmoide; pudendo somático para o esfíncter externo; fibras hipogástricas simpáticas). Resposta única. O distrator 'Nervos esplâncnicos pélvicos' é a outra via parassimpática, mas é claramente errado para ceco e ascendente."
+    },
+    {
+      "key": "tonus_anal_repouso",
+      "verdict": "approve",
+      "note": "Confere com p. 37 (esfíncter interno: continuação do músculo liso do reto, controle simpático, cerca de 80% do tônus de repouso; esfíncter externo e assoalho pélvico estriados, inervados por raízes sacrais e pudendo). Resposta única, rótulo igual ao do catálogo base. Distratores indefensáveis."
+    },
+    {
+      "key": "reflexo_enchimento_retal",
+      "verdict": "approve",
+      "note": "Confere com pp. 36-37 (o enchimento retal induz o reflexo inibitório retoanal ou retoesfincteriano, com relaxamento do esfíncter interno e contração do externo; a pessoa decide adiar ou prosseguir). Resposta única; os dois nomes do livro estão cobertos pela resposta e pelos aliases. Ressalva menor: a frase da explicação sobre os reflexos anocutâneo e bulbocavernoso não vem do capítulo (é conhecimento geral, correto e de baixo risco)."
+    },
+    {
+      "key": "agonista_5ht4_constipacao",
+      "verdict": "approve",
+      "note": "Confere com p. 37 (prucaloprida: agonista 5-HT4 de alta seletividade e afinidade, avaliação cardiovascular sem efeito sobre o QT, acelera trânsito intestinal e colônico na constipação crônica; alosetrona antagonista 5-HT3 com colite isquêmica; clonidina reduz motilidade; lubiprostona sem efeito motor em sadios). Diretriz aberta e conferida: Recomendação 10 (recomendação forte, certeza moderada) e descrição 'selective, high-affinity 5-HT4 agonist'. A diretriz não trata do intervalo QT; esse dado se apoia só no livro, o que basta. Resposta única (tegaserode e cisaprida não são de alta seletividade nem neutros para o QT)."
+    },
+    {
+      "key": "ativador_clc2",
+      "verdict": "approve",
+      "note": "Confere com p. 37 (lubiprostona: ácido graxo bicíclico derivado da prostaglandina E1, ativa canais de cloreto ClC-2 apicais, secreção de fluido; aprovada para constipação crônica; bisacodil e picossulfato estimulam HAPC). O livro grafa 'CIC-2', erro tipográfico de ClC-2, sem efeito na questão. Diretriz aberta e conferida: Recomendação 7 (condicional, certeza baixa) e Discussion, que repete a derivação da prostaglandina E1 e a ativação dos canais de cloreto tipo 2. Ressalva menor: o livro diz que o efeito secretor 'provavelmente' explica a aceleração do trânsito; a explicação afirma sem a ressalva."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "chapter": 16,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch16.txt (capítulo lido por inteiro, p. 293-306, exceto referências). As Figs. 16.4, 16.5 e 16.6 foram conferidas apenas pelas legendas transcritas no arquivo de texto: o PDF do capítulo não pôde ser renderizado nesta sessão (pdftoppm ausente); as respostas dessas questões se apoiam no texto corrido, não no desenho. A diretriz citada pelo lote (Australasian hidradenitis suppurativa management guidelines, 2025, DOI 10.1111/ajd.14388, https://pmc.ncbi.nlm.nih.gov/articles/PMC11898165/) foi aberta em texto integral pelo conector PubMed (PMC11898165) e lida por inteiro, incluindo as Tabelas 1 e 3.",
+  "items": [
+    {
+      "key": "abscesso_pilonidal_drenagem",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 295 (Antibiotics: abscesso agudo pede incisão e drenagem, antibiótico não é tratamento isolado) e 296 (Incision and Drainage: incisão fora da linha média, destelhamento, bordas afastadas). Resposta única e distratores indefensáveis. Porém a explicação afirma que 'o fenol não se usa na vigência de infecção aguda': o capítulo não diz isso (a ressalva de ausência de infecção aparece só para a cola de fibrina, p. 296, e para cremes depilatórios e laser, p. 295). Retirei a afirmação não sustentada.",
+      "patch": {
+        "explanation": "Abscesso pilonidal agudo se trata com incisão e drenagem, com a incisão fora da linha média, sobre o ponto de maior flutuação, e destelhamento suficiente para que as bordas não se fechem cedo demais. Antibiótico sozinho não resolve abscesso e fica como adjuvante em celulite extensa, sinais sistêmicos ou pacientes de risco. Retalhos são eletivos, para doença crônica ou após várias drenagens, e o fenol é uma opção ambulatorial de ablação do trajeto, não de drenagem de abscesso."
+      }
+    },
+    {
+      "key": "pilonidal_fenol_ablacao",
+      "verdict": "fix",
+      "note": "Confere com p. 295, seção Phenol: anestesia local, 1-3 mL de solução de fenol cristalizado, proteção da pele com pomada, uma a quatro sessões, efeito anestésico/analgésico e desnaturação dos pelos. Os detalhes do enunciado tornam a resposta única (nitrato de prata, p. 301, e iodo, p. 300, têm outros papéis). O enunciado, porém, traz 'sem infecção aguda', condição que o capítulo não associa ao fenol (só à cola de fibrina, p. 296); retirei para não atribuir ao livro o que ele não diz.",
+      "patch": {
+        "stem": "Na doença pilonidal crônica, qual substância cáustica é instilada na cavidade (1 a 3 mL, em uma a quatro sessões, sob anestesia local e com proteção da pele vizinha) para ablação do trajeto, com a vantagem de ter efeito anestésico próprio e desnaturar os pelos?"
+      }
+    },
+    {
+      "key": "pilonidal_fechamento_fora_linha_media",
+      "verdict": "approve",
+      "note": "Confere com p. 297: na revisão Cochrane, fechamento fora da linha média teve menos infecção de sítio cirúrgico e cicatrização mais rápida, e o texto conclui que, se a opção for fechar, a sutura deve ficar fora da linha média. O enunciado restringe à posição da linha de sutura, o que afasta respostas como nomes de retalhos. A explicação sobre aberto versus fechado também confere (p. 297)."
+    },
+    {
+      "key": "pilonidal_retalho_limberg",
+      "verdict": "approve",
+      "note": "Confere com p. 298-299: losango com vértices superior e inferior fora da linha média, ressecção até a fáscia sacral, retalho lipocutâneo marcado a partir do vértice lateral, classificado pelo livro como retalho de rotação; cicatriz menos estética (p. 299). Fig. 16.5 conferida só pela legenda. 'Losango' aproxima do alias 'romboide', mas a questão é easy e a resposta pedida é o epônimo. Distratores indefensáveis."
+    },
+    {
+      "key": "pilonidal_retalho_karydakis",
+      "verdict": "approve",
+      "note": "Confere com p. 297-298 e legenda da Fig. 16.4: excisão elíptica com as extremidades a cerca de 2 cm da linha média, até a fáscia sacral, retalho de pele e subcutâneo levantado do lado oposto e avançado, camada profunda incluindo a fáscia sacral. O adjetivo 'assimétrica' não está no livro, que diz apenas elipse fora da linha média; é descrição compatível e não muda a resposta. O cleft lift não é defensável porque o enunciado exige ressecção até a fáscia sacral."
+    },
+    {
+      "key": "pilonidal_cleft_lift_bascom",
+      "verdict": "approve",
+      "note": "Confere com p. 299 e legenda da Fig. 16.6: zona de segurança marcada com o sulco aproximado, limite lateral da dissecção, incisão em cimitarra na porção inferior, retalho confeccionado antes da excisão, espessura de mastectomia, excisão da pele com a maior parte do subcutâneo preservada. Resposta única; Karydakis e Limberg ressecam até a fáscia sacral."
+    },
+    {
+      "key": "pilonidal_ablacao_endoscopica",
+      "verdict": "approve",
+      "note": "Confere com p. 300: histeroscópio de 4 mm, infusão contínua de soro, retirada de pelos com pinça, ablação com eletrodo bipolar 5F, identificação do trajeto principal e dos acessórios. Laser, trepanação e cola de fibrina estão descritos no capítulo como técnicas distintas. O alias EPSiT não aparece no livro, mas é sinônimo corrente e não interfere."
+    },
+    {
+      "key": "hs_local_mais_acometido",
+      "verdict": "approve",
+      "note": "Confere com p. 302: a axila é a região mais acometida (70%), seguida de períneo e virilha. O enunciado pede 'a mais frequentemente acometida', resposta única; os distratores são as demais regiões listadas no mesmo parágrafo."
+    },
+    {
+      "key": "hs_defeito_primario_foliculo",
+      "verdict": "approve",
+      "note": "Confere com p. 302: doença de oclusão folicular; 'the primary defect ... rests with the hair follicle'; oclusão, ruptura, queratina e bactérias na derme, resposta tipo corpo estranho; bactérias e biofilme como fatores secundários. Resposta única e distratores indefensáveis."
+    },
+    {
+      "key": "hs_hurley_estagio_ii",
+      "verdict": "fix",
+      "note": "A definição confere com a p. 303 e com a Tabela 1 da diretriz australasiana aberta (estágio II: abscessos recorrentes com túneis e cicatrizes, lesões únicas ou múltiplas separadas). Resposta única; 'Hurley estágio IV' não existe e os demais não se aplicam. Mas a mesma Tabela 1 classifica o Hurley original como 'No Longer Recommended' e recomenda o Hurley refinado e o IHS4; citar a diretriz como simples reforço, com divergence nulo, omite isso. Acrescentei a ressalva na explicação e em divergence; a questão segue válida porque pergunta expressamente pelo estágio de Hurley, que o livro descreve e que continua em uso.",
+      "patch": {
+        "explanation": "Hurley II corresponde a abscessos recorrentes com túneis e cicatrizes em lesões únicas ou múltiplas, separadas por pele normal. No estágio I as lesões inflamatórias são transitórias e não deixam cicatriz; no III as lesões coalescem, com túneis, cicatriz e inflamação em toda a área. A classificação tem só três estágios. Diretriz mais recente mantém essas definições, mas prefere o Hurley refinado (subestágios A, B e C) e o IHS4 para graduar a gravidade.",
+        "divergence": "A definição dos estágios é a mesma no livro e na diretriz australasiana de 2025, mas a diretriz deixa de recomendar o Hurley original para uso rotineiro e passa a recomendar o Hurley refinado e o IHS4. O livro já menciona a crítica e a versão refinada."
+      }
+    },
+    {
+      "key": "hs_antibiotico_topico",
+      "verdict": "approve",
+      "note": "Confere com p. 303-304: clindamicina loção a 1% é o único antibiótico estudado por via tópica, ensaio randomizado contra placebo, uso no Hurley I ou II leve, duas vezes ao dia por 3 meses; tetraciclina oral quando a via tópica não é prática. Diretriz aberta: a Tabela 3 traz 'Topical Antibiotics' para doença leve (força C, nível I) e o texto cita equivalência entre antibacteriano tópico e tetraciclina oral, mas não nomeia a clindamicina nem a posologia; a diretriz reforça a classe, e o agente e o esquema vêm só do livro."
+    },
+    {
+      "key": "hs_clindamicina_rifampicina",
+      "verdict": "owner_review",
+      "note": "O par clindamicina + rifampicina confere com a p. 304 (clindamicina 300 mg 2x/dia com rifampicina 600 mg/dia ou 300 mg 2x/dia; primeira linha na doença moderada e grave, por até 10 semanas). Porém a diretriz citada pelo lote NÃO confirma o enquadramento do enunciado: na Tabela 3, 'Rifampicin + Clindamycin' aparece para 'Mild Disease/Short Term Flare Management' (força C), o texto diz que a combinação (ou clindamicina em monoterapia) 'can be successful in selected cases' na doença leve a moderada, e para doença moderada a grave a primeira linha são biológicos (adalimumabe, secuquinumabe, bimequizumabe), com desestímulo à sequência de antibióticos. O lote traz divergence nulo e usa a diretriz como reforço, o que é incorreto. O fármaco parceiro continua sendo a rifampicina, então a questão é recuperável: proponho enunciado sem a afirmação de primeira linha na doença moderada a grave e divergence preenchido. Como o papel do esquema mudou e há dado novo sobre clindamicina isolada, cabe ao dono decidir se a questão fica.",
+      "patch": {
+        "stem": "Na hidradenite supurativa, o esquema antibiótico oral combinado clássico, usado por até 10 semanas, associa clindamicina 300 mg duas vezes ao dia a qual fármaco?",
+        "explanation": "A associação estudada é clindamicina com rifampicina (600 mg ao dia, em dose única ou dividida), que além do efeito antibacteriano parece ter ação imunomoduladora; a resposta inicial é boa, mas boa parte dos pacientes recai meses após a suspensão. O livro-texto da ASCRS a coloca como primeira linha na doença moderada a grave; diretriz mais recente a reserva para doença leve e controle de crises e põe os biológicos como primeira linha na doença moderada a grave. A tetraciclina é usada sozinha na doença leve mais disseminada.",
+        "divergence": "O livro (2022) indica clindamicina + rifampicina como opção de primeira linha na hidradenite moderada a grave, por até 10 semanas. A diretriz australasiana de 2025 lista a combinação para doença leve e manejo de crises de curto prazo (recomendação C), admite clindamicina em monoterapia como alternativa e define biológicos (adalimumabe, secuquinumabe, bimequizumabe) como primeira linha na doença moderada a grave."
+      }
+    },
+    {
+      "key": "hs_anti_tnf_primeira_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 304: adalimumabe 40 mg subcutâneo semanal, ensaios randomizados contra placebo, primeira linha na doença moderada a grave sem resposta ou com intolerância a antibióticos orais; infliximabe como segunda linha após falha do adalimumabe. Diretriz aberta confirma: Tabela 3, 'Adalimumab: First Line Agent (40 mg/80 mg weekly)', força A; infliximabe entre as terapias de segunda linha; etanercepte não recomendado; secuquinumabe e bimequizumabe também de primeira linha, como a explicação diz. A restrição 'entre os inibidores do TNF' mantém a resposta única."
+    },
+    {
+      "key": "hs_destelhamento",
+      "verdict": "fix",
+      "note": "A técnica confere com a p. 305 (remoção do teto da lesão com assoalho exposto; 73 destelhamentos em 44 pacientes Hurley I ou II, 83% sem recidiva) e a cicatrização por segunda intenção com a p. 306. A variante STEEP usa alça eletrocirúrgica e excisões tangenciais, não descritas no enunciado, então a resposta é única. Mas a explicação apresenta como fato dois pontos em que o capítulo traz dados conflitantes: na série de 590 pacientes (p. 306) a drenagem recidivou mais e destelhamento e excisão ampla foram equivalentes; já na metanálise citada na mesma página a recidiva foi de 13% na excisão ampla, 22% na incisão local e 27% no destelhamento. Reescrevi a explicação sem a afirmação de equivalência nem a de que a drenagem é 'o procedimento que mais recidiva'.",
+      "patch": {
+        "explanation": "No destelhamento (deroofing) retira-se o teto da lesão e preserva-se o assoalho, com pouca perda de tecido sadio e cicatrização por segunda intenção; na série descrita, 83% das lesões não recidivaram. A incisão e drenagem é só medida temporária para o abscesso tenso e doloroso, com recidiva esperada. A excisão ampla retira toda a pele com pelos até a gordura ou a fáscia e deixa ferida bem maior; as comparações de recidiva entre ela e o destelhamento são discordantes."
+      }
+    }
+  ]
+}

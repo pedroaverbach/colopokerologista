@@ -1,0 +1,114 @@
+{
+  "chapter": 20,
+  "method": "Capítulo lido por inteiro (p. 357-369, sem as referências) em .book/chapters/ch20.txt e cada questão conferida contra as páginas citadas. A Tabela 20.4 (p. 359, página 3 de .book/pdf/ch20.pdf) foi renderizada em imagem e conferida linha a linha. As demais respostas estão em texto corrido; a Fig. 20.4 não foi aberta porque a questão depende só do texto e da legenda. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão.",
+  "items": [
+    {
+      "key": "n1b_iliaco_externo_isolado",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 20.4 (p. 359, conferida na imagem do PDF): N1a = inguinais, mesorretais ou ilíacos internos; N1b = ilíacos externos; N1c = ilíacos externos com qualquer N1a. O enunciado exclui explicitamente as cadeias de N1a e fixa a 8ª edição; rótulos do domínio fechado tnm_n corretos."
+    },
+    {
+      "key": "drenagem_distal_linha_pectinea",
+      "verdict": "fix",
+      "note": "P. 360 sustenta a drenagem distal à linha pectínea pelos linfáticos 'inguinais e femorais', mas o livro não usa o qualificativo 'superficiais' nesse trecho. Troquei a forma canônica para o termo do livro e mantive 'superficiais' como sinônimo aceito. Distratores (mesentéricos inferiores, ilíacos internos, para-aórticos) não são defensáveis para lesão distal.",
+      "patch": {
+        "answer": "Linfonodos inguinais",
+        "aliases": ["linfonodos inguinais superficiais", "cadeia inguinal", "linfonodos inguinais e femorais", "linfonodos inguinofemorais", "linfonodos inguinocrurais", "inguinal lymph nodes"]
+      }
+    },
+    {
+      "key": "limite_proximal_canal_anal",
+      "verdict": "approve",
+      "note": "Confere com p. 360: o limite proximal clínico é o ápice da alça do puborretal, palpável como anel anorretal. Como o enunciado já cita o puborretal e pede a estrutura palpável, a resposta é única. Distratores claramente errados."
+    },
+    {
+      "key": "extensao_radial_regiao_perianal",
+      "verdict": "fix",
+      "note": "Os 5 cm conferem com p. 360 (duas vezes: seções Anal Anatomy e Perianal Squamous Cell Carcinoma). Porém a última frase da explicação ('além desse raio, a lesão é tratada como tumor de pele') não está no capítulo; retirei-a. O restante fica como está.",
+      "patch": {
+        "explanation": "A região perianal é a pele queratinizada e pilosa que vai da borda anal até 5 cm em sentido radial. Tumores dessa área, visíveis por inteiro com tração suave das nádegas, são perianais; os que não podem ser vistos por completo assim são do canal anal."
+      }
+    },
+    {
+      "key": "margem_excisao_cec_perianal",
+      "verdict": "approve",
+      "note": "Confere com p. 361: estádio I perianal, excisão local ampla com margem de 1 cm quando tecnicamente factível; reexcisão se margem positiva. Valor exato; distratores fora."
+    },
+    {
+      "key": "tratamento_inicial_cec_canal_anal",
+      "verdict": "approve",
+      "note": "Confere com p. 361 (quimiorradioterapia como tratamento inicial em quase todos os casos) e p. 362 (radioterapia isolada inferior em controle locorregional e sobrevida). Tumor de 3,5 cm afasta a exceção das lesões superficialmente invasivas; nenhum distrator é defensável."
+    },
+    {
+      "key": "parceiro_do_5fu_qrt_anal",
+      "verdict": "approve",
+      "note": "Confere com p. 362 (5-FU ou capecitabina com mitomicina C; omissão da mitomicina: SLD em 4 anos 51% vs 73% e resgate 9% vs 22%) e com os Key Concepts da p. 357. A cisplatina é o distrator mais próximo, mas a palavra 'padrão' no enunciado a exclui. Observação: o livro chama de 'ACT I' o ensaio que comparou cisplatina e mitomicina (é o ACT II); a explicação não nomeia o ensaio, então o erro não foi propagado."
+    },
+    {
+      "key": "dose_minima_rt_tumor_primario",
+      "verdict": "approve",
+      "note": "Confere com p. 362 ('minimum radiation dose of 45 Gy to the primary tumor') e com os Key Concepts da p. 357; reforço de 9-14 Gy para N+ ou T2-T4 na p. 363. Valor exato. A dose vem do protocolo RTOG 98-11 citado pelo livro; não conferi diretriz atual."
+    },
+    {
+      "key": "tecnica_rt_preferida_imrt",
+      "verdict": "approve",
+      "note": "Confere com p. 363: IMRT preferida à conformacional 3D. O complemento 'por poupar tecidos normais' apoia-se na p. 365 (técnicas poupadoras de tecido normal, IMRT). Resposta única; distratores não defensáveis."
+    },
+    {
+      "key": "cec_superficialmente_invasivo_extensao",
+      "verdict": "approve",
+      "note": "Confere com p. 363: excisado com margens negativas, menos de 3 mm de invasão da membrana basal e extensão máxima menor que 7 mm. O enunciado reproduz o 'menor que' do livro. Valor exato; distratores fora."
+    },
+    {
+      "key": "primeira_avaliacao_pos_qrt",
+      "verdict": "approve",
+      "note": "Confere com p. 364 e p. 365: primeiro exame 8 a 12 semanas após a última dose de radiação. O valor 10 com tolerância 2 cobre exatamente a faixa do livro; distratores (2, 4, 26) ficam fora."
+    },
+    {
+      "key": "prazo_biopsia_lesao_residual",
+      "verdict": "approve",
+      "note": "Confere com p. 364 (biópsia de lesão residual em regressão só após o 6º mês; recrescimento biopsia-se de imediato) e p. 365 (ACT II: até 72% dos sem resposta completa em 11 semanas a atingem em 26). O enunciado especifica lesão que vem diminuindo, o que garante resposta única."
+    },
+    {
+      "key": "resgate_persistencia_local",
+      "verdict": "approve",
+      "note": "Confere com p. 364: persistência confirmada por biópsia, sem metástase incurável nem invasão de parede pélvica/raízes nervosas, indica amputação abdominoperineal; sobrevida em 5 anos de 50-60% contra cerca de 30% com quimio ou quimiorradioterapia de resgate. A frase da explicação sobre a excisão local em tecido irradiado é raciocínio do autor, não do livro, mas não contradiz o texto."
+    },
+    {
+      "key": "retalho_perineal_apos_resgate",
+      "verdict": "approve",
+      "note": "Confere com p. 364: retalhos VRAM são os mais eficazes para fechar grandes feridas perineais; o retalho não evita infecção, mas reduz a ferida e acelera a cicatrização. O enunciado pede 'o mais eficaz', o que afasta o grácil. Ressalva menor: omento e Limberg não são retalhos miocutâneos, de modo que quem compra alternativas elimina dois distratores pelo próprio enunciado."
+    },
+    {
+      "key": "recidiva_inguinal_isolada",
+      "verdict": "approve",
+      "note": "Confere com p. 365: recidiva inguinal isolada, com resposta completa no primário e sem outra doença no reestadiamento, pode ser tratada com linfadenectomia inguinal superficial com intenção curativa, em geral seguida de terapia sistêmica; punção confirmatória antes. Distratores não defensáveis."
+    },
+    {
+      "key": "paget_perianal_colonoscopia",
+      "verdict": "fix",
+      "note": "Confere com p. 358 (Paget do ânus: colonoscopia para afastar adenocarcinoma associado) e p. 367 (18,5% de adenocarcinoma colorretal). Porém a p. 367 também descreve associação com neoplasia geniturinária e pede busca ampla de neoplasias associadas, o que torna 'Cistoscopia' um distrator parcialmente defensável. Troquei-o por outro exame endoscópico sem relação com o quadro.",
+      "patch": {
+        "distractors": ["Anuscopia de alta resolução", "Endoscopia digestiva alta", "Broncoscopia"]
+      }
+    },
+    {
+      "key": "lesao_vegetante_gigante_perianal",
+      "verdict": "approve",
+      "note": "Confere com p. 366: lesão exofítica em couve-flor da pele perianal, grande, infiltrativa, associada a HPV 6 e 11; sinônimos Buschke-Löwenstein e condiloma gigante estão nos aliases, o que cobre as respostas alternativas legítimas. Excisão ampla como tratamento também confere."
+    },
+    {
+      "key": "melanoma_anal_cirurgia_inicial",
+      "verdict": "fix",
+      "note": "Confere com p. 367 e com os Key Concepts da p. 357: sem ganho de sobrevida com a amputação abdominoperineal, a excisão local é muitas vezes a primeira escolha quando possível. Resposta única e distratores não defensáveis. O enunciado, porém, já informa que a cirurgia radical não prolonga a sobrevida e que a lesão é ressecável sem sacrificar o esfíncter, o que deixa a questão bem mais fácil do que 'hard'; rebaixei a dificuldade.",
+      "patch": {
+        "difficulty": "medium"
+      }
+    },
+    {
+      "key": "gist_anorretal_neoadjuvancia",
+      "verdict": "approve",
+      "note": "Confere com p. 369: inibidores de tirosina-quinase como o imatinibe para reduzir GISTs maiores, ulcerados ou de alto índice mitótico, c-KIT (CD117) positivos, e facilitar a ressecção local; origem nas células de Cajal. A menção ao vemurafenibe como inibidor de BRAF na explicação não vem do capítulo, mas serve só para descartar o distrator."
+    }
+  ]
+}

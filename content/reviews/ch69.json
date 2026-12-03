@@ -1,0 +1,50 @@
+{
+  "chapter": 69,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch69.txt (p. 1129-1136 relidas por inteiro, incluindo as seções vizinhas para testar distratores e explicações). Nenhuma resposta depende de tabela ou figura, por isso o PDF não foi necessário. O lote não cita diretriz; nenhuma foi aberta.",
+  "items": [
+    {
+      "key": "coi_estrategia_mais_usada",
+      "verdict": "approve",
+      "note": "Confere com p. 1129, subseção Disclosure: é a estratégia mais usada para o conflito financeiro, não reduz nem elimina o viés e só permite que a comunidade o avalie; costuma ser post hoc e sujeita a viés de seleção. As outras três estratégias (eliminação, equilíbrio, exclusão) são os distratores e nenhuma cabe na descrição do enunciado. Ressalvas menores: o livro não diz que eliminação e exclusão são 'menos usadas' (é inferência de 'a mais usada'); o alias 'transparência' é mais amplo que a resposta, mas aceitável."
+    },
+    {
+      "key": "coi_licenciamento_moral",
+      "verdict": "approve",
+      "note": "Confere com p. 1129: 'moral licensing', em que o indivíduo, tendo declarado os conflitos, sente-se autorizado a dizer e fazer o que quiser. Resposta única; o outro efeito indesejado citado (a declaração ser lida como sinal de expertise) não cabe na descrição. Distratores conferidos: viés de seleção (p. 1129), viés de otimismo (p. 1132) e sofrimento moral (p. 1135) estão descritos corretamente na explicação. Ressalva de forma: a lista de aliases repete a própria resposta ('licenciamento moral')."
+    },
+    {
+      "key": "tatme_lesao_uretra",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 1130-1131 (número elevado de lesões de uretra na adoção inicial da TaTME, complicação praticamente desconhecida nas vias aberta e laparoscópica); enunciado com resposta única e distratores indefensáveis. Porém a explicação traz duas afirmações que não estão no capítulo e vieram de memória: o mecanismo ('dissecção de baixo para cima, em plano anterior pouco familiar') e a frase de que lesões de ureter, bexiga e nervos autonômicos já eram conhecidas na cirurgia convencional. Reescrevi a explicação só com o que o livro sustenta.",
+      "patch": {
+        "explanation": "Na fase de adoção da TaTME houve número elevado de lesões de uretra, complicação praticamente desconhecida na excisão do mesorreto por via aberta ou laparoscópica. O livro usa o exemplo, ao lado da epidemia de lesões de via biliar que se seguiu à colecistectomia laparoscópica, para mostrar o risco de incorporar técnicas após treinamento mínimo (muitas vezes um curso de fim de semana), sem preceptoria nem supervisão institucional. Lesões de ureter, de bexiga e de nervos autonômicos não são a complicação que o livro associa a essa via."
+      }
+    },
+    {
+      "key": "ideal_estagio_ensaio_randomizado",
+      "verdict": "approve",
+      "note": "Confere com p. 1131-1132: estágio 3 é o de avaliação (assessment), com muitos cirurgiões ('early majority'), indicações em expansão e ensaio comparativo ou randomizado como desenho ideal. A ampliação de indicações também aparece no 2b, mas 'maioria inicial' e ensaio randomizado tornam a resposta única. A descrição dos estágios 2a, 2b e 4 e a exigência de aprovação ética em 2a, 2b e 3 na explicação conferem com o texto."
+    },
+    {
+      "key": "momentum_clinico",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 1133-1134 ('clinical momentum': múltiplas intervenções que isoladamente são padrão de cuidado, sem considerar o efeito cumulativo sobre o desfecho ou as preferências). Enunciado amarrado ao livro-texto, resposta única, distratores indefensáveis; explicação confere (p. 1134, 1135 e, para equipoise, p. 1132). Problema: o alias 'inércia clínica' designa outro conceito consagrado (não iniciar ou não intensificar tratamento quando indicado), quase oposto ao de momentum clínico; aceitá-lo daria acerto a uma resposta errada. Retirei esse alias.",
+      "patch": {
+        "aliases": ["clinical momentum", "momento clínico", "impulso clínico"]
+      }
+    },
+    {
+      "key": "teste_terapeutico_tempo_limitado",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 1134: o 'time-limited trial' é apropriado e ético quando há incerteza prognóstica ou dificuldade em aceitar desfechos, podendo incluir operação com suporte intensivo por tempo limitado e parâmetros funcionais e fisiológicos a atingir em prazo definido. O enunciado descreve a estratégia sem nomeá-la e tem resposta única; os distratores definem limites ou paliação, não uma tentativa de tratamento. A vinheta (idosa com demência em urgência) junta dois parágrafos vizinhos da mesma página, sem distorção. Único reparo: a definição de sedação paliativa como 'controle de sintoma refratário' não está no capítulo (o livro só cita sedação como efeito da analgesia agressiva, p. 1135); retirei-a da explicação.",
+      "patch": {
+        "explanation": "O teste por tempo limitado cabe quando há incerteza prognóstica ou dificuldade de aceitar os desfechos: fixam-se parâmetros funcionais e fisiológicos e um prazo. Não atingi-los indica que o tratamento dificilmente trará benefício e que o plano deve ser reavaliado. Cuidados paliativos exclusivos, sedação paliativa e ordem de não reanimar não descrevem uma tentativa de tratamento com metas e prazo, que é o que o enunciado pede."
+      }
+    },
+    {
+      "key": "duplo_efeito_analgesia",
+      "verdict": "approve",
+      "note": "Confere com p. 1135, subseção Beneficence: intervenções agressivas para controle de sintomas podem piorar o estado geral ('double effect'); a analgesia agressiva pode sedar e apressar a morte e é justificável e ética se a intenção primária for beneficiar o paciente. Resposta única e clássica; distratores indefensáveis. A menção a futilidade na explicação confere com p. 1136 (termo de definição difícil, substituído por 'no longer medically indicated', no contexto de retirada de tratamento)."
+    }
+  ]
+}

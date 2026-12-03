@@ -1,0 +1,74 @@
+{
+  "chapter": 17,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch17.txt (capítulo lido por inteiro, p. 311-321). As p. 312 e 315 do PDF do capítulo (.book/pdf/ch17.pdf, páginas 2 e 5) foram renderizadas para conferir a Fig. 17.1, a Tabela 17.1 e a Fig. 17.3; nenhuma resposta depende de dado que esteja só em tabela ou figura. Diretriz do CDC aberta em https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm (página revisada em 21/09/2022): confirma ceftriaxona 500 mg IM em dose única para < 150 kg, 1 g para ≥ 150 kg, doxiciclina 100 mg 2x/dia por 7 dias se clamídia não excluída, e azitromicina fora do esquema recomendado. Busca na web em dez/2026 não mostrou mudança posterior desse esquema (confirmação indireta, por documentos de departamentos de saúde estaduais/municipais de 2026).",
+  "items": [
+    {
+      "key": "fibras_c_prurido",
+      "verdict": "approve",
+      "note": "Confere com p. 311 (seção Pathophysiology: fibras C amielínicas, polimodais, predominantes no anoderma e na pele perianal) e com a Fig. 17.1 (p. 312, conferida no PDF). A menção à capsaicina na explicação confere com p. 321. Resposta única; fibras A-delta, A-beta e B não são sustentadas pelo texto."
+    },
+    {
+      "key": "prurido_idiopatico_percentual",
+      "verdict": "approve",
+      "note": "Confere com p. 312 (seção Etiology: 'up to 25%' sem etiologia; cerca de 75% secundários), coerente com os Key Concepts da p. 311. O enunciado usa 'em até', compatível com valor exato e tolerância 0."
+    },
+    {
+      "key": "dermatose_perianal_mais_comum",
+      "verdict": "approve",
+      "note": "Confere com p. 313: dermatite de contato é a condição dermatológica perianal mais comum, com eritema macular, hiperqueratose ou fissuras radiais; irritantes de uso repetido. O qualificador 'mais comum' fecha a resposta; forma irritativa está nos aliases. Distratores claramente afastados pelo quadro."
+    },
+    {
+      "key": "psoriase_invertida_perianal",
+      "verdict": "approve",
+      "note": "Confere com p. 313-314: placa eritematosa de limites nítidos, sem escamas e mais pálida (psoríase invertida/intertriginosa), prurido cíclico noturno, lesões em virilha, sulco interglúteo, axila e umbigo; tratamento com corticoide de baixa a média potência. 'Psoríase' isolada está nos aliases. Eritrasma, o diferencial mais próximo de placa bem delimitada em dobras, é afastado pela cor pálida, pelo umbigo e pelo caráter cíclico, e não figura entre os distratores."
+    },
+    {
+      "key": "liquen_escleroso_tratamento",
+      "verdict": "approve",
+      "note": "Confere com p. 314: líquen escleroso com pele fina e enrugada em 'papel de cigarro', acometendo lábios e períneo; tratamento com propionato de clobetasol 0,05% por 6-8 semanas; tacrolimo 'também foi usado'; exame anual pelo risco de carcinoma espinocelular. O livro não usa a expressão 'primeira linha', mas apresenta o clobetasol como o tratamento e o tacrolimo como secundário; o enunciado amarra a duração e a fonte, o que fecha a resposta."
+    },
+    {
+      "key": "hidradenite_estagio_dois",
+      "verdict": "approve",
+      "note": "Confere com p. 314: estágio 2 = abscessos recorrentes com trajetos e cicatrizes, lesões únicas ou múltiplas amplamente separadas; estágio 3 = trajetos e abscessos interligados em toda a região; cirurgia como tratamento mais eficaz nos estágios 2-3. O livro não nomeia o sistema (Hurley), e o enunciado, corretamente, também não. Resposta numérica única."
+    },
+    {
+      "key": "paget_perianal_investigacao",
+      "verdict": "approve",
+      "note": "Confere com p. 314: Paget perianal (adenocarcinoma intraepitelial, sétima década, placa eritematosa bem delimitada de crescimento lento) exige avaliação endoscópica do cólon para excluir carcinoma subjacente; excisão local ampla com congelação na doença não invasiva. Fig. 17.3 conferida no PDF (p. 315), apenas ilustrativa. Nenhum distrator investiga carcinoma visceral associado."
+    },
+    {
+      "key": "eritrasma_agente",
+      "verdict": "approve",
+      "note": "Confere com p. 315: eritrasma por Corynebacterium minutissimum, mancha róseo-avermelhada que se torna acastanhada, em região perianal, axilas e espaços interdigitais dos pés; fluorescência vermelho-coral à lâmpada de Wood por porfirinas; eritromicina ou tetraciclina. Diabetes consta como fator de risco para infecção na mesma página. Distratores são fungos, incompatíveis com a fluorescência descrita."
+    },
+    {
+      "key": "oxiuriase_fita_adesiva",
+      "verdict": "approve",
+      "note": "Confere com p. 315: Enterobius vermicularis, prurido noturno, diagnóstico pelo teste da fita de celofane com identificação de vermes adultos e ovos; mebendazol como tratamento de escolha. O uso de KOH para fungos e escabiose (p. 315-316) e da lâmpada de Wood para eritrasma confere. Resposta única."
+    },
+    {
+      "key": "gonorreia_anal_ceftriaxona_dose",
+      "verdict": "fix",
+      "note": "Diretriz do CDC aberta e conferida: ceftriaxona 500 mg IM em dose única para < 150 kg (1 g se ≥ 150 kg), doxiciclina por 7 dias se clamídia não excluída, sem azitromicina. O livro (p. 316) traz de fato 250 mg IM + azitromicina 1 g VO, e a divergência está descrita corretamente. Único reparo: 'diretriz vigente' envelhece e não identifica a fonte citada; troquei por referência datada à diretriz de 2021, que é a que foi aberta. Por ser dose de medicamento em divergência com o livro, vale o dono conferir antes de publicar.",
+      "patch": {
+        "stem": "Homem de 30 anos, 75 kg, com prurido anal, tenesmo e secreção purulenta; a cultura do swab retal confirma gonorreia retal não complicada. Segundo a diretriz de tratamento de infecções sexualmente transmissíveis do CDC (2021), qual é a dose de ceftriaxona intramuscular, em aplicação única? Responda em mg."
+      }
+    },
+    {
+      "key": "corticoide_topico_prazo_maximo",
+      "verdict": "approve",
+      "note": "Confere com p. 320: hidrocortisona 1% duas vezes ao dia por 2 semanas, retirada com creme de barreira com óxido de zinco; 'Steroids can be used up to 8 weeks at most'; uso prolongado causa atrofia; papel de ponte; corticoide oral não indicado (p. 321). O enunciado pergunta o prazo máximo, o que afasta o distrator 2 (duração do curso inicial)."
+    },
+    {
+      "key": "capsaicina_prurido_refratario",
+      "verdict": "approve",
+      "note": "Confere com p. 321: capsaicina indicada nos casos refratários, ardor breve, supressão da liberação de histamina, depleção de substância P e lesão dos terminais das fibras C; creme a 0,006% três vezes ao dia superior ao placebo em estudo randomizado cruzado, 31 de 44 (70%) com resposta. O tacrolimo também tem ensaios contra placebo, mas o mecanismo e o ardor descritos no enunciado são exclusivos da capsaicina."
+    },
+    {
+      "key": "tatuagem_anal_corante",
+      "verdict": "approve",
+      "note": "Confere com p. 321: tatuagem anal com azul de metileno como último recurso, provável toxicidade direta sobre os nervos da pele perianal; solução com azul de metileno 1%, soro, bupivacaína com adrenalina e lidocaína; desaparece em 3-4 semanas; mais de 80% de resposta completa ou parcial; evidência fraca; complicações conferem. O livro admite sedação ou anestesia geral; o enunciado cita só sedação, sem prejuízo da resposta."
+    }
+  ]
+}

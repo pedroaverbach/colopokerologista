@@ -1,0 +1,110 @@
+{
+  "chapter": 6,
+  "method": "Revisão independente. Li o texto do capítulo em .book/chapters/ch06.txt da p. 95 à p. 115 (todo o conteúdo citado pelo lote) e conferi cada questão contra as páginas citadas. As páginas 100 (Tabela 6.4), 102 (Tabelas 6.5 a 6.7) e 105 (Tabela 6.8) foram renderizadas a partir de .book/pdf/ch06.pdf (páginas 6, 8 e 11, via Ghostscript) e lidas como imagem; as Tabelas 6.2, 6.9 e 6.12 foram conferidas apenas no texto extraído, que está íntegro nesses trechos. O lote não cita diretriz e nenhuma diretriz foi aberta nesta revisão; observações sobre possível desatualização do livro vêm marcadas como não conferidas em fonte primária.",
+  "items": [
+    {
+      "key": "mets_dispensa_avaliacao_cardiaca",
+      "verdict": "approve",
+      "note": "Confere com p. 98 (seção Initial Workup: acima de 4 METs não há necessidade de investigação cardíaca adicional, independentemente dos fatores de risco) e p. 95; limites de 4 e 7 METs conferem com a Tabela 6.2. Distratores 2, 7 e 10 não são defensáveis. Observação sem impacto na resposta: a Tabela 6.11 (p. 113, checklist geriátrico) fala em 'mais de 3 METs', e o livro equipara 4 METs ora a um lance de escadas (p. 95), ora a dois (p. 98); a explicação usa a versão da p. 95."
+    },
+    {
+      "key": "varfarina_dias_suspensao",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 6.4 (p. 100, conferida no PDF): 5 dias para INR 2,0-3,0; 3-4 dias para INR 1,5-1,9; pelo menos 5 dias para INR >3,0; INR repetido nas 24 h anteriores; meia-vida de 36-42 h. Coerente com a p. 103 (varfarina suspensa por 5 dias). O enunciado fixa a faixa de INR, o que torna a resposta única."
+    },
+    {
+      "key": "reversor_dabigatrana",
+      "verdict": "approve",
+      "note": "Confere com a Tabela 6.4 (p. 100, conferida no PDF: idarucizumabe, 2 doses de 2,5 g IV) e com a p. 101 (fragmento de anticorpo monoclonal aprovado para reverter a dabigatrana). Resposta única; distratores claramente errados. A tabela do livro rotula todos os DOAC como inibidores do fator Xa, o que é erro do livro, mas a questão não depende disso."
+    },
+    {
+      "key": "reversor_inibidores_xa",
+      "verdict": "owner_review",
+      "note": "A resposta confere com o livro (p. 101 e Tabela 6.4, conferida no PDF: andexanet alfa para apixabana, edoxabana e rivaroxabana) e é única. Porém o enunciado afirma que o fármaco é 'aprovado' para os três, e o livro pode estar impreciso ou desatualizado nesse ponto: até onde sei, sem ter aberto fonte primária nesta revisão, as bulas dos EUA e da Europa citam apenas apixabana e rivaroxabana (edoxabana fora da indicação) e a disponibilidade comercial do produto mudou depois de 2022. Sugiro que o dono confira a situação regulatória atual antes de aprovar; se quiser manter, uma saída é trocar 'aprovado para' por 'indicado, segundo o livro-texto da ASCRS, para' ou restringir o enunciado a apixabana e rivaroxabana."
+    },
+    {
+      "key": "classe_nao_iniciar_pre_operatorio",
+      "verdict": "approve",
+      "note": "Confere com a p. 99, seção Preoperative Optimization and Medical Therapy: manter betabloqueador de uso prolongado, não iniciar de novo; início nas 24 h antes da cirurgia aumenta AVC não fatal e eventos isquêmicos miocárdicos. Estatinas mantidas e IECA por pelo menos 1 semana na insuficiência cardíaca descompensada também conferem. O mecanismo descrito no enunciado (AVC não fatal) torna a resposta única e afasta os distratores."
+    },
+    {
+      "key": "chads_vasc_alto_risco_ponte",
+      "verdict": "fix",
+      "note": "A resposta 7 confere com a Tabela 6.5 (p. 102, conferida no PDF), que cita duas vezes 'CHA2DS2-VASc de 7-9' para risco alto (>10% ao ano). Corrigi a explicação por dois motivos: (1) ela repetia o corte 'abaixo de 4' para risco baixo, que na tabela do livro deixa a pontuação 4 sem classificação (baixo <4, moderado 5-6), provável erro de revisão; (2) a tabela diz que a ponte 'deve ser considerada' também no risco moderado, de modo que a explicação não deve sugerir que só o risco alto leva à ponte. Aviso ao dono: a Tabela 6.7 da mesma página traz taxas anuais de 9,6%, 6,7% e 15,2% para as pontuações 7, 8 e 9, que não batem com o '>10% ao ano' da Tabela 6.5; a questão não usa esses números, mas a inconsistência existe no capítulo.",
+      "patch": {
+        "explanation": "Risco trombótico alto corresponde a CHA2DS2-VASc de 7 a 9 ou a evento isquêmico nos últimos 3 meses. Pontuação de 5 a 6 é risco moderado (5 a 10% ao ano), e as pontuações mais baixas, sem evento embólico prévio, são risco baixo, em que se suspende a varfarina e se retoma sem ponte. Mesmo no risco alto, a ponte só se justifica se o risco de sangramento não for aumentado."
+      }
+    },
+    {
+      "key": "energia_interferencia_cdi",
+      "verdict": "approve",
+      "note": "Confere com a p. 103, seção AICD/Management: o eletrocautério monopolar causa interferência eletromagnética, com choque ou estimulação inadequada; recomenda-se uso mínimo e preferência por energia bipolar ou ultrassônica; desfibrilador externo e marca-passo transcutâneo disponíveis com as pás fixadas. Resposta única e distratores indefensáveis."
+    },
+    {
+      "key": "principal_fator_falencia_pulmonar",
+      "verdict": "approve",
+      "note": "Confere com as p. 103-104, seção Pulmonary Assessment: a DPOC é o fator de risco isolado mais importante para insuficiência respiratória pós-operatória; até 25% dos idosos com DPOC têm complicação pulmonar, mortalidade próxima de 7%; obesidade não é fator de risco pertinente; apneia do sono associa-se a complicações cardiopulmonares e internação não planejada em UTI. Distratores afastados pelo próprio texto."
+    },
+    {
+      "key": "dose_prednisona_supressao_eixo",
+      "verdict": "approve",
+      "note": "Confere com a p. 104 (prednisona 20 mg/dia ou equivalente por mais de 3 semanas) e com a Tabela 6.8 (p. 105, conferida no PDF: alto risco = pelo menos 20 mg/dia por mais de 3 semanas ou características de Cushing; baixo risco = qualquer dose por menos de 3 semanas, dose matinal de até 5 mg/dia). O enunciado já fixa duração e grupo de risco, de modo que a resposta é única; 5, 10 e 40 não são defensáveis."
+    },
+    {
+      "key": "corticoide_dose_estresse",
+      "verdict": "approve",
+      "note": "Confere com a p. 104 (hidrocortisona é o fármaco de escolha para estresse agudo e dose de resgate) e com a Tabela 6.8 (p. 105, conferida no PDF: 25 mg em cirurgia menor, incluindo anorretal; 50-75 mg em ressecção de cólon; 100-150 mg em proctocolectomia total; redução em 1-2 dias). O capítulo menciona que dados recentes questionam a necessidade da dose de estresse, mas a questão pergunta apenas qual é o fármaco, que não é controverso."
+    },
+    {
+      "key": "marcacao_estoma_obeso",
+      "verdict": "fix",
+      "note": "Confere com as p. 105-106, seção Obesity: marcação no abdome superior, um pouco mais delgado, e necessidade de o paciente alcançar o estoma. Como o jogador responde sem alternativas, um especialista tende a escrever 'supraumbilical' ou 'acima do umbigo', sinônimos que faltavam; acrescentei aos aliases. Resposta, enunciado e distratores mantidos.",
+      "patch": {
+        "aliases": [
+          "andar superior do abdome",
+          "abdômen superior",
+          "parte superior do abdome",
+          "quadrantes superiores",
+          "quadrante superior",
+          "região supraumbilical",
+          "supraumbilical",
+          "abdome supraumbilical",
+          "acima do umbigo",
+          "acima da cicatriz umbilical",
+          "upper abdomen",
+          "hemiabdome superior"
+        ]
+      }
+    },
+    {
+      "key": "nivel_vertebral_sarcopenia",
+      "verdict": "approve",
+      "note": "Confere com a p. 107, seção Malnutrition: área de secção transversa do psoas em TC ou RM, geralmente em L3, normalizada pela altura; cerca de um terço de 350 pacientes era sarcopênico, com mais complicações, internação mais longa e maior mortalidade em 1 ano. Resposta única; L1, L5 e T12 não são defensáveis."
+    },
+    {
+      "key": "substituto_inibidor_mtor",
+      "verdict": "approve",
+      "note": "Confere com a p. 107, seção Solid Organ Transplant Recipients: sirolimo e everolimo prejudicam a cicatrização; ensaio randomizado com 123 transplantados renais mostrou 47% contra 8% de complicações de ferida (sirolimo contra tacrolimo); daí a troca por tacrolimo por 6 semanas antes de cirurgia eletiva. O enunciado diz 'se costuma substituí-los', fiel ao livro. Ressalva menor: um especialista poderia responder 'inibidor de calcineurina' ou ciclosporina; o livro só cita tacrolimo e nenhum distrator é dessa classe, então mantive a aprovação."
+    },
+    {
+      "key": "alvo_vedolizumabe",
+      "verdict": "approve",
+      "note": "Confere com as p. 109-110, seção Immunosuppressive Agents: vedolizumabe é anticorpo monoclonal humanizado contra a integrina α4β7, bloqueia a migração de linfócitos T e interfere em via também importante para a cicatrização da anastomose; ustequinumabe anti-IL12/IL23, tofacitinibe inibidor de JAK, anti-TNF para infliximabe e adalimumabe. Resposta única; distratores são alvos de outros fármacos."
+    },
+    {
+      "key": "intervalo_antiangiogenico_cirurgia",
+      "verdict": "approve",
+      "note": "Confere com a p. 111: recomendação de suspender os antiangiogênicos por pelo menos 6 semanas antes de cirurgia de grande porte e ponderar anastomose e derivação proximal; 12 semanas para o vedolizumabe confere com a p. 110. O enunciado amarra a resposta ao livro-texto, o que é adequado porque outras fontes citam intervalos diferentes (por exemplo, os 28 dias usados como critério de exclusão nos ensaios, citados na mesma página); 4 semanas, o valor que seria defensável, não está entre os distratores."
+    },
+    {
+      "key": "padrao_ouro_fragilidade",
+      "verdict": "approve",
+      "note": "Confere com as p. 112-113, seções Assessing Frailty e Frailty Scores e Tabela 6.9: a avaliação geriátrica ampla é o padrão-ouro, a mais consistente em prever desfechos, e pode levar várias horas; o índice de fragilidade modificado tem 11 variáveis e é rápido; Mini-Cog é rastreio cognitivo; ASA é estimativa subjetiva. A pista 'leva horas' afasta o índice de fragilidade modificado, o distrator mais tentador."
+    },
+    {
+      "key": "farmaco_delirium_pos_operatorio",
+      "verdict": "approve",
+      "note": "Confere com a p. 114, seção Cognitive Dysfunction and Delirium: tratamento inicial não medicamentoso (evitar gatilhos, reorientação, música, cuidado individual com a família); se for preciso medicar, considerar haloperidol primeiro e evitar contenção salvo nos casos mais graves. A Tabela 6.12 lista a adição de mais de 4 medicamentos novos e a contenção física como fatores de risco. Resposta única; distratores são fármacos que precipitam delirium."
+    }
+  ]
+}

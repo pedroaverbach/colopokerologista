@@ -1,0 +1,93 @@
+[
+  {
+    "keep": "Colonografia por tomografia computadorizada",
+    "merge": [
+      "Colonografia por tomografia"
+    ],
+    "why": "Mesmo exame (colonoscopia virtual); forma abreviada."
+  },
+  {
+    "keep": "Colonoscopia",
+    "merge": [
+      "Colonoscopia completa"
+    ],
+    "why": "Colonoscopia é, por definição, o exame até o ceco; 'colonoscopia total' já é alias."
+  },
+  {
+    "keep": "Colonoscopia com biópsias seriadas",
+    "merge": [
+      "Colonoscopia com biópsia"
+    ],
+    "why": "Mesmo exame; 'colonoscopia com biópsias' já é alias do rótulo mantido."
+  },
+  {
+    "keep": "Defecografia convencional",
+    "merge": [
+      "Defecografia com bário"
+    ],
+    "why": "A defecografia convencional é a fluoroscópica com bário; ambas contrapostas à defecografia por RM."
+  },
+  {
+    "keep": "Antígeno carcinoembrionário",
+    "merge": [
+      "Dosagem de CEA"
+    ],
+    "why": "Mesmo marcador sérico; 'CEA sérico' já é alias."
+  },
+  {
+    "keep": "CA-125",
+    "merge": [
+      "Dosagem sérica de CA-125"
+    ],
+    "why": "Mesmo marcador sérico."
+  },
+  {
+    "keep": "Enema baritado",
+    "merge": [
+      "Enema opaco"
+    ],
+    "why": "Enema opaco é o enema baritado ('barium enema' é alias de Enema opaco). Mantido o rótulo inequívoco, embora R=0, porque existe a entidade distinta 'Enema com contraste hidrossolúvel'."
+  },
+  {
+    "keep": "Anuscopia",
+    "merge": [
+      "Anuscopia convencional"
+    ],
+    "why": "Anuscopia simples; 'convencional' só a contrapõe à de alta resolução, que é outra entidade."
+  },
+  {
+    "keep": "Tomografia computadorizada de abdome",
+    "merge": [
+      "Tomografia de abdome e pelve"
+    ],
+    "why": "Aliases cruzados ('TC de abdome e pelve' num, 'TC de abdome' no outro): os capítulos usam os dois para o mesmo exame."
+  },
+  {
+    "keep": "Trânsito intestinal",
+    "merge": [
+      "Trânsito intestinal baritado"
+    ],
+    "why": "Mesmo exame contrastado do intestino delgado."
+  },
+  {
+    "keep": "Angiografia com verde de indocianina",
+    "merge": [
+      "Fluorescência com verde de indocianina"
+    ],
+    "why": "Mesma técnica (angiografia por fluorescência com ICG) para avaliar perfusão."
+  },
+  {
+    "keep": "Di-hidropirimidina desidrogenase (DPD)",
+    "merge": [
+      "Atividade da DPD"
+    ],
+    "why": "Mesmo teste enzimático; padrão igual ao de TPMT, que já tem 'atividade da TPMT' como alias."
+  },
+  {
+    "keep": "Glicose-6-fosfato desidrogenase (G6PD)",
+    "merge": [
+      "Atividade da G6PD"
+    ],
+    "why": "Mesmo teste enzimático; padrão igual ao de TPMT."
+  }
+]

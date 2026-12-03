@@ -1,0 +1,89 @@
+{
+  "chapter": 5,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch05.txt (p. 79-91, sem as referências) e cada questão conferida contra as páginas citadas. Fig. 5.4 (p. 85) e o trecho de p. 87 com o símbolo de micrômetro (que sai truncado no texto) foram renderizados de .book/pdf/ch05.pdf (páginas 7 e 9) e lidos como imagem. Diretriz ESGE 2024 de polipectomia aberta em https://riucv.ucv.es/bitstream/20.500.12466/4432/1/a-2304-3219.pdf (PDF integral, texto extraído e lido: recomendações principais 1, 4, 6, 8 e 10, Fig. 1 com as notas 8-10, seção de pólipos pediculados e seção de clipes). Diretriz ESGE 2020 de stent colônico aberta em https://pure.eur.nl/en/publications/self-expandable-metal-stents-for-obstructing-colonic-and-extracol/ (somente título, ano e resumo com as sete recomendações principais; o texto integral não foi lido).",
+  "items": [
+    {
+      "key": "polipo_diminuto_alca_fria",
+      "verdict": "approve",
+      "note": "Confere com p. 80, seção Snare (ESGE: alça fria preferida nos pólipos diminutos; ressecção completa equivalente à da alça quente e superior à da pinça fria; ESGE contra a pinça quente). Diretriz aberta: recomendação 1 da ESGE 2024 indica alça fria para pólipos diminutos (≤5 mm). Resposta única para pólipo séssil de 4 mm; nenhum distrator defensável."
+    },
+    {
+      "key": "polipo_pediculado_alca_quente",
+      "verdict": "approve",
+      "note": "Confere com p. 80 (alça quente recomendada nos pediculados para reduzir sangramento). Diretriz aberta: Fig. 1 da ESGE 2024, ramo Pedunculated, cabeça <20 mm e pedículo <10 mm = hot snare polypectomy; a seção 6 traz a mesma recomendação (forte). A diretriz admite alça fria só em pediculados <1 cm de pedículo fino, o que não se aplica à cabeça de 15 mm do enunciado. A frase da explicação sobre ESD não vem do livro, mas é inócua."
+    },
+    {
+      "key": "canal_trabalho_cinco_horas",
+      "verdict": "fix",
+      "note": "Confere com p. 80, Tips for Optimal Snaring ('5 o'clock position'). Porém a posição do canal varia conforme o aparelho e a literatura corrente fala em 5 a 6 horas; sem alternativas, um especialista poderia responder 6 e ser dado como errado com tolerância 0. Amarrei o enunciado à fonte, como o guia prevê. Os distratores (3, 9, 12) não incluem 6, o que está correto.",
+      "patch": {
+        "stem": "Para facilitar a polipectomia, o pólipo deve ser colocado na metade inferior da tela, porque o canal de trabalho do colonoscópio emerge em determinada posição do relógio. Segundo o livro-texto da ASCRS, qual é essa posição, em horas?"
+      }
+    },
+    {
+      "key": "residuo_emr_plasma_argonio",
+      "verdict": "approve",
+      "note": "Confere com p. 82: uso de APC como fator de risco de recorrência (OR 2,4) e recorrência de 59% com APC contra 10% com avulsão. Resposta única; os distratores não têm os dados descritos. Observações que não impedem a aprovação: (1) a avulsão do estudo citado foi com pinça de biópsia quente, instrumento que o próprio capítulo desaconselha na p. 80 para polipectomia; a explicação fala só em 'pinça', sem distorcer; (2) a p. 82 também diz que o resíduo 'pode ser ablacionado com eletrocautério ou removido com pinça', frase mais permissiva que a explicação, mas o parágrafo seguinte do livro e a ESGE 2024 (lida: 'no role for thermal ablation of visible residual adenoma') sustentam a explicação."
+    },
+    {
+      "key": "clipe_profilatico_colon_proximal",
+      "verdict": "fix",
+      "note": "Confere com p. 82-83 (benefício no cólon proximal, 9,6% contra 3,3%; sem efeito no cólon distal). Diretriz aberta: recomendação 10 da ESGE 2024 (clipe profilático após EMR de LNPCP no cólon direito) e recomendação contra o clipe de rotina em lesões <20 mm e no cólon esquerdo. Problema: 'qual segmento do intestino grosso' convida respostas como 'ceco' ou 'cólon ascendente', que estão corretas em espírito e não são sinônimos da resposta. Restringi o enunciado a 'porção do cólon' e troquei o distrator 'Reto' por 'Cólon distal', do mesmo tipo da resposta e explicitamente negado pelo livro.",
+      "patch": {
+        "stem": "O clipe profilático de rotina após polipectomia não reduz sangramento tardio. Após ressecção de pólipo não pediculado maior que 20 mm, porém, o fechamento do defeito com clipes reduz o sangramento quando a lesão está em que porção do cólon (termo amplo, não um segmento isolado)?",
+        "distractors": ["Cólon distal", "Cólon sigmoide", "Cólon descendente"]
+      }
+    },
+    {
+      "key": "emr_subaquatica_dispensa_injecao",
+      "verdict": "fix",
+      "note": "Confere com p. 83, Underwater EMR (descrita para evitar a injeção submucosa; ar aspirado, luz preenchida com água; margens marcadas com APC; resíduo tratado). Diretriz aberta: recomendação 6 da ESGE 2024 aceita a EMR subaquática como alternativa à EMR convencional, e a tabela de técnicas da diretriz registra UEMR sem injeção submucosa. Problema menor de unicidade: como o próprio livro diz que o ar é evacuado, 'insuflação de gás' seria resposta defensável a 'qual etapa habitual é dispensada'. Restringi o enunciado à etapa de preparo da lesão antes da alça.",
+      "patch": {
+        "stem": "Qual etapa de preparo da lesão, habitual na mucosectomia endoscópica convencional antes da apreensão com a alça, é dispensada na técnica subaquática (underwater EMR)?"
+      }
+    },
+    {
+      "key": "esd_versus_emr_perfuracao",
+      "verdict": "approve",
+      "note": "Confere com p. 84: recorrência sete vezes menor e perfuração quase cinco vezes maior (6,2% contra 1,3%); risco ligado a tamanho e fibrose (ESD Complications). Resposta única; sangramento, síndrome de eletrocoagulação e estenose não são a contrapartida descrita."
+    },
+    {
+      "key": "nice_tipo3_histologia",
+      "verdict": "approve",
+      "note": "Fig. 5.4 conferida na imagem da p. 85: tipo 3 = marrom a marrom-escuro, áreas de vasos interrompidos ou ausentes, superfície amorfa ou ausente, patologia mais provável 'deep submucosal invasive cancer'; tipo 2 inclui displasia de alto grau e carcinoma submucoso superficial (nota ***), o que torna o distrator correspondente claramente errado. Diretriz aberta: Fig. 1, nota 9 da ESGE 2024 lista NICE 3 entre os sinais de invasão submucosa profunda, com encaminhamento para considerar cirurgia."
+    },
+    {
+      "key": "sm1_profundidade_micrometros",
+      "verdict": "approve",
+      "note": "Conferido na imagem da p. 87 (o texto extraído perde o símbolo): 'upper 1/3 of the submucosa or <1000 µm (Sm1)', com baixa taxa de metástase linfonodal; metade dos cânceres invasivos da série era Sm2 e foi à cirurgia. Valor exato, tolerância 0 adequada; distratores fora do valor. O livro trata 'terço superior' e '<1000 µm' como equivalentes, e o enunciado segue essa formulação sem distorcer."
+    },
+    {
+      "key": "esd_reto_mesorreto",
+      "verdict": "approve",
+      "note": "Confere com p. 87 (continuação da seção ESD Technique): lesões retais são mais tolerantes pela presença do mesorreto, que recobre lesões transmurais inadvertidas. Resposta única; fáscia de Denonvilliers, reflexão peritoneal e puborretal não cumprem esse papel. A menção a 'reto extraperitoneal' na explicação não está no livro, mas é anatomia básica e não altera a resposta."
+    },
+    {
+      "key": "perfuracao_grande_otsc",
+      "verdict": "approve",
+      "note": "Confere com p. 86: defeitos pequenos fecham com clipes ou sutura endoscópica; perfurações maiores, com clipe over-the-scope (defeito tracionado para dentro de um cap, clipe grande de várias garras). A descrição do mecanismo no enunciado exclui a sutura endoscópica, que seria a outra resposta plausível para defeito grande (p. 87), e não entrega o nome. 'Disparo único' e 'aspira' são acréscimos do autor, corretos e sem efeito sobre a resposta."
+    },
+    {
+      "key": "polipo_irressecavel_cels",
+      "verdict": "approve",
+      "note": "Confere com p. 88 (abordagem escalonada no centro cirúrgico, consentimento para os três procedimentos, 20% de malignidade) e com a Conclusão, p. 90 ('stepped up from endolumenal surgery to CELS to formal resection'), que fixa a ordem. Resposta única; TEM não se aplica ao ceco e os demais distratores não são o passo intermediário descrito."
+    },
+    {
+      "key": "obstrucao_maligna_paliacao_stent",
+      "verdict": "fix",
+      "note": "Confere com p. 88-89 (ESGE: stent como método preferido na paliação; mortalidade semelhante, internação menor, menos estomas; sem papel para stent profilático). Diretriz aberta (resumo): recomendação 3 da ESGE 2020, 'colonic stenting as the preferred treatment for palliation of malignant colonic obstruction'. Problema: o enunciado inclui metástases peritoneais, e a própria p. 89 adverte que a obstrução por doença metastática intra-abdominal (extrínseca) tem mais migração e perfuração, reservando o stent paliativo às lesões intrínsecas; com carcinomatose no caso, uma colostomia passa a ser defensável. Retirei as metástases peritoneais e explicitei que a obstrução é pelo tumor primário.",
+      "patch": {
+        "stem": "Paciente com adenocarcinoma do sigmoide que obstrui a luz (lesão intrínseca) e metástases hepáticas irressecáveis, sem sinais de perfuração. Segundo a ESGE, qual é o tratamento preferencial para paliar a obstrução?"
+      }
+    },
+    {
+      "key": "stent_distancia_anus",
+      "verdict": "approve",
+      "note": "Confere com p. 89-90, Stenting Technique: stents mais curtos no reto para evitar a prótese a menos de 5 cm do ânus, pelo tenesmo; preferência pelo maior diâmetro e comprimento; sem dilatação com balão; não atravessar o stent com o aparelho; emolientes fecais. Valor exato, tolerância 0 adequada. O outro '5 cm' do trecho (clipe 5 cm distal à lesão) não se confunde com o que o enunciado pergunta."
+    }
+  ]
+}

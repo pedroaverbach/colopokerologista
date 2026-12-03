@@ -1,0 +1,118 @@
+{
+  "chapter": 11,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch11.txt (capítulo lido por inteiro, p. 209-226). A p. 216 (PDF 226) foi renderizada do PDF para conferir a Fig. 11.8; as demais respostas estão em texto corrido, não em tabela. O lote não cita diretriz. Tentei abrir a diretriz ASCRS 2024 de hemorroidas (Dis Colon Rectum 2024;67(5):614-623, PMID 38294832): só obtive o resumo de busca e a página da AAFP (https://www.aafp.org/pubs/afp/issues/2025/1200/practice-guidelines-hemorrhoids.html), cujo trecho aberto não trata dos pontos testados; portanto nenhuma questão foi conferida contra diretriz.",
+  "items": [
+    {
+      "key": "grau_reducao_manual",
+      "verdict": "approve",
+      "note": "Confere com p. 209 (grau III prolapsa e exige redução manual). Resposta única; os demais graus são claramente errados para o caso."
+    },
+    {
+      "key": "limite_interna_externa",
+      "verdict": "approve",
+      "note": "Confere com p. 209: classificação pela relação com a linha pectínea; epitélio e inervação citados na explicação conferem com p. 209 e 211."
+    },
+    {
+      "key": "contribuicao_continencia",
+      "verdict": "approve",
+      "note": "Confere com p. 211 ('up to 20% of baseline continence'). O enunciado diz 'segundo o capítulo' e 'até', coerente com valor exato."
+    },
+    {
+      "key": "sepse_pos_ligadura",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 214. O livro lista febre, retenção urinária, edema ('swelling') e dor, sem localizar o edema no períneo; retirei 'perineal' do enunciado e da lista de sintomas para não acrescentar dado que o capítulo não traz. Acrescentei o alias 'sepse pelviperineal', forma corrente em português.",
+      "patch": {
+        "stem": "Poucos dias depois de uma ligadura elástica, o paciente retorna com febre, retenção urinária, dor e edema. Qual complicação rara, de evolução rápida e potencialmente fatal, precisa ser reconhecida de imediato?",
+        "aliases": [
+          "sepse perineal",
+          "sepse pelviperineal",
+          "sepse pós-ligadura",
+          "sepse pélvica pós-ligadura",
+          "pelvic sepsis",
+          "sepse perianal"
+        ]
+      }
+    },
+    {
+      "key": "ambulatorial_anticoagulado",
+      "verdict": "owner_review",
+      "note": "O texto confere com p. 214-215 (a segurança em anticoagulados é citada como vantagem da escleroterapia; para a ligadura, recomendação convencional de suspender). Não aprovo porque: (a) é afirmação de segurança em anticoagulado, de risco se errada, apoiada em uma única frase sem referência no capítulo, e não consegui abrir a diretriz ASCRS 2024 para confirmar; (b) dois dos três distratores (hemorroidectomia excisional e hemorroidopexia grampeada) não são procedimentos de consultório e são eliminados pelo próprio enunciado. Trocar por fotocoagulação infravermelha/diatermia bipolar não resolve, porque o capítulo não diz que são inseguras em anticoagulados e seriam defensáveis."
+    },
+    {
+      "key": "janela_excisao_trombose",
+      "verdict": "fix",
+      "note": "O valor de 72 horas está no texto da p. 216. Porém a Fig. 11.8, citada no locator, foi conferida no PDF e desenha a janela 'Excise' de cerca do dia 1 até perto do dia 4 (o pico de dor fica por volta do dia 3), o que não coincide exatamente com 72 h. Como o enunciado pergunta o ponto de corte do texto, retirei a figura do locator e amarrei o enunciado ao capítulo.",
+      "patch": {
+        "stem": "Na trombose hemorroidária externa, a maioria dos pacientes começa a melhorar espontaneamente depois de certo tempo, e operar além dele tende apenas a aumentar a intensidade e a duração da dor. Segundo o texto do capítulo, até quantas horas do início dos sintomas a excisão costuma ser vantajosa?",
+        "locator": "seção Thrombosed Hemorrhoid Excision (texto; a Fig. 11.8 é esquemática e sugere janela até cerca do dia 4)"
+      }
+    },
+    {
+      "key": "topico_trombose_tardia",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 216. Sem alternativas, porém, 'tópico que reduz o espasmo esfincteriano' também admite nitroglicerina ou diltiazem tópicos, que um especialista pode citar de boa-fé. Restringi o enunciado à classe e ao capítulo. A explicação afirmava que lidocaína, corticoide e pramoxina não têm ação sobre o espasmo, o que o capítulo não diz nesses termos; reescrevi.",
+      "patch": {
+        "stem": "Paciente com trombose hemorroidária externa chega fora do período em que a excisão é vantajosa. Segundo o capítulo, qual bloqueador dos canais de cálcio de uso tópico melhora a dor nesse cenário por reduzir o espasmo esfincteriano associado?",
+        "explanation": "Para quem não tem critério de excisão, o capítulo cita a nifedipina tópica, que reduz os escores de dor ao diminuir o espasmo do esfíncter. Hidrocortisona, lidocaína e pramoxina são componentes habituais das preparações de venda livre, para as quais o capítulo diz não haver dados de qualidade."
+      }
+    },
+    {
+      "key": "tecnica_aberta_eponimo",
+      "verdict": "approve",
+      "note": "Confere com p. 217 (técnica aberta de Milligan-Morgan: ligadura do pedículo, amputação e feridas abertas para cicatrizar por segunda intenção). Distratores claramente errados; Whitehead confere com p. 218-219."
+    },
+    {
+      "key": "deformidade_whitehead",
+      "verdict": "approve",
+      "note": "Confere com p. 218-219 ('mucosal ectropion (the Whitehead deformity)'). Estenose anal é complicação da mesma operação, mas o enunciado pergunta a que corresponde o epônimo, então não é defensável. Ressalva menor: o alias 'ânus úmido' é consequência do ectrópio, não sinônimo estrito; mantive por ser uso corrente."
+    },
+    {
+      "key": "altura_bolsa_grampeada",
+      "verdict": "owner_review",
+      "note": "O capítulo diz 'approximately 2 cm above the dentate line' (p. 219), então a resposta está sustentada. Não aprovo porque a técnica original da hemorroidopexia e boa parte da literatura ensinam a bolsa a cerca de 4 cm (3-5 cm) da linha pectínea, ficando a linha de grampos a uns 2 cm; um especialista experiente pode responder 4 de boa-fé, e 4 era justamente um distrator. Além disso o valor é aproximado e a tolerância era 0. Deixei um patch que reduz o problema (amarra ao capítulo e tira o 4 dos distratores), mas o dono deve decidir se a questão fica, dado que o número do livro diverge do habitual.",
+      "patch": {
+        "stem": "Na hemorroidopexia grampeada, segundo a descrição técnica do capítulo, a sutura em bolsa circunferencial é passada na submucosa a aproximadamente quantos centímetros acima da linha pectínea?",
+        "distractorValues": [
+          0.5,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "key": "vagina_antes_disparo",
+      "verdict": "approve",
+      "note": "Confere com p. 220: inspeção e palpação da vagina antes do disparo para não incluir a parede vaginal, e fístula retovaginal listada entre as complicações próprias da técnica. Os distratores são complicações reais, mas não as prevenidas por essa manobra."
+    },
+    {
+      "key": "tecnica_recorrencia_grau_iv",
+      "verdict": "approve",
+      "note": "Confere com p. 220-222: sem excisão de tecido, bons resultados em curto prazo, recorrência agrupada de 17,5% e maior no grau IV, e não custo-efetiva frente à ligadura elástica nos graus II-III. A comparação com a ligadura elástica torna a resposta única. Enunciado longo, mas claro."
+    },
+    {
+      "key": "bloqueio_pos_hemorroidectomia",
+      "verdict": "approve",
+      "note": "Confere com p. 222 (bloqueio pudendo essencial sob anestesia geral ou sedação monitorada; mistura 1:1 de lidocaína 1% e bupivacaína 0,25%, 40-60 mL)."
+    },
+    {
+      "key": "bupivacaina_lipossomal_mistura",
+      "verdict": "approve",
+      "note": "Confere com p. 222 (não expandir em lidocaína, que desloca a bupivacaína dos lipossomos e causa toxicidade; prática dos autores de 20 mL + 20 mL de bupivacaína 0,25%). Ressalva menor: epinefrina e dexametasona não são anestésicos locais e a bupivacaína já é dada como permitida no enunciado, então os distratores são fracos; outros anestésicos locais (ropivacaína, mepivacaína) não foram usados, corretamente, porque seriam defensáveis."
+    },
+    {
+      "key": "falha_alta_ambulatorial",
+      "verdict": "approve",
+      "note": "Confere com p. 224 (1-15%, causa mais comum de falha da alta ambulatorial, mais frequente após raquianestesia e HAL, atenuada com menos de 500 mL de líquidos e uso criterioso de anestesia local)."
+    },
+    {
+      "key": "estranguladas_com_necrose",
+      "verdict": "approve",
+      "note": "Confere com p. 225 (hemorroidectomia excisional precoce é a melhor opção salvo risco proibitivo; com necrose a excisão é obrigatória; redução com anestesia local e repouso só sem necrose). O enunciado já exclui o paciente de alto risco."
+    },
+    {
+      "key": "posicao_gestante",
+      "verdict": "approve",
+      "note": "Confere com p. 225 (anestesia local, decúbito lateral esquerdo para não comprimir a veia cava inferior; cirurgia reservada a estranguladas ou trombose externa muito sintomática)."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": 26,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch26.txt (capítulo lido por inteiro, p. 463-475, sem a lista de referências). Nenhuma resposta depende de tabela ou figura, por isso o PDF não foi necessário. Diretriz ASCO 2024 (Management of Locally Advanced Rectal Cancer) aberta pelo registro PubMed citado no lote, https://pubmed.ncbi.nlm.nih.gov/39116386/ (DOI 10.1200/JCO.24.01160): só o resumo, seção Recommendations, foi lido; o texto integral não foi aberto. Para a questão sobre a ESMO, localizei no PubMed a diretriz ESMO de 2025 para câncer de reto localizado (PMID 40412553, DOI 10.1016/j.annonc.2025.05.528), sem resumo disponível e não aberta.",
+  "items": [
+    {
+      "key": "exame_estadiamento_local_reto",
+      "verdict": "approve",
+      "note": "Confere com p. 464, seção Rectal Cancer Staging: a RM da pelve é a modalidade recomendada para o estadiamento local, substituiu a ultrassonografia endorretal (operador-dependente, acurácia moderada) e é superior à ultrassonografia e à TC para a margem circunferencial. O enunciado amarra a resposta à relação com a fáscia mesorretal, o que afasta os três distratores."
+    },
+    {
+      "key": "margem_circunferencial_ameacada_mm",
+      "verdict": "approve",
+      "note": "Confere com p. 464: margem ameaçada ou comprometida quando o tumor está a 1 mm ou menos da fáscia mesorretal. Valor exato, tolerância 0 adequada; distratores 2, 5 e 10 mm não têm apoio no texto."
+    },
+    {
+      "key": "limite_superior_reto_nccn",
+      "verdict": "approve",
+      "note": "Confere com p. 464: definição da NCCN, linha virtual entre o promontório sacral e o topo da sínfise púbica, até a borda superior palpável do anel anorretal. O enunciado nomeia a NCCN e pede a estrutura óssea, resposta única."
+    },
+    {
+      "key": "esmo_ct3_precoce_mm",
+      "verdict": "owner_review",
+      "note": "O número confere com a p. 464 (cT3 precoce: menos de 5 mm além da muscular própria; cirurgia isolada também para cN1 de reto médio e superior com margem livre). Não aprovo porque a questão testa o conteúdo de uma diretriz externa pelo relato do livro de 2022, e a ESMO publicou nova diretriz de câncer de reto localizado em 2025 (PMID 40412553, DOI 10.1016/j.annonc.2025.05.528), que não consegui abrir (sem resumo no PubMed). Não foi conferido se o critério de cT3 precoce e a indicação de cirurgia isolada se mantêm. O dono deve conferir na diretriz vigente antes de aprovar; se mudou, a questão precisa de divergence ou deve sair."
+    },
+    {
+      "key": "reestadiamento_excecao_nao_operatorio",
+      "verdict": "approve",
+      "note": "Confere com p. 464: o reestadiamento local não muda a estratégia operatória porque radioterapia e quimioterapia não matam em frente de onda; a principal exceção é quando se cogita manejo não operatório (watch and wait). Os distratores são todos ressecções, coerentes com a regra e não com a exceção. Diretriz ASCO 2024 conferida no resumo do registro PubMed citado: o manejo não operatório pode ser discutido como alternativa à excisão total do mesorreto em quem tem resposta clínica completa; a questão não afirma nada além disso."
+    },
+    {
+      "key": "padrao_falha_larc",
+      "verdict": "approve",
+      "note": "Confere com p. 463 (Introduction: falha pélvica de mais de 25% para 5 a 10%; risco de falha à distância de 30 a 40%, causa mais frequente de morte por câncer) e com p. 468 (Rationale: a recidiva à distância é o maior padrão de falha). O campo pages traz só 463 e a p. 468 aparece apenas no locator, o que é aceitável. 'Recidiva local pélvica' é claramente errada pelo próprio enunciado."
+    },
+    {
+      "key": "desfecho_melhorado_radioterapia_neo",
+      "verdict": "approve",
+      "note": "Confere com p. 467: estudo holandês (recidiva local 5% contra 11% em dez anos, sem diferença de sobrevida global) e estudo alemão (6% contra 13%, sem ganho de sobrevida global ou livre de doença). A restrição a ensaios com excisão total do mesorreto padronizada exclui corretamente o estudo sueco, que mostrou ganho de sobrevida (p. 466). Ressalvas menores, que não impedem a aprovação: a frase final da explicação (doença à distância não modificada) apoia-se na p. 466 (NSABP R-02, radiação adjuvante), não na p. 467; e o alias 'controle local' é o conceito complementar ao desfecho pedido (o que foi reduzido), aceito por tolerância."
+    },
+    {
+      "key": "dose_total_curso_curto",
+      "verdict": "approve",
+      "note": "Confere com p. 467 (estudo polonês: 25 Gy em 5 dias) e p. 474 (5 Gy x 5 dias). O enunciado não entrega a dose por fração. Os 25,5 Gy em 5 a 7 dias do estudo de Uppsala (p. 466) não conflitam, porque o enunciado fixa cinco frações diárias em uma semana."
+    },
+    {
+      "key": "dose_total_curso_longo",
+      "verdict": "approve",
+      "note": "Confere com p. 467: estudo alemão, 50,4 Gy em 28 frações com 5-FU em infusão. As doses citadas na explicação conferem com a p. 466 (34,5 Gy pré-operatórios da EORTC; 60 Gy pós-operatórios de Uppsala). O valor de 1,8 Gy por fração é só a divisão de 50,4 por 28, não está escrito no livro. O enunciado fixa 28 frações, o que torna o número único."
+    },
+    {
+      "key": "complicacao_curso_curto_tme",
+      "verdict": "approve",
+      "note": "Confere com p. 467: no estudo holandês houve significativamente mais complicações da ferida perineal no grupo irradiado, sem diferença nas demais morbidades nem na mortalidade. A palavra 'única' no enunciado é sustentada por essa frase. Nenhum distrator é defensável, já que o texto nega diferença nas outras morbidades."
+    },
+    {
+      "key": "oxaliplatina_concomitante_radioterapia",
+      "verdict": "fix",
+      "note": "A resposta está correta e sustentada na p. 471 (conclusão sobre STAR-01 e NSABP R-04), mas havia três imprecisões. (1) O enunciado atribuía desfechos oncológicos tardios aos dois ensaios; segundo o livro, os resultados de longo prazo do STAR-01 não haviam sido publicados (p. 471), e só o R-04 os relatou. (2) A explicação dizia que a capecitabina não trouxe acréscimo de toxicidade; o livro só relata equivalência de resposta, recidiva e sobrevida entre capecitabina e 5-FU, sem comparar toxicidade. (3) A explicação omitia o dado discordante do próprio capítulo: no ensaio alemão CAO/ARO/AIO-04 a oxaliplatina (neoadjuvante e adjuvante) elevou a resposta patológica completa de 13% para 17% e a sobrevida livre de doença em 3 anos (p. 471). Como o enunciado nomeia os dois ensaios, a resposta continua única; corrigi enunciado e explicação.",
+      "patch": {
+        "stem": "Qual fármaco, quando acrescentado à fluoropirimidina concomitante à radioterapia neoadjuvante de curso longo, não aumentou a taxa de resposta patológica completa nos ensaios randomizados STAR-01 e NSABP R-04, não mudou recidiva local nem sobrevida no R-04 e aumentou a toxicidade aguda graus 3 e 4?",
+        "explanation": "No STAR-01 e no NSABP R-04, a oxaliplatina concomitante não aumentou a resposta patológica completa e, no R-04, não mudou recidiva local, sobrevida livre de doença nem sobrevida global, à custa de mais toxicidade grau 3 ou 4, sobretudo diarreia. A capecitabina não é um acréscimo: no R-04 ela substituiu o 5-FU como radiossensibilizante, com resultados equivalentes. O ensaio alemão CAO/ARO/AIO-04, em que a oxaliplatina também entrou na quimioterapia adjuvante, mostrou ganho pequeno de resposta patológica completa e de sobrevida livre de doença em 3 anos, mas o entendimento geral descrito no livro-texto da ASCRS é o de que a oxaliplatina concomitante não compensa a toxicidade."
+      }
+    },
+    {
+      "key": "esquema_quimioterapia_isolada_prospect",
+      "verdict": "approve",
+      "note": "Confere com p. 469, seção Systemic Chemotherapy Alone: o PROSPECT compara a quimiorradioterapia neoadjuvante padrão com FOLFOX neoadjuvante e radiação seletiva para tumores que não respondem ou progridem; o bevacizumabe do piloto foi retirado. Diretriz ASCO 2024 conferida no resumo do registro PubMed citado: pacientes sem fatores de maior risco podem discutir quimioterapia com quimiorradioterapia seletiva conforme a resposta. Ressalvas: o livro diz que o PROSPECT ainda não tinha resultados publicados, mas a questão trata do desenho, que não muda; o alias mFOLFOX6 não vem do livro para este ensaio (o texto diz apenas FOLFOX), embora seja inócuo."
+    },
+    {
+      "key": "determinante_taxa_pcr",
+      "verdict": "approve",
+      "note": "Confere com p. 471, seção Pathologic Complete Response: a taxa é influenciada principalmente pelo tempo entre o fim da radioterapia e a cirurgia, pode ser manipulada mudando esse intervalo e não permite comparar esquemas operados em intervalos diferentes. Amarrada ao livro-texto e com aliases suficientes para as formas de dizer 'intervalo'. Os distratores não têm apoio no trecho. O trecho final do enunciado ('quando ela não é igual entre eles') é um pouco truncado, mas compreensível."
+    },
+    {
+      "key": "definicao_quimioterapia_inducao",
+      "verdict": "approve",
+      "note": "Confere com p. 472 (último parágrafo): indução é a quimioterapia sistêmica dada antes da quimiorradioterapia ou radioterapia neoadjuvante; consolidação é a dada depois. Resposta única; os distratores são as outras três posições da quimioterapia e estão corretamente definidos na explicação."
+    },
+    {
+      "key": "sequencia_tnt_preservacao_orgao",
+      "verdict": "approve",
+      "note": "Confere com p. 473: a consolidação prolonga o intervalo entre radioterapia e cirurgia, favorecendo a avaliação da resposta e a seleção para preservação de órgão; no CAO/ARO/AIO-12 a resposta patológica completa foi 25% contra 17% e só o grupo B (consolidação) cumpriu a hipótese; o grupo de indução recebeu mais ciclos completos de quimioterapia. Diretriz ASCO 2024 conferida no resumo do registro PubMed citado: para candidatos à terapia neoadjuvante total, o momento preferido da quimioterapia é depois da radiação. Par com a questão de indução (cada resposta é distrator da outra), sem repetição de resposta."
+    }
+  ]
+}

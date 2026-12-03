@@ -1,0 +1,98 @@
+{
+  "chapter": 1,
+  "method": "Revisão independente. Capítulo lido por inteiro em .book/chapters/ch01.txt (p. 3-25, sem a lista de referências) e cada questão conferida contra as páginas citadas. As p. 13 e 24 (PDF do capítulo, páginas 11 e 22) foram renderizadas com Ghostscript para conferir as Figs. 1.8 e 1.19; as Figs. 1.14 e 1.15 foram conferidas pelos rótulos extraídos no texto (90° e 180°). O lote não cita diretriz e o capítulo é de anatomia e embriologia, sem conduta dependente de diretriz; nenhuma diretriz foi aberta. Também consultei content/base/entities.json para checar coerência de rótulos e sinônimos.",
+  "items": [
+    {
+      "key": "anel_anorretal_musculo",
+      "verdict": "approve",
+      "note": "Confere com p. 6, seção Puborectalis Muscle (anel anorretal = bordas superiores do esfíncter interno e do puborretal) e com p. 3 (canal anal cirúrgico vai do anel anorretal à margem anal). Resposta única; pubococcígeo e iliococcígeo não entram na definição."
+    },
+    {
+      "key": "zona_transicao_hpv",
+      "verdict": "approve",
+      "note": "Confere com p. 3-4: zona de transição começa 6 a 12 mm acima da linha pectínea, tem cor arroxeada, é comparada à anatomia cervical e concentra a maioria das displasias por HPV. Distratores claramente errados diante das pistas do enunciado."
+    },
+    {
+      "key": "nervo_esfincter_externo",
+      "verdict": "fix",
+      "note": "Resposta sustentada nas p. 5 e 16 (ramo retal inferior do pudendo, S2-S3, para o esfíncter externo; sensibilidade anal pelo mesmo ramo). A explicação, porém, dizia que o nervo perineal não tem 'esse papel', o que o capítulo não afirma: ele cita um 'ramo perineal de S4' para o esfíncter externo e, na p. 6, o nervo perineal para o elevador. Reescrevi a explicação para ficar só no que o texto sustenta; o enunciado continua com resposta única por exigir também a sensibilidade do canal anal.",
+      "patch": {
+        "explanation": "O esfíncter anal externo recebe, de cada lado, o ramo retal inferior do nervo pudendo (S2 e S3), além de um ramo perineal de S4, e a sensibilidade do canal anal segue pelo mesmo ramo retal inferior. Os nervos esplâncnicos pélvicos são parassimpáticos e suprem o reto e o esfíncter interno. O nervo perineal e o dorsal do pênis ou do clitóris são outros ramos do pudendo, aos quais a sensibilidade anal não é atribuída."
+      }
+    },
+    {
+      "key": "elevador_lesao_parto",
+      "verdict": "owner_review",
+      "note": "O texto da p. 6 sustenta literalmente a resposta (o pubococcígeo forma o hiato do elevador e é a porção tipicamente lesada no parto vaginal traumático). Mas a nomenclatura é controversa: boa parte da literatura de assoalho pélvico descreve o hiato como delimitado pelo puborretal e chama a lesão obstétrica de avulsão do puborretal, e a própria referência que o livro cita para essa frase (ref. 33, DeLancey 2012) tem 'puborectal muscle' no título. O distrator 'Músculo puborretal' é, portanto, defensável para um especialista que responde sem ver o livro. Proponho no patch amarrar o enunciado ao livro-texto e acrescentar a pista anatômica; ainda assim, o dono deve decidir se a questão entra.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, qual subdivisão do músculo elevador do ânus contorna o reto inferior, a uretra e a vagina, formando o hiato do elevador, e é a tipicamente lesada no parto vaginal traumático?"
+      }
+    },
+    {
+      "key": "reflexao_peritoneal_distancia",
+      "verdict": "approve",
+      "note": "Confere com p. 9: média de 9 cm nas mulheres e 9,7 cm nos homens, sem diferença significativa, em 50 pacientes submetidos a laparotomia. Valor 9 com tolerância 1 cobre os dois números; distratores 5, 12 e 15 ficam fora. Ressalva: é dado de uma única série e difere do ensino clássico (reflexão mais baixa na mulher), mas o enunciado amarra bem ao estudo intraoperatório e à ausência de diferença entre os sexos."
+    },
+    {
+      "key": "valvula_marcador_reflexao",
+      "verdict": "approve",
+      "note": "Confere com p. 11: válvula média (Kohlrausch) é a mais proeminente, à direita, a 9-11 cm da margem anal, sugerida como marcador intraluminal da reflexão peritoneal anterior; 45,5% têm as três válvulas. Observação menor: 'Válvula ileocecal' é distrator fraco, pois o enunciado já restringe às válvulas retais, mas não é defensável."
+    },
+    {
+      "key": "fascia_incisada_etm",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 10 (seção Retrosacral Fascia: origem em S3-S4, inserção na fáscia própria 3 a 5 cm acima da junção anorretal, tem de ser incisada de forma cortante). Problema: muitos cirurgiões chamam exatamente essa estrutura de fáscia de Waldeyer, e quem responder assim sem ver alternativas não erra; o catálogo-base (an_waldeyer) já registra 'fáscia de Waldeyer' como sinônimo de 'Fáscia retossacral'. Acrescentei o epônimo aos aliases. A explicação já avisa que o epônimo é usado de forma inconsistente (p. 10, seção Waldeyer's Fascia).",
+      "patch": {
+        "aliases": ["fáscia retrossacral", "fáscia retrosacral", "fáscia reto-sacral", "retrosacral fascia", "rectosacral fascia", "ligamento retossacral", "fáscia de Waldeyer", "Waldeyer"]
+      }
+    },
+    {
+      "key": "fascia_nervos_cavernosos",
+      "verdict": "approve",
+      "note": "Confere com p. 10-11: nervos cavernosos nos feixes neurovasculares da borda anterolateral da fáscia de Denonvilliers; retocele é defeito dessa camada; fáscia própria fica dorsal a ela no plano anterior. Os dois dados do enunciado apontam para a mesma estrutura; distratores não defensáveis."
+    },
+    {
+      "key": "espaco_abscesso_ferradura",
+      "verdict": "approve",
+      "note": "Confere com p. 12-13 e com a Fig. 1.8 (conferida no PDF): espaço pós-anal profundo, entre o elevador e o ligamento anococcígeo, comunica as fossas isquioanais e explica o abscesso em ferradura; o superficial fica entre o ligamento e a pele. Resposta única."
+    },
+    {
+      "key": "linfonodos_abaixo_pectinea",
+      "verdict": "approve",
+      "note": "Confere com p. 15: abaixo da linha pectínea, drenagem pelos linfáticos retais inferiores para os linfonodos inguinais superficiais; acima, mesentéricos inferiores e ilíacos internos."
+    },
+    {
+      "key": "ramo_colico_constante",
+      "verdict": "fix",
+      "note": "Resposta sustentada na p. 18 (o ramo cólico mais constante da mesentérica superior é o ileocólico; cólica direita verdadeira ausente em até 20%; cólica média junto à borda inferior do pâncreas). A explicação acrescentava que a ileocólica 'serve de referência na colectomia direita', afirmação que não está no capítulo; retirei.",
+      "patch": {
+        "explanation": "A ileocólica é o ramo cólico mais constante da artéria mesentérica superior e se divide em um ramo ascendente e um descendente no mesocólon ascendente. A cólica direita verdadeira falta em até 20% das pessoas e pode nascer da ileocólica ou da cólica média; a cólica média nasce junto à borda inferior do pâncreas; a cólica esquerda é ramo da mesentérica inferior."
+      }
+    },
+    {
+      "key": "ponto_critico_flexura",
+      "verdict": "approve",
+      "note": "Confere com p. 18-19: ponto crítico de Griffiths na flexura esplênica, artéria marginal ausente em até 50%; Sudeck na junção retossigmoide, de importância clínica duvidosa. 'Arcada de Riolan' e 'Artéria marginal de Drummond' não são pontos críticos, logo são distratores fáceis, mas não defensáveis."
+    },
+    {
+      "key": "desembocadura_vmi",
+      "verdict": "approve",
+      "note": "Confere com p. 19: a veia mesentérica inferior não acompanha a artéria, passa lateral ao ligamento de Treitz e ao duodeno e se une à veia esplênica. Ressalva: na prática há variação anatômica com desembocadura na mesentérica superior ou na confluência, que o capítulo não menciona; o 'classicamente' do enunciado é o que mantém a resposta única e não deve ser retirado."
+    },
+    {
+      "key": "rotacao_total_graus",
+      "verdict": "approve",
+      "note": "Confere com p. 21: 90° anti-horários no primeiro estágio e mais 180° no retorno à cavidade, total de 270°; fixação depois, por volta das semanas 12-13. Valor exato, distratores fora."
+    },
+    {
+      "key": "anomalia_bandas_ladd",
+      "verdict": "approve",
+      "note": "Confere com p. 22 e com a Fig. 1.19 (conferida no PDF): na má rotação o ceco não completa os 270°, fica no abdome superior médio e as bandas de Ladd o fixam à parede direita, podendo comprimir o duodeno. Não rotação, rotação reversa e onfalocele estão descritas de forma distinta nas p. 21-22."
+    },
+    {
+      "key": "hirschsprung_sempre_acometido",
+      "verdict": "approve",
+      "note": "Confere com p. 24-25: extensão variável da aganglionose, com o esfíncter interno sempre acometido; gravidade depende do comprimento do segmento. 'Estrutura muscular' restringe o suficiente para excluir respostas como 'reto distal'. Observação: a mesma passagem do livro diz 'hipertonicidade do cólon proximal', redação duvidosa, mas a questão não depende dela."
+    }
+  ]
+}

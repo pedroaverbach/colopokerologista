@@ -1,0 +1,124 @@
+{
+  "chapter": 39,
+  "method": "Conferência de cada questão contra as páginas citadas em .book/chapters/ch39.txt (p. 681-695 lidas por inteiro, sem a lista de referências). Nenhuma resposta depende de tabela ou figura (a Tabela 39.1 e as figuras não sustentam nenhuma questão), por isso o PDF não foi necessário. O lote não cita diretriz, então o critério 5 não se aplica; nenhuma diretriz foi aberta nesta revisão. Além dos cinco critérios, conferi respostas, aliases e distratores contra content/base/entities.json, os outros lotes e a regra de aliases de scripts/build-content.mjs.",
+  "items": [
+    {
+      "key": "ceco_dilatado_corte",
+      "verdict": "approve",
+      "note": "Confere com p. 682 (seção Imaging: ceco dilatado acima de ~9 cm na apresentação aguda; demais segmentos acima de ~6 cm) e p. 692 (mesmo par de valores para a pseudo-obstrução). O enunciado pede o limiar de 'dilatado', o que afasta os outros números do capítulo para o ceco (10 cm, risco de perfuração, p. 693; 12 cm, gatilho da farmacoterapia, p. 693), nenhum deles usado como distrator. O distrator 6 é o limiar dos outros segmentos, claramente errado para o ceco."
+    },
+    {
+      "key": "perfuracao_a_distancia_sitio",
+      "verdict": "approve",
+      "note": "Confere com p. 682 (lei de Laplace: o ceco, de maior diâmetro, exige menos pressão para distender), p. 683 (Imaging: local mais comum de perfuração é o ceco; sigmoide e flexura esplênica são os locais mais comuns do tumor) e p. 683 (Perforation: perfuração diastática, mais comum no ceco). Resposta única; distratores indefensáveis."
+    },
+    {
+      "key": "obstrucao_esquerda_ceco_inviavel",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 684 (obstrução à esquerda com perfuração proximal ou dúvida de viabilidade: 'total abdominal colectomy should typically be performed'; ressecção com colostomia terminal só com cólon proximal viável) e p. 685 (colectomia estendida preferível com isquemia proximal, laceração serosa do ceco ou lesão sincrônica). Problema de catálogo: o lote do cap. 25 (obstrucao_distal_colon_isquemico) já tem a entidade 'Colectomia subtotal' como resposta do mesmo cenário clínico, e o próprio cap. 39 usa 'subtotal colectomy' para a mesma situação (p. 685 e p. 691). Como o build ignora alias que já pertence a outra entidade, o alias 'colectomia subtotal' seria descartado e o jogador que escolhesse 'Colectomia subtotal' erraria aqui e acertaria na carta do cap. 25. Unifiquei a resposta na entidade existente, com o termo do livro como alias e citado na explicação. Retirei também o alias 'colectomia total com ileorretoanastomose', que pertence à entidade-base cd_ileorreto. O proprietário pode preferir o caminho inverso (merge das duas entidades).",
+      "patch": {
+        "answer": "Colectomia subtotal",
+        "aliases": [
+          "colectomia total abdominal",
+          "colectomia total",
+          "colectomia abdominal total",
+          "total abdominal colectomy",
+          "subtotal colectomy",
+          "colectomia subtotal com ileossigmoidoanastomose",
+          "colectomia abdominal subtotal"
+        ],
+        "explanation": "Quando há perfuração proximal ou dúvida sobre a viabilidade do cólon a montante de um tumor obstrutivo à esquerda, a ressecção precisa tratar os dois focos, o tumor e o cólon comprometido: é a colectomia estendida, que o livro chama nesse trecho de colectomia total abdominal e, em outros, de subtotal. A ressecção oncológica segmentar com colostomia terminal só é opção se o cólon proximal estiver viável e o ceco sem comprometimento. Isquemia proximal, laceração serosa do ceco não reparável e lesão sincrônica são as situações em que a colectomia estendida é preferida."
+      }
+    },
+    {
+      "key": "reto_obstrutivo_ileostomia_valvula",
+      "verdict": "approve",
+      "note": "Confere com p. 687 (Obstructing Rectal Cancer): evitar ressecção de urgência; prótese problemática no reto extraperitoneal (migração, tenesmo); colostomia em alça descomprime, mas pode lesar o suprimento marginal do cólon esquerdo; ileostomia em alça é alternativa, com cautela se a válvula ileocecal for competente, pela persistência da distensão. O enunciado descreve as duas propriedades e não pergunta qual derivação é a preferida (o livro não elege uma), de modo que a resposta é única e os distratores (todas colostomias) não são defensáveis."
+    },
+    {
+      "key": "volvo_sigmoide_primeira_conduta",
+      "verdict": "fix",
+      "note": "Conteúdo confere com p. 689-690 (sem peritonite, perfuração, instabilidade ou sepse: tentativa de destorção endoscópica, rígida à beira do leito ou flexível; sonda retal; sucesso de 60 a 95%; isquemia da mucosa indica colectomia) e Key Concepts (p. 681). Dois problemas de forma: (1) 'distorção' é erro de português: desfazer a torção é 'destorção' (distorção = deformação); (2) content/base/entities.json já tem a entidade 'Descompressão endoscópica' (cd_descompressao_endoscopica), com alias 'distorção endoscópica'. Troquei a resposta pelo rótulo canônico já existente e mantive as grafias como aliases; corrigi a grafia na explicação. Distratores indefensáveis para o caso não complicado.",
+      "patch": {
+        "answer": "Descompressão endoscópica",
+        "aliases": [
+          "destorção endoscópica",
+          "distorção endoscópica",
+          "destorção por retossigmoidoscopia",
+          "retossigmoidoscopia descompressiva",
+          "devolvulação endoscópica",
+          "endoscopic detorsion",
+          "destorção endoscópica com sonda retal",
+          "descompressão por retossigmoidoscopia rígida",
+          "sigmoidoscopia flexível descompressiva"
+        ],
+        "explanation": "Sem peritonite, perfuração, instabilidade ou sepse, tenta-se a destorção endoscópica, com retossigmoidoscópio rígido à beira do leito ou sigmoidoscópio flexível, deixando uma sonda retal para manter o segmento alinhado. O método tem sucesso em 60 a 95% dos casos. A mucosa deve ser inspecionada: sinais de isquemia mudam o plano para colectomia. Laparotomia de início fica para os casos complicados."
+      }
+    },
+    {
+      "key": "volvo_sigmoide_definitivo",
+      "verdict": "fix",
+      "note": "Confere com p. 690 (sigmoidectomia após a fase aguda para prevenir recidiva; recidiva de 45 a 70% ou mais; ressecção semieletiva na mesma internação) e p. 691 (colectomia é a operação mais comum; anastomose nos casos semieletivos; alternativas sem ressecção recidivam muito mais; subtotal para megacólon, isquemia proximal ou perfuração de ceco). 'Sem megacólon' fecha a alternativa da colectomia subtotal. Correção só de grafia: 'distorção' por 'destorção' no enunciado, em um distrator e na explicação. Ressalva menor: o alias 'retossigmoidectomia' não é sinônimo estrito, mas é uso corrente e não coincide com outra entidade.",
+      "patch": {
+        "stem": "Depois de uma destorção endoscópica bem-sucedida de volvo de sigmoide, em paciente com condição clínica para cirurgia e sem megacólon, qual operação é a mais indicada para prevenir a recidiva, idealmente na mesma internação?",
+        "distractors": [
+          "Sigmoidopexia",
+          "Mesossigmoidoplastia",
+          "Destorção operatória simples"
+        ],
+        "explanation": "Só a destorção deixa um risco de recidiva estimado em 45 a 70% ou mais, a maior parte nos primeiros meses. A ressecção do sigmoide redundante é a operação que melhor previne novos episódios, e nos casos semieletivos costuma terminar com anastomose. As alternativas sem ressecção (destorção simples, mesossigmoidoplastia, sigmoidopexia) evitam anastomose e estoma, mas recidivam muito mais. A colectomia subtotal fica para megacólon associado, isquemia proximal ou perfuração do ceco."
+      }
+    },
+    {
+      "key": "volvo_ceco_operacao",
+      "verdict": "owner_review",
+      "note": "Conteúdo confere com p. 691-692 (destorção não operatória raramente funciona; urgência cirúrgica mesmo sem sepse; ileocolectomia com anastomose é a operação mais comum; ileostomia terminal se a anastomose for arriscada; destorção simples, cecopexia e cecostomia têm morbidade e recidiva). Pendência que o patch não resolve: os Key Concepts (p. 681) dizem 'urgent right hemicolectomy', e um especialista responderia naturalmente 'hemicolectomia direita'; porém os aliases 'hemicolectomia direita' e 'colectomia direita' já pertencem à entidade-base 'Hemicolectomia direita oncológica' (cd_hemicolectomia_d), e o build ignora alias que tem outro dono. Quem escolher essa entidade no catálogo será dado como errado. O proprietário precisa decidir (merge, mudar o alias da entidade-base ou aceitar as duas entidades). Incluí patch só de grafia ('distorção' por 'destorção' no distrator e na explicação).",
+      "patch": {
+        "distractors": [
+          "Destorção colonoscópica",
+          "Cecopexia",
+          "Cecostomia"
+        ],
+        "explanation": "Ao contrário do sigmoide, a destorção endoscópica do volvo de ceco raramente funciona, e o consenso é não atrasar a operação: o quadro é urgência cirúrgica mesmo sem sepse. A ressecção ileocólica com anastomose é o procedimento mais comum; se a anastomose for arriscada, faz-se ileostomia terminal. Destorção simples, cecopexia e cecostomia existem, mas trazem morbidade e recidiva."
+      }
+    },
+    {
+      "key": "bascula_cecal_definicao",
+      "verdict": "approve",
+      "note": "Confere com p. 688-689: báscula cecal é rara, distinta do volvo por não haver torção axial; o fundo do ceco desloca-se anteriormente e dobra-se sobre o ascendente; alça fechada com válvula competente; diagnóstico comum na operação; avaliação e tratamento como no volvo de ceco. Síndrome do ceco móvel descrita na p. 689 como entidade mal definida. O enunciado exclui a torção axial, o que torna 'Volvo de ceco' indefensável dentro da definição do livro (parte da literatura classifica a báscula como tipo de volvo cecal, mas o enunciado descreve a entidade específica)."
+    },
+    {
+      "key": "no_ileossigmoide_suspeita",
+      "verdict": "approve",
+      "note": "Confere com p. 692 (Ileosigmoid Knotting): mais comum no cinturão do volvo; íleo e sigmoide enrolados, obstrução em dupla alça, isquemia frequente; mortalidade de até 73%; suspeita pela combinação de volvo de sigmoide na imagem, obstrução secundária de delgado e falha da redução endoscópica; ressecção dupla frequente. Resposta única. Ressalva menor: obstrução secundária de delgado também ocorre no volvo simples com válvula incompetente (p. 687), mas a tríade do enunciado é exatamente a do livro e nenhum distrator a explica."
+    },
+    {
+      "key": "acpo_transicao_segmento",
+      "verdict": "approve",
+      "note": "Confere com p. 692: hipótese do tônus parassimpático reduzido na região da flexura esplênica; imagem com transição para cólon mais normal na área da flexura esplênica; transição do intestino médio para o posterior e da inervação; exclusão de obstrução mecânica por TC ou enema hidrossolúvel (p. 692-693). Resposta única; distratores indefensáveis."
+    },
+    {
+      "key": "acpo_farmaco_escolha",
+      "verdict": "approve",
+      "note": "Confere com p. 693 (piora, falha em 48 a 72 h de suporte ou ceco de cerca de 12 cm: farmacoterapia) e p. 694 (neostigmina é o agente de escolha; eficaz em 85 a 94%; resposta em 10 a 30 min; monitorização contínua e atropina; contraindicada em obstrução intestinal ou urinária; piridostigmina, metilnaltrexona, metoclopramida e eritromicina para casos refratários). Os três distratores são citados só como opções em refratários, não como escolha. Detalhe: o livro fala em bradicardia e 'respiratory distress'; broncoespasmo aparece na frase do glicopirrolato, sem distorção relevante."
+    },
+    {
+      "key": "neostigmina_dose_iv",
+      "verdict": "approve",
+      "note": "Confere com p. 694: nos ensaios randomizados, neostigmina intravenosa 'typically 2 mg over 3–5 minutes'; descompressão em 10 a 30 min; meia-vida de cerca de 60 min; segunda dose eficaz em 40 a 100%; esquemas subcutâneo e em infusão contínua também eficazes. Valor exato, tolerância 0 adequada; distratores fora de qualquer esquema citado."
+    },
+    {
+      "key": "acpo_segunda_linha",
+      "verdict": "approve",
+      "note": "Confere com p. 694 (Colonic Decompression): falha de suporte e de neostigmina leva à descompressão colonoscópica, sucesso de até 95%, reservada como segunda linha por custo e risco; imersão em água ou mínimo CO2; sedação sem opioides; repetição em até 40% sem sonda longa; cecostomia percutânea pouco documentada; mortalidade cirúrgica alta (p. 694). Observação de catálogo, sem necessidade de patch: 'Descompressão colonoscópica' já é alias da entidade-base 'Descompressão endoscópica' (cd_descompressao_endoscopica), de modo que no build esta carta e volvo_sigmoide_primeira_conduta terão a mesma entidade como resposta. Os conceitos são distintos (primeira linha no volvo; segunda linha na pseudo-obstrução), mas o guia pede que não haja duas questões com a mesma resposta; fica a critério do proprietário separar as entidades."
+    },
+    {
+      "key": "acpo_colonoscopia_alvo",
+      "verdict": "fix",
+      "note": "Confere com p. 694, segundo parágrafo: 'The goal of insertion, in general, is to reach the ascending colon rather than the cecum', onde se posiciona a sonda longa; repetição em até 40% sem a sonda. Porém, sem alternativas, o especialista pode responder 'flexura hepática' ou 'cólon direito', alvo descrito em outras fontes, e não são sinônimos da resposta. Amarrei o enunciado ao livro-texto, como o guia recomenda para esse caso. Distrator 'Ceco' é expressamente afastado pelo livro.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, na colonoscopia descompressiva para pseudo-obstrução colônica aguda, até que segmento do cólon se pretende, em geral, progredir o aparelho para ali posicionar a sonda longa de descompressão?"
+      }
+    }
+  ]
+}

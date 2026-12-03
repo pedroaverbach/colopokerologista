@@ -1,0 +1,83 @@
+{
+  "chapter": 35,
+  "method": "Capítulo lido por inteiro (p. 605-616, sem as referências) em .book/chapters/ch35.txt e cada questão conferida contra as páginas citadas. As Figs. 35.3 (p. 609, página 5 de .book/pdf/ch35.pdf) e 35.6/35.7 (p. 614, página 10) foram renderizadas em imagem e conferidas. A diretriz 'Treatment of Metastatic Colorectal Cancer: ASCO Guideline' foi aberta em https://pmc.ncbi.nlm.nih.gov/articles/PMC10506310/ (DOI 10.1200/JCO.22.01690) e as Recomendações 5.1 e 5.2 foram lidas.",
+  "items": [
+    {
+      "key": "pci_pontuacao_maxima",
+      "verdict": "approve",
+      "note": "Confere com p. 609 e com a Fig. 35.3 (conferida na imagem): nove regiões abdominopélvicas (0 a 8) mais quatro do delgado (9 a 12), nota de 0 a 3, máximo de 39. LS-3 = tumor > 5 cm ou confluência, como diz a explicação. Distratores (13, 27, 52) fora de qualquer leitura defensável."
+    },
+    {
+      "key": "cc1_limite_nodulo_residual",
+      "verdict": "approve",
+      "note": "Confere com p. 610: CC-1 = nódulos residuais < 2,5 mm; CC-2 = 2,5 a 25 mm; CC-3 > 25 mm ou confluência. Valor exato, tolerância 0 adequada; 25 mm é o limite CC-2/CC-3, corretamente explicado."
+    },
+    {
+      "key": "cc0_metastase_peritoneal_colorretal",
+      "verdict": "approve",
+      "note": "Confere com p. 610 (parágrafo 'In contrast to PMP...'): no PMP, CC-0 e CC-1 são completas; nas metástases colorretais o benefício é sobretudo no CC-0 e o CC-1 tem resultado pior. O enunciado não entrega a resposta e só admite CC-0. Distratores são os demais graus do mesmo escore."
+    },
+    {
+      "key": "motivo_citorreducao_incompleta",
+      "verdict": "fix",
+      "note": "Resposta sustentada em p. 610 ('Extensive small bowel involvement is the most frequent reason for (expected) incomplete cytoreduction') e na Fig. 35.4; enunciado com resposta única. Porém a explicação afirma que estômago, baço e cólon podem ser ressecados 'sem inviabilizar' a citorredução, ao passo que a mesma página diz que ressecções extensas como a gastrectomia dificilmente beneficiam o paciente com doença colorretal. Reescrevi a explicação para ficar só no que o livro sustenta.",
+      "patch": {
+        "explanation": "O adenocarcinoma colorretal invade a serosa e o mesentério do delgado com mais frequência que o pseudomixoma, e ressecar grandes extensões desse órgão leva a graus de falência intestinal e má qualidade de vida; por isso o acometimento extenso do delgado é a causa mais comum de citorredução incompleta prevista e de abandono do procedimento. Baço, estômago e cólon fazem parte das ressecções possíveis em uma citorredução e não são apontados como o motivo habitual de interrompê-la."
+      }
+    },
+    {
+      "key": "origem_pseudomixoma",
+      "verdict": "fix",
+      "note": "Resposta sustentada em p. 606 (tumor epitelial mucinoso perfurado do apêndice na maioria dos pacientes, com a ressalva sobre as mulheres). A explicação, porém, traz duas afirmações que o capítulo não faz: que o ovário 'em geral é sede de implante secundário' e que cólon e estômago causam carcinomatose mucinosa 'com muito menos frequência'. Retirei-as e usei o que está na página.",
+      "patch": {
+        "explanation": "A origem do pseudomixoma foi longamente discutida, sobretudo nas mulheres, porque o termo nasceu da descrição de um caso associado a carcinoma mucinoso do ovário. Hoje a maioria dos autores aceita que, na maior parte dos pacientes, o tumor primário é uma neoplasia epitelial mucinosa perfurada do apêndice, do baixo grau ao carcinoma com células em anel de sinete."
+      }
+    },
+    {
+      "key": "achado_operatorio_obstrucao_iminente",
+      "verdict": "fix",
+      "note": "Resposta sustentada em p. 613 ('defunctioning stoma formation is preferred over resection'). Dois problemas: (1) o distrator 'Derivação interna enteroentérica' é defensável, pois também evita ressecção e pouco viola planos, e o livro não a compara com o estoma nesse cenário (a introdução chega a citar o bypass cirúrgico na obstrução maligna); a explicação afirmava, sem apoio no texto, que ela contraria o princípio. Troquei por um distrator que é ressecção. (2) As Figs. 35.6 e 35.7 estão na p. 614, não na 613; ajustei páginas. Observação para o dono: a Fig. 35.6 traz 'Limited resection or stoma for (impending) obstruction', mais permissiva que o texto; o enunciado, por perguntar o que se prefere à ressecção, continua com resposta única.",
+      "patch": {
+        "distractors": ["Ressecção com anastomose primária", "Colectomia à Hartmann", "Citorredução imediata com omentectomia"],
+        "explanation": "Quando a doença peritoneal é descoberta no intraoperatório, a orientação é biopsiar, registrar a extensão e manter a intervenção e a violação de planos anatômicos no mínimo, encaminhando o caso a um centro de malignidade peritoneal. Na obstrução iminente, o estoma derivativo é preferido à ressecção. Ressecar com anastomose, fazer uma operação de Hartmann ou tentar a citorredução nesse momento vai contra esse princípio.",
+        "pages": "613-614",
+        "locator": "seção Current Guidelines for Initial and Definitive Management of CPM (p. 613); Fig. 35.6 (p. 614)"
+      }
+    },
+    {
+      "key": "redistribuicao_diafragma",
+      "verdict": "approve",
+      "note": "Confere com p. 607 (absorção pelo omento e pelas lacunas da face inferior do diafragma, sobretudo à direita; gravidade concentrando doença na pelve; delgado relativamente poupado) e p. 608 (os três locais a examinar: face inferior do diafragma direito, omento e pelve). Com dois dos três já dados no enunciado, a resposta é única. Distratores não defensáveis."
+    },
+    {
+      "key": "sitio_santuario_cirurgia_paliativa",
+      "verdict": "approve",
+      "note": "Confere com p. 615 (seção Palliative CRS for CPM: metástases ovarianas volumosas como sítio santuário, exceção à regra de não fazer redução tumoral) e com p. 610 (salpingo-ooforectomia bilateral paliativa). Enunciado com resposta única; baço, fígado e omento não são citados como santuário."
+    },
+    {
+      "key": "prodige7_farmaco_hipec",
+      "verdict": "approve",
+      "note": "Confere com p. 612-613: ensaio francês, citorredução completa, randomização para HIPEC com oxaliplatina, mesma sobrevida mediana (42 meses) e mais complicações com HIPEC (o livro diz 'em 90 dias'). Diretriz aberta e lida: a Recomendação 5.2 diz que a HIPEC com oxaliplatina não é recomendada como acréscimo à citorredução (evidência moderada, recomendação forte) e a 5.1 admite citorredução com quimioterapia sistêmica em pacientes selecionados (recomendação fraca); o texto da diretriz descreve o PRODIGE 7 com oxaliplatina por 30 minutos, sem diferença de sobrevida global e com mais eventos grau 3 ou mais aos 60 dias. A divergência registrada está correta. Detalhe sem impacto: a diretriz saiu online em outubro de 2022 e no fascículo de 2023 (J Clin Oncol 41(3):678-700)."
+    },
+    {
+      "key": "avaliacao_doenca_baixo_volume",
+      "verdict": "fix",
+      "note": "O livro (p. 609) diz que a laparoscopia diagnóstica pode dar avaliação mais acurada que a imagem. Mas o enunciado pedia 'o exame invasivo que oferece avaliação mais acurada da cavidade', e pela p. 609-610 esse é a laparotomia: o PCI só é medido com acurácia na laparotomia e o PCI laparoscópico costuma subestimá-lo. Um especialista poderia responder 'laparotomia exploradora' com razão. Restringi o enunciado ao comparador certo (a imagem) e ao método que evita a laparotomia. A Fig. 35.7 citada no locator está na p. 614, fora das páginas declaradas; deixei o locator só com as seções do texto.",
+      "patch": {
+        "stem": "Tomografia, PET-TC e ressonância não detectam com segurança implantes peritoneais menores que 3 a 5 mm. Em um paciente com metástases peritoneais colorretais potencialmente ressecáveis, qual exame permite inspecionar a cavidade e estimar a extensão da doença com mais acurácia que a imagem, evitando a morbidade de uma laparotomia?",
+        "explanation": "A doença difusa de baixo volume escapa a todos os métodos de imagem, e a laparoscopia permite inspecionar diretamente a cavidade acessível e estimar o PCI sem a morbidade da laparotomia. Vale lembrar que tanto o PCI radiológico quanto o laparoscópico tendem a subestimar o PCI real, medido na laparotomia, e que aderências de operações prévias podem tornar o exame difícil e limitado. A citologia do líquido peritoneal tem valor prognóstico discutido e não mede a extensão da doença.",
+        "locator": "seções Colorectal Cancer and the Concept of Resectable Peritoneal Metastases (p. 609) e The Peritoneal Cancer Index (PCI) (p. 609-610)"
+      }
+    },
+    {
+      "key": "hipec_temperatura",
+      "verdict": "approve",
+      "note": "Confere com p. 611: perfusão a 42-43 °C nos estudos experimentais; mitomicina C a 41-43 °C por 60 a 90 minutos e oxaliplatina a 43 °C por 30 minutos. Valor 42 com tolerância 1 cobre exatamente a faixa do livro (41 a 43), e o enunciado diz 'em torno de'. Distratores 38, 45 e 48 ficam fora da tolerância."
+    },
+    {
+      "key": "pipac_definicao",
+      "verdict": "approve",
+      "note": "Confere com p. 611-612: proposta em 2011, doença difusa de baixo volume não ressecável, quimioterapia em aerossol aplicada na laparoscopia, controle da doença e paliação da ascite, possível uso neoadjuvante. O conjunto 'proposta em 2011, doença não ressecável, durante laparoscopia' individualiza a PIPAC sem citar aerossol nem pressão; a HIPEC é excluída porque o livro a situa após citorredução macroscópica completa. Ressalva menor: a explicação fala em nebulização 'no pneumoperitônio', detalhe que o capítulo só traz implícito no nome da técnica."
+    }
+  ]
+}

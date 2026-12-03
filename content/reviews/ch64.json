@@ -1,0 +1,69 @@
+{
+  "chapter": 64,
+  "method": "Revisão independente: capítulo lido por inteiro em .book/chapters/ch64.txt (p. 1067-1073, sem as referências) e cada questão conferida contra as páginas citadas. O capítulo não tem tabelas; as figuras 64.1 a 64.4 são esquema e fotos intraoperatórias cujas legendas saem íntegras no texto (a Fig. 64.3 marca o promontório sacral), de modo que o PDF não foi necessário para conferir nenhum dado. O lote não cita diretriz, portanto o critério 5 não se aplica. Para cada questão perguntei se um especialista, sem ver alternativas, poderia dar outra resposta correta e se algum distrator era defensável.",
+  "items": [
+    {
+      "key": "lesao_simpatica_ejaculacao_retrograda",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1068 (a lesão do influxo simpático resulta predominantemente em ejaculação retrógrada). Porém, sem alternativas, um especialista pode responder 'anejaculação' (falha de emissão), que é fisiologicamente defensável na lesão simpática e que o próprio livro agrupa no título da seção de p. 1072 ('Retrograde Ejaculation/Anejaculation'). Amarrei o enunciado ao livro-texto. A explicação usa dados de p. 1072 (orgasmo preservado, infertilidade), então ampliei o locator; 'pages' só aceita página única ou intervalo contínuo, por isso mantive 1068, onde está a resposta. Distratores não defensáveis ('predominante' exclui disfunção erétil).",
+      "patch": {
+        "stem": "Homem submetido a retossigmoidectomia sofre lesão isolada da via simpática pélvica (plexo hipogástrico superior e nervos hipogástricos), com nervos parassimpáticos preservados. Segundo o livro-texto da ASCRS, qual é a disfunção sexual que predominantemente resulta dessa lesão?",
+        "locator": "seção Sympathetic Pelvic Anatomy and Physiology; complemento na seção Retrograde Ejaculation/Anejaculation (p. 1072)"
+      }
+    },
+    {
+      "key": "nervos_erigentes_parassimpatico",
+      "verdict": "approve",
+      "note": "Confere com p. 1069 (fibras de S2-S4, predomínio de S3, formam os nervos esplâncnicos pélvicos ou nervi erigentes; sua lesão resulta predominantemente em impotência). A união com os nervos hipogástricos para formar o plexo hipogástrico inferior está em p. 1068. Resposta única (nervi erigentes está em aliases). Distratores não defensáveis: esplâncnicos sacrais e lombares são simpáticos e o pudendo é somático; essa justificativa da explicação não vem do capítulo, mas é anatomia básica correta e não altera a resposta."
+    },
+    {
+      "key": "nervos_hipogastricos_promontorio",
+      "verdict": "approve",
+      "note": "Confere com p. 1068 (as fibras coalescem nos nervos hipogástricos bilaterais ao nível do promontório sacral) e com a legenda da Fig. 64.3, p. 1069. Enunciado amarrado ao livro e restrito a 'referência óssea'; resposta única. Distratores claramente errados. A última frase da explicação (importância de identificá-los ao iniciar a dissecção posterior) é inferência do autor, não afirmação do capítulo, mas não distorce o conteúdo."
+    },
+    {
+      "key": "plexo_em_risco_origem_ami",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1070 (plexo hipogástrico superior e nervos hipogástricos sob maior risco ao mobilizar sigmoide e mesorreto superior e isolar a origem da AMI). Sem alternativas, porém, um especialista pode responder 'plexo mesentérico inferior' ou 'plexo aórtico/pré-aórtico', que a literatura cirúrgica aponta como em risco na ligadura alta da AMI; o capítulo não cita esses plexos. Amarrei o enunciado ao livro-texto e à localização que o capítulo dá ao plexo. Distratores não defensáveis.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, ao descolar o sigmoide e o mesorreto superior do retroperitônio e isolar a origem da artéria mesentérica inferior, qual plexo autonômico simpático, que dá origem aos nervos hipogástricos direito e esquerdo, está sob maior risco de lesão?"
+      }
+    },
+    {
+      "key": "operacao_maior_risco_disfuncao",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1071 (o maior risco de disfunção aparece após a amputação abdominoperineal, de causa multifatorial). O enunciado 'entre as operações colorretais pélvicas' é aberto demais: sem alternativas, 'exenteração pélvica' ou 'linfadenectomia pélvica lateral' seriam respostas defensáveis e não são tratadas no capítulo. Restringi às ressecções do cólon esquerdo e do reto e amarrei ao livro-texto. Distratores não defensáveis.",
+      "patch": {
+        "stem": "Segundo o livro-texto da ASCRS, entre as ressecções do cólon esquerdo e do reto (da sigmoidectomia à proctectomia completa), qual operação está associada ao maior risco de disfunção geniturinária masculina no pós-operatório?"
+      }
+    },
+    {
+      "key": "questionario_funcao_sexual_masculina",
+      "verdict": "approve",
+      "note": "Confere com p. 1069 (o consórcio recomenda o IIEF-15; cinco domínios validados separadamente, exatamente os listados) e com p. 1070 para os distratores (IIEF-5 só cobre função erétil e satisfação com a relação; EPIC tem 50 questões e foi validado apenas em câncer de próstata; UDI-6 é urinário). Os cinco domínios no enunciado tornam a resposta única e excluem o SHIM. Ressalva menor: tema de instrumento de pesquisa, de baixa relevância para decisão clínica, mas é conceito-chave do capítulo."
+    },
+    {
+      "key": "agente_unico_injecao_intracavernosa",
+      "verdict": "approve",
+      "note": "Confere com p. 1072 (alprostadil é o mais usado como agente único; Bimix = papaverina/fentolamina; Trimix = alprostadil/fentolamina/papaverina, mais eficazes e com mais complicações). 'Agente único' e 'mais usado' tornam a resposta única; papaverina e fentolamina não são defensáveis. A sildenafila não é citada nominalmente no capítulo (que fala em inibidores orais da fosfodiesterase), mas a justificativa é coerente com a seção Oral Medications."
+    },
+    {
+      "key": "classe_oral_menos_eficaz_neurogenica",
+      "verdict": "fix",
+      "note": "Resposta confere com p. 1072 (os inibidores orais da fosfodiesterase exigem impulso neural adequado e por isso são menos eficazes na impotência neurogênica pós-cirurgia pélvica). Resposta única. O distrator 'Agonistas dopaminérgicos' é parcialmente defensável: a apomorfina sublingual é fármaco oral para disfunção erétil, de ação central, que também depende de vias neurais íntegras. Troquei por classe do mesmo tipo e inequivocamente errada. O capítulo fala em aumento sistêmico de óxido nítrico; a explicação descreve o mecanismo de forma mais precisa, sem contradizer a conclusão do livro.",
+      "patch": {
+        "distractors": ["Alfabloqueadores", "Inibidores da 5-alfa-redutase", "Análogos da prostaglandina E1"]
+      }
+    },
+    {
+      "key": "retencao_persistente_cateterismo",
+      "verdict": "approve",
+      "note": "Confere com p. 1072 (retenção que persiste apesar de sonda de demora e alfabloqueio: oferece-se tipicamente o cateterismo intermitente crônico, feito pelo paciente após instrução no consultório; sonda de longo prazo ou cateter suprapúbico para função irrecuperável ou incapacidade de se cateterizar). O enunciado informa destreza e cognição preservadas, o que afasta os distratores; resposta única."
+    },
+    {
+      "key": "dor_relacao_anal_receptiva",
+      "verdict": "approve",
+      "note": "Confere com p. 1073 (anodispareunia: dor na relação anal receptiva, consequência reconhecida de cirurgia anorretal e pélvica, com critério diagnóstico clínico validado em homens gays e bissexuais; 82% evitaram sexo anal por períodos e 49% restringiram-se ao papel insertivo). Termo único, definido no enunciado sem ser entregue. Distratores não se definem pela relação sexual. A recomendação de incluir o tema no aconselhamento pré-operatório é inferência razoável do autor."
+    }
+  ]
+}
