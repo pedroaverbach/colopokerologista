@@ -7,7 +7,7 @@ import { loadContent } from '../content';
 import * as G from '../engine/game';
 import type { Answer, ContentBundle, ContentMode, Db } from '../engine/types';
 import { parseBackup, serializeBackup } from './backup';
-import { deleteDb, loadDb, readRev, replaceDb, saveDb } from './idb';
+import { StaleError, deleteDb, loadDb, replaceDb, saveDb } from './idb';
 
 const MODE_KEY = 'colopoker.mode';
 const DB_NAME: Record<ContentMode, string> = { normal: 'colopoker', demo: 'colopoker-demo' };
@@ -44,42 +44,60 @@ function set(next: Partial<Snapshot>): void {
   listeners.forEach((l) => l());
 }
 
-const withLock = <T,>(fn: () => Promise<T>): Promise<T> =>
-  navigator.locks ? (navigator.locks.request(`colopoker:${snapshot.mode}`, fn) as Promise<T>) : fn();
+/**
+ * Fila dentro da aba: uma operação por vez. Entre abas não há trava (uma aba congelada pelo Android
+ * segurava a trava e o app inteiro parava); a consistência vem do comparar-e-gravar de saveDb.
+ */
+let queue: Promise<unknown> = Promise.resolve();
+function serial<T>(fn: () => Promise<T>): Promise<T> {
+  const run = queue.then(fn, fn);
+  queue = run.catch(() => undefined);
+  return run;
+}
 
-async function load(): Promise<void> {
+async function loadNow(): Promise<void> {
   const mode = readMode();
   const name = DB_NAME[mode];
   try {
-    await withLock(async () => {
-      let db = await loadDb(name);
-      if (!db) {
-        db = G.newDb(makeClock());
+    let db = await loadDb(name);
+    if (!db) {
+      db = G.newDb(makeClock());
+      try {
         await saveDb(name, null, db);
+      } catch (e) {
+        if (!(e instanceof StaleError)) throw e;
+        db = (await loadDb(name)) ?? db; // outra aba criou ao mesmo tempo
       }
-      set({ status: 'ready', error: undefined, mode, content: loadContent(mode), db });
-    });
+    }
+    set({ status: 'ready', error: undefined, mode, content: loadContent(mode), db });
   } catch (e) {
     set({ status: 'error', error: e instanceof Error ? e.message : String(e) });
   }
 }
+const load = (): Promise<void> => serial(loadNow);
 
 /** Aplica uma operação pura do motor e grava. Erros de regra (GameError) sobem para a tela. */
-export async function mutate(fn: (db: Db) => Db): Promise<void> {
+export function mutate(fn: (db: Db) => Db): Promise<void> {
   const name = DB_NAME[snapshot.mode];
-  await withLock(async () => {
-    let current = snapshot.db;
-    if ((await readRev(name)) !== current.state.rev) {
-      // outra aba gravou: parte do que está no disco
-      current = (await loadDb(name)) ?? current;
-      set({ db: current });
+  return serial(async () => {
+    for (let attempt = 0; ; attempt++) {
+      const current = snapshot.db;
+      const applied = fn(current);
+      if (applied === current) return;
+      const next = { ...applied, state: { ...applied.state, rev: current.state.rev + 1 } };
+      try {
+        await saveDb(name, current, next);
+      } catch (e) {
+        if (!(e instanceof StaleError) || attempt >= 2) throw e;
+        // outra aba gravou antes: parte do que está no disco e reaplica a regra
+        const fresh = await loadDb(name);
+        if (fresh) set({ db: fresh });
+        continue;
+      }
+      set({ db: next });
+      channel?.postMessage('changed');
+      return;
     }
-    const applied = fn(current);
-    if (applied === current) return;
-    const next = { ...applied, state: { ...applied.state, rev: current.state.rev + 1 } };
-    await saveDb(name, current, next);
-    set({ db: next });
-    channel?.postMessage('changed');
   });
 }
 
@@ -140,5 +158,11 @@ export function useGame(): Snapshot {
 }
 
 export function initStore(): void {
+  void load();
+}
+
+/** Tela de erro: tenta abrir os dados de novo. */
+export function retryLoad(): void {
+  set({ status: 'loading', error: undefined });
   void load();
 }

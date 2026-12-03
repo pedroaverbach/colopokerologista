@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useGame } from '../store/gameStore';
+import { retryLoad, useGame } from '../store/gameStore';
 import { Brand, Overlays } from './common';
 import { Lobby } from './Lobby';
 import { PerformanceScreen } from './Performance';
@@ -37,7 +37,16 @@ export function App() {
       <div className="app">
         <main className="screen splash">
           <Brand />
-          {game.status === 'error' ? <p className="banner">Não foi possível abrir os dados locais: {game.error}</p> : <p className="lead">Abrindo a mesa…</p>}
+          {game.status === 'error' ? (
+            <>
+              <p className="banner">Não foi possível abrir os dados locais: {game.error}</p>
+              <button className="btn btn-primary" onClick={retryLoad}>
+                Tentar de novo
+              </button>
+            </>
+          ) : (
+            <p className="lead">Abrindo a mesa…</p>
+          )}
         </main>
       </div>
     );
