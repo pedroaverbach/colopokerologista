@@ -7,7 +7,7 @@ Fonte-base: *The ASCRS Textbook of Colon and Rectal Surgery*, 4ª edição (Stee
 1. **Mapa** — `content/chapters.json` liga cada capítulo a um tema, a um subtema (o rótulo que aparece na carta) e à faixa de páginas impressas. Capítulos 68, 70 e 72 (economia, litígio e gestão de consultório nos EUA) ficaram de fora.
 2. **Autoria** — um agente por capítulo lê o capítulo, procura a diretriz vigente e grava `content/batches/chNN.json`. Regras e formato em [GUIA_DE_AUTORIA.md](GUIA_DE_AUTORIA.md).
 3. **Revisão** — outro agente, independente, confere cada questão contra as páginas citadas e grava `content/reviews/chNN.json` com um veredito por questão: `approve`, `fix` (com correção), `owner_review` ou `reject`.
-4. **Consolidação de sinônimos** — `content/entity-merges.json` lista rótulos que são a mesma resposta (`{ domain, keep, merge: [...] }`); o integrador funde as entidades.
+4. **Consolidação de sinônimos** — `content/merges/<domínio>.json` lista rótulos que são a mesma resposta (`{ keep, merge: [...], why }`); o integrador funde as entidades, exceto quando a fusão juntaria duas alternativas da mesma questão.
 5. **Integração** — `npm run content:build -- --date AAAA-MM-DD` regenera, a partir de `content/base/` e dos lotes revisados:
    - `src/content/catalog/{taxonomy,entities,sources}.json`
    - `src/content/approved/questions.json` (só `approve` e `fix`)
@@ -33,6 +33,6 @@ Os agentes só citam diretriz cujo texto abriram. O site da *Diseases of the Col
 - Questão alterada no sentido clínico ganha nova `version`.
 - Questão com defeito confirmado é suspensa pelo fluxo de sinalização do app e depois retirada do lote (ou marcada `reject` no parecer).
 
-## Rascunhos de demonstração
+## Rascunhos de teste
 
-`src/content/fixtures/questions.json` (38 rascunhos escritos de memória, sem fonte) continua existindo só para o modo demonstração.
+`src/content/fixtures/questions.json` (38 rascunhos escritos de memória, sem fonte) fica só para os testes automáticos. O modo demonstração saiu da interface.
