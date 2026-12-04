@@ -2,16 +2,14 @@
 import { useState } from "react";
 import { optionLabel } from "../content";
 import {
-  assistedMilli,
   formatChips,
   formatMult,
-  payout,
+  reallocMilli,
 } from "../engine/money";
 import * as R from "../engine/round";
 import { tableById } from "../engine/tables";
 import type { Answer, ContentBundle, Round, RoundCard } from "../engine/types";
 import { actions, type Snapshot } from "../store/gameStore";
-import { AnswerInput } from "./AnswerInput";
 import {
   BetControl,
   CardStrip,
@@ -98,8 +96,8 @@ export function BetScreen({ round, onLeave }: PhaseProps) {
       body: (
         <p>
           As apostas atuais ficam registradas como seu palpite às cegas e não
-          será possível voltar a esta fase. Depois de ver os enunciados, só dá
-          para mexer na aposta de uma carta comprando as alternativas dela.
+          será possível voltar a esta fase. Depois de ver os enunciados ainda dá
+          para mudar apostas, mas a carta mudada fica com o lucro pela metade.
         </p>
       ),
       confirmLabel: "Revelar perguntas",
@@ -241,45 +239,28 @@ function Pager({
 
 // ---------- 2ª fase ----------
 
-export function RevealScreen({ round, content, onLeave }: PhaseProps) {
+export function RevealScreen({ round, onLeave }: PhaseProps) {
   const [index, setIndex] = useState(0);
   const c = round.cards[index];
-  const lockReason = R.betLockReason(round, index);
-  const boughtCount = round.cards.filter((x) => x.bought).length;
+  const changedCount = round.cards.filter((x) => x.bought).length;
+  const blind = c.initialBetCents ?? c.betCents;
 
-  const buy = async () => {
-    const reduced = assistedMilli(c.mOriginalMilli);
-    const ok = await confirmAction({
-      title: "Comprar as alternativas desta carta?",
-      body: (
-        <>
-          <p>
-            Multiplicador: <b>{formatMult(c.mOriginalMilli)}</b> →{" "}
-            <b>{formatMult(reduced)}</b> (lucro potencial pela metade).
-          </p>
-          <p>
-            Com a aposta atual de {formatChips(c.betCents)}, o retorno no acerto
-            cai de {formatChips(payout(c.betCents, c.mOriginalMilli))} para{" "}
-            <b>{formatChips(payout(c.betCents, reduced))}</b>.
-          </p>
-          <p>
-            Nada é descontado agora. A compra é irreversível e libera a
-            realocação desta carta com a reserva e com outras cartas compradas.
-          </p>
-        </>
-      ),
-      confirmLabel: "Comprar alternativas",
-    });
-    if (ok) await run(() => actions.buy(index));
-  };
   const lock = async () => {
     const ok = await confirmAction({
       title: "Bloquear as apostas?",
       body: (
-        <p>
-          Depois do bloqueio não há mais compra de alternativas nem realocação.
-          Você passa a responder as cinco cartas.
-        </p>
+        <>
+          <p>
+            Depois do bloqueio não há mais realocação. As alternativas das cinco
+            cartas se abrem para você responder.
+          </p>
+          {changedCount > 0 && (
+            <p>
+              {changedCount} carta(s) com aposta mudada ficam com o lucro pela
+              metade.
+            </p>
+          )}
+        </>
       ),
       confirmLabel: "Bloquear e responder",
     });
@@ -293,9 +274,9 @@ export function RevealScreen({ round, content, onLeave }: PhaseProps) {
           <RoundBar round={round} onLeave={onLeave} />
           <h2 className="ribbon">Questões e realocação</h2>
           <p className="lead">
-            Leia os cinco enunciados. Comprar as alternativas de uma carta corta
-            o lucro dela pela metade e destrava sua aposta. Nenhuma resposta é
-            corrigida agora.
+            Leia os cinco enunciados. As alternativas só abrem depois do
+            bloqueio. Pode mudar qualquer aposta agora, mas a carta mudada fica
+            com o lucro pela metade.
           </p>
         </div>
         <div className="seg-read">
@@ -304,39 +285,6 @@ export function RevealScreen({ round, content, onLeave }: PhaseProps) {
         </div>
       </div>
       <div className="seg-act">
-        <QuestionTools>
-          {c.bought ? (
-            <>
-              <ol className="options options-static">
-                {c.optionOrder.map((id, i) => (
-                  <li key={id}>
-                    <span className="option-letter">{LETTERS[i]}</span>
-                    {optionLabel(
-                      c.question,
-                      c.question.options.find((o) => o.id === id)!,
-                      content.entities,
-                    )}
-                  </li>
-                ))}
-              </ol>
-              <p className="hint">
-                Alternativas compradas (irreversível). Você escolhe a resposta
-                depois de bloquear as apostas.
-              </p>
-            </>
-          ) : (
-            <div className="buy">
-              <button className="btn btn-gold" onClick={buy}>
-                👁 Comprar alternativas
-              </button>
-              <span className="buy-preview num">
-                {formatMult(c.mOriginalMilli)} →{" "}
-                {formatMult(assistedMilli(c.mOriginalMilli))}
-              </span>
-            </div>
-          )}
-        </QuestionTools>
-
         <section className="realloc">
           <div className="realloc-row">
             <span>Aposta desta carta</span>
@@ -344,34 +292,41 @@ export function RevealScreen({ round, content, onLeave }: PhaseProps) {
               cents={c.betCents}
               min={round.anteCents}
               max={R.maxBetCents(round, index)}
-              lockReason={lockReason}
+              lockReason={null}
               label={c.question.cardLabel}
               onChange={(v) => run(() => actions.setBet(index, v))}
             />
           </div>
-          {lockReason ? (
-            <p className="hint">🔒 {lockReason}</p>
-          ) : (
-            <>
-              <QuickSteps
-                cents={c.betCents}
-                min={round.anteCents}
-                max={R.maxBetCents(round, index)}
-                onChange={(v) => run(() => actions.setBet(index, v))}
-              />
-              <p className="hint">
-                Para tirar fichas de outra carta, compre as alternativas dela
-                também. Retorno desta carta no acerto:{" "}
-                <b className="num">{formatChips(R.potentialReturnCents(c))}</b>.
-              </p>
-            </>
-          )}
+          <QuickSteps
+            cents={c.betCents}
+            min={round.anteCents}
+            max={R.maxBetCents(round, index)}
+            onChange={(v) => run(() => actions.setBet(index, v))}
+          />
+          <p className="hint">
+            {c.bought ? (
+              <>
+                Aposta mudada (às cegas: {formatChips(blind)}). Multiplicador{" "}
+                {formatMult(c.mOriginalMilli)} →{" "}
+                <b className="num">{formatMult(R.currentMilli(c))}</b>. Volte a{" "}
+                {formatChips(blind)} para recuperar o multiplicador cheio.{" "}
+              </>
+            ) : (
+              <>
+                Mudar esta aposta leva o multiplicador de{" "}
+                {formatMult(c.mOriginalMilli)} para{" "}
+                {formatMult(reallocMilli(c.mOriginalMilli))}.{" "}
+              </>
+            )}
+            Retorno no acerto:{" "}
+            <b className="num">{formatChips(R.potentialReturnCents(c))}</b>.
+          </p>
         </section>
         <Pager index={index} count={round.cards.length} onSelect={setIndex} />
 
         <footer className="dock">
           <Totals round={round} />
-          <p className="dock-label">Cartas compradas: {boughtCount}/5</p>
+          <p className="dock-label">Cartas com aposta mudada: {changedCount}/5</p>
           <button className="btn btn-primary btn-wide" onClick={lock}>
             Bloquear e responder ›
           </button>
@@ -534,15 +489,8 @@ export function AnswerScreen({ round, content, onLeave }: PhaseProps) {
               Marcada como “Não sei”. Conta como erro: a aposta desta carta é
               perdida.
             </p>
-          ) : c.bought ? (
-            <OptionAnswer card={c} content={content} onChange={set} />
           ) : (
-            <AnswerInput
-              question={c.question}
-              content={content}
-              answer={c.answer}
-              onChange={set}
-            />
+            <OptionAnswer card={c} content={content} onChange={set} />
           )}
           <div className="question-actions">
             <button

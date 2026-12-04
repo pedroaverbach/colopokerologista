@@ -100,7 +100,8 @@ export function SettingsScreen({ game }: { game: Snapshot }) {
         <ul className="plain">
           <li>Cinco cartas por rodada; a aposta inicial é feita antes de ver os enunciados.</li>
           <li>Cada carta mantém pelo menos o ante da mesa. O que não for apostado fica em reserva, fora de risco.</li>
-          <li>Comprar alternativas corta {Math.round((1 - ECONOMY.assistedProfitFactor) * 100)}% do lucro potencial da carta e libera a realocação dela.</li>
+          <li>Depois de ler os enunciados dá para mudar qualquer aposta, mas a carta mudada perde {Math.round((1 - ECONOMY.reallocProfitFactor) * 100)}% do lucro potencial.</li>
+          <li>As alternativas abrem para todas as cartas depois do bloqueio das apostas.</li>
           <li>Acerto devolve aposta × multiplicador; erro ou “não sei” perde a aposta.</li>
           <li>Abaixo de {formatChips(toCents(ECONOMY.tables[0].ante) * ECONOMY.cardsPerRound)} fichas não há mesa jogável; o reinício volta a {ECONOMY.startingBalance}.</li>
         </ul>

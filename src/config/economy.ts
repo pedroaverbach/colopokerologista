@@ -30,11 +30,12 @@ export const ECONOMY = {
   ] as TableConfig[],
 
   /** Multiplicador bruto base por dificuldade (domínio neutro, sem bônus). */
-  baseMultiplier: { easy: 1.2, medium: 1.5, hard: 2.0, expert: 3.0 } as Record<Difficulty, number>,
-  multiplierFloor: 1.05,
+  // 2026-12-04: subidos a pedido do proprietário (eram 1,2 / 1,5 / 2,0 / 3,0 e piso 1,05): 4 acertos em 5 com apostas iguais davam prejuízo.
+  baseMultiplier: { easy: 1.3, medium: 1.6, hard: 2.2, expert: 3.2 } as Record<Difficulty, number>,
+  multiplierFloor: 1.1,
   multiplierCeiling: 4.0,
-  /** Fração do lucro potencial que sobra depois de comprar alternativas. */
-  assistedProfitFactor: 0.5,
+  /** Fração do lucro potencial que sobra numa carta cuja aposta foi mudada depois de ler o enunciado. */
+  reallocProfitFactor: 0.5,
 
   /** Incrementos rápidos de aposta oferecidos na interface. */
   betSteps: [5, 10, 25, 50],

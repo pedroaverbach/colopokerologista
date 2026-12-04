@@ -18,8 +18,8 @@ export function scaleProfit(mMilli: number, factor: number): number {
   return 1000 + Math.floor(((mMilli - 1000) * factorMilli + 500) / 1000);
 }
 
-/** Multiplicador após a compra de alternativas: 2,0 → 1,5; 1,25 → 1,125. */
-export const assistedMilli = (mMilli: number): number => scaleProfit(mMilli, ECONOMY.assistedProfitFactor);
+/** Multiplicador de carta cuja aposta foi mudada depois de ler o enunciado: 2,0 → 1,5; 1,25 → 1,125. */
+export const reallocMilli = (mMilli: number): number => scaleProfit(mMilli, ECONOMY.reallocProfitFactor);
 
 const chipsFmt = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
 export const formatChips = (cents: number): string => chipsFmt.format(cents / 100);

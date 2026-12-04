@@ -64,8 +64,7 @@ export function PerformanceScreen({ game }: { game: Snapshot }) {
         <Plaque
           items={[
             { label: 'Acerto total', value: rate(stats.correct, stats.total) },
-            { label: 'Espontâneos', value: stats.spontaneous },
-            { label: 'Assistidos', value: stats.assisted },
+            { label: 'Acertos', value: stats.correct },
             { label: 'Erros / não sei', value: `${stats.wrong} / ${stats.unknown}` },
           ]}
         />

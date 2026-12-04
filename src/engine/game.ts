@@ -107,7 +107,6 @@ const withRound = (db: Db, round: Round | null): Db => ({ ...db, state: { ...db.
 
 export const setBet = (db: Db, index: number, cents: number): Db => withRound(db, R.setBet(active(db), index, cents));
 export const revealQuestions = (db: Db, now: string): Db => withRound(db, R.revealQuestions(active(db), now));
-export const buyOptions = (db: Db, index: number): Db => withRound(db, R.buyOptions(active(db), index));
 export const lockBets = (db: Db, now: string): Db => withRound(db, R.lockBets(active(db), now));
 export const setAnswer = (db: Db, index: number, answer: Parameters<typeof R.setAnswer>[2]): Db =>
   withRound(db, R.setAnswer(active(db), index, answer));

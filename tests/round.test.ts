@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { assistedMilli, formatChips, formatMult, parseChips, payout, toCents, toMilli } from '../src/engine/money';
+import { reallocMilli, formatChips, formatMult, parseChips, payout, toCents, toMilli } from '../src/engine/money';
 import * as R from '../src/engine/round';
 import { fakeRound, RIGHT, WRONG } from './helpers';
 
@@ -13,11 +13,11 @@ function setAll(r: ReturnType<typeof fakeRound>, values: number[]) {
 }
 
 describe('dinheiro', () => {
-  it('compra reduz o lucro potencial à metade (critério 9)', () => {
-    expect(assistedMilli(toMilli(1.6))).toBe(1300);
-    expect(assistedMilli(toMilli(2))).toBe(1500);
-    expect(assistedMilli(toMilli(2.5))).toBe(1750);
-    expect(assistedMilli(toMilli(1.25))).toBe(1125);
+  it('realocação reduz o lucro potencial à metade (critério 9)', () => {
+    expect(reallocMilli(toMilli(1.6))).toBe(1300);
+    expect(reallocMilli(toMilli(2))).toBe(1500);
+    expect(reallocMilli(toMilli(2.5))).toBe(1750);
+    expect(reallocMilli(toMilli(1.25))).toBe(1125);
     expect(formatMult(1125)).toBe('1,125×');
     expect(formatMult(1500)).toBe('1,50×');
   });
@@ -62,7 +62,7 @@ describe('primeira fase', () => {
   });
 });
 
-describe('segunda fase: compra e realocação', () => {
+describe('segunda fase: realocação com o enunciado à vista', () => {
   const start = () => R.revealQuestions(setAll(fakeRound([1.2, 2.4, 1.5, 2.8, 1.4]), [30, 20, 20, 20, 10]), NOW);
 
   it('revelar congela o vetor inicial e não tem volta (critério 7)', () => {
@@ -71,23 +71,25 @@ describe('segunda fase: compra e realocação', () => {
     expect(r.cards.map((c) => c.initialBetCents)).toEqual([3000, 2000, 2000, 2000, 1000]);
     expect(() => R.revealQuestions(r, NOW)).toThrow();
   });
-  it('carta não comprada fica travada (critérios 11 e 12)', () => {
-    const r = start();
-    expect(() => R.setBet(r, 3, 500)).toThrow(/comprar/);
-    expect(R.betLockReason(r, 3)).toMatch(/compre/);
-    expect(R.betLockReason(R.buyOptions(r, 3), 3)).toBeNull();
+  it('qualquer carta pode mudar; só a que mudou perde metade do lucro', () => {
+    let r = start();
+    expect(R.betLockReason(r, 3)).toBeNull();
+    r = R.setBet(r, 3, 500);
+    expect(r.cards[3].bought).toBe(true);
+    expect(R.currentMilli(r.cards[3])).toBe(1900);
+    expect(r.cards.filter((c) => c.bought).length).toBe(1);
+    expect(R.currentMilli(r.cards[1])).toBe(2400);
   });
-  it('compra não desconta fichas, é irreversível e não se acumula (critério 10)', () => {
-    let r = R.buyOptions(start(), 1);
-    expect(R.allocatedCents(r)).toBe(10000);
+  it('voltar à aposta às cegas desfaz a redução; mexer não cria nem desconta fichas', () => {
+    let r = R.setBet(start(), 1, 1500);
+    expect(R.allocatedCents(r) + R.reserveCents(r)).toBe(10000);
     expect(R.currentMilli(r.cards[1])).toBe(1700);
-    r = R.buyOptions(r, 1);
-    expect(R.currentMilli(r.cards[1])).toBe(1700);
-    expect(r.cards[1].bought).toBe(true);
+    r = R.setBet(r, 1, 2000);
+    expect(r.cards[1].bought).toBe(false);
+    expect(R.currentMilli(r.cards[1])).toBe(2400);
   });
   it('exemplo do PRD: 30/20/20/20/10 → 30/35/20/5/10 (critério 13)', () => {
-    let r = R.buyOptions(R.buyOptions(start(), 1), 3);
-    r = R.setBet(r, 3, 500);
+    let r = R.setBet(start(), 3, 500);
     expect(R.reserveCents(r)).toBe(1500);
     r = R.setBet(r, 1, 3500);
     expect(bets(r)).toEqual([30, 35, 20, 5, 10]);
@@ -96,10 +98,10 @@ describe('segunda fase: compra e realocação', () => {
     expect(() => R.setBet(r, 3, 499)).toThrow(); // ante continua valendo
     expect(() => R.setBet(r, 1, 3501)).toThrow(); // não cria fichas
   });
-  it('bloqueio impede compra e realocação (critério 14)', () => {
-    const r = R.lockBets(R.buyOptions(start(), 1), NOW);
-    expect(() => R.setBet(r, 1, 2500)).toThrow();
-    expect(() => R.buyOptions(r, 0)).toThrow();
+  it('bloqueio impede realocação e congela a redução (critério 14)', () => {
+    const r = R.lockBets(R.setBet(start(), 1, 1500), NOW);
+    expect(() => R.setBet(r, 1, 2000)).toThrow();
+    expect(R.currentMilli(r.cards[1])).toBe(1700);
     expect(R.betLockReason(r, 1)).toMatch(/bloqueadas/);
   });
 });
@@ -125,26 +127,26 @@ describe('respostas e liquidação', () => {
     expect(r.cards.map((c) => c.outcome)).toEqual(['unknown', 'unknown', 'unknown', 'unknown', 'correct_spontaneous']);
     expect(r.finalBalanceCents).toBe(7500 + 1000);
   });
-  it('mudar a resposta não muda a aposta; resposta por alternativa só em carta comprada (critério 15)', () => {
-    let r = R.revealQuestions(fakeRound([2, 2, 2, 2, 2]), NOW);
-    r = R.lockBets(R.buyOptions(r, 0), NOW);
-    expect(() => R.setAnswer(r, 1, { kind: 'options', optionIds: ['a'] })).toThrow();
+  it('mudar a resposta não muda a aposta; toda carta responde por alternativa (critério 15)', () => {
+    let r = R.lockBets(R.revealQuestions(fakeRound([2, 2, 2, 2, 2]), NOW), NOW);
+    r = R.setAnswer(r, 1, { kind: 'options', optionIds: ['a'] });
     r = R.setAnswer(R.setAnswer(r, 0, { kind: 'options', optionIds: ['b'] }), 0, { kind: 'options', optionIds: ['a'] });
     expect(r.cards[0].betCents).toBe(500);
     expect(r.cards[0].outcome).toBeUndefined(); // nada de correção antes do envio
   });
-  it('acerto assistido paga o multiplicador reduzido; anulada devolve a aposta (critério 17)', () => {
+  it('carta realocada paga o multiplicador reduzido; anulada devolve a aposta (critério 17)', () => {
     let r = R.revealQuestions(setAll(fakeRound([2, 2, 2, 2, 2]), [20, 20, 20, 20, 20]), NOW);
-    r = R.lockBets(R.buyOptions(r, 0), NOW);
+    r = R.setBet(r, 4, 1500); // tira 5 da carta 5…
+    r = R.lockBets(R.setBet(r, 0, 2500), NOW); // …e põe na carta 1: as duas ficam com lucro pela metade
     r = R.setAnswer(r, 0, { kind: 'options', optionIds: ['a'] });
     r = R.setAnswer(r, 1, RIGHT);
     r = R.setAnswer(r, 2, WRONG);
     r = R.setAnswer(r, 3, WRONG);
     r = R.setAnswer(r, 4, { kind: 'unknown' });
     r = R.submitAndSettle(r, NOW, ['t_q3']);
-    expect(r.cards.map((c) => c.outcome)).toEqual(['correct_assisted', 'correct_spontaneous', 'wrong', 'void', 'unknown']);
-    expect(r.cards.map((c) => c.returnCents)).toEqual([3000, 4000, 0, 2000, 0]);
-    expect(r.finalBalanceCents).toBe(9000);
+    expect(r.cards.map((c) => c.outcome)).toEqual(['correct_spontaneous', 'correct_spontaneous', 'wrong', 'void', 'unknown']);
+    expect(r.cards.map((c) => c.returnCents)).toEqual([3750, 4000, 0, 2000, 0]);
+    expect(r.finalBalanceCents).toBe(3750 + 4000 + 2000);
     expect(() => R.submitAndSettle(r, NOW)).toThrow(); // não liquida duas vezes
   });
   it('desistência perde as apostas e preserva a reserva', () => {

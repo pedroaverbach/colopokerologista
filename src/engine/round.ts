@@ -2,15 +2,15 @@
  * Máquina de estados da rodada. Funções puras: recebem a rodada e devolvem uma nova.
  * Qualquer ação fora da fase ou que quebre uma invariante lança GameError.
  */
-import { assistedMilli, payout } from './money';
+import { payout, reallocMilli } from './money';
 import { gradeAnswer } from './grading';
 import { GameError, type Answer, type Outcome, type Round, type RoundCard, type RoundPhase } from './types';
 
 export const allocatedCents = (r: Round): number => r.cards.reduce((s, c) => s + c.betCents, 0);
 /** A reserva é sempre derivada: saldo de abertura menos o que está nas cartas. */
 export const reserveCents = (r: Round): number => r.openingBalanceCents - allocatedCents(r);
-/** Multiplicador vigente da carta (reduzido se as alternativas foram compradas). */
-export const currentMilli = (c: RoundCard): number => (c.bought ? assistedMilli(c.mOriginalMilli) : c.mOriginalMilli);
+/** Multiplicador vigente da carta (reduzido se a aposta foi realocada depois de ler o enunciado). */
+export const currentMilli = (c: RoundCard): number => (c.bought ? reallocMilli(c.mOriginalMilli) : c.mOriginalMilli);
 export const potentialReturnCents = (c: RoundCard): number => payout(c.betCents, currentMilli(c));
 
 function requirePhase(r: Round, ...phases: RoundPhase[]): void {
@@ -32,25 +32,25 @@ export function maxBetCents(r: Round, index: number): number {
 }
 
 /** Motivo pelo qual a aposta da carta não pode ser alterada agora, ou null se pode. */
-export function betLockReason(r: Round, index: number): string | null {
-  if (r.phase === 'INITIAL_BET') return null;
-  if (r.phase === 'REVEAL_AND_REALLOCATE') {
-    return r.cards[index].bought ? null : 'Aposta travada: para alterar, compre as alternativas desta carta.';
-  }
+export function betLockReason(r: Round, _index?: number): string | null {
+  if (r.phase === 'INITIAL_BET' || r.phase === 'REVEAL_AND_REALLOCATE') return null;
   return 'Apostas bloqueadas definitivamente.';
 }
 
+/**
+ * Na fase de apostas às cegas, livre. Depois de revelar os enunciados (alternativas ainda fechadas),
+ * qualquer carta pode mudar, mas a carta cuja aposta final difere da aposta às cegas recebe lucro reduzido.
+ * Voltar ao valor às cegas desfaz a redução: ler o enunciado não dá vantagem por si só.
+ */
 export function setBet(r: Round, index: number, betCents: number): Round {
   requirePhase(r, 'INITIAL_BET', 'REVEAL_AND_REALLOCATE');
   const card = r.cards[index];
   if (!card) throw new GameError('card', 'Carta inexistente.');
-  if (r.phase === 'REVEAL_AND_REALLOCATE' && !card.bought) {
-    throw new GameError('locked', 'Para alterar esta aposta é preciso comprar as alternativas da carta.');
-  }
   if (!Number.isInteger(betCents)) throw new GameError('amount', 'Valor inválido.');
   if (betCents < r.anteCents) throw new GameError('ante', 'A aposta não pode ficar abaixo do ante.');
   if (betCents > maxBetCents(r, index)) throw new GameError('funds', 'Fichas insuficientes na reserva.');
-  return withCard(r, index, { betCents });
+  const bought = r.phase === 'REVEAL_AND_REALLOCATE' && betCents !== card.initialBetCents;
+  return withCard(r, index, { betCents, bought });
 }
 
 /** Confirma e congela o vetor inicial. Não há volta para a primeira fase. */
@@ -60,15 +60,7 @@ export function revealQuestions(r: Round, now: string): Round {
   return stamp(next, 'REVEAL_AND_REALLOCATE', now);
 }
 
-/** Compra irreversível: reduz o lucro potencial uma única vez e libera a realocação da carta. */
-export function buyOptions(r: Round, index: number): Round {
-  requirePhase(r, 'REVEAL_AND_REALLOCATE');
-  const card = r.cards[index];
-  if (!card) throw new GameError('card', 'Carta inexistente.');
-  if (card.bought) return r;
-  return withCard(r, index, { bought: true });
-}
-
+/** Congela as apostas e abre as alternativas de todas as cartas. */
 export function lockBets(r: Round, now: string): Round {
   requirePhase(r, 'REVEAL_AND_REALLOCATE');
   return stamp(r, 'ANSWER_LOCKED', now);
@@ -78,9 +70,6 @@ export function setAnswer(r: Round, index: number, answer: Answer | null): Round
   requirePhase(r, 'ANSWER_LOCKED');
   const card = r.cards[index];
   if (!card) throw new GameError('card', 'Carta inexistente.');
-  if (answer?.kind === 'options' && !card.bought) {
-    throw new GameError('answer', 'As alternativas desta carta não foram compradas.');
-  }
   return withCard(r, index, { answer });
 }
 
@@ -105,7 +94,8 @@ export function submitAndSettle(r: Round, now: string, voidQuestionIds: string[]
     let outcome: Outcome;
     if (voidQuestionIds.includes(c.question.id)) outcome = 'void';
     else if (c.answer!.kind === 'unknown') outcome = 'unknown';
-    else if (gradeAnswer(c.question, c.answer!)) outcome = c.bought ? 'correct_assisted' : 'correct_spontaneous';
+    // Toda resposta agora é por alternativas; o acerto conta como um só tipo. "correct_assisted" fica só no histórico antigo.
+    else if (gradeAnswer(c.question, c.answer!)) outcome = 'correct_spontaneous';
     else outcome = 'wrong';
     const returnCents =
       outcome === 'void' ? c.betCents : outcome.startsWith('correct') ? payout(c.betCents, mFinalMilli) : 0;

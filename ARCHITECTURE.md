@@ -118,6 +118,8 @@ Cada gravação é uma única transação IndexedDB. Entre abas: `navigator.lock
 
 - **Playwright não instalado.** Os fluxos completos são cobertos por testes do motor (Vitest) e verificação manual no navegador. Adicionar quando a interface estabilizar.
 - **Modo estudo** (opcional no PRD) não implementado.
+- **Sem compra de alternativas e sem resposta aberta (2026-12-04, decisão do proprietário).** O PRD (3.3) previa responder digitando e comprar as alternativas para destravar a realocação. Agora as alternativas abrem para todas as cartas depois do bloqueio. Na fase de enunciados, com as alternativas fechadas, qualquer aposta pode mudar; a carta cuja aposta final difere da aposta às cegas recebe lucro × `reallocProfitFactor` (0,5). Voltar ao valor às cegas desfaz a redução. Todo acerto vale como acerto pleno no domínio (`correct_assisted` fica só no histórico antigo). O campo `bought` da carta guarda essa marca de realocação, para não quebrar rodadas e backups gravados.
+- **Multiplicadores-base subidos (2026-12-04, decisão do proprietário):** 1,3 / 1,6 / 2,2 / 3,2 e piso 1,10 (eram 1,2 / 1,5 / 2,0 / 3,0 e 1,05), porque 4 acertos em 5 com apostas iguais podiam dar prejuízo.
 - **Demonstração em banco separado** (removida da interface em 2026-12-03, quando o banco do livro entrou), para cumprir "fixtures não aparecem em partidas normais" sem deixar o jogo injogável antes do livro.
 - **Cartas compradas são respondidas pelas alternativas** (acerto assistido); cartas não compradas, pelo campo aberto.
 - **`RESULTS`** é só o fechamento da tela de resultados; o saldo muda em `SETTLED`.

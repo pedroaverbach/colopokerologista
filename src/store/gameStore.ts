@@ -107,7 +107,6 @@ export const actions = {
   startRound: (tableId: string) => mutate((db) => G.startRound(db, snapshot.content, tableId, makeClock())),
   setBet: (index: number, cents: number) => mutate((db) => G.setBet(db, index, cents)),
   reveal: () => mutate((db) => G.revealQuestions(db, makeClock().now)),
-  buy: (index: number) => mutate((db) => G.buyOptions(db, index)),
   lock: () => mutate((db) => G.lockBets(db, makeClock().now)),
   answer: (index: number, answer: Answer | null) => mutate((db) => G.setAnswer(db, index, answer)),
   submit: () => mutate((db) => G.submitRound(db, makeClock().now)),

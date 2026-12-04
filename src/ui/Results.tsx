@@ -9,8 +9,8 @@ import { Brand, Plaque, run } from './common';
 import { FlagButton } from './Play';
 
 const OUTCOME: Record<Outcome, { icon: string; text: string; cls: string }> = {
-  correct_spontaneous: { icon: '✓', text: 'Acerto espontâneo', cls: 'ok' },
-  correct_assisted: { icon: '✓', text: 'Acerto assistido', cls: 'ok' },
+  correct_spontaneous: { icon: '✓', text: 'Acerto', cls: 'ok' },
+  correct_assisted: { icon: '✓', text: 'Acerto (alternativas compradas)', cls: 'ok' },
   wrong: { icon: '✕', text: 'Erro', cls: 'bad' },
   unknown: { icon: '?', text: 'Não sei', cls: 'bad' },
   void: { icon: '∅', text: 'Anulada', cls: 'void' },
@@ -92,7 +92,7 @@ export function ResultsScreen({ game, onLobby }: { game: Snapshot; onLobby: () =
         ]}
       />
       <p className="lead">
-        {count('correct_spontaneous')} espontâneo(s) · {count('correct_assisted')} assistido(s) · {count('wrong') + count('unknown')} erro(s)
+        {count('correct_spontaneous') + count('correct_assisted')} acerto(s) · {count('wrong') + count('unknown')} erro(s)
         {count('void') > 0 && ` · ${count('void')} anulada(s)`}
       </p>
 

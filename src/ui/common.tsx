@@ -227,13 +227,13 @@ export function CardStrip({ round, current, onSelect }: { round: Round; current:
   return (
     <nav className="strip" aria-label="Suas cinco cartas">
       {round.cards.map((c, i) => {
-        const status = answering ? (isAnswered(c) ? 'Respondida' : 'Pendente') : c.bought ? 'Alternativas compradas' : 'Aposta travada';
+        const status = answering ? (isAnswered(c) ? 'Respondida' : 'Pendente') : c.bought ? 'Aposta mudada: lucro pela metade' : 'Aposta às cegas mantida';
         return (
           <button key={i} className={`mini ${i === current ? 'mini-current' : ''} ${c.bought ? 'mini-bought' : ''}`} aria-current={i === current} onClick={() => onSelect(i)}>
             <span className="mini-head">
               Carta {i + 1}
               <span className="mini-icon" title={status} aria-label={status}>
-                {answering ? (isAnswered(c) ? '✓' : '•') : c.bought ? '👁' : '🔒'}
+                {answering ? (isAnswered(c) ? '✓' : '•') : c.bought ? '½' : ''}
               </span>
             </span>
             <span className="mini-label">{c.question.cardLabel}</span>

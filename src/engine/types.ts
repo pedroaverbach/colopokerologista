@@ -103,6 +103,10 @@ export interface RoundCard {
   mOriginalMilli: number;
   /** Paga lucro reduzido por ter sido vista há poucos dias. */
   recentRepeat: boolean;
+  /**
+   * Lucro reduzido: a aposta desta carta foi mudada depois de ler o enunciado (realocação).
+   * Nome histórico: até 2026-12 marcava a compra de alternativas, que deixou de existir.
+   */
   bought: boolean;
   /** Aposta registrada ao revelar os enunciados (dado de calibração). */
   initialBetCents: number | null;

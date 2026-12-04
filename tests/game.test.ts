@@ -155,10 +155,10 @@ describe('seleção de cartas', () => {
 
 describe('domínio e multiplicador', () => {
   it('com domínio neutro M = M base; domínio alto reduz, baixo aumenta', () => {
-    expect(multiplierMilli({ difficulty: 'hard', d: 0.5 })).toBe(2000);
-    expect(multiplierMilli({ difficulty: 'hard', d: 0.9 })).toBe(1600);
-    expect(multiplierMilli({ difficulty: 'hard', d: 0.1 })).toBe(2400);
-    expect(multiplierMilli({ difficulty: 'easy', d: 1 })).toBe(1100);
+    expect(multiplierMilli({ difficulty: 'hard', d: 0.5 })).toBe(2200);
+    expect(multiplierMilli({ difficulty: 'hard', d: 0.9 })).toBe(1720);
+    expect(multiplierMilli({ difficulty: 'hard', d: 0.1 })).toBe(2680);
+    expect(multiplierMilli({ difficulty: 'easy', d: 1 })).toBe(1150);
     expect(multiplierMilli({ difficulty: 'expert', d: 0, reviewBonus: 0.25 })).toBe(4000);
   });
   it('limita a variação a 10% do último M comparável', () => {
@@ -178,18 +178,19 @@ describe('domínio e multiplicador', () => {
     const untouched = demo.subtopics.find((s) => !db.attempts.some((a) => a.subtopicId === s.id));
     if (untouched) expect(subtopicEstimate(db.state, demo, untouched.id, now).d).toBe(0.5);
   });
-  it('assistido vale menos que espontâneo e é registrado à parte (critério 34)', () => {
+  it('toda resposta é por alternativa e o acerto conta como acerto pleno; carta realocada fica registrada', () => {
     let db = G.startRound(G.newDb(clock()), demo, 'bronze', clock());
-    db = G.buyOptions(G.revealQuestions(db, iso(0)), 0);
+    db = G.revealQuestions(db, iso(0));
+    db = G.setBet(db, 0, db.state.activeRound!.cards[0].betCents + 500);
     db = G.lockBets(db, iso(0));
     db.state.activeRound!.cards.forEach((c, i) => {
-      db = G.setAnswer(db, i, i === 0 ? { kind: 'options', optionIds: c.question.correctOptionIds } : rightAnswer(c.question));
+      db = G.setAnswer(db, i, { kind: 'options', optionIds: c.question.correctOptionIds });
     });
     db = G.submitRound(db, iso(0));
-    expect(db.attempts.map((a) => a.outcome)).toEqual(['correct_assisted', ...Array(4).fill('correct_spontaneous')]);
+    expect(db.attempts.map((a) => a.outcome)).toEqual(Array(5).fill('correct_spontaneous'));
+    expect(db.attempts.map((a) => a.bought)).toEqual([true, false, false, false, false]);
     const cards = db.state.activeRound!.cards;
-    expect(db.state.mastery[cards[0].question.conceptIds[0]][0].value).toBe(0.6);
-    expect(db.state.mastery[cards[1].question.conceptIds[0]][0].value).toBe(1);
+    expect(db.state.mastery[cards[0].question.conceptIds[0]][0].value).toBe(1);
   });
   it('erro agenda revisão para o dia seguinte', () => {
     const db = play(G.newDb(clock()), 0, () => false);
